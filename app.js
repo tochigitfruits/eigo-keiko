@@ -1,5 +1,5 @@
 'use strict';
-/* 英語稽古帳　本体（ビルド不要。問題は data/<級>/<科目>.json） */
+/* 英語ドリームマスター　本体（ビルド不要。問題は data/<級>/<科目>.json） */
 const VER = '0.1.0';
 const KEY = 'eigo-keiko-v1';
 
@@ -703,7 +703,7 @@ function importRec() {
     const f = inp.files[0]; if (!f) return;
     f.text().then(t => {
       let o; try { o = JSON.parse(t); } catch (e) { toast('読み込めないファイルです'); return; }
-      if (!o || o.v !== 1 || typeof o.items !== 'object') { toast('英語稽古帳の記録ではありません'); return; }
+      if (!o || o.v !== 1 || typeof o.items !== 'object') { toast('英語ドリームマスターの記録ではありません'); return; }
       confirmDlg('記録を読み込みますか', 'いまの端末の記録は、読み込んだ記録に置きかわります。', '読み込む', () => { S = Object.assign({ v: 1, grade: null, items: {}, days: {}, writings: {}, drafts: {}, mocks: [], set: { rate: 0.95, replay: 'free' } }, o); save(); closeDlg(); home(); toast('読み込みました'); });
     });
   };
