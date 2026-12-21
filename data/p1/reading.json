@@ -1,0 +1,326 @@
+{
+  "subject": "reading",
+  "grade": "p1",
+  "items": [
+    {
+      "id": "p1-r-01",
+      "type": "cloze",
+      "kind": "article",
+      "title": "Repairing Instead of Replacing",
+      "min": 8,
+      "p": [
+        "In many wealthy countries, broken household goods are more likely to end up in a landfill than in a repair shop. Part of the reason is economic. As manufacturing has moved to places with lower wages, the price of new products has fallen, while the cost of the skilled labor needed to fix them has risen. A toaster that was cheap to begin with is hardly worth paying a technician to examine. Critics point out, however, that this calculation [[1]]. The energy and raw materials used to produce a replacement, as well as the waste created when the old item is thrown away, do not appear on the price tag.",
+        "In response, a movement promoting the \"right to repair\" has been gaining ground. Its supporters argue that manufacturers often make repair unnecessarily difficult, for example by gluing parts together, using unusual screws, or refusing to sell spare parts to independent shops. [[2]], some products cannot be opened without being damaged, which leaves their owners with little choice but to buy new ones. Several governments have responded by introducing rules that require companies to make spare parts and repair manuals available for a set number of years after a product is sold.",
+        "Not everyone is convinced that such laws will change how consumers behave. Manufacturers warn that allowing untrained people to open complex devices could create safety risks, and some economists doubt that repair will ever become cheap enough to compete with replacement. Supporters, on the other hand, believe that [[3]]. Community \"repair cafés,\" where volunteers help visitors fix their belongings free of charge, have spread to many cities. Organizers report that visitors often leave not only with a working lamp or radio but also with a new sense that objects deserve a longer life."
+      ],
+      "qs": [
+        {
+          "c": [
+            "leaves out much of the real cost",
+            "favors repair over replacement",
+            "is too complex for most shoppers",
+            "ignores the price of new products"
+          ],
+          "exp": "直後の文で、買い替え品の生産に使うエネルギーや原材料、捨てたときに出るごみは「値札に表れない」と述べている。つまりこの計算は本当の費用の多くを見落としている。favors repair は逆で、値段の計算はむしろ買い替えを有利にしている。買い物客にとって複雑すぎるという話はない。新品の価格は計算の中心にあり、ignores the price も合わない。"
+        },
+        {
+          "c": [
+            "As a result",
+            "Even so",
+            "By contrast",
+            "Otherwise"
+          ],
+          "exp": "前文の「メーカーが部品を接着するなどして修理を難しくしている」が原因、空所の後の「壊さずには開けられない製品があり、持ち主は新品を買うしかない」が結果。因果をつなぐ As a result（その結果）が入る。Even so（それでも）と By contrast（対照的に）は逆接・対比で流れに合わない。Otherwise（さもなければ）も意味が通らない。"
+        },
+        {
+          "c": [
+            "attitudes may matter as much as prices",
+            "repair will always remain more expensive",
+            "manufacturers should handle all repairs themselves",
+            "safety concerns are fully justified"
+          ],
+          "exp": "on the other hand で前の反対意見と対比し、続けてリペアカフェの来訪者が「物はもっと長く使われるべきだ」という感覚を得ると述べている。価格だけでなく人々の意識も大事だ、という考えになる。修理は常に高いままだ、安全上の懸念はもっともだ、は反対する側の考えで、対比の流れと食い違う。メーカーがすべて修理すべきだという主張は本文にない。"
+        }
+      ],
+      "tr": [
+        "多くの豊かな国では、壊れた家庭用品は修理店よりもごみ処分場に行き着くことのほうが多い。理由の一つは経済的なものだ。製造の拠点が賃金の低い地域へ移るにつれて新品の価格は下がり、一方でそれを直すのに必要な熟練労働の費用は上がった。もともと安かったトースターなら、技術者にお金を払って調べてもらう価値はほとんどない。しかし批判的な人々は、この計算は本当の費用の多くを見落としていると指摘する。買い替え品の生産に使われるエネルギーや原材料、古い品を捨てたときに出るごみは、値札には表れないのだ。",
+        "これを受けて、「修理する権利」を求める運動が支持を広げつつある。支持者たちは、メーカーが部品を接着したり、特殊なねじを使ったり、独立系の修理店に交換部品を売らなかったりして、修理を必要以上に難しくしていることが多いと主張する。その結果、壊さずには開けられない製品もあり、持ち主は新品を買うほかにほとんど選択肢がない。いくつかの政府はこれに対応して、製品の販売後一定の年数のあいだ交換部品と修理マニュアルを入手できるようにすることを、企業に義務づける規則を導入した。",
+        "こうした法律で消費者の行動が変わると、誰もが納得しているわけではない。メーカーは、訓練を受けていない人が複雑な機器を開ければ安全上の危険が生じかねないと警告し、修理が買い替えに対抗できるほど安くなることはないだろうと疑う経済学者もいる。一方、支持者たちは、人々の意識は価格と同じくらい重要かもしれないと考えている。ボランティアが来訪者の持ち物の修理を無料で手伝う地域の「リペアカフェ」は、多くの都市に広がっている。主催者によれば、来訪者は直ったランプやラジオだけでなく、物はもっと長く使われるべきだという新たな感覚も持ち帰ることが多いという。"
+      ]
+    },
+    {
+      "id": "p1-r-02",
+      "type": "cloze",
+      "kind": "article",
+      "title": "What the Sleeping Brain Does",
+      "min": 8,
+      "p": [
+        "For much of history, sleep was regarded as a period in which the brain simply rested. Since the brain consumes a large share of the body's energy, it seemed reasonable to assume that it would [[1]] during the night. Over the past several decades, however, recordings of brain activity have revealed a very different picture. During certain stages of sleep, nerve cells fire in complex, organized patterns, and some regions of the brain are nearly as active as they are when a person is awake. Scientists naturally began to wonder what purpose such activity might serve.",
+        "One explanation for this activity is that sleep helps to strengthen memories. In laboratory studies, people who learn a list of words or a new physical skill and then sleep tend to perform better when tested later than people who stay awake for the same length of time. Some researchers believe that during sleep the brain \"replays\" recent experiences, moving important information from temporary storage into more stable long-term networks. [[2]], sleep may not merely protect memories from fading but actively reorganize them.",
+        "These findings have practical implications, especially for students. Many young people stay up late before examinations, giving up sleep in exchange for extra study time. If sleep plays the role that researchers suspect, this strategy may [[3]]. Information crammed into the brain late at night might be poorly retained if it is not followed by adequate rest. Some educators have therefore begun encouraging students to spread their study over several days and to treat sleep as part of the learning process rather than as an obstacle to it."
+      ],
+      "qs": [
+        {
+          "c": [
+            "take the opportunity to slow down",
+            "become more active than during the day",
+            "need extra fuel to keep working",
+            "respond more quickly to sounds"
+          ],
+          "exp": "前文で、睡眠は脳が「休むだけの時間」と見られていたと述べている。脳は多くのエネルギーを使うので、夜は活動を落とすと考えるのが自然だった、という流れ。more active や extra fuel は「休む」という昔の見方と逆で、後の however で否定される新しい発見の内容に近い。音への反応の話は出てこない。"
+        },
+        {
+          "c": [
+            "In other words",
+            "Even so",
+            "Instead",
+            "Meanwhile"
+          ],
+          "exp": "前文の「重要な情報を一時的な保管場所から安定した長期の神経網へ移す」を、空所の後で「睡眠は記憶を守るだけでなく積極的に組み替えている」とまとめ直している。言い換えを示す In other words（つまり）が入る。Even so（それでも）は逆接、Instead（その代わりに）は前の内容を否定するとき、Meanwhile（その間に）は同時に起きる別のことを述べるときに使い、どれも合わない。"
+        },
+        {
+          "c": [
+            "be less effective than it appears",
+            "be the most reliable way to learn",
+            "improve students' health over time",
+            "help students fall asleep more easily"
+          ],
+          "exp": "直後の文で、夜遅くに詰め込んだ情報は十分に休まないと定着しにくいと述べている。睡眠を削って勉強する作戦は、見かけほど効果がないかもしれない、ということ。最も確実な学び方だ、は逆。健康がよくなる、寝つきがよくなる、という話は本文にない。"
+        }
+      ],
+      "tr": [
+        "歴史の大半を通じて、睡眠は脳がただ休んでいる時間だとみなされてきた。脳は体のエネルギーの大きな部分を消費するので、夜のあいだはその機会に活動を落とすと考えるのはもっともに思えた。しかし過去数十年のあいだに、脳の活動の記録からまったく違う姿が明らかになった。睡眠のある段階では神経細胞が複雑で秩序だったパターンで発火し、脳の一部の領域は起きているときとほとんど同じくらい活発に働いている。当然、科学者たちはこうした活動が何のためにあるのかを考えるようになった。",
+        "この活動の説明の一つは、睡眠が記憶を強める助けになっているというものだ。実験室での研究では、単語のリストや新しい体の動きを覚えたあとに眠った人は、同じ時間起きていた人よりも、後のテストで成績がよい傾向がある。睡眠中に脳は最近の経験を「再生」し、重要な情報を一時的な保管場所から、より安定した長期の神経網へ移していると考える研究者もいる。つまり、睡眠は記憶が薄れるのを防ぐだけでなく、記憶を積極的に組み替えているのかもしれない。",
+        "これらの発見は、とりわけ学生にとって実際的な意味をもつ。多くの若者は試験の前に夜更かしし、睡眠を削って勉強時間を増やしている。もし睡眠が研究者の考えるような役割を果たしているなら、この作戦は見かけほど効果的ではないかもしれない。夜遅くに頭に詰め込んだ情報は、そのあと十分に休まなければ、あまり定着しないおそれがある。そこで、勉強を数日に分けて行い、睡眠を学習の妨げではなく学習の過程の一部ととらえるよう生徒に勧め始めた教育者もいる。"
+      ]
+    },
+    {
+      "id": "p1-r-03",
+      "type": "cloze",
+      "kind": "article",
+      "title": "The Craft Guilds of Europe",
+      "min": 8,
+      "p": [
+        "In many European towns during the Middle Ages, skilled workers such as bakers, weavers, and metalworkers belonged to organizations known as guilds. A guild set rules for its members' trade, covering matters such as the quality of goods, the prices that could be charged, and the training of new workers. Young people who wished to enter a trade usually spent several years as apprentices, living in a master's household and learning the skills of the craft. Only after they had proved their ability could they [[1]].",
+        "Guilds offered real benefits to both their members and their customers. By enforcing standards, they protected buyers from poorly made goods, and by limiting competition, they helped members earn a stable income. Many guilds also supported members who fell ill and the families of those who died. [[2]], the same rules that provided security could also hold back progress. Because guilds often controlled how goods were made, members who wanted to try new tools or methods sometimes found their ideas blocked by others who preferred to protect existing practices.",
+        "Over the following centuries, the power of guilds gradually declined in many regions. Growing trade between distant markets meant that merchants could buy goods wherever they were cheapest, and they increasingly employed workers in the countryside, where guild rules did not apply. Rulers who wished to encourage economic growth also came to see guilds as obstacles. During the eighteenth and nineteenth centuries, guilds were abolished or lost most of their authority in much of Europe. Some historians argue, however, that their influence [[3]], pointing to modern professional associations that still set qualifications and ethical standards for their members."
+      ],
+      "qs": [
+        {
+          "c": [
+            "set up their own workshops",
+            "begin their training as apprentices",
+            "move in with a master craftsman",
+            "ignore the guild's rules"
+          ],
+          "exp": "見習いとして何年も修業し、腕を証明して「はじめて」できるようになることなので、独立して自分の工房を持つことが入る。見習いの修業を始める、親方の家に住み込む、はどちらも修業の最初の段階で、Only after ... の後に来る内容として順序が逆。ギルドの規則を無視するは、規則を定める組織という本文の内容と合わない。"
+        },
+        {
+          "c": [
+            "On the other hand",
+            "For this reason",
+            "Similarly",
+            "As expected"
+          ],
+          "exp": "前の3文はギルドの利点（品質の保証、安定した収入、病気や死亡時の支え）で、空所の後は「同じ規則が進歩を妨げることもあった」という欠点。利点から欠点へ切り替えるので On the other hand（その一方で）が入る。For this reason（このため）は因果、Similarly（同様に）と As expected（予想どおり）は同じ方向の内容をつなぐ語で、合わない。"
+        },
+        {
+          "c": [
+            "did not entirely disappear",
+            "was never very significant",
+            "ended earlier than is often believed",
+            "remained strongest in the countryside"
+          ],
+          "exp": "however で前文の「ギルドは廃止されるか権限を失った」と対比し、今も資格や倫理基準を定める専門職団体を例に挙げている。影響は完全には消えなかった、という主張になる。重要でなかった、思われているより早く終わった、は例と結びつかない。農村部はギルドの規則が及ばない場所として出てきており、そこで最も強かったは本文と食い違う。"
+        }
+      ],
+      "tr": [
+        "中世ヨーロッパの多くの町では、パン職人、織工、金属細工師といった熟練した職人がギルドと呼ばれる組織に属していた。ギルドは、品物の質、請求してよい価格、新しい働き手の養成などについて、組合員の商売の規則を定めた。ある職に就きたい若者は、たいてい何年も見習いとして過ごし、親方の家に住み込んでその職の技術を学んだ。腕を証明してはじめて、自分の工房を構えることができたのである。",
+        "ギルドは組合員と客の双方に実際の利点をもたらした。基準を守らせることで買い手を粗悪な品から守り、競争を制限することで組合員が安定した収入を得られるようにした。病気になった組合員や、亡くなった組合員の家族を支えるギルドも多かった。その一方で、安心をもたらした同じ規則が、進歩を妨げることもあった。ギルドは品物の作り方を管理することが多かったため、新しい道具や方法を試したい組合員が、既存のやり方を守りたい他の組合員に考えを阻まれることもあった。",
+        "その後の数世紀のあいだに、多くの地域でギルドの力はしだいに衰えた。遠く離れた市場どうしの取引が増えたことで、商人は品物を最も安い場所で買えるようになり、ギルドの規則が及ばない農村部の働き手をますます雇うようになった。経済成長を促したい支配者たちも、ギルドを障害とみなすようになった。18世紀から19世紀にかけて、ヨーロッパの大部分でギルドは廃止されるか、権限の大半を失った。しかし、その影響は完全には消えなかったと主張する歴史家もおり、今も組合員の資格や倫理基準を定めている現代の専門職団体をその例に挙げている。"
+      ]
+    },
+    {
+      "id": "p1-r-04",
+      "type": "mc",
+      "kind": "article",
+      "title": "Bees on the Rooftops",
+      "min": 12,
+      "p": [
+        "Over the past two decades, beekeeping has become a popular hobby in many large cities. Hives can now be found on the roofs of office buildings, hotels, and apartment blocks, and some companies install them partly to show that they care about the environment. Behind this trend lies widespread concern about the decline of pollinating insects, which play an essential role in the reproduction of many flowering plants and food crops. For many city residents, keeping honeybees seems like a simple and direct way to help reverse that decline. Urban hives also produce honey with distinctive flavors, reflecting the wide variety of trees and garden plants found in city neighborhoods, and they give people who have little contact with nature a chance to observe animal behavior up close.",
+        "Some ecologists, however, have begun to question whether urban beekeeping actually benefits pollinators as a whole. They point out that the honeybee is only one of many bee species, and that most of the others are wild bees, many of which live alone rather than in large colonies. Unlike honeybees, these wild species receive no care from humans, and it is among them that serious declines have often been reported. A single honeybee colony can contain tens of thousands of workers, all searching for nectar and pollen. When large numbers of hives are concentrated in a limited area, the honeybees may collect much of the available food, leaving less for wild bees. In this sense, adding hives to a city could resemble adding more cattle to a pasture that is already crowded.",
+        "This does not mean that city dwellers who want to help pollinators should give up. Many experts suggest that the most effective step is not to increase the number of bees but to increase the amount and variety of food available to them. Planting native flowers that bloom at different times of the year, leaving some areas of lawn uncut, and reducing the use of chemical pesticides can all support wild species as well as honeybees. Some cities have started to count the hives within their borders so that they can judge whether local flowers are sufficient to support them. Beekeeping, in other words, can still have a place in urban life, but it works best as part of a broader effort to make cities more welcoming to insects."
+      ],
+      "qs": [
+        {
+          "q": "Why have many people in cities started keeping honeybees?",
+          "qtr": "なぜ都市の多くの人がミツバチを飼い始めたのか。",
+          "c": [
+            "They see it as a way to respond to falling numbers of pollinators.",
+            "Building owners have been required by law to put hives on their roofs.",
+            "Honey produced in cities is known to be healthier than other honey.",
+            "Hives placed on roofs help to keep buildings cool during summer."
+          ],
+          "exp": "第1段落に、背景には花粉を運ぶ昆虫の減少への懸念があり、ミツバチを飼うことはその減少を食い止める簡単で直接的な方法に思える、とある。企業が巣箱を置くのは環境への配慮を示すためで、法律で義務づけられたとは書かれていない。都市のはちみつは風味が独特だとあるだけで、健康によいとは書かれていない。建物を涼しくする話は出てこない。"
+        },
+        {
+          "q": "According to some ecologists, one problem with urban beekeeping is that",
+          "qtr": "一部の生態学者によると、都市の養蜂の問題の一つは",
+          "c": [
+            "honeybees may take food that species in greater danger depend on.",
+            "wild bees often attack honeybee colonies that are kept on rooftops.",
+            "honeybees kept in cities tend to die sooner than wild bee species.",
+            "most city hives are too small to produce a useful amount of honey."
+          ],
+          "exp": "第2段落に、深刻な減少が報告されているのは人の世話を受けない野生のハチのほうで、巣箱が狭い地域に集中するとミツバチが餌の多くを集めてしまい、野生のハチの分が減るとある。野生のハチがミツバチを襲う、都市のミツバチは早死にする、巣箱が小さすぎる、という内容はどれも本文にない。"
+        },
+        {
+          "q": "What do many experts recommend that people in cities do?",
+          "qtr": "多くの専門家は、都市の人々に何をするよう勧めているか。",
+          "c": [
+            "Provide bees with a wider range of food throughout the year.",
+            "Replace their honeybee hives with colonies of wild bees.",
+            "Ask local governments to plant fewer flowers in public parks.",
+            "Use chemicals to protect their gardens from harmful insects."
+          ],
+          "exp": "第3段落に、最も効果的なのはハチの数を増やすことではなく、ハチが得られる餌の量と種類を増やすことだとあり、季節ごとに咲く在来の花を植える例が挙がっている。野生のハチの群れに置き換える話はない。花を減らす、農薬を使う、はどちらも本文の勧め（花を植える、農薬を減らす）と逆。"
+        }
+      ],
+      "tr": [
+        "この20年ほどのあいだに、養蜂は多くの大都市で人気の趣味になった。今ではオフィスビルやホテル、集合住宅の屋上で巣箱が見られ、環境に配慮していることを示す目的もあって巣箱を設置する企業もある。この流れの背景には、花粉を運ぶ昆虫の減少に対する広い懸念がある。こうした昆虫は、多くの花を咲かせる植物や食用作物の繁殖に欠かせない役割を果たしている。多くの都市住民にとって、ミツバチを飼うことはその減少を食い止めるのに役立つ、簡単で直接的な方法に思えるのだ。都市の巣箱は、街に見られる多様な木々や庭の植物を反映した独特な風味のはちみつを生み出し、自然とふれあう機会の少ない人々に、動物の行動を間近で観察する機会も与えてくれる。",
+        "しかし一部の生態学者は、都市の養蜂が花粉媒介者全体にとって本当に役立つのか疑問を持ち始めている。彼らは、ミツバチは数多いハチの種の一つにすぎず、ほかの大部分は野生のハチで、その多くは大きな群れではなく単独で暮らしていると指摘する。ミツバチと違って、こうした野生の種は人間の世話を受けておらず、深刻な減少がしばしば報告されてきたのはこちらのほうだ。ミツバチの群れ一つには数万匹の働きバチがいて、みな花の蜜や花粉を探している。限られた地域に多くの巣箱が集中すると、ミツバチが得られる餌の多くを集めてしまい、野生のハチの分が少なくなるおそれがある。この意味で、都市に巣箱を増やすことは、すでに混み合っている牧草地に牛をさらに放すことに似ているかもしれない。",
+        "だからといって、花粉媒介者を助けたい都市住民があきらめるべきだというわけではない。多くの専門家は、最も効果的なのはハチの数を増やすことではなく、ハチが得られる餌の量と種類を増やすことだと言う。一年のさまざまな時期に咲く在来の花を植えること、芝生の一部を刈らずに残すこと、化学農薬の使用を減らすことは、いずれもミツバチだけでなく野生の種の助けにもなる。地元の花が巣箱を支えるのに十分かどうかを判断するため、域内の巣箱の数を調べ始めた都市もある。つまり、養蜂は今でも都市生活の中に居場所を持ちうるが、都市を昆虫にとって住みやすくするための、より広い取り組みの一部として行うのが最もよいのである。"
+      ]
+    },
+    {
+      "id": "p1-r-05",
+      "type": "mc",
+      "kind": "article",
+      "title": "What Should a Grade Tell Us?",
+      "min": 15,
+      "p": [
+        "In traditional classrooms, a student's final grade is usually an average of scores collected over the course of a term. Tests, homework, quizzes, and sometimes points for participation or punctuality are combined into a single number or letter. Although this system is familiar to parents and easy for schools to manage, a growing number of educators argue that it often fails to show what a student has actually learned. A student who struggles at first but masters the material by the end of the term, for example, may receive a lower grade than one who performed moderately well throughout, simply because the early low scores pull down the average. In a similar way, points taken off for handing in homework late can lower the grade of a student who understands the material well.",
+        "To address this problem, some schools have adopted an approach known as standards-based grading. Under this system, teachers first identify a set of specific skills or areas of knowledge that students are expected to master, such as writing a well-organized argument or solving equations with two unknowns. Each skill is then assessed separately, and students receive a report showing their level on each one rather than a single overall score. These levels are often described with labels such as \"beginning,\" \"developing,\" and \"proficient\" instead of percentages. Importantly, students who do poorly on an assessment are usually allowed to try again after further study, and their most recent result replaces the earlier one. Supporters say this encourages students to see mistakes as part of learning rather than as permanent failures.",
+        "The approach has not been welcomed everywhere, however. Some parents complain that the reports are confusing, since they contain many separate ratings instead of the simple grades they remember from their own school days. Teachers, too, have raised concerns. Preparing several versions of each test so that students can retake them requires a great deal of extra work, and some teachers worry that the chance to try again may lead students to take their first attempts less seriously. There is also the question of how such reports should be used when students apply to universities, many of which are used to comparing applicants by means of conventional grade averages.",
+        "Whether standards-based grading improves learning remains a matter of debate, as research on the subject has produced mixed results. Much appears to depend on how carefully the system is introduced. Schools that explain the reasons for the change to families in advance, and that give teachers time to design new assessments, seem to experience fewer difficulties than those that adopt it suddenly. Some schools have chosen a compromise, keeping conventional grades on official records while using skill-based reports in the classroom to guide students' studies. Teachers in such schools often report that students now ask how to improve particular skills rather than simply what score they need to pass. Whatever form it takes, the debate has encouraged many educators to think more carefully about what a grade is supposed to communicate."
+      ],
+      "qs": [
+        {
+          "q": "What is one criticism of the traditional grading system mentioned in the passage?",
+          "qtr": "本文で述べられている、従来の成績のつけ方への批判の一つは何か。",
+          "c": [
+            "It may not reflect how well a student understands the material by the end of a term.",
+            "It depends too heavily on the result of a single examination at the end of a term.",
+            "It is too complicated for most parents to understand without help from teachers.",
+            "It makes it difficult for schools to keep and manage records of student progress."
+          ],
+          "exp": "第1段落に、平均をとる方式は生徒が実際に何を身につけたかを示せないことが多く、最後には内容を習得した生徒も、初めの低い点のせいで成績が下がるとある。成績は多くの点数の平均なので、一回の試験に頼りすぎるは誤り。従来の方式は保護者になじみがあり、学校にとっても管理しやすいと書かれているので、残りの2つも本文と逆。"
+        },
+        {
+          "q": "In a standards-based grading system,",
+          "qtr": "到達基準にもとづく評価の仕組みでは、",
+          "c": [
+            "a student's later performance on a skill can take the place of an earlier one.",
+            "students are given only one opportunity to complete each assessment.",
+            "teachers combine the results for all skills into a single overall score.",
+            "students are free to choose which skills they want to be assessed on."
+          ],
+          "exp": "第2段落に、評価で振るわなかった生徒はさらに勉強したあとでやり直すことができ、最新の結果が前の結果に置き換わるとある。やり直しが認められるので「機会は一度だけ」は誤り。技能ごとに別々に評価し、一つの総合点ではなく技能ごとの段階を示すので、3つめも誤り。評価される技能は教師が最初に決めるので、生徒が選ぶも誤り。"
+        },
+        {
+          "q": "What concern have some teachers expressed about standards-based grading?",
+          "qtr": "到達基準にもとづく評価について、一部の教師はどんな懸念を示しているか。",
+          "c": [
+            "Students may make less effort on assessments that they know they can retake.",
+            "Parents may insist that schools go back to the grades used in their own day.",
+            "Universities may refuse to admit students from schools that use the system.",
+            "Students may not understand which skills they are expected to master."
+          ],
+          "exp": "第3段落に、やり直せる機会があると生徒が最初の挑戦を軽く考えるようになるのではと心配する教師がいるとある。保護者が不満に思うのは報告がわかりにくいことで、昔の成績に戻すよう求めるとは書かれていない。大学については、報告をどう使うかという問題があるとあるだけで、入学を拒むとは書かれていない。生徒が身につけるべき技能を理解できないという話もない。"
+        },
+        {
+          "q": "What does the author suggest about introducing standards-based grading?",
+          "qtr": "筆者は、到達基準にもとづく評価の導入についてどのように述べているか。",
+          "c": [
+            "Its success may depend largely on how well schools prepare for the change.",
+            "Research has clearly shown that it improves the learning of most students.",
+            "Schools should adopt it quickly in order to avoid long and costly debates.",
+            "It should completely replace conventional grades on all official records."
+          ],
+          "exp": "第4段落に、多くは導入のしかた次第のようで、事前に家庭へ理由を説明し、教師に新しい評価を作る時間を与えた学校は、急に取り入れた学校より問題が少ないとある。研究の結果はまちまちなので「はっきり示された」は誤り。急いで取り入れる学校のほうが問題が多いので、3つめも逆。公式の記録には従来の成績を残す折衷案を紹介しており、すべて置き換えるべきだとは述べていない。"
+        }
+      ],
+      "tr": [
+        "従来の教室では、生徒の最終的な成績は、ふつう学期中に集めた点数の平均である。テスト、宿題、小テスト、ときには参加態度や時間厳守の点数が、一つの数字や記号にまとめられる。この方式は保護者になじみがあり、学校にとっても管理しやすいが、これでは生徒が実際に何を身につけたかが示されないことが多いと主張する教育者が増えている。たとえば、初めは苦労しても学期末までに内容を習得した生徒が、ずっとそこそこの成績だった生徒よりも低い成績になることがある。初めの低い点が平均を引き下げるというだけの理由でだ。同じように、宿題の提出が遅れたことによる減点が、内容をよく理解している生徒の成績を下げることもある。",
+        "この問題に対処するため、到達基準にもとづく評価と呼ばれるやり方を取り入れた学校もある。この方式では、教師はまず、筋の通った論証文を書く、二つの未知数を含む方程式を解く、といった、生徒が習得すべき具体的な技能や知識の領域を決める。そして各技能を別々に評価し、生徒は一つの総合点ではなく、技能ごとの到達段階を示す報告を受け取る。こうした段階は、百分率ではなく「初歩」「発展途上」「習熟」といった表示で示されることが多い。重要なのは、評価で振るわなかった生徒はたいてい、さらに勉強したあとでやり直すことができ、最新の結果が前の結果に置き換わる点だ。支持者は、これによって生徒が間違いを取り返しのつかない失敗ではなく、学びの一部と見るようになると言う。",
+        "しかし、このやり方はどこでも歓迎されてきたわけではない。報告には自分が学校に通っていたころの単純な成績ではなく、多くの別々の評価が並ぶため、わかりにくいと不満を言う保護者もいる。教師からも懸念の声が上がっている。生徒がやり直せるように各テストを何種類も用意するには、多くの余分な手間がかかる。また、やり直せる機会があることで、生徒が最初の挑戦を軽く考えるようになるのではと心配する教師もいる。さらに、生徒が大学に出願する際にこうした報告をどう使うのかという問題もある。多くの大学は、従来の成績の平均で志願者を比べることに慣れているからだ。",
+        "到達基準にもとづく評価が学びを向上させるかどうかは、研究結果がまちまちなこともあり、今も議論の的になっている。多くは、この仕組みをどれだけ慎重に導入するかにかかっているようだ。変更の理由を前もって家庭に説明し、教師に新しい評価を作る時間を与えた学校は、急に取り入れた学校よりも困難が少ないように見える。公式の記録には従来の成績を残しつつ、教室では生徒の学習を導くために技能別の報告を使うという折衷案を選んだ学校もある。そうした学校の教師からは、生徒が合格に必要な点数を尋ねるだけでなく、特定の技能をどう伸ばせばよいかを尋ねるようになったという報告がよく聞かれる。どのような形をとるにせよ、この議論は多くの教育者に、成績とは何を伝えるべきものなのかをより注意深く考えさせるきっかけとなった。"
+      ]
+    },
+    {
+      "id": "p1-r-06",
+      "type": "mc",
+      "kind": "article",
+      "title": "An Old Weapon Against Bacteria",
+      "min": 15,
+      "p": [
+        "Antibiotics are often described as one of the greatest achievements of modern medicine. Since they became widely available in the mid-twentieth century, they have turned many once-deadly infections into conditions that can be treated in a matter of days. Their success, however, has come at a price. Whenever antibiotics are used, any bacteria that happen to survive the treatment can multiply and pass on their resistance. Overuse makes the problem worse. When antibiotics are prescribed for illnesses they cannot cure, such as the common cold, or are given routinely to farm animals, bacteria have more opportunities to adapt. As a result, infections that were once easily cured are becoming increasingly difficult to treat, and doctors in many countries now face cases in which few or no effective drugs remain.",
+        "This situation has revived interest in an older idea: using viruses to fight bacteria. Certain viruses, known as bacteriophages, or simply phages, infect bacteria and destroy them while leaving human cells unharmed. Because a phage multiplies inside the bacteria it infects, a small initial dose can, in principle, increase in number for as long as its target is present. Phages were discovered in the early twentieth century, and doctors soon began experimenting with them as a treatment. When antibiotics arrived, though, most Western countries abandoned phage research, since the new drugs were easier to produce and worked against a wide range of infections. Phage therapy continued to be used and studied in parts of Eastern Europe, but for decades it attracted little attention elsewhere.",
+        "Phages have one characteristic that is both an advantage and a disadvantage. Each type usually attacks only a narrow range of bacteria, often a single species or even particular strains within a species. This means that, unlike many antibiotics, phages are unlikely to harm the helpful bacteria that live in the human body. However, it also means that doctors must identify exactly which bacteria are causing an infection and then find phages that match them, a process that can take time a seriously ill patient may not have. Some laboratories therefore keep large collections of phages so that a match can be found more quickly. Moreover, bacteria can develop resistance to phages as well, so treatments may need to combine several types or be adjusted as an infection changes.",
+        "Another obstacle concerns regulation. Most systems for approving new medicines were designed for drugs that are manufactured in exactly the same form for every patient. Phage treatments, which may need to be tailored to an individual's infection, do not fit easily into these rules. Producing them consistently and checking their purity also present technical challenges. For now, phages are mostly used on an experimental basis, often for patients who have run out of other options. Some researchers believe that the most realistic role for phages is not to replace antibiotics but to work alongside them, and some studies suggest that the two can occasionally be more effective in combination than either one alone."
+      ],
+      "qs": [
+        {
+          "q": "According to the passage, why are some infections becoming harder to treat?",
+          "qtr": "本文によると、なぜ一部の感染症は治療が難しくなっているのか。",
+          "c": [
+            "Bacteria that are not killed by a drug can multiply and spread their ability to survive it.",
+            "Doctors have started to prescribe antibiotics for a smaller number of different infections.",
+            "Antibiotics are no longer being manufactured in large enough quantities to meet demand.",
+            "Many patients stop taking their medicine as soon as they begin to feel a little better."
+          ],
+          "exp": "第1段落に、抗生物質を使うたびに、治療を生き延びた細菌が増えて耐性を受け継がせるので、その結果として治りにくい感染症が増えているとある。処方の範囲を狭めた、生産量が足りない、患者が途中で薬をやめる、という内容はどれも本文に書かれていない。"
+        },
+        {
+          "q": "What happened to phage research after antibiotics were introduced?",
+          "qtr": "抗生物質が登場したあと、ファージの研究はどうなったか。",
+          "c": [
+            "It was largely given up in the West because the new drugs were more practical.",
+            "It was banned in Eastern Europe because phages were thought to be dangerous.",
+            "It expanded rapidly because doctors wanted to compare the two kinds of treatment.",
+            "It moved to Western countries after scientists in Eastern Europe lost interest."
+          ],
+          "exp": "第2段落に、抗生物質が登場すると、新しい薬のほうが作りやすく幅広い感染症に効いたため、西側の多くの国はファージ研究をやめたとある。東欧では使用と研究が続いたので、禁止された・関心を失ったは逆。研究が急に広がったという記述もない。"
+        },
+        {
+          "q": "What is one disadvantage of phages mentioned in the passage?",
+          "qtr": "本文で述べられているファージの欠点の一つは何か。",
+          "c": [
+            "Finding the right phage for a particular infection may take too long for some patients.",
+            "They often destroy the useful bacteria that normally live inside the human body.",
+            "They are known to cause harmful side effects by attacking human cells directly.",
+            "They can only work when they are given together with large doses of antibiotics."
+          ],
+          "exp": "第3段落に、ファージは狙う範囲が狭いので、原因の細菌を特定し、それに合うファージを探す必要があり、重症の患者にはその時間がないことがあるとある。体内の有用な細菌を傷つけにくいことは利点として書かれており、2つめは逆。ファージは人の細胞を傷つけないとあるので3つめも逆。抗生物質と一緒でなければ効かないとは書かれていない。"
+        },
+        {
+          "q": "What do some researchers believe about the future of phage therapy?",
+          "qtr": "一部の研究者は、ファージ療法の今後についてどう考えているか。",
+          "c": [
+            "It is likely to be most useful as a partner to antibiotics rather than a substitute.",
+            "It will soon take the place of antibiotics as the standard treatment for infections.",
+            "It should be offered only to patients who still respond well to antibiotics.",
+            "It will be easier to approve than other drugs because each treatment is identical."
+          ],
+          "exp": "第4段落に、ファージの最も現実的な役割は抗生物質に取って代わることではなく、それと並んで働くことだと考える研究者がいるとある。取って代わるは逆。ファージは他の手段が尽きた患者に使われることが多いので、3つめも合わない。治療は患者ごとに合わせる必要があり、承認の仕組みに合いにくいとあるので、4つめも逆。"
+        }
+      ],
+      "tr": [
+        "抗生物質は、現代医学の最大の成果の一つとしてよく語られる。20世紀半ばに広く使えるようになって以来、かつては命にかかわった多くの感染症を、数日で治療できる病気に変えてきた。しかし、その成功には代償もともなった。抗生物質が使われるたびに、たまたま治療を生き延びた細菌が増殖し、耐性を受け継がせることがある。使いすぎは問題をさらに悪化させる。かぜのように抗生物質では治らない病気に処方されたり、家畜に日常的に与えられたりすると、細菌が適応する機会が増えるのだ。その結果、かつては簡単に治った感染症がしだいに治療しにくくなり、多くの国の医師が、効く薬がほとんど、あるいはまったく残っていない症例に直面している。",
+        "この状況により、ウイルスを使って細菌と戦うという古い考えへの関心が再び高まっている。バクテリオファージ、あるいは単にファージと呼ばれる特定のウイルスは、細菌に感染してこれを破壊する一方、人の細胞は傷つけない。ファージは感染した細菌の中で増殖するので、理論上は、最初の量が少なくても、標的の細菌がいるかぎり数を増やしていける。ファージは20世紀初めに発見され、医師たちはまもなく治療法として試し始めた。ところが抗生物質が登場すると、新しい薬のほうが作りやすく幅広い感染症に効いたため、西側の多くの国はファージ研究をやめてしまった。ファージ療法は東欧の一部で使用と研究が続いたが、それ以外の地域では数十年にわたってほとんど注目されなかった。",
+        "ファージには、利点でもあり欠点でもある特徴が一つある。それぞれの種類は、ふつうごく限られた範囲の細菌しか攻撃せず、多くの場合は一つの種、あるいはその中の特定の株だけを狙う。このため、多くの抗生物質と違い、ファージは人の体内にすむ有用な細菌を傷つけにくい。しかしそれは同時に、医師が感染の原因となっている細菌を正確に特定し、それに合うファージを見つけなければならないことも意味する。この作業には時間がかかることがあり、重症の患者にはその時間がないかもしれない。そのため、合うものをより早く見つけられるよう、多数のファージを集めて保管している研究施設もある。さらに、細菌はファージに対しても耐性を持つようになりうるので、治療では何種類かを組み合わせたり、感染の変化に合わせて調整したりする必要があるかもしれない。",
+        "もう一つの障害は規制に関するものだ。新薬を承認する仕組みの多くは、どの患者にもまったく同じ形で製造される薬を前提に作られている。患者一人ひとりの感染に合わせて調整する必要があるかもしれないファージ治療は、こうした規則にうまく当てはまらない。品質をそろえて製造し、純度を確かめることにも技術的な課題がある。今のところ、ファージは主に試験的に使われており、ほかの手段が尽きた患者に用いられることが多い。ファージの最も現実的な役割は、抗生物質に取って代わることではなく、それと並んで働くことだと考える研究者もいる。また、両者を組み合わせると、どちらか一方だけよりも効果が高まる場合があることを示す研究もある。"
+      ]
+    }
+  ]
+}

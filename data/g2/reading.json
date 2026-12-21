@@ -1,0 +1,236 @@
+{
+  "subject": "reading",
+  "grade": "g2",
+  "items": [
+    {
+      "id": "g2-r-01",
+      "type": "cloze",
+      "kind": "article",
+      "title": "Borrowing Instead of Buying",
+      "min": 6,
+      "p": [
+        "Many people own tools that they rarely use. An electric drill, for instance, may be used for only a few minutes each year, yet it takes up space in a closet for the rest of the time. In some towns, residents have started \"tool libraries\" to deal with this problem. These work in much the same way as ordinary libraries. Members pay a small yearly fee, and [[1]], they can borrow items such as ladders, saws, and garden equipment for a week or two at a time.",
+        "Supporters say that tool libraries are good for both people and the environment. Because members share equipment, fewer new products need to be made, and fewer broken ones end up as garbage. The libraries also help people save money. [[2]], someone who needs a pressure washer for just one weekend does not have to spend a large amount on a machine that they will hardly ever use again.",
+        "However, running a tool library is not always easy. Tools are sometimes returned dirty or damaged, and repairing them takes time. Most tool libraries are run by volunteers, so they may only be open for a few hours a week. To deal with these problems, some libraries hold free workshops where experienced members teach others how to use and care for equipment. Organizers say that these events [[3]]. People who attend them tend to return tools in better condition, and some later become volunteers themselves."
+      ],
+      "qs": [
+        {
+          "c": ["in return", "in contrast", "by accident", "in vain"],
+          "exp": "会費を払い、その「見返りに」道具を借りられる、という流れ。in contrast「対照的に」は前後が対立していないので不可。by accident「偶然に」、in vain「むだに」は意味が通らない。"
+        },
+        {
+          "c": ["For example", "Even so", "Otherwise", "Instead"],
+          "exp": "直前の「お金の節約になる」の具体例として、高圧洗浄機を1週末だけ使う人の話が続くので For example。Even so「それでも」は逆接、Otherwise「さもなければ」、Instead「その代わりに」は前文とつながらない。"
+        },
+        {
+          "c": ["have been worth the effort", "have caused new problems", "are too difficult for beginners", "have been canceled several times"],
+          "exp": "直後に「参加者は道具をよりよい状態で返し、ボランティアになる人もいる」とよい結果が書かれているので、「やる価値があった」が合う。ほかの3つはいずれも否定的な内容で、後の文と食い違う。"
+        }
+      ],
+      "tr": [
+        "多くの人は、めったに使わない道具を持っている。たとえば電動ドリルは、1年に数分しか使われないかもしれないのに、それ以外の時間はずっと押し入れの場所をふさいでいる。この問題に対処するため、いくつかの町では住民が「道具の図書館」を始めた。これは普通の図書館とほぼ同じしくみだ。会員は少額の年会費を払い、その見返りに、はしごやのこぎり、庭仕事の道具などを一度に1〜2週間借りることができる。",
+        "支持する人たちは、道具の図書館は人にも環境にもよいと言う。会員が道具を共有するので、新しく作る製品が減り、ごみになる壊れた製品も減る。また、図書館は人々の節約にも役立つ。たとえば、1回の週末だけ高圧洗浄機が必要な人は、二度とほとんど使わない機械に大金を払わなくてすむ。",
+        "しかし、道具の図書館の運営はいつも簡単なわけではない。道具が汚れたり壊れたりして返ってくることがあり、修理には時間がかかる。ほとんどの道具の図書館はボランティアが運営しているので、開いているのが週に数時間だけということもある。こうした問題に対処するため、経験のある会員が他の人に道具の使い方や手入れの仕方を教える無料の講習会を開く図書館もある。主催者は、こうした催しはやる価値があったと言う。参加した人は道具をよりよい状態で返す傾向があり、のちに自分もボランティアになる人もいる。"
+      ]
+    },
+    {
+      "id": "g2-r-02",
+      "type": "cloze",
+      "kind": "article",
+      "title": "Short Rests at Work",
+      "min": 6,
+      "p": [
+        "For a long time, sleeping at work was seen as a sign of laziness. Today, however, some companies are changing their attitude. They have set up quiet rooms where employees can lie down for a short time during the day. Some of these rooms have comfortable chairs and soft lighting. The idea is based on the belief that a brief rest can help workers feel more alert in the afternoon, when many people find it hard to concentrate. [[1]], these companies hope that their employees will make fewer mistakes and produce better work.",
+        "Experts say that the length of a nap is very important. Many of them suggest that a nap of about 20 minutes is best for most adults. If people sleep much longer than that, they may fall into a deep sleep and feel [[2]] when they wake up. For this reason, some companies limit how long each employee can stay in the nap room, and some even provide alarm clocks to make sure that no one oversleeps.",
+        "Not everyone is convinced, though. Some managers worry that staff members will take advantage of the rooms and spend too much time away from their desks. Others point out that workers who are always tired may need more sleep at night rather than a nap at work. [[3]], companies that offer nap rooms say that the system works well as long as clear rules are in place and employees use the rooms responsibly."
+      ],
+      "qs": [
+        {
+          "c": ["In this way", "In contrast", "Despite this", "Until then"],
+          "exp": "短い休息で午後も頭がさえる→「そうすることで」ミスが減り仕事の質が上がる、という手段と結果の関係なので In this way。In contrast「対照的に」と Despite this「それにもかかわらず」は逆接で合わない。Until then「その時まで」も意味が通らない。"
+        },
+        {
+          "c": ["even more tired", "full of energy", "ready to work", "less stressed"],
+          "exp": "長く寝すぎると深い眠りに入り、起きたときに「かえって疲れを感じる」。だから昼寝室の利用時間を制限する、と続く。ほかの3つはよい状態を表し、制限する理由にならない。"
+        },
+        {
+          "c": ["Even so", "As a result", "For instance", "In other words"],
+          "exp": "前に反対意見が並び、後に「それでも制度はうまくいっていると企業は言う」と続くので逆接の Even so。As a result「その結果」は因果関係がない。For instance「たとえば」、In other words「言い換えれば」も前文の具体例・言い換えになっていない。"
+        }
+      ],
+      "tr": [
+        "長い間、職場で眠ることは怠けている証拠だと見なされてきた。しかし今日、考え方を変えつつある企業もある。そうした企業は、従業員が日中に短時間横になれる静かな部屋を設けた。座り心地のよいいすややわらかな照明を備えた部屋もある。この考えは、短い休息によって、多くの人が集中しにくくなる午後に、働く人がより頭がさえた状態になれるという考えに基づいている。そうすることで、これらの企業は従業員のミスが減り、よりよい仕事をすることを期待している。",
+        "専門家によれば、昼寝の長さはとても大切だ。多くの専門家は、ほとんどの大人にとって約20分の昼寝がいちばんよいと勧めている。それよりずっと長く眠ると、深い眠りに入ってしまい、起きたときにかえって疲れを感じることがある。このため、従業員一人一人が昼寝室にいられる時間を制限する企業もあり、寝過ごす人が出ないよう目覚まし時計を用意する企業さえある。",
+        "しかし、誰もが納得しているわけではない。社員がこの部屋を都合よく利用して、自分の席を離れすぎるのではないかと心配する管理職もいる。いつも疲れている社員に必要なのは、職場での昼寝ではなく夜にもっと眠ることかもしれない、と指摘する人もいる。それでも、昼寝室を設けている企業は、はっきりした決まりがあり、社員が責任をもって部屋を使う限り、この制度はうまくいっていると言う。"
+      ]
+    },
+    {
+      "id": "g2-r-03",
+      "type": "cloze",
+      "kind": "article",
+      "title": "Keepers of the Light",
+      "min": 6,
+      "p": [
+        "For hundreds of years, lighthouses have helped ships travel safely along dangerous coasts. In the past, each lighthouse needed a keeper who lived nearby, often together with his or her family. Keepers had many duties, and the work was often lonely. They had to keep the light burning through the night and clean the large glass lens every day so that the light could be seen from far away. [[1]], during storms, some keepers even rowed out into rough seas to rescue sailors whose ships were in trouble.",
+        "During the 20th century, however, the job slowly began to disappear. New electric lights could turn on and off automatically without anyone touching them, and machines could do much of the work that keepers had once done by hand. Later, satellite navigation systems made it possible for ships to know their exact position at any time. [[2]], many countries decided that lighthouse keepers were no longer needed, and today most lighthouses operate without anyone living there.",
+        "Still, many old lighthouses have not been forgotten. Local groups in some coastal towns have worked hard to repair them and open them to the public. Some have been turned into museums that display the tools and diaries of former keepers, while others offer rooms where tourists can stay overnight. People who support these projects say that lighthouses [[3]]. They believe the buildings help younger generations learn about the difficult lives of the people who once protected sailors."
+      ],
+      "qs": [
+        {
+          "c": ["In addition", "In contrast", "As a result", "Until then"],
+          "exp": "灯台守の仕事として、明かりを保つ・レンズを磨くに「加えて」、嵐のときには救助もした、と仕事を付け足しているので In addition。In contrast「対照的に」は対立がなく不可。As a result「その結果」はレンズ磨きの結果ではないので不可。Until then も意味が通らない。"
+        },
+        {
+          "c": ["Because of these changes", "In spite of these changes", "Long before these changes", "On the other hand"],
+          "exp": "自動化や衛星による位置確認という変化が述べられ、それが原因で灯台守が不要になったので Because of these changes。In spite of these changes「こうした変化にもかかわらず」と On the other hand「一方」は逆接・対比で合わない。Long before these changes「こうした変化のずっと前に」は時間の順序が合わない。"
+        },
+        {
+          "c": ["are an important part of local history", "are no longer worth the cost of saving", "attract too many tourists to the town", "should only be used by passing ships"],
+          "exp": "直後に「建物は若い世代が、かつて船乗りを守った人々の苦しい生活を学ぶのに役立つ」とあり、灯台の歴史的価値を述べているので「地域の歴史の大切な一部だ」が合う。「保存する費用に見合わない」は逆。町に観光客を呼びすぎる、通る船だけが使うべきだ、は保存・公開を支持する人の意見と合わない。"
+        }
+      ],
+      "tr": [
+        "何百年もの間、灯台は船が危険な海岸沿いを安全に進むのを助けてきた。かつては、どの灯台にも近くに住む灯台守が必要で、多くの場合、家族と一緒に暮らしていた。灯台守にはたくさんの仕事があり、その仕事は孤独なことが多かった。夜通し明かりを燃やし続け、遠くから光が見えるように大きなガラスのレンズを毎日磨かなければならなかった。それに加えて、嵐のときには、困っている船の船乗りを助けるため、荒れた海へボートをこぎ出す灯台守さえいた。",
+        "しかし20世紀になると、この仕事は少しずつ消え始めた。新しい電灯は誰も触れなくても自動でついたり消えたりするようになり、灯台守がかつて手作業でしていた仕事の多くを機械ができるようになった。のちに、衛星による航法システムのおかげで、船はいつでも自分の正確な位置がわかるようになった。こうした変化のため、多くの国は灯台守はもう必要ないと判断し、今日ではほとんどの灯台が、誰もそこに住むことなく動いている。",
+        "それでも、多くの古い灯台は忘れられてはいない。いくつかの海辺の町では、地元の団体が灯台を修理して一般に公開しようと努力してきた。かつての灯台守の道具や日記を展示する博物館になったものもあれば、観光客が泊まれる部屋を用意しているものもある。こうした取り組みを支持する人々は、灯台は地域の歴史の大切な一部だと言う。建物は、かつて船乗りを守った人々の苦しい生活について、若い世代が学ぶ助けになると彼らは考えている。"
+      ]
+    },
+    {
+      "id": "g2-r-04",
+      "type": "mc",
+      "kind": "email",
+      "title": "Problem with my order",
+      "min": 7,
+      "mail": {
+        "from": "Daniel Moore <d.moore@example.com>",
+        "to": "Greenfield Outdoor Goods <support@greenfield-outdoor.example.com>",
+        "date": "June 3",
+        "subject": "Problem with my order"
+      },
+      "p": [
+        "Dear Customer Service,\nI am writing about the order I placed on your website on May 25. I bought a four-person tent for a camping trip that I am planning with my family. The package arrived yesterday, and the box looked fine from the outside. However, when I set up the tent in my yard to check it, I found that one of the metal poles was bent. Because of this, the tent would not stand up properly.",
+        "I tried to call your customer service number this morning, but the line was busy for more than 30 minutes, so I decided to write instead. According to your website, items can be returned within 14 days. I would prefer to receive a new tent rather than a refund, because our trip begins on June 18 and I really like this model. Also, I work on weekdays and cannot go to the post office during its business hours. Would it be possible for a delivery company to come to my house to collect the damaged tent?",
+        "There is one more thing. I ordered a sleeping bag at the same time as the tent, but it has not arrived yet. The tracking page on your website has not been updated for a week, and it still says \"preparing for shipment.\" Could you please tell me whether it has actually been sent? I hope to hear from you soon.\nBest regards,\nDaniel Moore"
+      ],
+      "qs": [
+        {
+          "q": "What problem did Daniel find with the tent?",
+          "qtr": "ダニエルはテントにどんな問題を見つけたか。",
+          "c": ["A part of it was not in good shape.", "It was a different size from the one he ordered.", "The box it came in had been badly damaged.", "Some of its metal poles were missing."],
+          "exp": "第1段落に「金属のポールの1本が曲がっていた」とある。それを「部品の1つが良い状態ではなかった」と言い換えた選択肢が正解。箱は外から見て問題なかったので3つ目は誤り。サイズ違い、ポールが足りない、とはどこにも書かれていない。"
+        },
+        {
+          "q": "What does Daniel ask the store to do?",
+          "qtr": "ダニエルは店に何をするよう頼んでいるか。",
+          "c": ["Send someone to his home to collect the tent.", "Return the money he paid as soon as possible.", "Let him exchange the tent at the post office.", "Give him more time to send back the tent."],
+          "exp": "第2段落で、平日は郵便局に行けないので「配送業者に家まで壊れたテントを取りに来てもらえるか」と頼んでいる。返金よりも新品を希望しているので2つ目は誤り。郵便局での交換や返品期限の延長は頼んでいない。"
+        },
+        {
+          "q": "What does Daniel say about the sleeping bag?",
+          "qtr": "ダニエルは寝袋について何と言っているか。",
+          "c": ["He does not know if it has been shipped.", "It arrived a few days before the tent.", "He wants to cancel his order for it.", "It was damaged in the same way as the tent."],
+          "exp": "第3段落で、寝袋はまだ届かず、追跡ページも「発送準備中」のままなので「実際に発送されたか教えてほしい」と書いている。まだ届いていないので2つ目と4つ目は誤り。注文の取り消しも求めていない。"
+        }
+      ],
+      "tr": [
+        "カスタマーサービス御中\n5月25日に御社のウェブサイトで注文した品についてご連絡します。家族と計画しているキャンプ旅行のために、4人用テントを購入しました。荷物は昨日届き、箱は外から見たところ問題ありませんでした。しかし、確かめるために庭でテントを組み立ててみたところ、金属のポールの1本が曲がっていることに気づきました。そのため、テントがきちんと立ちませんでした。",
+        "今朝カスタマーサービスの番号に電話をしましたが、30分以上話し中だったので、代わりにメールを書くことにしました。御社のウェブサイトによると、品物は14日以内なら返品できるとのことです。旅行が6月18日に始まり、このモデルがとても気に入っているので、返金よりも新しいテントを受け取りたいと思います。また、私は平日は仕事があり、郵便局の営業時間内に行くことができません。壊れたテントを配送業者に自宅まで取りに来てもらうことはできるでしょうか。",
+        "もう1点あります。テントと同時に寝袋も注文したのですが、まだ届いていません。御社ウェブサイトの追跡ページは1週間更新されておらず、まだ「発送準備中」と表示されています。実際に発送されているかどうか教えていただけますか。早めのお返事をお待ちしております。\nよろしくお願いいたします。\nダニエル・ムーア"
+      ]
+    },
+    {
+      "id": "g2-r-05",
+      "type": "mc",
+      "kind": "email",
+      "title": "Changes to our trip",
+      "min": 7,
+      "mail": {
+        "from": "Rachel Ortiz <r.ortiz@westfield-high.example.com>",
+        "to": "Science Club Members <science-club@westfield-high.example.com>",
+        "date": "October 21",
+        "subject": "Changes to our trip to the nature center"
+      },
+      "p": [
+        "Hello everyone,\nI hope you are all looking forward to our trip to Riverside Nature Center next Saturday. Unfortunately, I have some news. Yesterday, the bus company called to tell me that the bus we had reserved has a problem with its engine and cannot be repaired in time. They could not find another bus for that day, so we will travel by train instead. Please meet at Westfield Station at 8:15 a.m. rather than at the school gate.",
+        "Round-trip train tickets cost $6 per person, but you do not need to pay for them. The club will use the money we raised at our bake sale last month. However, there is one more change you should know about. The café at the nature center is closed for repairs this month, so please bring your own lunch and something to drink. There is a picnic area next to the pond where we can eat together.",
+        "Finally, I have some good news. One of the guides at the center has offered to give us a special tour of the bird-watching area. However, only 15 people can join the tour at one time, and our club has 22 members. If you are interested, please send me an e-mail by Wednesday. If more than 15 students want to join, I will choose names at random. Those who cannot join the tour will help the staff plant trees near the entrance.\nSee you on Saturday,\nMs. Ortiz"
+      ],
+      "qs": [
+        {
+          "q": "Why will the club members take the train?",
+          "qtr": "クラブの部員はなぜ電車に乗るのか。",
+          "c": ["The vehicle they planned to use is not available.", "The train is cheaper than the bus they reserved.", "The nature center is very close to the station.", "The bus company decided to raise its prices."],
+          "exp": "第1段落に、予約していたバスのエンジンが故障して修理が間に合わず、代わりのバスも見つからなかったとある。これを「使う予定だった乗り物が使えない」と言い換えた選択肢が正解。料金の比較、駅との距離、値上げについては書かれていない。"
+        },
+        {
+          "q": "What does Ms. Ortiz ask the students to do?",
+          "qtr": "オルティス先生は生徒に何をするよう頼んでいるか。",
+          "c": ["Prepare their own food for the day.", "Pay for their own train tickets.", "Meet in front of the school building.", "Buy lunch at the nature center."],
+          "exp": "第2段落で、施設のカフェが修理のため閉まっているので「昼食と飲み物を持ってくるように」と頼んでいる。電車代はクラブが払うので2つ目は誤り。集合は学校ではなく駅。カフェは閉まっているので4つ目も誤り。"
+        },
+        {
+          "q": "What is true about the special tour?",
+          "qtr": "特別ツアーについて正しいものはどれか。",
+          "c": ["Some club members may not be able to take part.", "It will be held on a different day from the trip.", "Students must pay extra money to join it.", "It is only for students who planted trees."],
+          "exp": "第3段落に、ツアーは一度に15人までで部員は22人、希望者が多ければ抽選するとある。つまり参加できない部員が出る可能性がある。日程の変更や追加料金は書かれていない。植樹はツアーに参加できなかった人がするもので、4つ目は逆。"
+        }
+      ],
+      "tr": [
+        "みなさん、こんにちは。\n来週土曜日のリバーサイド自然センターへの遠足を楽しみにしていることと思います。残念ながら、お知らせがあります。昨日バス会社から電話があり、予約していたバスのエンジンに問題があって、修理が間に合わないとのことでした。その日に別のバスは見つからなかったため、代わりに電車で行きます。校門ではなく、ウェストフィールド駅に午前8時15分に集合してください。",
+        "往復の電車の切符は1人6ドルですが、みなさんが支払う必要はありません。先月の焼き菓子販売で集めたお金をクラブから出します。ただし、もう1つ知っておいてほしい変更があります。自然センターのカフェは今月修理のため閉まっているので、昼食と飲み物を各自持ってきてください。池のそばにピクニック場があるので、そこでみんなで食べましょう。",
+        "最後に、うれしいお知らせです。センターのガイドの1人が、野鳥観察エリアの特別ツアーをしてくれると申し出てくれました。ただし、一度にツアーに参加できるのは15人だけで、私たちのクラブは部員が22人です。興味のある人は水曜日までに私にメールを送ってください。15人を超える生徒が希望した場合は、くじで選びます。ツアーに参加できない人は、入り口近くでスタッフと一緒に植樹をします。\nでは土曜日に。\nオルティス"
+      ]
+    },
+    {
+      "id": "g2-r-06",
+      "type": "mc",
+      "kind": "article",
+      "title": "Keeping Cities Cool from Above",
+      "min": 12,
+      "p": [
+        "In summer, cities are often several degrees hotter than the countryside around them. This is known as the \"urban heat island\" effect. One reason for it is that cities are covered with roads, parking lots, and buildings made of materials such as asphalt and concrete. These dark surfaces absorb a large amount of heat from the sun during the day and then release it slowly at night. As a result, people living in cities may find it hard to cool down even after the sun has set, and many of them rely heavily on air conditioners.",
+        "One simple idea for reducing this problem is to make roofs lighter in color. Light-colored surfaces reflect much of the sunlight that hits them instead of absorbing it. Some cities have encouraged building owners to paint their roofs white or to cover them with special materials that reflect light. In some places, volunteers have helped to paint the roofs of schools and community centers. People who work in buildings with these \"cool roofs\" often say that the rooms below feel noticeably cooler on hot days, so they do not need to turn on the air conditioning as often.",
+        "However, cool roofs are not a perfect solution. In places with cold winters, a white roof may reflect sunlight that would have helped to warm a building, which could increase heating costs. In addition, white surfaces can become dirty over time, and once they do, they reflect less light. Some experts also point out that roofs make up only a part of a city's surface. They say that roads and parking lots, which cover very large areas, must also be changed if cities really want to become cooler.",
+        "For this reason, some cities are trying other approaches as well. They are planting trees along streets to provide shade, and they are covering some roofs with plants, which release water into the air and help to lower the temperature around them. Researchers are also testing road surfaces that are lighter in color than ordinary asphalt. Although no single method can solve the problem by itself, many city planners believe that combining several of these ideas will make summers in cities more comfortable in the future."
+      ],
+      "qs": [
+        {
+          "q": "According to the passage, why do cities often stay hot at night?",
+          "qtr": "本文によると、都市はなぜ夜も暑いままのことが多いのか。",
+          "c": ["Heat that was stored during the day is gradually given off.", "Warm winds from the countryside blow into city streets.", "Cars and trucks continue to travel on the roads all night.", "There are far fewer trees in cities than in the past."],
+          "exp": "第1段落に、暗い色の表面は昼に太陽の熱を大量に吸収し、夜にゆっくり放出するとある。これを「昼にたまった熱が少しずつ放出される」と言い換えた選択肢が正解。いなかからの風、夜間の車、木の減少はどれも本文に書かれていない。"
+        },
+        {
+          "q": "What is one benefit of cool roofs?",
+          "qtr": "クールルーフの利点の1つは何か。",
+          "c": ["People inside the buildings may need less cooling.", "Building owners can sell the reflective paint to others.", "The roofs last much longer than dark-colored roofs.", "Volunteers are paid by the city to paint the roofs."],
+          "exp": "第2段落に、クールルーフの建物で働く人は下の部屋が涼しく、冷房をつける回数が減ると言っているとある。塗料の販売、屋根の寿命、ボランティアへの報酬はどれも書かれていない。"
+        },
+        {
+          "q": "What do some experts say about cool roofs?",
+          "qtr": "一部の専門家はクールルーフについて何と言っているか。",
+          "c": ["Changing roofs alone will not be enough to cool a city.", "They should be used only in areas with cold winters.", "They work better than planting trees along streets.", "They make nearby roads and parking lots even hotter."],
+          "exp": "第3段落で専門家は、屋根は都市の表面の一部にすぎず、道路や駐車場も変えなければならないと指摘している。つまり屋根だけでは足りない。寒い地域ではむしろ暖房費が増える恐れがあるので2つ目は逆。木との比較や、道路が暑くなるという話はない。"
+        },
+        {
+          "q": "What are some cities doing in addition to using cool roofs?",
+          "qtr": "クールルーフを使う以外に、一部の都市は何をしているか。",
+          "c": ["Using plants to help bring temperatures down.", "Asking people to stop using air conditioners.", "Moving new buildings farther away from roads.", "Painting road surfaces darker to absorb heat."],
+          "exp": "第4段落に、街路樹で日陰を作ったり、屋根を植物で覆って気温を下げたりしているとある。冷房の使用禁止や建物の移動は書かれていない。研究されているのは普通のアスファルトより明るい色の路面なので、4つ目は逆。"
+        },
+        {
+          "q": "Which of the following statements is true?",
+          "qtr": "次のうち正しいものはどれか。",
+          "c": ["Volunteers have helped paint the roofs of some public buildings.", "Cool roofs are most useful in places with long and cold winters.", "Dark surfaces reflect more sunlight than light-colored surfaces do.", "Light-colored roads are already being used in every large city."],
+          "exp": "第2段落に、ボランティアが学校や公民館の屋根を塗る手伝いをした所もあるとあり、1つ目が正しい。寒い冬の地域では暖房費が増える恐れがあるので2つ目は誤り。光を反射するのは明るい色の表面なので3つ目は逆。明るい色の道路はまだ試験中で、4つ目は誤り。"
+        }
+      ],
+      "tr": [
+        "夏、都市は周りのいなかよりも数度暑いことが多い。これは「ヒートアイランド現象」として知られている。その理由の1つは、都市がアスファルトやコンクリートなどの材料でできた道路、駐車場、建物で覆われていることだ。こうした暗い色の表面は、昼間に太陽から大量の熱を吸収し、夜になってからゆっくりと放出する。その結果、都市に住む人々は日が沈んだ後も体を冷やしにくく、多くの人がエアコンに大きく頼っている。",
+        "この問題を減らすための簡単な考えの1つは、屋根の色を明るくすることだ。明るい色の表面は、当たった日光の多くを吸収せずに反射する。建物の所有者に、屋根を白く塗ったり、光を反射する特殊な材料で覆ったりするよう勧めている都市もある。ボランティアが学校や公民館の屋根を塗る手伝いをした所もある。こうした「クールルーフ」のある建物で働く人々は、暑い日には下の部屋がはっきりと涼しく感じられるので、それほど頻繁に冷房をつけなくてすむとよく言う。",
+        "しかし、クールルーフは完全な解決策ではない。冬の寒い地域では、白い屋根が、建物を暖めるのに役立ったはずの日光を反射してしまい、暖房費が増える可能性がある。さらに、白い表面は時間がたつと汚れることがあり、汚れると反射する光が少なくなる。また一部の専門家は、屋根は都市の表面の一部にすぎないと指摘する。都市が本当に涼しくなりたいのなら、非常に広い面積を占める道路や駐車場も変えなければならないと彼らは言う。",
+        "このため、ほかの方法も試している都市がある。日陰を作るために通りに沿って木を植えたり、一部の屋根を植物で覆ったりしている。植物は空気中に水分を放出し、周りの気温を下げるのに役立つ。研究者たちは、普通のアスファルトより明るい色の路面も試験している。1つの方法だけで問題を解決することはできないが、多くの都市計画の担当者は、これらの考えをいくつか組み合わせれば、将来、都市の夏はもっと過ごしやすくなると考えている。"
+      ]
+    }
+  ]
+}

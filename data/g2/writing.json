@@ -1,0 +1,866 @@
+{
+ "subject": "writing",
+ "grade": "g2",
+ "items": [
+  {
+   "id": "g2-w-01",
+   "type": "opinion",
+   "topic": "Some people say that high school students should be allowed to use their smartphones during lunch breaks at school. Do you agree with this opinion?",
+   "points": [
+    "Safety",
+    "Studying",
+    "Communication"
+   ],
+   "model": [
+    "I agree that high school students should be allowed to use their smartphones during lunch breaks. I have two reasons.",
+    "First, it is important for safety. If a family member suddenly gets sick, parents can contact their children right away. Students can also check weather warnings or train information and plan how to get home.",
+    "Second, smartphones can be useful for studying. During lunch, students can look up words in an online dictionary or watch short videos that explain difficult math problems.",
+    "For these reasons, I think schools should let students use smartphones at lunchtime."
+   ],
+   "modelTr": "私は、高校生が昼休みにスマートフォンを使うことを認めるべきだという意見に賛成だ。理由は2つある。\n第一に、安全のために大切だ。家族が急に病気になったとき、親はすぐに子どもに連絡できる。生徒も気象警報や電車の情報を確かめ、帰り方を考えておける。\n第二に、スマートフォンは勉強に役立つ。昼休みに、オンライン辞書で単語を調べたり、難しい数学の問題を解説する短い動画を見たりできる。\nこれらの理由から、学校は昼休みのスマートフォンの使用を認めるべきだと思う。",
+   "outline": [
+    "立場：賛成（昼休みのスマホ使用を認める）",
+    "理由1：安全（家族からの急な連絡、電車の遅れの確認）",
+    "理由2：勉強に役立つ（オンライン辞書、解説動画）",
+    "まとめ：昼休みの使用を認めるべきだ"
+   ],
+   "phrases": [
+    {
+     "en": "be allowed to do",
+     "ja": "〜することを許される"
+    },
+    {
+     "en": "contact ~ right away",
+     "ja": "すぐに〜に連絡する"
+    },
+    {
+     "en": "check whether ~",
+     "ja": "〜かどうかを確かめる"
+    },
+    {
+     "en": "look up a word",
+     "ja": "単語を調べる"
+    },
+    {
+     "en": "For these reasons, I think ~",
+     "ja": "これらの理由から〜と思う"
+    }
+   ]
+  },
+  {
+   "id": "g2-w-02",
+   "type": "opinion",
+   "topic": "Today, more people are working from home. Do you think more companies will allow their workers to work from home in the future?",
+   "points": [
+    "Cost",
+    "Technology",
+    "Family life"
+   ],
+   "model": [
+    "I think more companies will allow their workers to work from home in the future. I have two reasons to support my opinion.",
+    "First, companies can save money. If fewer workers come to the office, companies can rent smaller offices and pay less for electricity. They also do not need to pay their workers' travel costs.",
+    "Second, technology is getting better every year. With video meeting tools and online chat, workers can easily talk with their coworkers and share documents from home.",
+    "Therefore, I believe working from home will become more common."
+   ],
+   "modelTr": "私は、将来、在宅勤務を認める会社が増えると思う。この意見を支える理由が2つある。\n第一に、会社はお金を節約できる。出社する社員が減れば、より小さなオフィスを借り、電気代も少なくて済む。社員の交通費を払う必要もない。\n第二に、技術は年々よくなっている。ビデオ会議のツールやオンラインのチャットを使えば、社員は家から同僚と簡単に話したり、書類を共有したりできる。\nしたがって、在宅勤務はもっと一般的になると思う。",
+   "outline": [
+    "立場：増えると思う",
+    "理由1：費用の節約（オフィスの賃料・電気代・交通費）",
+    "理由2：技術の進歩（ビデオ会議、チャット、書類の共有）",
+    "まとめ：在宅勤務はより一般的になる"
+   ],
+   "phrases": [
+    {
+     "en": "save money",
+     "ja": "お金を節約する"
+    },
+    {
+     "en": "pay less for ~",
+     "ja": "〜の支払いが少なくて済む"
+    },
+    {
+     "en": "get better every year",
+     "ja": "年々よくなる"
+    },
+    {
+     "en": "share documents",
+     "ja": "書類を共有する"
+    },
+    {
+     "en": "become more common",
+     "ja": "より一般的になる"
+    }
+   ]
+  },
+  {
+   "id": "g2-w-03",
+   "type": "opinion",
+   "topic": "Some people say that cars should not be allowed in city centers on weekends. Do you agree with this opinion?",
+   "points": [
+    "Business",
+    "The environment",
+    "Convenience"
+   ],
+   "model": [
+    "I do not agree that cars should be banned from city centers on weekends. I have two reasons.",
+    "First, it would be bad for local businesses. Many people drive to the city center to go shopping on weekends. If they cannot use their cars, they may go to shopping malls in the suburbs instead.",
+    "Second, it would be inconvenient for some people. For example, elderly people and families with small children find it hard to use buses and trains when they carry heavy bags.",
+    "For these reasons, I think cars should still be allowed in city centers."
+   ],
+   "modelTr": "私は、週末に都市の中心部への車の乗り入れを禁止すべきだという意見に反対だ。理由は2つある。\n第一に、地元の商売に悪い影響が出る。週末に車で中心部へ買い物に来る人は多い。車が使えなければ、代わりに郊外のショッピングモールへ行ってしまうかもしれない。\n第二に、一部の人にとって不便になる。たとえば、高齢者や小さな子どものいる家族は、重い荷物を持ってバスや電車を使うのが大変だ。\nこれらの理由から、中心部への車の乗り入れは今後も認めるべきだと思う。",
+   "outline": [
+    "立場：反対（週末の車の禁止に反対）",
+    "理由1：地元の商店に悪影響（客が郊外のモールへ流れる）",
+    "理由2：高齢者や子連れの家族に不便",
+    "まとめ：車の乗り入れは認め続けるべきだ"
+   ],
+   "phrases": [
+    {
+     "en": "be banned from ~",
+     "ja": "〜から締め出される・〜で禁止される"
+    },
+    {
+     "en": "be bad for ~",
+     "ja": "〜に悪い影響を与える"
+    },
+    {
+     "en": "instead",
+     "ja": "代わりに"
+    },
+    {
+     "en": "find it hard to do",
+     "ja": "〜するのが難しいと感じる"
+    },
+    {
+     "en": "families with small children",
+     "ja": "小さな子どものいる家族"
+    }
+   ]
+  },
+  {
+   "id": "g2-w-04",
+   "type": "opinion",
+   "topic": "Some people say that all high school students should do volunteer work in their local communities. Do you agree with this opinion?",
+   "points": [
+    "Experience",
+    "Community",
+    "Time"
+   ],
+   "model": [
+    "I agree that all high school students should do volunteer work in their local communities. I have two reasons.",
+    "First, students can gain valuable experience. By helping at events or cleaning parks, they learn how to work with people of different ages. This experience will be useful when they get jobs.",
+    "Second, volunteer work helps local communities. In many towns, there are not enough people to take care of elderly residents or children. Young volunteers can give them a lot of support.",
+    "Therefore, I think high school students should do volunteer work."
+   ],
+   "modelTr": "私は、すべての高校生が地域でボランティア活動をすべきだという意見に賛成だ。理由は2つある。\n第一に、生徒は貴重な経験を積める。行事の手伝いや公園の清掃を通して、さまざまな年代の人と協力する方法を学ぶ。この経験は就職したときに役立つ。\n第二に、ボランティア活動は地域の助けになる。多くの町では、高齢の住民や子どもの世話をする人手が足りない。若いボランティアは大きな支えになれる。\nしたがって、高校生はボランティア活動をすべきだと思う。",
+   "outline": [
+    "立場：賛成",
+    "理由1：貴重な経験（異なる年代の人と協力する力）",
+    "理由2：地域の人手不足を補える（高齢者や子どもの世話）",
+    "まとめ：高校生はボランティアをすべきだ"
+   ],
+   "phrases": [
+    {
+     "en": "gain valuable experience",
+     "ja": "貴重な経験を積む"
+    },
+    {
+     "en": "people of different ages",
+     "ja": "さまざまな年代の人"
+    },
+    {
+     "en": "be useful when ~",
+     "ja": "〜するときに役立つ"
+    },
+    {
+     "en": "take care of ~",
+     "ja": "〜の世話をする"
+    },
+    {
+     "en": "give ~ a lot of support",
+     "ja": "〜を大いに支える"
+    }
+   ]
+  },
+  {
+   "id": "g2-w-05",
+   "type": "opinion",
+   "topic": "In some stores, customers must pay for plastic bags. Do you think stores should also charge customers for paper bags?",
+   "points": [
+    "The environment",
+    "Cost",
+    "Habits"
+   ],
+   "model": [
+    "I think stores should also charge customers for paper bags. I have two reasons.",
+    "First, it is good for the environment. Making paper bags uses a lot of trees, water, and energy. If people have to pay for them, they will use fewer bags.",
+    "Second, it can change people's habits. When customers know that bags are not free, they start bringing their own reusable bags. After a while, this becomes a natural habit.",
+    "For these reasons, I believe stores should charge for paper bags."
+   ],
+   "modelTr": "私は、店は紙袋も有料にすべきだと思う。理由は2つある。\n第一に、環境によい。紙袋を作るには多くの木や水、エネルギーを使う。お金を払う必要があれば、人々が使う袋は減る。\n第二に、人々の習慣を変えられる。袋が無料ではないと分かると、客は繰り返し使える自分の袋を持ってくるようになる。しばらくすると、それが自然な習慣になる。\nこれらの理由から、店は紙袋を有料にすべきだと思う。",
+   "outline": [
+    "立場：紙袋も有料にすべきだ",
+    "理由1：環境によい（紙袋の製造に木・水・エネルギーを使う）",
+    "理由2：マイバッグを持つ習慣が身につく",
+    "まとめ：紙袋は有料にすべきだ"
+   ],
+   "phrases": [
+    {
+     "en": "charge ~ for ...",
+     "ja": "〜に…の代金を請求する"
+    },
+    {
+     "en": "be good for the environment",
+     "ja": "環境によい"
+    },
+    {
+     "en": "reusable bag",
+     "ja": "繰り返し使える袋"
+    },
+    {
+     "en": "after a while",
+     "ja": "しばらくすると"
+    },
+    {
+     "en": "become a natural habit",
+     "ja": "自然な習慣になる"
+    }
+   ]
+  },
+  {
+   "id": "g2-w-06",
+   "type": "opinion",
+   "topic": "Today, many people read books on smartphones and tablets. Do you think people will stop reading paper books in the future?",
+   "points": [
+    "Health",
+    "Convenience",
+    "Price"
+   ],
+   "model": [
+    "I do not think people will stop reading paper books in the future. I have two reasons.",
+    "First, many people feel that reading on a screen is tiring. Looking at a bright screen for a long time can hurt their eyes, so they prefer paper books, especially for long novels.",
+    "Second, paper books are easy to share. After people finish a book, they can lend it to friends or give it to a library. Also, many people still enjoy buying books as gifts.",
+    "For these reasons, I believe paper books will still be popular."
+   ],
+   "modelTr": "私は、将来、人々が紙の本を読まなくなるとは思わない。理由は2つある。\n第一に、画面で読むのは疲れると感じる人が多い。明るい画面を長時間見ると目を痛めることがあるので、特に長い小説では紙の本を好む。\n第二に、紙の本は人と分け合いやすい。読み終えたら友人に貸したり、図書館に寄付したりできる。また、本を贈り物として買うのを楽しむ人も今なお多い。\nこれらの理由から、紙の本はこれからも人気があると思う。",
+   "outline": [
+    "立場：読まなくなるとは思わない",
+    "理由1：健康面（画面で読むと目が疲れる）",
+    "理由2：貸し借りや寄付、贈り物にしやすい",
+    "まとめ：紙の本は今後も人気が続く"
+   ],
+   "phrases": [
+    {
+     "en": "be tiring",
+     "ja": "疲れる"
+    },
+    {
+     "en": "hurt one's eyes",
+     "ja": "目を痛める"
+    },
+    {
+     "en": "prefer A",
+     "ja": "Aのほうを好む"
+    },
+    {
+     "en": "lend A to B",
+     "ja": "AをBに貸す"
+    },
+    {
+     "en": "still be popular",
+     "ja": "今後も人気がある"
+    }
+   ]
+  },
+  {
+   "id": "g2-w-07",
+   "type": "opinion",
+   "topic": "Some people say that high schools should start classes later in the morning. Do you agree with this opinion?",
+   "points": [
+    "Health",
+    "Club activities",
+    "Family"
+   ],
+   "model": [
+    "I do not agree that high schools should start classes later in the morning. I have two reasons.",
+    "First, school would also finish later. Then, students would have less time for club activities after school, and they might have to go home when it is already dark in winter.",
+    "Second, it would be hard for some families. Many parents leave for work early, so they want their children to leave home at the same time. A later start would make their mornings more difficult.",
+    "For these reasons, I think the current starting time is better."
+   ],
+   "modelTr": "私は、高校は朝の授業開始を遅らせるべきだという意見に反対だ。理由は2つある。\n第一に、下校も遅くなる。そうなると放課後の部活動の時間が減り、冬にはすでに暗くなってから帰宅しなければならないかもしれない。\n第二に、一部の家庭にとって大変になる。早く出勤する親は多く、子どもにも同じ時間に家を出てほしいと考える。開始が遅くなると、朝の準備がかえって難しくなる。\nこれらの理由から、今の開始時刻のほうがよいと思う。",
+   "outline": [
+    "立場：反対（開始を遅らせるべきでない）",
+    "理由1：下校も遅くなる（部活の時間が減る、冬は暗い中を帰る）",
+    "理由2：家庭の朝の都合に合わない（親の出勤時刻）",
+    "まとめ：今の開始時刻のほうがよい"
+   ],
+   "phrases": [
+    {
+     "en": "finish later",
+     "ja": "遅く終わる"
+    },
+    {
+     "en": "have less time for ~",
+     "ja": "〜の時間が減る"
+    },
+    {
+     "en": "leave for work",
+     "ja": "仕事に出かける"
+    },
+    {
+     "en": "at the same time",
+     "ja": "同時に"
+    },
+    {
+     "en": "the current ~",
+     "ja": "現在の〜"
+    }
+   ]
+  },
+  {
+   "id": "g2-w-08",
+   "type": "opinion",
+   "topic": "Some restaurants now use robots to carry food to customers. Do you think robots will do most of the work in restaurants in the future?",
+   "points": [
+    "Cost",
+    "Service",
+    "Technology"
+   ],
+   "model": [
+    "I do not think robots will do most of the work in restaurants in the future. I have two reasons.",
+    "First, robots are expensive. Small restaurants cannot easily afford to buy robots or repair them when they break. For many owners, hiring part-time workers is still cheaper.",
+    "Second, many customers want friendly service from people. Staff members can recommend dishes and help customers with allergies. Robots cannot understand customers' feelings in the same way.",
+    "Therefore, I believe people will continue to work in restaurants."
+   ],
+   "modelTr": "私は、将来ロボットがレストランの仕事の大部分をするようになるとは思わない。理由は2つある。\n第一に、ロボットは高価だ。小さな店は、ロボットを買ったり故障したときに修理したりする費用を簡単には払えない。多くの店主にとって、アルバイトを雇うほうが今でも安い。\n第二に、多くの客は人による親しみのある接客を望んでいる。店員は料理を勧めたり、アレルギーのある客を手助けしたりできる。ロボットは同じようには客の気持ちを理解できない。\nしたがって、これからも人がレストランで働き続けると思う。",
+   "outline": [
+    "立場：そうは思わない",
+    "理由1：費用（購入・修理が高く、小さな店には負担）",
+    "理由2：人による接客が求められる（おすすめ、アレルギー対応）",
+    "まとめ：人が働き続ける"
+   ],
+   "phrases": [
+    {
+     "en": "pay for ~",
+     "ja": "〜の代金を払う"
+    },
+    {
+     "en": "hire part-time workers",
+     "ja": "アルバイトを雇う"
+    },
+    {
+     "en": "friendly service",
+     "ja": "親しみのある接客"
+    },
+    {
+     "en": "recommend dishes",
+     "ja": "料理を勧める"
+    },
+    {
+     "en": "in the same way",
+     "ja": "同じように"
+    }
+   ]
+  },
+  {
+   "id": "g2-w-09",
+   "type": "opinion",
+   "topic": "Some people say that high schools should teach students how to manage money. Do you agree with this opinion?",
+   "points": [
+    "The future",
+    "Safety",
+    "Time"
+   ],
+   "model": [
+    "I agree that high schools should teach students how to manage money. I have two reasons.",
+    "First, it will help students in the future. After they finish school, many young people start living alone. If they learn how to make a budget, they can avoid spending too much.",
+    "Second, it can protect students from trouble. Today, there are many online shopping sites and easy ways to borrow money. Students who understand these risks are less likely to get into debt.",
+    "For these reasons, I think money management should be taught in high school."
+   ],
+   "modelTr": "私は、高校でお金の管理の仕方を教えるべきだという意見に賛成だ。理由は2つある。\n第一に、生徒の将来に役立つ。卒業後、一人暮らしを始める若者は多い。予算の立て方を学んでおけば、使いすぎを防げる。\n第二に、生徒をトラブルから守れる。今はネット通販のサイトや手軽にお金を借りる方法がたくさんある。こうした危険を理解している生徒は、借金を抱えにくい。\nこれらの理由から、お金の管理は高校で教えるべきだと思う。",
+   "outline": [
+    "立場：賛成",
+    "理由1：将来に役立つ（一人暮らしで予算を立てる力）",
+    "理由2：トラブルから守る（ネット通販や借金の危険）",
+    "まとめ：高校でお金の管理を教えるべきだ"
+   ],
+   "phrases": [
+    {
+     "en": "manage money",
+     "ja": "お金を管理する"
+    },
+    {
+     "en": "make a budget",
+     "ja": "予算を立てる"
+    },
+    {
+     "en": "avoid doing",
+     "ja": "〜するのを避ける"
+    },
+    {
+     "en": "protect A from B",
+     "ja": "AをBから守る"
+    },
+    {
+     "en": "be less likely to do",
+     "ja": "〜しにくい"
+    }
+   ]
+  },
+  {
+   "id": "g2-w-10",
+   "type": "opinion",
+   "topic": "Today, more and more people buy things on the internet. Do you think online shopping will replace shopping in stores in the future?",
+   "points": [
+    "Convenience",
+    "Experience",
+    "Jobs"
+   ],
+   "model": [
+    "I do not think online shopping will replace shopping in stores. I have two reasons.",
+    "First, people like to see and touch products before they buy them. For example, when people buy clothes or shoes, they want to try them on to check the size.",
+    "Second, shopping in stores can be a fun experience. Many people enjoy going to shopping malls with their friends or family on weekends. They can also talk with store staff and get advice.",
+    "For these reasons, I believe stores will remain important."
+   ],
+   "modelTr": "私は、ネットでの買い物が店での買い物に取って代わるとは思わない。理由は2つある。\n第一に、人は買う前に商品を見たり触ったりしたいものだ。たとえば服や靴を買うときは、試着してサイズを確かめたい。\n第二に、店での買い物は楽しい体験になりうる。週末に友人や家族とショッピングモールへ出かけるのを楽しむ人は多い。店員と話して助言をもらうこともできる。\nこれらの理由から、店は今後も重要であり続けると思う。",
+   "outline": [
+    "立場：取って代わるとは思わない",
+    "理由1：実物を見て触れたい（服や靴の試着）",
+    "理由2：店での買い物は楽しい体験（家族や友人と、店員の助言）",
+    "まとめ：店は今後も重要だ"
+   ],
+   "phrases": [
+    {
+     "en": "replace ~",
+     "ja": "〜に取って代わる"
+    },
+    {
+     "en": "try ~ on",
+     "ja": "〜を試着する"
+    },
+    {
+     "en": "a fun experience",
+     "ja": "楽しい体験"
+    },
+    {
+     "en": "get advice",
+     "ja": "助言をもらう"
+    },
+    {
+     "en": "remain important",
+     "ja": "重要であり続ける"
+    }
+   ]
+  },
+  {
+   "id": "g2-w-11",
+   "type": "summary",
+   "title": "Community Gardens",
+   "text": [
+    "In many cities, people live in apartments and do not have their own gardens. To solve this problem, some cities have started community gardens. In these gardens, an empty piece of land is divided into small areas, and local residents can rent one to grow vegetables and flowers.",
+    "Community gardens have several advantages. People who join them can enjoy fresh vegetables that they have grown themselves. In addition, working outside is good exercise, and gardeners often make new friends with their neighbors. Some schools also use these gardens to teach children where food comes from.",
+    "However, community gardens also have some problems. For example, members must visit the garden regularly to water plants and remove weeds, and this can be difficult for busy people. Also, if some members do not take care of their areas, the garden may look untidy, and other members may complain."
+   ],
+   "keys": [
+    "庭のない都市住民のために、空き地を区画に分けて貸す市民菜園が始まっている",
+    "利点：自分で育てた野菜を食べられる、運動や近所との交流になる、子どもの食育に使える",
+    "欠点：定期的な手入れが必要で忙しい人には難しく、手入れを怠る人がいると不満が出る"
+   ],
+   "model": [
+    "Some cities offer community gardens where residents without gardens can rent small plots. Members can eat vegetables they grow, get exercise, and meet neighbors, and children can learn about food. However, the gardens need regular care, which is hard for busy people, and members who neglect their plots can cause complaints."
+   ],
+   "modelTr": "一部の都市では、庭のない住民が小さな区画を借りられる市民菜園を設けている。利用者は自分で育てた野菜を食べ、運動をし、近所の人と知り合え、子どもは食べ物について学べる。しかし、菜園には定期的な手入れが必要で忙しい人には難しく、区画を放置する利用者は不満の原因になりうる。",
+   "phrases": [
+    {
+     "en": "residents without gardens",
+     "ja": "庭のない住民（people who live in apartments and do not have their own gardens の言い換え）"
+    },
+    {
+     "en": "plot",
+     "ja": "区画（small area の言い換え）"
+    },
+    {
+     "en": "need regular care",
+     "ja": "定期的な手入れが必要だ（water plants and remove weeds の一般化）"
+    },
+    {
+     "en": "neglect ~",
+     "ja": "〜を放置する（do not take care of の言い換え）"
+    },
+    {
+     "en": "However, ~",
+     "ja": "しかし〜（欠点に話を移す）"
+    }
+   ]
+  },
+  {
+   "id": "g2-w-12",
+   "type": "summary",
+   "title": "Bike-Sharing Services",
+   "text": [
+    "Bike-sharing services have become common in many cities around the world. Users can rent a bicycle from one station by using a smartphone app, ride it to their destination, and return it to another station. They pay only for the time they use the bicycle.",
+    "These services are convenient for many people. Commuters can ride from the train station to their offices without waiting for a bus. Tourists can also visit many places in a short time. Moreover, because bicycles do not produce exhaust gas, more bike use can help reduce air pollution in cities.",
+    "On the other hand, bike-sharing services cause some problems. Some users leave bicycles on sidewalks instead of returning them to stations, which makes it hard for people to walk. In addition, some riders do not follow traffic rules, and accidents between bicycles and pedestrians have become a concern."
+   ],
+   "keys": [
+    "アプリで自転車を借り、別の場所で返せるシェアサイクルが広まっている",
+    "利点：通勤者や観光客の移動に便利で、排気ガスを出さず大気汚染を減らせる",
+    "欠点：歩道への放置や交通ルール違反があり、歩行者との事故が心配されている"
+   ],
+   "model": [
+    "In many cities, people can rent bicycles through an app and return them at different stations. These services help commuters and tourists travel easily and can reduce air pollution. However, some users leave bikes on sidewalks or ignore traffic rules, which causes trouble and danger for pedestrians."
+   ],
+   "modelTr": "多くの都市で、アプリで自転車を借り、別の場所で返せるようになっている。こうしたサービスは通勤者や観光客の移動を楽にし、大気汚染を減らしうる。しかし、歩道に自転車を放置したり交通ルールを守らなかったりする利用者がおり、歩行者にとって迷惑や危険になっている。",
+   "phrases": [
+    {
+     "en": "through an app",
+     "ja": "アプリを通して"
+    },
+    {
+     "en": "travel easily",
+     "ja": "楽に移動する（具体例をまとめた言い方）"
+    },
+    {
+     "en": "commuters and tourists",
+     "ja": "通勤者と観光客（2つの例をまとめて示す）"
+    },
+    {
+     "en": "ignore traffic rules",
+     "ja": "交通ルールを無視する（do not follow の言い換え）"
+    },
+    {
+     "en": "cause problems for ~",
+     "ja": "〜にとって問題を引き起こす"
+    }
+   ]
+  },
+  {
+   "id": "g2-w-13",
+   "type": "summary",
+   "title": "Taking a Gap Year",
+   "text": [
+    "In some countries, it is common for young people to take a gap year. This is a period, often about one year, between finishing high school and starting university. During this time, students may work, travel, or do volunteer work instead of studying.",
+    "There are several benefits to taking a gap year. Students can learn about the world outside school and think carefully about what they really want to study. Some also save money by working part-time, so they can pay for part of their university costs. As a result, they may start university with clearer goals.",
+    "However, a gap year is not right for everyone. Some students find it difficult to start studying again after a long break. Also, traveling abroad can be expensive, so students from families without much money may not be able to enjoy the same experiences as others."
+   ],
+   "keys": [
+    "高校卒業から大学入学までの期間に、働いたり旅をしたりするギャップイヤーを取る若者がいる",
+    "利点：社会を知り学びたいことを考えられる、学費の一部をためられる、目標がはっきりする",
+    "欠点：勉強に戻るのが難しい人がいる、費用の面で家庭の経済状況による差が出る"
+   ],
+   "model": [
+    "Some young people take a gap year between high school and university to work, travel, or volunteer. This lets them learn about the world, set clearer study goals, and save money. However, some find it hard to return to studying, and because of the costs, not all students can have the same experiences."
+   ],
+   "modelTr": "高校と大学の間にギャップイヤーを取り、働いたり旅をしたりボランティアをしたりする若者がいる。これによって社会を知り、学ぶことの目標をはっきりさせ、お金をためられる。しかし、勉強に戻るのが難しい人もおり、費用の面から、すべての学生が同じ経験をできるわけではない。",
+   "phrases": [
+    {
+     "en": "This lets them do",
+     "ja": "これによって彼らは〜できる（利点をまとめる）"
+    },
+    {
+     "en": "decide what to study",
+     "ja": "何を学ぶかを決める"
+    },
+    {
+     "en": "find it hard to do",
+     "ja": "〜するのが難しいと感じる"
+    },
+    {
+     "en": "because of the costs",
+     "ja": "費用のために（traveling abroad can be expensive の一般化）"
+    },
+    {
+     "en": "not all ~",
+     "ja": "すべての〜が…というわけではない"
+    }
+   ]
+  },
+  {
+   "id": "g2-w-14",
+   "type": "summary",
+   "title": "School Uniforms",
+   "text": [
+    "In Japan, most junior high and high schools require students to wear uniforms. In other countries, however, students often wear their own clothes to school. Recently, people in many places have been discussing whether school uniforms are a good idea.",
+    "Supporters of uniforms point out several advantages. Students do not need to spend time choosing clothes every morning. Also, because everyone wears the same clothes, students are less likely to compare their clothes with others or feel embarrassed about not having fashionable items. Uniforms can also give students a sense of belonging to their school.",
+    "On the other hand, some people are against uniforms. They say that uniforms can be expensive, especially because students must buy new ones as they grow. Others argue that students should be able to express their personalities through their clothes and that some uniforms are uncomfortable in hot weather."
+   ],
+   "keys": [
+    "制服を着るべきかどうかについて、各地で議論がある",
+    "賛成側：毎朝服を選ぶ手間がない、服で比べ合わない、学校への帰属意識が生まれる",
+    "反対側：成長に合わせて買い替えると高くつく、服で個性を表現できない、暑いと着心地が悪い"
+   ],
+   "model": [
+    "People disagree about whether schools should require uniforms. Supporters say uniforms save time in the morning, stop students from comparing clothes, and help them feel part of their school. However, critics say uniforms can be costly as students grow, limit self-expression, and can be uncomfortable in hot weather."
+   ],
+   "modelTr": "学校が制服を義務づけるべきかどうかについて、意見が分かれている。賛成する人は、制服があれば朝の時間が省け、生徒が服を比べ合うことがなくなり、学校の一員だと感じられると言う。しかし反対する人は、制服は成長に合わせて費用がかかり、自己表現を制限し、暑い日には着心地が悪いと言う。",
+   "phrases": [
+    {
+     "en": "People disagree about whether ~",
+     "ja": "〜かどうかについて意見が分かれている（導入のまとめ）"
+    },
+    {
+     "en": "Supporters say ~ / Critics say ~",
+     "ja": "賛成派は〜／反対派は〜と言う（対立を整理する）"
+    },
+    {
+     "en": "save time",
+     "ja": "時間を省く"
+    },
+    {
+     "en": "feel part of ~",
+     "ja": "〜の一員だと感じる（a sense of belonging の言い換え）"
+    },
+    {
+     "en": "limit self-expression",
+     "ja": "自己表現を制限する"
+    }
+   ]
+  },
+  {
+   "id": "g2-w-15",
+   "type": "summary",
+   "title": "Dogs in the Office",
+   "text": [
+    "Some companies now allow their employees to bring their dogs to work. In these offices, dogs can stay near their owners' desks or play in special areas during the day. Companies that have this policy hope it will create a better working environment.",
+    "This idea has some advantages. Employees who own dogs do not need to worry about leaving their pets alone at home all day. Moreover, many workers say that spending time with animals helps them relax and feel less stressed. Dogs can also give coworkers a reason to talk to each other, so communication in the office may improve.",
+    "However, not everyone is happy about dogs in the office. Some people are afraid of dogs, and others have allergies. In addition, dogs may bark or run around, which can make it difficult for workers to concentrate on their tasks."
+   ],
+   "keys": [
+    "職場に犬を連れて来ることを認める会社がある",
+    "利点：飼い主が留守中の犬を心配しなくてよい、気持ちが和らぐ、同僚どうしの会話が増える",
+    "欠点：犬が苦手な人やアレルギーの人がいる、鳴き声や動き回ることで集中しにくくなる"
+   ],
+   "model": [
+    "Some companies let employees bring dogs to work. Owners do not have to leave pets alone at home, workers can feel more relaxed, and coworkers may communicate more. However, dogs can cause problems for people who fear them or have allergies, and their noise and movement may disturb workers."
+   ],
+   "modelTr": "社員が犬を職場に連れて来ることを認める会社がある。飼い主はペットを家に置き去りにせずに済み、社員はくつろいだ気持ちになれ、同僚どうしの会話も増えるかもしれない。しかし、犬を怖がる人やアレルギーのある人には問題になりうるし、犬の鳴き声や動き回る様子が仕事の妨げになることもある。",
+   "phrases": [
+    {
+     "en": "let ~ do",
+     "ja": "〜に…させる・認める（allow の言い換え）"
+    },
+    {
+     "en": "feel more relaxed",
+     "ja": "よりくつろいだ気分になる（feel less stressed の言い換え）"
+    },
+    {
+     "en": "communicate more",
+     "ja": "会話が増える"
+    },
+    {
+     "en": "people who fear them",
+     "ja": "犬を怖がる人（are afraid of の言い換え）"
+    },
+    {
+     "en": "disturb ~",
+     "ja": "〜の邪魔をする（make it difficult to concentrate の言い換え）"
+    }
+   ]
+  },
+  {
+   "id": "g2-w-16",
+   "type": "summary",
+   "title": "Solar Panels on Homes",
+   "text": [
+    "More and more families are putting solar panels on the roofs of their houses. Solar panels turn sunlight into electricity, which can be used in the home. In some areas, local governments help families pay for them.",
+    "Solar panels have clear advantages. Families can produce some of the electricity they need, so they pay less to electric power companies each month. Solar power is also better for the environment than power from burning oil or coal. In addition, if families have batteries, they can use stored electricity during a power outage after a natural disaster.",
+    "However, there are also some disadvantages. Buying and installing solar panels costs a lot of money, so it takes many years before families save more than they spent. Furthermore, panels produce less electricity on cloudy or rainy days, and they need to be checked and cleaned regularly."
+   ],
+   "keys": [
+    "自宅の屋根に太陽光パネルを付ける家庭が増えている",
+    "利点：電気代が下がる、石油や石炭による発電より環境によい、蓄電池があれば災害時の停電に使える",
+    "欠点：設置費が高く元を取るまで長くかかる、天気が悪いと発電量が減る、定期的な点検・清掃が必要"
+   ],
+   "model": [
+    "Many families now install solar panels to make their own electricity. The panels lower electricity bills, produce cleaner energy than oil or coal, and, with batteries, can provide power after disasters. However, the panels are expensive to install, produce less power in bad weather, and need regular maintenance."
+   ],
+   "modelTr": "多くの家庭が、自宅で電気をつくるために太陽光パネルを設置している。パネルは電気代を下げ、石油や石炭より環境への負担が小さい電気をつくり、蓄電池があれば災害後にも電気を使える。しかし、パネルは設置費が高く、天気が悪いと発電量が減り、定期的な保守も必要だ。",
+   "phrases": [
+    {
+     "en": "lower one's electricity bills",
+     "ja": "電気代を下げる（pay less to power companies の言い換え）"
+    },
+    {
+     "en": "is cleaner than ~",
+     "ja": "〜よりクリーンだ"
+    },
+    {
+     "en": "in bad weather",
+     "ja": "悪天候のとき（cloudy or rainy days の一般化）"
+    },
+    {
+     "en": "need regular maintenance",
+     "ja": "定期的な保守が必要だ（checked and cleaned の一般化）"
+    },
+    {
+     "en": "expensive to install",
+     "ja": "設置するのに費用がかかる"
+    }
+   ]
+  },
+  {
+   "id": "g2-w-17",
+   "type": "summary",
+   "title": "Wearable Fitness Trackers",
+   "text": [
+    "Wearable fitness trackers, such as smartwatches, have become popular. These devices are worn on the wrist and record information such as how many steps people take, their heart rate, and how long they sleep. Users can check this data on their smartphones and compare it with their goals.",
+    "Many users say that fitness trackers help them live healthier lives. When people can see how much they move each day, they often try to walk more or exercise regularly. Some devices can also warn users if their heart rate seems unusual, so people may notice health problems early.",
+    "However, fitness trackers have some drawbacks. Some users become too worried about their numbers and feel stressed when they cannot reach their goals. In addition, these devices collect a lot of personal health information, so some people are concerned about how companies store and use it."
+   ],
+   "keys": [
+    "歩数・心拍数・睡眠などを記録する、手首に着ける活動量計が普及している",
+    "利点：運動量が見えることで体を動かすようになる、心拍の異常の警告で病気に早く気づける",
+    "欠点：数値を気にしすぎてストレスになる、個人の健康情報の扱いが心配だ"
+   ],
+   "model": [
+    "Fitness trackers worn on the wrist record data like steps, heart rate, and sleep. Seeing this information encourages people to be more active, and warnings about unusual heart rates can help them find health problems early. However, some users feel stressed by their numbers, and others worry about their personal data."
+   ],
+   "modelTr": "手首に着ける活動量計は、歩数や心拍数、睡眠などのデータを記録する。この情報を見ることで人々はより体を動かすようになり、心拍の異常を知らせる警告は病気の早期発見に役立ちうる。しかし、数値にストレスを感じる利用者もいれば、個人データの扱いを心配する人もいる。",
+   "phrases": [
+    {
+     "en": "data like ~",
+     "ja": "〜のようなデータ（例はまとめて短く）"
+    },
+    {
+     "en": "encourage ~ to do",
+     "ja": "〜に…するよう促す"
+    },
+    {
+     "en": "be more active",
+     "ja": "もっと体を動かす（walk more or exercise の一般化）"
+    },
+    {
+     "en": "feel stressed by ~",
+     "ja": "〜にストレスを感じる"
+    },
+    {
+     "en": "some ~, and others ...",
+     "ja": "〜する人もいれば…する人もいる"
+    }
+   ]
+  },
+  {
+   "id": "g2-w-18",
+   "type": "summary",
+   "title": "Secondhand Clothing",
+   "text": [
+    "In recent years, buying secondhand clothing has become more popular, especially among young people. Used clothes are sold in thrift shops and through smartphone apps, where people can easily sell clothes they no longer wear.",
+    "There are several reasons for this trend. Secondhand clothes are usually much cheaper than new ones, so people can enjoy fashion without spending much money. Buying used clothes is also good for the environment, because making new clothes requires large amounts of water and energy. Some people also enjoy finding unique items that are no longer sold in stores.",
+    "However, buying secondhand clothing also has some problems. It can be hard to find the right size or style, and some items may be damaged or dirty. Also, when people buy clothes through apps, they cannot try them on, so they may receive items that do not fit."
+   ],
+   "keys": [
+    "若者を中心に、店やアプリで古着を買うことが人気になっている",
+    "理由・利点：新品より安い、新しい服を作る資源を節約でき環境によい、珍しい品が見つかる",
+    "欠点：合うサイズや好みの品を探しにくい、傷みや汚れがある、アプリでは試着できない"
+   ],
+   "model": [
+    "Secondhand clothing, sold in shops and online, is popular, especially among young people. It is cheaper than new clothing, helps the environment by saving resources, and offers unique items. However, it can be difficult to find suitable sizes and styles, some items are in poor condition, and online buyers cannot try clothes on."
+   ],
+   "modelTr": "店やネットで売られる古着が、特に若者の間で人気だ。古着は新品より安く、資源を節約して環境を守り、珍しい品も手に入る。しかし、合うサイズや好みの品を探しにくく、状態の悪いものもあり、ネットで買う人は試着ができない。",
+   "phrases": [
+    {
+     "en": "help the environment",
+     "ja": "環境を守る"
+    },
+    {
+     "en": "by saving resources",
+     "ja": "資源を節約することで（water and energy の一般化）"
+    },
+    {
+     "en": "suitable sizes and styles",
+     "ja": "合うサイズや好みの型"
+    },
+    {
+     "en": "in poor condition",
+     "ja": "状態が悪い（damaged or dirty の一般化）"
+    },
+    {
+     "en": "online buyers",
+     "ja": "ネットで買う人"
+    }
+   ]
+  },
+  {
+   "id": "g2-w-19",
+   "type": "summary",
+   "title": "Selling Imperfect Vegetables",
+   "text": [
+    "Every year, farmers grow many vegetables that are not sold in supermarkets because of their shape or size. For example, bent carrots or very small tomatoes may be thrown away, even though they taste just as good as other vegetables. Recently, some stores and online shops have started selling these imperfect vegetables, often in special sections or boxes.",
+    "This idea has benefits for both farmers and shoppers. Farmers can earn money from vegetables that they would otherwise throw away. Shoppers can buy fresh vegetables at lower prices. Moreover, it helps reduce food waste, which has become a serious problem in many countries.",
+    "However, selling imperfect vegetables is not always easy. Some shoppers still prefer vegetables that look perfect and are unwilling to buy unusual ones. In addition, vegetables with strange shapes are difficult to pack in boxes, so transporting them can cost more."
+   ],
+   "keys": [
+    "形や大きさのせいで売られない野菜を、販売する店が出てきている",
+    "利点：農家の収入になる、買い物客は安く買える、食品ロスを減らせる",
+    "課題：見た目のよい野菜を好む客がいる、箱詰めしにくく輸送費がかさむ"
+   ],
+   "model": [
+    "Vegetables with unusual shapes or sizes are often not sold in supermarkets, but some shops now sell them. This lets farmers earn more, gives shoppers cheaper vegetables, and reduces food waste. However, some shoppers still prefer perfect-looking vegetables, and irregular shapes can make packing and transport more expensive."
+   ],
+   "modelTr": "形や大きさが変わった野菜はスーパーで売られないことが多いが、今ではそれを売る店もある。これにより農家の収入が増え、買い物客は安く野菜を買え、食品ロスも減る。しかし、見た目のよい野菜を好む客は今もおり、不ぞろいな形のせいで箱詰めや輸送に費用がかさむこともある。",
+   "phrases": [
+    {
+     "en": "vegetables with unusual shapes or sizes",
+     "ja": "形や大きさが変わった野菜（具体例の一般化）"
+    },
+    {
+     "en": "earn more",
+     "ja": "より多く稼ぐ"
+    },
+    {
+     "en": "reduce food waste",
+     "ja": "食品ロスを減らす"
+    },
+    {
+     "en": "perfect-looking",
+     "ja": "見た目が完璧な"
+    },
+    {
+     "en": "irregular shapes",
+     "ja": "不ぞろいな形（strange shapes の言い換え）"
+    }
+   ]
+  },
+  {
+   "id": "g2-w-20",
+   "type": "summary",
+   "title": "Students Living with Older People",
+   "text": [
+    "In some cities, a new type of housing program has started. In this program, university students live in the homes of elderly people who live alone. The students pay little or no rent, and in return, they spend time with the elderly people and help them with small tasks.",
+    "This program has advantages for both groups. Students can save money because rent near universities is often expensive. Elderly people, on the other hand, feel less lonely because they have someone to talk to every day. Their families also feel relieved that someone is nearby in case of an emergency.",
+    "However, there can be some difficulties. Students and elderly people often have different lifestyles. For example, students may come home late at night, while elderly people usually go to bed early. If they cannot respect each other's habits, living together may become stressful."
+   ],
+   "keys": [
+    "一人暮らしの高齢者の家に、大学生が安い家賃で住み、話し相手や手伝いをする取り組みがある",
+    "利点：学生は家賃を節約でき、高齢者は孤独が和らぎ、家族も緊急時の安心が得られる",
+    "難しさ：生活習慣が違い、互いを尊重できないとストレスになる"
+   ],
+   "model": [
+    "In some cities, university students live with elderly people who live alone, paying little rent in exchange for company and help. Students save money, while elderly people feel less lonely and safer. However, the two groups often have different daily routines, so living together can become stressful without mutual respect."
+   ],
+   "modelTr": "一部の都市では、大学生が一人暮らしの高齢者と同居し、話し相手や手伝いをする代わりに家賃をほとんど払わずに済む。学生はお金を節約でき、高齢者は寂しさが和らぎ安心も得られる。しかし、両者は生活のリズムが違うことが多く、互いを尊重しなければ同居がストレスになりうる。",
+   "phrases": [
+    {
+     "en": "in exchange for ~",
+     "ja": "〜と引き換えに（in return の言い換え）"
+    },
+    {
+     "en": "company",
+     "ja": "話し相手・付き添い"
+    },
+    {
+     "en": "while ~",
+     "ja": "一方で〜（2者の利点を並べる）"
+    },
+    {
+     "en": "daily routines",
+     "ja": "生活のリズム（late at night / go to bed early の一般化）"
+    },
+    {
+     "en": "without mutual respect",
+     "ja": "互いを尊重しなければ"
+    }
+   ]
+  }
+ ]
+}

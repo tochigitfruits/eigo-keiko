@@ -1,0 +1,306 @@
+{
+ "subject": "vocab",
+ "grade": "g2",
+ "items": [
+  {
+   "id": "g2-v-001",
+   "w": "reduce",
+   "pos": "動詞",
+   "ja": "〜を減らす",
+   "q": "The city hopes to ___ traffic in the downtown area by building more bike lanes.",
+   "c": [
+    "reduce",
+    "refuse",
+    "reveal",
+    "remind"
+   ],
+   "tr": "市は自転車専用レーンを増やすことで、中心部の交通量を減らしたいと考えている。",
+   "exp": "reduce は「〜を減らす」。refuse「〜を断る」、reveal「〜を明らかにする」、remind「〜に思い出させる」。"
+  },
+  {
+   "id": "g2-v-002",
+   "w": "approve",
+   "pos": "動詞",
+   "ja": "〜を承認する",
+   "q": "Before the new rule could start, it had to be ___ by the school principal.",
+   "c": [
+    "approved",
+    "arrested",
+    "attracted",
+    "accused"
+   ],
+   "tr": "新しい規則は、始める前に校長の承認を受ける必要があった。",
+   "exp": "approve は「〜を承認する」。arrest「〜を逮捕する」、attract「〜を引きつける」、accuse「〜を非難する」。"
+  },
+  {
+   "id": "g2-v-003",
+   "w": "ancient",
+   "pos": "形容詞",
+   "ja": "古代の",
+   "q": "The museum has a collection of ___ coins that were used more than 2,000 years ago.",
+   "c": [
+    "ancient",
+    "honest",
+    "rapid",
+    "polite"
+   ],
+   "tr": "その博物館には、2,000年以上前に使われていた古代の硬貨のコレクションがある。",
+   "exp": "ancient は「古代の、大昔の」。honest「正直な」、rapid「急速な」、polite「礼儀正しい」。"
+  },
+  {
+   "id": "g2-v-004",
+   "w": "suggest",
+   "pos": "動詞",
+   "ja": "〜を提案する",
+   "q": "A: I can't decide what to cook for dinner tonight.\nB: Can I ___ something simple, like pasta with tomato sauce?",
+   "c": [
+    "suggest",
+    "forgive",
+    "measure",
+    "require"
+   ],
+   "tr": "A：今夜の夕食に何を作るか決められないの。B：簡単なもの、たとえばトマトソースのパスタを提案してもいい？",
+   "exp": "suggest は「〜を提案する」。forgive「〜を許す」、measure「〜を測る」、require「〜を必要とする」。"
+  },
+  {
+   "id": "g2-v-005",
+   "w": "employee",
+   "pos": "名詞",
+   "ja": "従業員",
+   "q": "The company gave every ___ a bonus after a very successful year.",
+   "c": [
+    "employee",
+    "passenger",
+    "audience",
+    "ancestor"
+   ],
+   "tr": "その会社は大きな成果をあげた年のあと、従業員全員にボーナスを出した。",
+   "exp": "employee は「従業員」。passenger「乗客」、audience「観客」、ancestor「先祖」。"
+  },
+  {
+   "id": "g2-v-006",
+   "w": "temporary",
+   "pos": "形容詞",
+   "ja": "一時的な",
+   "q": "Tom found a ___ job at a summer camp, but it will end in August.",
+   "c": [
+    "temporary",
+    "violent",
+    "curious",
+    "accurate"
+   ],
+   "tr": "トムは夏のキャンプで臨時の仕事を見つけたが、8月で終わる。",
+   "exp": "temporary は「一時的な、臨時の」。8月で終わるという内容に合う。violent「乱暴な」、curious「好奇心の強い」、accurate「正確な」。"
+  },
+  {
+   "id": "g2-v-007",
+   "w": "disappointed",
+   "pos": "形容詞",
+   "ja": "がっかりした",
+   "q": "Kate was ___ when she heard that the concert she had been looking forward to had been canceled.",
+   "c": [
+    "disappointed",
+    "organized",
+    "confident",
+    "permanent"
+   ],
+   "tr": "楽しみにしていたコンサートが中止になったと聞いて、ケイトはがっかりした。",
+   "exp": "disappointed は「がっかりした」。organized「整理された」、confident「自信のある」、permanent「永久的な」。"
+  },
+  {
+   "id": "g2-v-008",
+   "w": "effort",
+   "pos": "名詞",
+   "ja": "努力",
+   "q": "Thanks to the ___ of many volunteers, the park was clean again by the afternoon.",
+   "c": [
+    "efforts",
+    "errors",
+    "faults",
+    "rumors"
+   ],
+   "tr": "多くのボランティアの努力のおかげで、公園は午後にはまたきれいになった。",
+   "exp": "effort は「努力」。thanks to ～「～のおかげで」に合う。error「誤り」、fault「欠点」、rumor「うわさ」。"
+  },
+  {
+   "id": "g2-v-009",
+   "w": "annual",
+   "pos": "形容詞",
+   "ja": "毎年の",
+   "q": "The town holds its ___ festival every October, and thousands of visitors come to see it.",
+   "c": [
+    "annual",
+    "narrow",
+    "nervous",
+    "silent"
+   ],
+   "tr": "その町は毎年10月に恒例の祭りを開き、何千人もの見物客が訪れる。",
+   "exp": "annual は「毎年の、年1回の」。narrow「狭い」、nervous「緊張した」、silent「静かな」。"
+  },
+  {
+   "id": "g2-v-010",
+   "w": "protect",
+   "pos": "動詞",
+   "ja": "〜を守る",
+   "q": "Wearing a helmet can ___ your head if you fall off your bicycle.",
+   "c": [
+    "protect",
+    "predict",
+    "pretend",
+    "promote"
+   ],
+   "tr": "ヘルメットをかぶっていれば、自転車から落ちたときに頭を守ることができる。",
+   "exp": "protect は「〜を守る」。predict「〜を予測する」、pretend「〜のふりをする」、promote「〜を促進する」。"
+  },
+  {
+   "id": "g2-v-011",
+   "w": "recover",
+   "pos": "動詞",
+   "ja": "回復する",
+   "q": "It took my grandfather three months to fully ___ from his operation.",
+   "c": [
+    "recover",
+    "remove",
+    "repeat",
+    "reflect"
+   ],
+   "tr": "祖父が手術から完全に回復するのに3か月かかった。",
+   "exp": "recover from ～ は「～から回復する」。remove「〜を取り除く」、repeat「〜をくり返す」、reflect「〜を反射する」。"
+  },
+  {
+   "id": "g2-v-012",
+   "w": "convenient",
+   "pos": "形容詞",
+   "ja": "便利な",
+   "q": "The new station is very ___ for people in this neighborhood because it is only a few minutes' walk from their homes.",
+   "c": [
+    "convenient",
+    "ashamed",
+    "ancient",
+    "rude"
+   ],
+   "tr": "新しい駅は家から歩いて数分なので、この地域の人々にとってとても便利だ。",
+   "exp": "convenient は「便利な、都合のよい」。ashamed「恥じて」、ancient「古代の」、rude「無礼な」。"
+  },
+  {
+   "id": "g2-v-013",
+   "w": "opportunity",
+   "pos": "名詞",
+   "ja": "機会",
+   "q": "Studying abroad gave Mika the ___ to make friends from many different countries.",
+   "c": [
+    "opportunity",
+    "opinion",
+    "operation",
+    "organization"
+   ],
+   "tr": "留学は、ミカにさまざまな国の友人を作る機会を与えた。",
+   "exp": "opportunity to do は「〜する機会」。opinion「意見」、operation「手術、操作」、organization「組織」。"
+  },
+  {
+   "id": "g2-v-014",
+   "w": "damage",
+   "pos": "名詞",
+   "ja": "損害",
+   "q": "The strong wind caused serious ___ to several houses near the coast.",
+   "c": [
+    "damage",
+    "debate",
+    "degree",
+    "deposit"
+   ],
+   "tr": "強風が海岸近くの数軒の家に大きな被害をもたらした。",
+   "exp": "cause damage to ～ は「～に損害を与える」。debate「討論」、degree「程度、学位」、deposit「預金、手付金」。"
+  },
+  {
+   "id": "g2-v-015",
+   "w": "rely",
+   "pos": "動詞",
+   "ja": "頼る",
+   "q": "Many older people in the village ___ on the bus to get to the hospital.",
+   "c": [
+    "rely",
+    "insist",
+    "consist",
+    "react"
+   ],
+   "tr": "その村の多くの高齢者は、病院へ行くのにバスに頼っている。",
+   "exp": "rely on ～ は「～に頼る」。insist on「〜を言い張る」、consist of「〜から成る」、react to「〜に反応する」で、どれも on the bus とは合わない。"
+  },
+  {
+   "id": "g2-v-016",
+   "w": "benefit",
+   "pos": "名詞",
+   "ja": "利点",
+   "q": "Regular exercise has many ___, such as better sleep and less stress.",
+   "c": [
+    "benefits",
+    "contracts",
+    "miracles",
+    "shortages"
+   ],
+   "tr": "定期的な運動には、よく眠れる、ストレスが減るなど、多くの利点がある。",
+   "exp": "benefit は「利益、利点」。contract「契約」、miracle「奇跡」、shortage「不足」。"
+  },
+  {
+   "id": "g2-v-017",
+   "w": "confirm",
+   "pos": "動詞",
+   "ja": "〜を確認する",
+   "q": "Please call the hotel to ___ your reservation before you leave home.",
+   "c": [
+    "confirm",
+    "conceal",
+    "confuse",
+    "consume"
+   ],
+   "tr": "家を出る前に、ホテルに電話して予約を確認してください。",
+   "exp": "confirm は「〜を確認する」。conceal「〜を隠す」、confuse「〜を混乱させる」、consume「〜を消費する」。"
+  },
+  {
+   "id": "g2-v-018",
+   "w": "frequently",
+   "pos": "副詞",
+   "ja": "頻繁に",
+   "q": "This train is late so ___ that many passengers now leave home 20 minutes early.",
+   "c": [
+    "frequently",
+    "briefly",
+    "equally",
+    "gently"
+   ],
+   "tr": "この電車はあまりによく遅れるので、今では多くの乗客が20分早く家を出る。",
+   "exp": "frequently は「頻繁に、たびたび」。briefly「手短に」、equally「等しく」、gently「やさしく」。"
+  },
+  {
+   "id": "g2-v-019",
+   "w": "avoid",
+   "pos": "動詞",
+   "ja": "〜を避ける",
+   "q": "Doctors say we should ___ eating too much salt and sugar.",
+   "c": [
+    "avoid",
+    "achieve",
+    "attend",
+    "award"
+   ],
+   "tr": "医師は、塩分と糖分をとりすぎないようにするべきだと言う。",
+   "exp": "avoid doing は「〜するのを避ける」。achieve「〜を達成する」、attend「〜に出席する」、award「〜を授与する」。"
+  },
+  {
+   "id": "g2-v-020",
+   "w": "environment",
+   "pos": "名詞",
+   "ja": "環境",
+   "q": "Using fewer plastic bags is one simple way to help protect the ___.",
+   "c": [
+    "environment",
+    "equipment",
+    "entrance",
+    "experiment"
+   ],
+   "tr": "ビニール袋を使う量を減らすことは、環境を守るのに役立つ簡単な方法の一つだ。",
+   "exp": "environment は「環境」。equipment「設備」、entrance「入り口」、experiment「実験」。"
+  }
+ ]
+}

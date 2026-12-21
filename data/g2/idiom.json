@@ -1,0 +1,306 @@
+{
+ "subject": "idiom",
+ "grade": "g2",
+ "items": [
+  {
+   "id": "g2-i-001",
+   "w": "carry out",
+   "tag": "句動詞",
+   "ja": "〜を実行する",
+   "q": "The scientists will ___ an experiment next month to test their new idea.",
+   "c": [
+    "carry out",
+    "give in",
+    "turn up",
+    "break down"
+   ],
+   "tr": "科学者たちは新しい考えを確かめるため、来月実験を行う予定だ。",
+   "exp": "carry out は「〜を実行する」。give in「降参する」、turn up「現れる、音量を上げる」、break down「故障する」。"
+  },
+  {
+   "id": "g2-i-002",
+   "w": "put off",
+   "tag": "句動詞",
+   "ja": "〜を延期する",
+   "q": "The soccer game was ___ until next week because of the heavy rain.",
+   "c": [
+    "put off",
+    "taken after",
+    "looked up",
+    "run over"
+   ],
+   "tr": "大雨のため、サッカーの試合は来週に延期された。",
+   "exp": "put off は「〜を延期する」。take after「〜に似ている」、look up「〜を調べる」、run over「〜をひく」。"
+  },
+  {
+   "id": "g2-i-003",
+   "w": "look after",
+   "tag": "句動詞",
+   "ja": "〜の世話をする",
+   "q": "While her parents were traveling, Yuka ___ her little brother.",
+   "c": [
+    "looked after",
+    "made up",
+    "gave off",
+    "turned out"
+   ],
+   "tr": "両親が旅行している間、ユカは弟の世話をした。",
+   "exp": "look after は「〜の世話をする」。make up「〜を作り上げる」、give off「〜を発する」、turn out「〜だとわかる」。"
+  },
+  {
+   "id": "g2-i-004",
+   "w": "come up with",
+   "tag": "句動詞",
+   "ja": "〜を思いつく",
+   "q": "Our class needs to ___ a new idea for the school festival by Friday.",
+   "c": [
+    "come up with",
+    "get along with",
+    "catch up with",
+    "put up with"
+   ],
+   "tr": "私たちのクラスは、金曜日までに文化祭の新しいアイデアを考え出す必要がある。",
+   "exp": "come up with は「〜を思いつく」。get along with「〜とうまくやる」、catch up with「〜に追いつく」、put up with「〜を我慢する」。"
+  },
+  {
+   "id": "g2-i-005",
+   "w": "make up one's mind",
+   "tag": "熟語",
+   "ja": "決心する",
+   "q": "Mike couldn't ___ about which university to apply to.",
+   "c": [
+    "make up his mind",
+    "keep his word",
+    "lose his temper",
+    "hold his breath"
+   ],
+   "tr": "マイクはどの大学に出願するか決心がつかなかった。",
+   "exp": "make up one's mind は「決心する」。about 以下と合う。keep one's word「約束を守る」、lose one's temper「かっとなる」、hold one's breath「息を止める」。"
+  },
+  {
+   "id": "g2-i-006",
+   "w": "in advance",
+   "tag": "熟語",
+   "ja": "前もって",
+   "q": "If you want a seat on the express train, you should buy a ticket ___.",
+   "c": [
+    "in advance",
+    "in vain",
+    "on duty",
+    "by heart"
+   ],
+   "tr": "特急で座りたいなら、前もって切符を買うべきだ。",
+   "exp": "in advance は「前もって」。in vain「むだに」、on duty「勤務中で」、by heart「暗記して」。"
+  },
+  {
+   "id": "g2-i-007",
+   "w": "take part in",
+   "tag": "句動詞",
+   "ja": "〜に参加する",
+   "q": "More than 200 students ___ the volunteer cleanup by the river last weekend.",
+   "c": [
+    "took part in",
+    "made fun of",
+    "ran out of",
+    "got rid of"
+   ],
+   "tr": "先週末、200人を超える生徒が川辺の清掃ボランティアに参加した。",
+   "exp": "take part in は「〜に参加する」。make fun of「〜をからかう」、run out of「〜を切らす」、get rid of「〜を処分する」。"
+  },
+  {
+   "id": "g2-i-008",
+   "w": "run out of",
+   "tag": "句動詞",
+   "ja": "〜を切らす",
+   "q": "We've ___ milk, so could you buy some on your way home?",
+   "c": [
+    "run out of",
+    "taken care of",
+    "made use of",
+    "kept track of"
+   ],
+   "tr": "牛乳を切らしているから、帰りに買ってきてくれる？",
+   "exp": "run out of は「〜を使い果たす、切らす」。take care of「〜の世話をする」、make use of「〜を利用する」、keep track of「〜の記録をつける」。"
+  },
+  {
+   "id": "g2-i-009",
+   "w": "turn down",
+   "tag": "句動詞",
+   "ja": "〜を断る",
+   "q": "Ken ___ the job offer because the office was too far from his home.",
+   "c": [
+    "turned down",
+    "brought up",
+    "showed off",
+    "filled in"
+   ],
+   "tr": "ケンは、職場が家から遠すぎたので、その仕事の申し出を断った。",
+   "exp": "turn down は「〜を断る」。bring up「〜を育てる、話題に出す」、show off「〜を見せびらかす」、fill in「〜に記入する」。"
+  },
+  {
+   "id": "g2-i-010",
+   "w": "get rid of",
+   "tag": "句動詞",
+   "ja": "〜を処分する",
+   "q": "My mother finally decided to ___ the old sofa that nobody sat on anymore.",
+   "c": [
+    "get rid of",
+    "keep up with",
+    "look forward to",
+    "take advantage of"
+   ],
+   "tr": "母は、もうだれも座らなくなった古いソファーをついに処分することにした。",
+   "exp": "get rid of は「〜を取り除く、処分する」。keep up with「〜に遅れずについていく」、look forward to「〜を楽しみにする」、take advantage of「〜を利用する」。"
+  },
+  {
+   "id": "g2-i-011",
+   "w": "figure out",
+   "tag": "句動詞",
+   "ja": "〜を理解する",
+   "q": "It took Lisa an hour to ___ how to use the new software.",
+   "c": [
+    "figure out",
+    "hand in",
+    "drop by",
+    "give up"
+   ],
+   "tr": "リサは新しいソフトの使い方がわかるまで1時間かかった。",
+   "exp": "figure out は「〜を理解する、解明する」。hand in「〜を提出する」、drop by「立ち寄る」、give up「〜をやめる」。"
+  },
+  {
+   "id": "g2-i-012",
+   "w": "on behalf of",
+   "tag": "熟語",
+   "ja": "〜を代表して",
+   "q": "The captain accepted the trophy ___ the whole team.",
+   "c": [
+    "on behalf of",
+    "in spite of",
+    "by means of",
+    "in terms of"
+   ],
+   "tr": "キャプテンはチーム全員を代表してトロフィーを受け取った。",
+   "exp": "on behalf of は「〜を代表して」。in spite of「〜にもかかわらず」、by means of「〜によって」、in terms of「〜の観点から」。"
+  },
+  {
+   "id": "g2-i-013",
+   "w": "be likely to",
+   "tag": "形容詞を使う熟語",
+   "ja": "〜しそうだ",
+   "q": "Experts say food prices are ___ rise again next year.",
+   "c": [
+    "likely to",
+    "aware of",
+    "proud of",
+    "fond of"
+   ],
+   "tr": "専門家によると、食料品の価格は来年また上がりそうだ。",
+   "exp": "be likely to do は「〜しそうだ」。後ろが動詞の原形 rise なので to が必要。aware of「〜に気づいて」、proud of「〜を誇りに思って」、fond of「〜が好きで」はどれも後ろに名詞が来る。"
+  },
+  {
+   "id": "g2-i-014",
+   "w": "as a result",
+   "tag": "熟語",
+   "ja": "その結果",
+   "q": "Jim stayed up late playing video games. ___, he overslept and missed the school bus.",
+   "c": [
+    "As a result",
+    "In contrast",
+    "For instance",
+    "On the other hand"
+   ],
+   "tr": "ジムは夜遅くまでテレビゲームをしていた。その結果、寝坊してスクールバスに乗り遅れた。",
+   "exp": "as a result は「その結果」。前の文が原因、後ろが結果。in contrast「対照的に」、for instance「たとえば」、on the other hand「一方で」。"
+  },
+  {
+   "id": "g2-i-015",
+   "w": "deal with",
+   "tag": "句動詞",
+   "ja": "〜に対処する",
+   "q": "The new manager at the store is very good at ___ difficult customers.",
+   "c": [
+    "dealing with",
+    "giving away",
+    "putting on",
+    "running into"
+   ],
+   "tr": "その店の新しい店長は、扱いの難しい客に対応するのがとても上手だ。",
+   "exp": "deal with は「〜に対処する」。give away「〜をただで配る」、put on「〜を着る」、run into「〜に偶然会う」。"
+  },
+  {
+   "id": "g2-i-016",
+   "w": "stand for",
+   "tag": "句動詞",
+   "ja": "〜を表す",
+   "q": "A: What does \"UN\" ___?\nB: It means the United Nations.",
+   "c": [
+    "stand for",
+    "take after",
+    "look up",
+    "set off"
+   ],
+   "tr": "A：「UN」は何を表しているの？ B：国際連合のことだよ。",
+   "exp": "stand for は「（略語が）〜を表す」。take after「〜に似ている」、look up「〜を調べる」、set off「出発する」。"
+  },
+  {
+   "id": "g2-i-017",
+   "w": "at least",
+   "tag": "熟語",
+   "ja": "少なくとも",
+   "q": "In summer, you should drink ___ two liters of water a day.",
+   "c": [
+    "at least",
+    "at last",
+    "at once",
+    "at all"
+   ],
+   "tr": "夏は、1日に少なくとも2リットルの水を飲むべきだ。",
+   "exp": "at least は「少なくとも」。at last「ついに」、at once「すぐに」、at all「（否定文で）まったく」。"
+  },
+  {
+   "id": "g2-i-018",
+   "w": "take after",
+   "tag": "句動詞",
+   "ja": "〜に似ている",
+   "q": "Emma really ___ her father; they both love music and have the same smile.",
+   "c": [
+    "takes after",
+    "takes off",
+    "takes over",
+    "takes in"
+   ],
+   "tr": "エマは本当に父親似だ。二人とも音楽が大好きで、同じ笑顔をしている。",
+   "exp": "take after は「（親など）に似ている」。take off「〜を脱ぐ、離陸する」、take over「〜を引き継ぐ」、take in「〜を取り入れる、だます」。"
+  },
+  {
+   "id": "g2-i-019",
+   "w": "keep up with",
+   "tag": "句動詞",
+   "ja": "〜に遅れずについていく",
+   "q": "The lessons moved so fast that Ryo found it hard to ___ the other students.",
+   "c": [
+    "keep up with",
+    "make up for",
+    "look down on",
+    "do away with"
+   ],
+   "tr": "授業の進み方がとても速かったので、リョウはほかの生徒についていくのが難しいと感じた。",
+   "exp": "keep up with は「〜に遅れずについていく」。make up for「〜の埋め合わせをする」、look down on「〜を見下す」、do away with「〜を廃止する」。"
+  },
+  {
+   "id": "g2-i-020",
+   "w": "call off",
+   "tag": "句動詞",
+   "ja": "〜を中止する",
+   "q": "The company ___ the meeting after the president suddenly became sick.",
+   "c": [
+    "called off",
+    "looked over",
+    "handed out",
+    "picked up"
+   ],
+   "tr": "社長が急に体調を崩したので、会社は会議を中止した。",
+   "exp": "call off は「〜を中止する」。look over「〜にざっと目を通す」、hand out「〜を配る」、pick up「〜を拾い上げる、迎えに行く」。"
+  }
+ ]
+}

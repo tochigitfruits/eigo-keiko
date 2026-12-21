@@ -1,0 +1,289 @@
+{
+ "subject": "grammar",
+ "grade": "p1",
+ "items": [
+  {
+   "id": "p1-g-001",
+   "type": "blank",
+   "tag": "倒置",
+   "q": "Not until the end of the meeting ___ the real reason for the delay.",
+   "c": [
+    "did she reveal",
+    "she revealed",
+    "she did reveal",
+    "revealed she"
+   ],
+   "tr": "会議の終わりになって初めて、彼女は遅れの本当の理由を明かした。",
+   "exp": "否定の語句 Not until ～ が文頭に来ると、主節は疑問文と同じ倒置（did + 主語 + 動詞の原形）になる。"
+  },
+  {
+   "id": "p1-g-002",
+   "type": "blank",
+   "tag": "仮定法",
+   "q": "If the company had invested in new technology ten years ago, it ___ in such a difficult position now.",
+   "c": [
+    "would not be",
+    "would not have been",
+    "will not be",
+    "had not been"
+   ],
+   "tr": "もしその会社が10年前に新技術に投資していたら、今これほど苦しい立場にはいないだろう。",
+   "exp": "if 節は過去の仮定（仮定法過去完了）、主節は now があるので現在の仮定（仮定法過去）。いわゆる混合型。"
+  },
+  {
+   "id": "p1-g-003",
+   "type": "blank",
+   "tag": "仮定法",
+   "q": "The doctor recommended that he ___ smoking immediately.",
+   "c": [
+    "stop",
+    "stops",
+    "stopped",
+    "will stop"
+   ],
+   "tr": "医師は彼に、すぐにたばこをやめるよう勧めた。",
+   "exp": "recommend that のあとは、主語に関係なく動詞の原形（仮定法現在）を使う。"
+  },
+  {
+   "id": "p1-g-004",
+   "type": "blank",
+   "tag": "関係詞",
+   "q": "The professor ___ I wrote my graduation thesis has recently retired.",
+   "c": [
+    "under whom",
+    "whom",
+    "under which",
+    "who"
+   ],
+   "tr": "私が卒業論文の指導を受けた教授が、最近退職した。",
+   "exp": "write a thesis under + 人（〜の指導のもとで論文を書く）の under が関係代名詞の前に出た形。人なので whom。"
+  },
+  {
+   "id": "p1-g-005",
+   "type": "blank",
+   "tag": "分詞",
+   "q": "___ the instructions carefully, Emma was able to put the shelf together in ten minutes.",
+   "c": [
+    "Having read",
+    "Read",
+    "Being read",
+    "To have read"
+   ],
+   "tr": "説明書を注意深く読んでいたので、エマは10分で棚を組み立てることができた。",
+   "exp": "主節より前の動作を表す完了形の分詞構文 Having + 過去分詞。主語 Emma が読む側なので能動。"
+  },
+  {
+   "id": "p1-g-006",
+   "type": "blank",
+   "tag": "強調構文",
+   "q": "It was not until 1990 ___ women were allowed to join the club.",
+   "c": [
+    "that",
+    "which",
+    "what",
+    "how"
+   ],
+   "tr": "女性がそのクラブに入会を認められたのは、1990年になってからだった。",
+   "exp": "It is not until ～ that … で「～になって初めて…」。"
+  },
+  {
+   "id": "p1-g-007",
+   "type": "blank",
+   "tag": "動詞の語法",
+   "q": "The manager ___ him of being late too often.",
+   "c": [
+    "accused",
+    "blamed",
+    "criticized",
+    "charged"
+   ],
+   "tr": "部長は、彼が遅刻しすぎると責めた。",
+   "exp": "accuse A of B で「A を B のことで非難する」。blame は for、criticize も for、charge は with をとる。"
+  },
+  {
+   "id": "p1-g-008",
+   "type": "blank",
+   "tag": "比較",
+   "q": "The more you practice speaking, ___ you will become.",
+   "c": [
+    "the more confident",
+    "more confident",
+    "the most confident",
+    "the confident"
+   ],
+   "tr": "話す練習をすればするほど、自信がつく。",
+   "exp": "The + 比較級 ～, the + 比較級 … で「～すればするほど…」。"
+  },
+  {
+   "id": "p1-g-009",
+   "type": "blank",
+   "tag": "仮定法",
+   "q": "___ your advice, I would have made a terrible mistake.",
+   "c": [
+    "Without",
+    "Unless",
+    "If not",
+    "Except"
+   ],
+   "tr": "あなたの助言がなかったら、私はひどい間違いをしていただろう。",
+   "exp": "Without ～ は「～がなかったら」で仮定法と使える。Unless・If not は接続詞で後ろに文が要る。"
+  },
+  {
+   "id": "p1-g-010",
+   "type": "blank",
+   "tag": "接続詞",
+   "q": "___ hard he tried, he could not open the jar.",
+   "c": [
+    "However",
+    "Whatever",
+    "Although",
+    "Even"
+   ],
+   "tr": "どんなに頑張っても、彼はそのびんを開けられなかった。",
+   "exp": "However + 形容詞・副詞 + S V で「どんなに〜しても」。hard は副詞なので However。"
+  },
+  {
+   "id": "p1-g-011",
+   "type": "blank",
+   "tag": "名詞の語法",
+   "q": "The museum attracts a large ___ of visitors every summer.",
+   "c": [
+    "number",
+    "amount",
+    "deal",
+    "plenty"
+   ],
+   "tr": "その博物館には毎年夏に多くの来館者が訪れる。",
+   "exp": "数えられる名詞（visitors）には a large number of。amount と a great deal は数えられない名詞に使う。plenty は a large plenty of の形にならない。"
+  },
+  {
+   "id": "p1-g-012",
+   "type": "blank",
+   "tag": "助動詞",
+   "q": "You ___ have seen Mr. Tanaka at the station yesterday; he was in Osaka all day.",
+   "c": [
+    "can't",
+    "mustn't",
+    "shouldn't",
+    "needn't"
+   ],
+   "tr": "昨日あなたが駅で田中さんを見たはずがない。彼は一日中大阪にいたのだから。",
+   "exp": "can't have + 過去分詞 は「〜したはずがない」という過去の推量。"
+  },
+  {
+   "id": "p1-g-013",
+   "type": "blank",
+   "tag": "時制",
+   "q": "By the time you arrive at the restaurant, we ___ dinner.",
+   "c": [
+    "will have finished",
+    "have finished",
+    "had finished",
+    "are finishing"
+   ],
+   "tr": "あなたがレストランに着くころには、私たちは夕食を食べ終えているだろう。",
+   "exp": "未来のある時点までに完了している動作は未来完了 will have + 過去分詞。by the time の節は現在形で未来を表す。"
+  },
+  {
+   "id": "p1-g-014",
+   "type": "blank",
+   "tag": "不定詞",
+   "q": "The bridge is said ___ more than 300 years ago.",
+   "c": [
+    "to have been built",
+    "to be built",
+    "to build",
+    "having been built"
+   ],
+   "tr": "その橋は300年以上前に造られたと言われている。",
+   "exp": "「言われている」のは現在、「造られた」のは過去なので完了不定詞。橋は造られる側なので受け身 to have been built。"
+  },
+  {
+   "id": "p1-g-015",
+   "type": "order",
+   "tag": "倒置",
+   "q": "Little [ ] the surprise party her friends were planning.",
+   "parts": [
+    "did",
+    "Mary",
+    "know",
+    "about"
+   ],
+   "tr": "友人たちが計画しているサプライズパーティーのことを、メアリーはまったく知らなかった。",
+   "exp": "否定の意味の Little を文頭に置くと倒置になり、did + 主語 + 動詞の原形 の語順になる。"
+  },
+  {
+   "id": "p1-g-016",
+   "type": "order",
+   "tag": "不定詞",
+   "q": "The problem is [ ] understand.",
+   "parts": [
+    "too",
+    "complicated",
+    "for",
+    "children",
+    "to"
+   ],
+   "tr": "その問題は複雑すぎて子どもには理解できない。",
+   "exp": "too + 形容詞 + for + 人 + to do で「人が〜するには…すぎる」。"
+  },
+  {
+   "id": "p1-g-017",
+   "type": "order",
+   "tag": "接続詞",
+   "q": "She spoke [ ] could hear her.",
+   "parts": [
+    "so",
+    "quietly",
+    "that",
+    "nobody"
+   ],
+   "tr": "彼女はとても小さな声で話したので、だれにも聞こえなかった。",
+   "exp": "so + 副詞 + that S V で「とても〜なので…」。"
+  },
+  {
+   "id": "p1-g-018",
+   "type": "order",
+   "tag": "仮定法",
+   "q": "Had [ ], I would have helped him.",
+   "parts": [
+    "I",
+    "known",
+    "the",
+    "truth"
+   ],
+   "tr": "もし本当のことを知っていたら、彼を助けていただろう。",
+   "exp": "If I had known の If を省略すると、Had I known の倒置になる。"
+  },
+  {
+   "id": "p1-g-019",
+   "type": "order",
+   "tag": "関係詞",
+   "q": "This is [ ] for.",
+   "parts": [
+    "the",
+    "very",
+    "book",
+    "I",
+    "was",
+    "looking"
+   ],
+   "tr": "これはまさに私が探していた本だ。",
+   "exp": "the very + 名詞 で「まさにその〜」。book のあとに目的格の関係代名詞が省略され、for で文が終わる。"
+  },
+  {
+   "id": "p1-g-020",
+   "type": "order",
+   "tag": "倒置",
+   "q": "Not only [ ], but she also speaks French.",
+   "parts": [
+    "does",
+    "she",
+    "speak",
+    "Spanish"
+   ],
+   "tr": "彼女はスペイン語を話すだけでなく、フランス語も話す。",
+   "exp": "Not only を文頭に置くと、続く部分は does + 主語 + 動詞の原形 の倒置になる。"
+  }
+ ]
+}

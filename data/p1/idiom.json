@@ -1,0 +1,306 @@
+{
+ "subject": "idiom",
+ "grade": "p1",
+ "items": [
+  {
+   "id": "p1-i-001",
+   "w": "phase out",
+   "tag": "句動詞",
+   "ja": "〜を段階的に廃止する",
+   "q": "The government plans to ___ coal-fired power plants over the next twenty years.",
+   "c": [
+    "phase out",
+    "chip in",
+    "fall through",
+    "pull through"
+   ],
+   "tr": "政府は今後20年かけて石炭火力発電所を段階的に廃止する計画だ。",
+   "exp": "phase out は「〜を段階的に廃止する」。chip in「お金を出し合う」、fall through「（計画が）だめになる」、pull through「（病気などを）切り抜ける」。"
+  },
+  {
+   "id": "p1-i-002",
+   "w": "come down with",
+   "tag": "句動詞",
+   "ja": "（病気）にかかる",
+   "q": "Sarah ___ the flu just two days before her final exams.",
+   "c": [
+    "came down with",
+    "cut back on",
+    "brushed up on",
+    "got away with"
+   ],
+   "tr": "サラは期末試験のわずか2日前にインフルエンザにかかった。",
+   "exp": "come down with は「（病気）にかかる」。cut back on「〜を減らす」、brush up on「〜をやり直して磨く」、get away with「〜をとがめられずに済ます」。"
+  },
+  {
+   "id": "p1-i-003",
+   "w": "brush up on",
+   "tag": "句動詞",
+   "ja": "〜をやり直して磨く",
+   "q": "Before her trip to Spain, Nana decided to ___ her Spanish.",
+   "c": [
+    "brush up on",
+    "run up against",
+    "make off with",
+    "do away with"
+   ],
+   "tr": "スペイン旅行の前に、ナナはスペイン語を勉強し直すことにした。",
+   "exp": "brush up on は「（忘れかけた技能）を磨き直す」。run up against「（困難）に直面する」、make off with「〜を持ち逃げする」、do away with「〜を廃止する」。"
+  },
+  {
+   "id": "p1-i-004",
+   "w": "fall through",
+   "tag": "句動詞",
+   "ja": "（計画などが）だめになる",
+   "q": "The deal ___ at the last minute when one of the companies refused to sign the contract.",
+   "c": [
+    "fell through",
+    "held out",
+    "stood out",
+    "set in"
+   ],
+   "tr": "一方の会社が契約書への署名を拒んだため、取引は土壇場でだめになった。",
+   "exp": "fall through は「（計画・取引が）失敗に終わる」。hold out「持ちこたえる」、stand out「目立つ」、set in「（悪いことが）始まる」。"
+  },
+  {
+   "id": "p1-i-005",
+   "w": "cut back on",
+   "tag": "句動詞",
+   "ja": "〜を減らす",
+   "q": "His doctor advised him to ___ salt and fried food.",
+   "c": [
+    "cut back on",
+    "look up to",
+    "come down with",
+    "get through to"
+   ],
+   "tr": "医師は彼に、塩分と揚げ物を減らすよう助言した。",
+   "exp": "cut back on は「〜（の量）を減らす」。look up to「〜を尊敬する」、come down with「（病気）にかかる」、get through to「〜に（考えを）わからせる」。"
+  },
+  {
+   "id": "p1-i-006",
+   "w": "live up to",
+   "tag": "句動詞",
+   "ja": "（期待）に沿う",
+   "q": "The movie did not ___ the high expectations created by its advertising.",
+   "c": [
+    "live up to",
+    "catch up on",
+    "fall back on",
+    "get round to"
+   ],
+   "tr": "その映画は、宣伝が生んだ高い期待に応えるものではなかった。",
+   "exp": "live up to は「（期待・評判）に沿う」。catch up on「〜の遅れを取り戻す」、fall back on「〜に頼る」、get round to「〜にやっと手をつける」。"
+  },
+  {
+   "id": "p1-i-007",
+   "w": "take on",
+   "tag": "句動詞",
+   "ja": "〜を雇う",
+   "q": "The firm is ___ fifty new workers to handle the sudden increase in orders.",
+   "c": [
+    "taking on",
+    "turning in",
+    "wearing off",
+    "giving away"
+   ],
+   "tr": "その会社は、急に増えた注文に対応するため、新たに50人を雇い入れようとしている。",
+   "exp": "take on は「〜を雇う、（仕事）を引き受ける」。turn in「〜を提出する」、wear off「（効果が）薄れる」、give away「〜をただで与える」。"
+  },
+  {
+   "id": "p1-i-008",
+   "w": "wear off",
+   "tag": "句動詞",
+   "ja": "（効果などが）薄れる",
+   "q": "The effects of this medicine usually ___ after about six hours.",
+   "c": [
+    "wear off",
+    "show up",
+    "break in",
+    "hand over"
+   ],
+   "tr": "この薬の効き目は、ふつう6時間ほどで切れる。",
+   "exp": "wear off は「（効果・痛みが）だんだん消える」。show up「現れる」、break in「押し入る」、hand over「〜を引き渡す」。"
+  },
+  {
+   "id": "p1-i-009",
+   "w": "stem from",
+   "tag": "句動詞",
+   "ja": "〜から生じる",
+   "q": "Many of the problems in the team ___ poor communication between managers and staff.",
+   "c": [
+    "stem from",
+    "sum up",
+    "dwell on",
+    "abide by"
+   ],
+   "tr": "そのチームの問題の多くは、管理職と職員の意思疎通の悪さから生じている。",
+   "exp": "stem from は「〜に由来する、〜から生じる」。sum up「〜を要約する」、dwell on「〜をくよくよ考える」、abide by「（規則）に従う」。"
+  },
+  {
+   "id": "p1-i-010",
+   "w": "get across",
+   "tag": "句動詞",
+   "ja": "〜をわからせる",
+   "q": "The speaker used simple examples to ___ her main point to the audience.",
+   "c": [
+    "get across",
+    "give off",
+    "set aside",
+    "drop out"
+   ],
+   "tr": "講演者は、聴衆に要点を伝えるために簡単な例を使った。",
+   "exp": "get A across (to B) は「A を (B に) 理解させる」。give off「〜を発する」、set aside「〜をとっておく」、drop out「脱落する」。"
+  },
+  {
+   "id": "p1-i-011",
+   "w": "single out",
+   "tag": "句動詞",
+   "ja": "〜を選び出す",
+   "q": "The teacher ___ Takuya for praise because of his excellent essay.",
+   "c": [
+    "singled out",
+    "wore out",
+    "rolled out",
+    "held out"
+   ],
+   "tr": "先生はすばらしい作文を書いたタクヤを特にほめた。",
+   "exp": "single out A for B は「A を B のために選び出す」。wear out「〜をすり減らす」、roll out「〜を売り出す」、hold out「〜を差し出す」。"
+  },
+  {
+   "id": "p1-i-012",
+   "w": "bring about",
+   "tag": "句動詞",
+   "ja": "〜をもたらす",
+   "q": "The new technology could ___ major changes in the way people work.",
+   "c": [
+    "bring about",
+    "make out",
+    "see off",
+    "look on"
+   ],
+   "tr": "その新しい技術は、人々の働き方に大きな変化をもたらす可能性がある。",
+   "exp": "bring about は「〜を引き起こす、もたらす」。make out「〜を理解する」、see off「〜を見送る」、look on「傍観する」。"
+  },
+  {
+   "id": "p1-i-013",
+   "w": "by no means",
+   "tag": "熟語",
+   "ja": "決して〜ない",
+   "q": "Winning the election is ___ certain; the latest polls show the two candidates almost tied.",
+   "c": [
+    "by no means",
+    "by all means",
+    "in no time",
+    "on the whole"
+   ],
+   "tr": "選挙に勝つのは決して確実ではない。最新の世論調査では二人の候補者がほぼ互角だ。",
+   "exp": "by no means は「決して〜ない」。後ろの「ほぼ互角」と合う。by all means「ぜひどうぞ」、in no time「すぐに」、on the whole「概して」。"
+  },
+  {
+   "id": "p1-i-014",
+   "w": "at the expense of",
+   "tag": "熟語",
+   "ja": "〜を犠牲にして",
+   "q": "According to the report, the company increased its profits ___ its workers' health.",
+   "c": [
+    "at the expense of",
+    "in the event of",
+    "on the verge of",
+    "in the wake of"
+   ],
+   "tr": "報告書によると、その会社は従業員の健康を犠牲にして利益を増やした。",
+   "exp": "at the expense of は「〜を犠牲にして」。in the event of「〜の場合には」、on the verge of「今にも〜しそうで」、in the wake of「〜のあとで」。"
+  },
+  {
+   "id": "p1-i-015",
+   "w": "call for",
+   "tag": "句動詞",
+   "ja": "〜を求める",
+   "q": "Environmental groups are ___ stricter rules on plastic waste.",
+   "c": [
+    "calling for",
+    "falling for",
+    "coming across",
+    "getting over"
+   ],
+   "tr": "環境団体はプラスチックごみに対するより厳しい規則を求めている。",
+   "exp": "call for は「〜を要求する」。fall for「〜にだまされる、ほれる」、come across「〜に偶然出会う」、get over「〜を乗り越える」。"
+  },
+  {
+   "id": "p1-i-016",
+   "w": "rule out",
+   "tag": "句動詞",
+   "ja": "〜を除外する",
+   "q": "The police have not ___ the possibility that the fire was started on purpose.",
+   "c": [
+    "ruled out",
+    "broken out",
+    "dropped out",
+    "given out"
+   ],
+   "tr": "警察は、火事が故意に起こされた可能性を排除していない。",
+   "exp": "rule out は「（可能性など）を除外する」。break out「（戦争・火事が）起こる」、drop out「中退する」、give out「〜を配る、尽きる」。"
+  },
+  {
+   "id": "p1-i-017",
+   "w": "in the long run",
+   "tag": "熟語",
+   "ja": "長い目で見れば",
+   "q": "A good-quality coat costs more at first, but it saves you money ___.",
+   "c": [
+    "in the long run",
+    "in the nick of time",
+    "on the spot",
+    "at a loss"
+   ],
+   "tr": "質のよいコートは最初は高いが、長い目で見ればお金の節約になる。",
+   "exp": "in the long run は「長い目で見れば」。in the nick of time「間一髪で」、on the spot「その場で」、at a loss「途方に暮れて」。"
+  },
+  {
+   "id": "p1-i-018",
+   "w": "come to terms with",
+   "tag": "熟語",
+   "ja": "〜を受け入れる",
+   "q": "It took him years to ___ the loss of his family business.",
+   "c": [
+    "come to terms with",
+    "keep pace with",
+    "side with",
+    "do without"
+   ],
+   "tr": "彼が家業を失ったことを受け入れるまでに何年もかかった。",
+   "exp": "come to terms with は「（つらい事実）を受け入れる」。keep pace with「〜と歩調を合わせる」、side with「〜に味方する」、do without「〜なしで済ます」。"
+  },
+  {
+   "id": "p1-i-019",
+   "w": "lay off",
+   "tag": "句動詞",
+   "ja": "〜を一時解雇する",
+   "q": "Because of falling sales, the factory had to ___ 300 workers.",
+   "c": [
+    "lay off",
+    "see through",
+    "pass down",
+    "tear down"
+   ],
+   "tr": "売り上げの落ち込みのため、その工場は300人を解雇しなければならなかった。",
+   "exp": "lay off は「（従業員）を一時解雇する」。see through「〜を見抜く」、pass down「〜を伝える」、tear down「〜を取り壊す」。"
+  },
+  {
+   "id": "p1-i-020",
+   "w": "look into",
+   "tag": "句動詞",
+   "ja": "〜を調べる",
+   "q": "The city has promised to ___ complaints about noise from the new airport.",
+   "c": [
+    "look into",
+    "look out",
+    "pass for",
+    "turn over"
+   ],
+   "tr": "市は、新しい空港の騒音についての苦情を調査すると約束した。",
+   "exp": "look into は「〜を調査する」。look out「気をつける」、pass for「〜で通る」、turn over「〜をひっくり返す」。"
+  }
+ ]
+}

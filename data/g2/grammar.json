@@ -1,0 +1,287 @@
+{
+ "subject": "grammar",
+ "grade": "g2",
+ "items": [
+  {
+   "id": "g2-g-001",
+   "type": "blank",
+   "tag": "仮定法",
+   "q": "If I ___ about the traffic jam, I would have taken the train instead.",
+   "c": [
+    "had known",
+    "knew",
+    "have known",
+    "would know"
+   ],
+   "tr": "交通渋滞のことを知っていたら、代わりに電車に乗っただろうに。",
+   "exp": "過去の事実に反する仮定は仮定法過去完了 If S had + 過去分詞, S would have + 過去分詞。"
+  },
+  {
+   "id": "g2-g-002",
+   "type": "blank",
+   "tag": "関係詞",
+   "q": "This is the small town ___ my mother grew up.",
+   "c": [
+    "where",
+    "which",
+    "what",
+    "whose"
+   ],
+   "tr": "ここは私の母が育った小さな町だ。",
+   "exp": "後ろの my mother grew up は名詞が欠けていない完全な文なので、場所を表す関係副詞 where。which や what は後ろに名詞の欠けた文が来る。"
+  },
+  {
+   "id": "g2-g-003",
+   "type": "blank",
+   "tag": "分詞",
+   "q": "___ from the top of the hill, the city looks beautiful at night.",
+   "c": [
+    "Seen",
+    "Seeing",
+    "Having seen",
+    "Saw"
+   ],
+   "tr": "丘の上から見ると、その町は夜に美しく見える。",
+   "exp": "主語 the city は「見られる」側なので、受け身の分詞構文 Seen。Seeing だと町が何かを見ることになる。"
+  },
+  {
+   "id": "g2-g-004",
+   "type": "blank",
+   "tag": "時制",
+   "q": "Mr. Brown ___ English at this school for ten years, and he still enjoys his job.",
+   "c": [
+    "has been teaching",
+    "is teaching",
+    "was teaching",
+    "will teach"
+   ],
+   "tr": "ブラウン先生はこの学校で10年間英語を教えていて、今も仕事を楽しんでいる。",
+   "exp": "for ten years と「今も」から、過去から現在まで続く動作を表す現在完了進行形。"
+  },
+  {
+   "id": "g2-g-005",
+   "type": "blank",
+   "tag": "不定詞",
+   "q": "It was very kind ___ you to help me carry my heavy bags.",
+   "c": [
+    "of",
+    "for",
+    "to",
+    "with"
+   ],
+   "tr": "重いかばんを運ぶのを手伝ってくれて、本当に親切だったね。",
+   "exp": "kind のように人の性質を表す形容詞では、It is ～ of + 人 + to do の形になる。"
+  },
+  {
+   "id": "g2-g-006",
+   "type": "blank",
+   "tag": "比較",
+   "q": "The new bridge is about three times ___ the old one.",
+   "c": [
+    "as long as",
+    "longer as",
+    "as longer than",
+    "long than"
+   ],
+   "tr": "新しい橋は古い橋のおよそ3倍の長さがある。",
+   "exp": "「〜の…倍の長さ」は … times as long as ～。"
+  },
+  {
+   "id": "g2-g-007",
+   "type": "blank",
+   "tag": "受動態",
+   "q": "The new city library ___ next spring, so we will be able to use it from April.",
+   "c": [
+    "will be completed",
+    "will complete",
+    "has completed",
+    "completing"
+   ],
+   "tr": "新しい市立図書館は来春完成するので、4月から使えるようになる。",
+   "exp": "主語の図書館は「完成させられる」側なので、未来の受け身 will be completed。"
+  },
+  {
+   "id": "g2-g-008",
+   "type": "blank",
+   "tag": "動名詞・不定詞",
+   "q": "I'll never forget ___ Mt. Fuji from the plane window for the first time.",
+   "c": [
+    "seeing",
+    "to see",
+    "see",
+    "seen"
+   ],
+   "tr": "飛行機の窓から初めて富士山を見たことは決して忘れない。",
+   "exp": "forget doing は「（過去に）〜したことを忘れる」。forget to do は「（これから）〜するのを忘れる」で、for the first time と合わない。"
+  },
+  {
+   "id": "g2-g-009",
+   "type": "blank",
+   "tag": "使役",
+   "q": "Our teacher had us ___ the report again because it had too many mistakes.",
+   "c": [
+    "write",
+    "to write",
+    "writing",
+    "written"
+   ],
+   "tr": "間違いが多すぎたので、先生は私たちにレポートを書き直させた。",
+   "exp": "have + 人 + 動詞の原形 で「人に〜させる」。"
+  },
+  {
+   "id": "g2-g-010",
+   "type": "blank",
+   "tag": "接続詞",
+   "q": "___ it was raining hard, the baseball game continued until the end.",
+   "c": [
+    "Although",
+    "Because",
+    "Unless",
+    "Despite"
+   ],
+   "tr": "雨が激しく降っていたが、野球の試合は最後まで続いた。",
+   "exp": "「雨が強かったのに試合は続いた」という逆接なので Although。Despite は前置詞で、後ろに文は来ない。"
+  },
+  {
+   "id": "g2-g-011",
+   "type": "blank",
+   "tag": "助動詞",
+   "q": "A: Did you call Mike last night?\nB: No, but I ___. He looked worried at school yesterday.",
+   "c": [
+    "should have",
+    "must have",
+    "can't have",
+    "need not have"
+   ],
+   "tr": "A：昨夜マイクに電話した？ B：ううん、でもするべきだったよ。昨日、学校で心配そうな顔をしていたから。",
+   "exp": "should have + 過去分詞 は「〜すべきだった（のにしなかった）」。省略された call と合う。must have「〜したに違いない」は No と矛盾する。"
+  },
+  {
+   "id": "g2-g-012",
+   "type": "blank",
+   "tag": "仮定法",
+   "q": "I wish I ___ play the piano as well as my sister does.",
+   "c": [
+    "could",
+    "can",
+    "will",
+    "am"
+   ],
+   "tr": "姉と同じくらい上手にピアノが弾けたらいいのに。",
+   "exp": "I wish のあとは現在の事実に反する願望なので仮定法過去。can の過去形 could。"
+  },
+  {
+   "id": "g2-g-013",
+   "type": "blank",
+   "tag": "前置詞",
+   "q": "Please return the book to the library ___ Friday.",
+   "c": [
+    "by",
+    "until",
+    "since",
+    "during"
+   ],
+   "tr": "金曜日までに本を図書館に返してください。",
+   "exp": "「〜までに（期限）」は by。until は「〜までずっと（継続）」で return とは合わない。"
+  },
+  {
+   "id": "g2-g-014",
+   "type": "blank",
+   "tag": "関係詞",
+   "q": "___ surprised me most about the stadium was its size.",
+   "c": [
+    "What",
+    "That",
+    "Which",
+    "It"
+   ],
+   "tr": "その競技場について私がいちばん驚いたのは、その大きさだった。",
+   "exp": "「〜すること・もの」を表し、文の主語になる関係代名詞 what。"
+  },
+  {
+   "id": "g2-g-015",
+   "type": "order",
+   "tag": "間接疑問",
+   "q": "Excuse me. Could you tell me [ ]?",
+   "parts": [
+    "where",
+    "the nearest",
+    "bus stop",
+    "is"
+   ],
+   "tr": "すみません。いちばん近いバス停がどこか教えていただけますか。",
+   "exp": "文の中に疑問文を入れる間接疑問では、疑問詞のあとが「主語 + 動詞」の順になる。where is the nearest bus stop の語順にはしない。"
+  },
+  {
+   "id": "g2-g-016",
+   "type": "order",
+   "tag": "不定詞",
+   "q": "It took [ ] the report.",
+   "parts": [
+    "me",
+    "three hours",
+    "to",
+    "finish"
+   ],
+   "tr": "そのレポートを終えるのに3時間かかった。",
+   "exp": "It takes + 人 + 時間 + to do で「人が〜するのに（時間が）かかる」。"
+  },
+  {
+   "id": "g2-g-017",
+   "type": "order",
+   "tag": "現在完了",
+   "q": "This is the most interesting book [ ].",
+   "parts": [
+    "I",
+    "have",
+    "ever",
+    "read"
+   ],
+   "tr": "これは私が今までに読んだ中でいちばんおもしろい本だ。",
+   "exp": "最上級 + 名詞 + (that) S have ever + 過去分詞 で「今までに〜した中でいちばん…」。ever は have と過去分詞の間に置く。"
+  },
+  {
+   "id": "g2-g-018",
+   "type": "order",
+   "tag": "不定詞",
+   "q": "The teacher told [ ] in the library.",
+   "parts": [
+    "us",
+    "not",
+    "to",
+    "talk"
+   ],
+   "tr": "先生は私たちに図書館でしゃべらないように言った。",
+   "exp": "tell + 人 + to do の否定は、to の前に not を置いて tell + 人 + not to do。"
+  },
+  {
+   "id": "g2-g-019",
+   "type": "order",
+   "tag": "接続詞",
+   "q": "Kenji was [ ] the last train.",
+   "parts": [
+    "so",
+    "tired",
+    "that",
+    "he",
+    "missed"
+   ],
+   "tr": "ケンジはとても疲れていたので、終電に乗り遅れた。",
+   "exp": "so + 形容詞 + that S V で「とても〜なので…」。"
+  },
+  {
+   "id": "g2-g-020",
+   "type": "order",
+   "tag": "使役",
+   "q": "My parents won't [ ] alone.",
+   "parts": [
+    "let",
+    "me",
+    "travel",
+    "abroad"
+   ],
+   "tr": "両親は私をひとりで海外旅行に行かせてくれない。",
+   "exp": "let + 人 + 動詞の原形 で「人に〜させてやる、許す」。travel abroad で「海外を旅行する」。"
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>英語稽古帳</title>
+<meta name="description" content="英検2級・準1級の一次試験に向けて、語彙・熟語・文法・長文・英作文・リスニングを一問ずつ稽古する学習アプリ。">
+<meta name="theme-color" content="#f6f2e8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#16181b" media="(prefers-color-scheme: dark)">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="icons/favicon-32.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="英語稽古帳">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <button class="brand" data-act="home" aria-label="はじめの画面へ">英語稽古帳<small id="gradeLabel"></small></button>
+  <div class="tools">
+    <button class="tool" data-act="records">記録</button>
+    <button class="tool" data-act="settings" aria-haspopup="dialog">設定</button>
+  </div>
+</header>
+<main id="view" tabindex="-1"><p class="note">読み込んでいます…</p></main>
+<div id="dlg" class="dlg" hidden></div>
+<noscript><p style="padding:24px">このページは JavaScript を有効にすると使えます。</p></noscript>
+<script src="app.js"></script>
+</body>
+</html>

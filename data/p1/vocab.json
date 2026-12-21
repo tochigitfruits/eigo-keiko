@@ -1,0 +1,306 @@
+{
+ "subject": "vocab",
+ "grade": "p1",
+ "items": [
+  {
+   "id": "p1-v-001",
+   "w": "reluctant",
+   "pos": "形容詞",
+   "ja": "気が進まない",
+   "q": "Although the job offered a higher salary, Megan was ___ to move so far away from her family.",
+   "c": [
+    "reluctant",
+    "abundant",
+    "fragile",
+    "vacant"
+   ],
+   "tr": "その仕事は給料が高かったが、メーガンは家族からそれほど遠く離れることに気が進まなかった。",
+   "exp": "be reluctant to do は「〜するのに気が進まない」。abundant「豊富な」、fragile「壊れやすい」、vacant「空いている」。"
+  },
+  {
+   "id": "p1-v-002",
+   "w": "deteriorate",
+   "pos": "動詞",
+   "ja": "悪化する",
+   "q": "The patient's condition began to ___ during the night, so the doctors moved him to the intensive care unit.",
+   "c": [
+    "deteriorate",
+    "coincide",
+    "evaporate",
+    "negotiate"
+   ],
+   "tr": "夜の間に患者の容体が悪化し始めたので、医師たちは彼を集中治療室に移した。",
+   "exp": "deteriorate は「悪化する」。coincide「同時に起こる」、evaporate「蒸発する」、negotiate「交渉する」。"
+  },
+  {
+   "id": "p1-v-003",
+   "w": "inevitable",
+   "pos": "形容詞",
+   "ja": "避けられない",
+   "q": "With so many staff members on vacation this month, some delays in processing orders are ___.",
+   "c": [
+    "inevitable",
+    "hospitable",
+    "edible",
+    "legible"
+   ],
+   "tr": "今月は休暇中の社員が多いので、注文の処理が多少遅れるのは避けられない。",
+   "exp": "inevitable は「避けられない」。hospitable「もてなしのよい」、edible「食べられる」、legible「読みやすい」。"
+  },
+  {
+   "id": "p1-v-004",
+   "w": "compensate",
+   "pos": "動詞",
+   "ja": "〜に償う",
+   "q": "The airline offered free meals and hotel rooms to ___ passengers for the long delay.",
+   "c": [
+    "compensate",
+    "contaminate",
+    "dominate",
+    "speculate"
+   ],
+   "tr": "航空会社は長時間の遅延の埋め合わせとして、乗客に無料の食事とホテルの部屋を提供した。",
+   "exp": "compensate A for B は「A に B の償いをする」。contaminate「〜を汚染する」、dominate「〜を支配する」、speculate「推測する」。"
+  },
+  {
+   "id": "p1-v-005",
+   "w": "vulnerable",
+   "pos": "形容詞",
+   "ja": "影響を受けやすい",
+   "q": "Young children and the elderly are especially ___ to the effects of extreme heat.",
+   "c": [
+    "vulnerable",
+    "eligible",
+    "fluent",
+    "obedient"
+   ],
+   "tr": "幼い子どもと高齢者は、猛暑の影響を特に受けやすい。",
+   "exp": "be vulnerable to ～ は「～に弱い、～の影響を受けやすい」。eligible「資格のある」、fluent「流ちょうな」、obedient「従順な」。"
+  },
+  {
+   "id": "p1-v-006",
+   "w": "ambiguous",
+   "pos": "形容詞",
+   "ja": "あいまいな",
+   "q": "The instructions were so ___ that half the students misunderstood what they were supposed to do.",
+   "c": [
+    "ambiguous",
+    "punctual",
+    "generous",
+    "tremendous"
+   ],
+   "tr": "説明があまりにあいまいだったので、生徒の半数は何をすべきか誤解した。",
+   "exp": "ambiguous は「あいまいな、2通り以上に解釈できる」。punctual「時間を守る」、generous「気前のよい」、tremendous「とてつもない」。"
+  },
+  {
+   "id": "p1-v-007",
+   "w": "substantial",
+   "pos": "形容詞",
+   "ja": "相当な",
+   "q": "The new factory will create a ___ number of jobs, which should help the local economy.",
+   "c": [
+    "substantial",
+    "mutual",
+    "fragile",
+    "hostile"
+   ],
+   "tr": "新しい工場は相当な数の雇用を生み出し、地域経済の助けになるはずだ。",
+   "exp": "substantial は「（量・数が）相当な、かなりの」。mutual「相互の」、fragile「壊れやすい」、hostile「敵意のある」。"
+  },
+  {
+   "id": "p1-v-008",
+   "w": "reinforce",
+   "pos": "動詞",
+   "ja": "〜を補強する",
+   "q": "The engineers decided to ___ the old bridge with steel beams before allowing heavy trucks to cross it.",
+   "c": [
+    "reinforce",
+    "resign",
+    "rehearse",
+    "retrieve"
+   ],
+   "tr": "技術者たちは、大型トラックを通す前に古い橋を鉄骨で補強することにした。",
+   "exp": "reinforce は「〜を補強する、強化する」。resign「辞職する」、rehearse「〜を下稽古する」、retrieve「〜を取り戻す」。"
+  },
+  {
+   "id": "p1-v-009",
+   "w": "plausible",
+   "pos": "形容詞",
+   "ja": "もっともらしい",
+   "q": "At first, the detective found the suspect's story ___, but he later discovered several lies in it.",
+   "c": [
+    "plausible",
+    "edible",
+    "fertile",
+    "obsolete"
+   ],
+   "tr": "刑事は初め容疑者の話をもっともらしいと思ったが、のちにいくつかのうそを見つけた。",
+   "exp": "plausible は「もっともらしい、妥当に思える」。edible「食べられる」、fertile「肥沃な」、obsolete「時代遅れの」。"
+  },
+  {
+   "id": "p1-v-010",
+   "w": "profound",
+   "pos": "形容詞",
+   "ja": "深い",
+   "q": "Reading that novel had a ___ effect on Ken; it changed the way he thought about his own life.",
+   "c": [
+    "profound",
+    "vacant",
+    "punctual",
+    "clumsy"
+   ],
+   "tr": "その小説を読んだことはケンに深い影響を与え、自分の人生についての考え方を変えた。",
+   "exp": "profound は「（影響などが）深い、重大な」。vacant「空いている」、punctual「時間を守る」、clumsy「不器用な」。"
+  },
+  {
+   "id": "p1-v-011",
+   "w": "thrive",
+   "pos": "動詞",
+   "ja": "よく育つ",
+   "q": "These plants ___ in warm, wet conditions, but they die quickly if the temperature drops below 10°C.",
+   "c": [
+    "thrive",
+    "wander",
+    "hesitate",
+    "collapse"
+   ],
+   "tr": "これらの植物は暖かく湿った条件ではよく育つが、気温が10℃を下回るとすぐに枯れる。",
+   "exp": "thrive は「よく育つ、繁栄する」。but 以下の「すぐ枯れる」と対比になる。wander「さまよう」、hesitate「ためらう」、collapse「崩壊する」。"
+  },
+  {
+   "id": "p1-v-012",
+   "w": "allocate",
+   "pos": "動詞",
+   "ja": "〜を割り当てる",
+   "q": "The city council voted to ___ more money to public libraries next year.",
+   "c": [
+    "allocate",
+    "abolish",
+    "imitate",
+    "evacuate"
+   ],
+   "tr": "市議会は、来年度の公立図書館への予算を増やして割り当てることを議決した。",
+   "exp": "allocate A to B は「A を B に割り当てる」。abolish「〜を廃止する」、imitate「〜をまねる」、evacuate「〜を避難させる」。"
+  },
+  {
+   "id": "p1-v-013",
+   "w": "contradict",
+   "pos": "動詞",
+   "ja": "〜と矛盾する",
+   "q": "The results of the new study seem to ___ what scientists had believed for decades.",
+   "c": [
+    "contradict",
+    "prescribe",
+    "transmit",
+    "cultivate"
+   ],
+   "tr": "新しい研究の結果は、科学者たちが何十年も信じてきたことと矛盾しているようだ。",
+   "exp": "contradict は「〜と矛盾する、〜に反論する」。prescribe「〜を処方する」、transmit「〜を伝える」、cultivate「〜を耕す」。"
+  },
+  {
+   "id": "p1-v-014",
+   "w": "cautious",
+   "pos": "形容詞",
+   "ja": "慎重な",
+   "q": "Investors have become more ___ since the market crash, and many are now keeping their money in savings accounts.",
+   "c": [
+    "cautious",
+    "fluent",
+    "vivid",
+    "tidy"
+   ],
+   "tr": "市場の暴落以来、投資家はより慎重になり、今では多くが預金口座にお金を置いている。",
+   "exp": "cautious は「慎重な」。fluent「流ちょうな」、vivid「鮮やかな」、tidy「きちんとした」。"
+  },
+  {
+   "id": "p1-v-015",
+   "w": "notorious",
+   "pos": "形容詞",
+   "ja": "悪名高い",
+   "q": "The crossing is ___ for accidents, so the city finally installed traffic lights there.",
+   "c": [
+    "notorious",
+    "anonymous",
+    "unanimous",
+    "spontaneous"
+   ],
+   "tr": "その交差点は事故が多いことで悪名高かったので、市はようやく信号機を設置した。",
+   "exp": "be notorious for ～ は「～で悪名高い」。anonymous「匿名の」、unanimous「満場一致の」、spontaneous「自発的な」。"
+  },
+  {
+   "id": "p1-v-016",
+   "w": "diminish",
+   "pos": "動詞",
+   "ja": "減る",
+   "q": "The pain should gradually ___ over the next few days as the wound heals.",
+   "c": [
+    "diminish",
+    "flourish",
+    "nourish",
+    "punish"
+   ],
+   "tr": "傷が治るにつれて、痛みは数日のうちにだんだん弱まるはずだ。",
+   "exp": "diminish は「減る、弱まる」。flourish「栄える」、nourish「〜に栄養を与える」、punish「〜を罰する」。"
+  },
+  {
+   "id": "p1-v-017",
+   "w": "anticipate",
+   "pos": "動詞",
+   "ja": "〜を予想する",
+   "q": "The organizers did not ___ such a large crowd, so they ran out of chairs within minutes.",
+   "c": [
+    "anticipate",
+    "abandon",
+    "accuse",
+    "admire"
+   ],
+   "tr": "主催者はこれほどの人出を予想していなかったので、数分で椅子が足りなくなった。",
+   "exp": "anticipate は「〜を予想する、見込む」。abandon「〜を見捨てる」、accuse「〜を非難する」、admire「〜に感心する」。"
+  },
+  {
+   "id": "p1-v-018",
+   "w": "obstacle",
+   "pos": "名詞",
+   "ja": "障害",
+   "q": "Lack of money was the biggest ___ to her plan of studying abroad.",
+   "c": [
+    "obstacle",
+    "portion",
+    "verdict",
+    "outcome"
+   ],
+   "tr": "資金不足が、彼女の留学計画にとって最大の障害だった。",
+   "exp": "obstacle to ～ は「～への障害」。portion「部分」、verdict「評決」、outcome「結果」。"
+  },
+  {
+   "id": "p1-v-019",
+   "w": "comprehensive",
+   "pos": "形容詞",
+   "ja": "包括的な",
+   "q": "The report gives a ___ overview of the problem, covering its history, causes, and possible solutions.",
+   "c": [
+    "comprehensive",
+    "contagious",
+    "compulsory",
+    "considerate"
+   ],
+   "tr": "その報告書は、問題の歴史、原因、考えられる解決策まで扱い、包括的な概観を示している。",
+   "exp": "comprehensive は「包括的な、総合的な」。contagious「伝染性の」、compulsory「義務的な」、considerate「思いやりのある」。"
+  },
+  {
+   "id": "p1-v-020",
+   "w": "acquire",
+   "pos": "動詞",
+   "ja": "〜を身につける",
+   "q": "It usually takes several years to ___ the skills needed to become a professional chef.",
+   "c": [
+    "acquire",
+    "inquire",
+    "retire",
+    "expire"
+   ],
+   "tr": "プロの料理人になるのに必要な技術を身につけるには、ふつう数年かかる。",
+   "exp": "acquire は「〜を習得する、手に入れる」。inquire「尋ねる」、retire「引退する」、expire「期限が切れる」。"
+  }
+ ]
+}

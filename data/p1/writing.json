@@ -1,0 +1,896 @@
+{
+ "subject": "writing",
+ "grade": "p1",
+ "items": [
+  {
+   "id": "p1-w-01",
+   "type": "opinion",
+   "topic": "Agree or disagree: Governments should provide more financial support for renewable energy",
+   "points": [
+    "Energy security",
+    "The environment",
+    "Cost",
+    "Employment"
+   ],
+   "model": [
+    "I agree that governments should provide more financial support for renewable energy. I believe this because it would improve energy security and protect the environment.",
+    "First, renewable energy would make countries less dependent on imported fuel. Many countries buy large amounts of oil and gas from abroad, so their energy supply can be disrupted by international conflicts or sudden price increases. By investing in solar and wind power, governments can produce more energy at home and keep supplies stable.",
+    "Second, renewable energy is essential for fighting climate change. Burning fossil fuels releases carbon dioxide, which contributes to global warming and extreme weather. Government funding can help new technologies, such as better batteries, become cheaper and more widely used.",
+    "In conclusion, I believe more financial support for renewable energy is necessary because it would strengthen energy security and help protect the environment."
+   ],
+   "modelTr": "私は、政府は再生可能エネルギーへの財政支援を増やすべきだという意見に賛成だ。そうすればエネルギー安全保障が高まり、環境も守られるからだ。\n第一に、再生可能エネルギーは輸入燃料への依存を減らす。多くの国は石油やガスを大量に海外から買っているため、国際紛争や急な値上がりによってエネルギーの供給が途絶えるおそれがある。太陽光や風力に投資すれば、政府は国内でより多くのエネルギーをつくり、供給を安定させられる。\n第二に、再生可能エネルギーは気候変動対策に欠かせない。化石燃料を燃やすと二酸化炭素が出て、地球温暖化や異常気象の一因になる。政府の資金は、よりよい蓄電池などの新技術を安くし、広く使われるようにする助けになる。\n結論として、エネルギー安全保障を強め、環境を守る助けになるので、再生可能エネルギーへの財政支援を増やす必要があると考える。",
+   "outline": [
+    "立場：賛成",
+    "観点：Energy security / The environment",
+    "本論1：輸入燃料への依存を減らし、紛争や価格高騰に左右されない供給を確保できる",
+    "本論2：化石燃料による温暖化を抑え、蓄電池などの新技術の普及を後押しできる",
+    "まとめ：安全保障と環境の両面から支援を増やすべきだ"
+   ],
+   "phrases": [
+    {
+     "en": "be less dependent on ~",
+     "ja": "〜への依存が少ない"
+    },
+    {
+     "en": "be disrupted by ~",
+     "ja": "〜によって途絶える・混乱する"
+    },
+    {
+     "en": "contribute to ~",
+     "ja": "〜の一因となる"
+    },
+    {
+     "en": "be essential for ~",
+     "ja": "〜に不可欠だ"
+    },
+    {
+     "en": "In conclusion, I believe ~ because ...",
+     "ja": "結論として、…なので〜と考える"
+    }
+   ]
+  },
+  {
+   "id": "p1-w-02",
+   "type": "opinion",
+   "topic": "Should companies be required by law to offer a four-day workweek?",
+   "points": [
+    "Productivity",
+    "Business costs",
+    "Employee well-being",
+    "Customer service"
+   ],
+   "model": [
+    "I do not think companies should be required by law to offer a four-day workweek. My opinion is based on two points: business costs and customer service.",
+    "First, such a law would place a heavy burden on many businesses. Small companies, in particular, often have few employees. If each worker had one more day off, these companies would need to hire additional staff or pay overtime, which could seriously damage their finances.",
+    "Second, a shorter workweek could lower the quality of customer service. Hospitals, shops, and transportation companies must operate every day. If employees worked fewer days, it would be harder for these businesses to respond quickly to customers' needs, and waiting times could become longer.",
+    "In conclusion, while a four-day workweek may suit some companies, it should not be required by law because of the costs to businesses and the risk to customer service."
+   ],
+   "modelTr": "私は、週4日勤務を法律で企業に義務づけるべきではないと考える。この意見は、企業の費用と顧客サービスの2点に基づいている。\n第一に、そのような法律は多くの企業に重い負担を課す。特に小さな会社は社員が少ないことが多い。社員一人ひとりの休みが1日増えれば、人を追加で雇うか残業代を払う必要があり、経営に深刻な打撃を与えかねない。\n第二に、勤務日数が減ると顧客サービスの質が下がるおそれがある。病院や店、交通機関は毎日動いていなければならない。社員の勤務日が減れば、こうした事業が客の求めにすばやく応えるのは難しくなり、待ち時間も長くなりうる。\n結論として、週4日勤務が合う会社もあるだろうが、企業の負担と顧客サービスへの悪影響のおそれから、法律で義務づけるべきではない。",
+   "outline": [
+    "立場：反対（法律での義務化に反対）",
+    "観点：Business costs / Customer service",
+    "本論1：小さな会社は追加の雇用や残業代で経営が苦しくなる",
+    "本論2：毎日営業が必要な業種でサービスの質が下がり、待ち時間が延びる",
+    "まとめ：合う会社もあるが、法律で一律に義務づけるべきではない"
+   ],
+   "phrases": [
+    {
+     "en": "My opinion is based on two points: A and B.",
+     "ja": "私の意見はAとBの2点に基づく"
+    },
+    {
+     "en": "place a heavy burden on ~",
+     "ja": "〜に重い負担を課す"
+    },
+    {
+     "en": "in particular",
+     "ja": "特に"
+    },
+    {
+     "en": "respond quickly to ~",
+     "ja": "〜にすばやく対応する"
+    },
+    {
+     "en": "while A, B",
+     "ja": "Aではあるが、B（譲歩してから主張する）"
+    }
+   ]
+  },
+  {
+   "id": "p1-w-03",
+   "type": "opinion",
+   "topic": "Agree or disagree: Governments should continue to invest in space exploration",
+   "points": [
+    "Technology",
+    "Cost",
+    "International cooperation",
+    "Natural resources"
+   ],
+   "model": [
+    "I agree that governments should continue to invest in space exploration. I have two reasons for this opinion: technological development and international cooperation.",
+    "First, space research leads to new technologies that benefit everyday life. To send people and machines into space, scientists must develop lighter materials, more accurate sensors, and better communication systems. Many of these inventions are later used in fields such as medicine and weather forecasting.",
+    "Second, space exploration encourages countries to work together. Space projects are so expensive and complex that no single nation can easily complete them alone. When scientists from different countries share knowledge and resources, they build trust that can also improve relationships between their governments.",
+    "In conclusion, I believe governments should keep investing in space exploration because it produces useful technologies and promotes international cooperation."
+   ],
+   "modelTr": "私は、政府は宇宙開発への投資を続けるべきだという意見に賛成だ。理由は、技術の発展と国際協力の2つだ。\n第一に、宇宙研究は日常生活に役立つ新しい技術を生む。人や機械を宇宙に送るには、より軽い素材や精度の高いセンサー、よりよい通信の仕組みを開発しなければならない。こうした発明の多くは、のちに医療や天気予報などの分野で使われる。\n第二に、宇宙開発は国どうしの協力を促す。宇宙計画は非常に費用がかかり複雑なので、一国だけで成し遂げるのは容易ではない。各国の科学者が知識や資源を共有すると信頼が生まれ、それは政府どうしの関係の改善にもつながりうる。\n結論として、有用な技術を生み、国際協力を進めるので、政府は宇宙開発への投資を続けるべきだと考える。",
+   "outline": [
+    "立場：賛成",
+    "観点：Technology / International cooperation",
+    "本論1：宇宙開発のための素材・センサー・通信技術が医療や天気予報に生かされる",
+    "本論2：一国では難しい計画を共同で進めることで、国どうしの信頼が育つ",
+    "まとめ：技術と国際協力の両面から投資を続けるべきだ"
+   ],
+   "phrases": [
+    {
+     "en": "lead to ~",
+     "ja": "〜につながる"
+    },
+    {
+     "en": "benefit everyday life",
+     "ja": "日常生活に役立つ"
+    },
+    {
+     "en": "so ~ that ...",
+     "ja": "とても〜なので…"
+    },
+    {
+     "en": "no single nation can ~",
+     "ja": "一国だけでは〜できない"
+    },
+    {
+     "en": "build trust",
+     "ja": "信頼を築く"
+    }
+   ]
+  },
+  {
+   "id": "p1-w-04",
+   "type": "opinion",
+   "topic": "Should the voting age in Japan be lowered to 16?",
+   "points": [
+    "Maturity",
+    "Political interest",
+    "Education",
+    "Influence of others"
+   ],
+   "model": [
+    "I do not think the voting age in Japan should be lowered to 16. I hold this view because of concerns about political education and the influence of others.",
+    "First, many 16-year-olds have not yet received enough political education. In high school, students gradually learn how the government works and how to compare different policies. If they voted before completing these lessons, they might make choices without fully understanding the issues.",
+    "Second, younger voters may be easily influenced by the people around them. Sixteen-year-olds usually live with their parents and spend much of their time with classmates. As a result, they might simply follow the opinions of their family or friends instead of forming their own views.",
+    "For these reasons, I believe the current voting age of 18 is more appropriate than lowering it to 16."
+   ],
+   "modelTr": "私は、日本の選挙権年齢を16歳に引き下げるべきではないと考える。政治についての教育と、周りの人の影響に不安があるからだ。\n第一に、16歳の多くはまだ十分な政治の教育を受けていない。高校では、政府の仕組みや、さまざまな政策の比べ方を少しずつ学ぶ。その学習を終える前に投票すれば、問題を十分に理解しないまま選ぶことになりかねない。\n第二に、若い有権者は周りの人に影響されやすい。16歳はふつう親と暮らし、多くの時間を同級生と過ごす。その結果、自分の考えを持つのではなく、家族や友人の意見にただ従ってしまうかもしれない。\nこれらの理由から、16歳に引き下げるよりも、現在の18歳という選挙権年齢のほうが適切だと考える。",
+   "outline": [
+    "立場：反対（16歳への引き下げに反対）",
+    "観点：Education / Influence of others",
+    "本論1：政治の仕組みや政策の比べ方を学び終える前に投票することになる",
+    "本論2：家族や友人の意見に流され、自分の考えを持たないまま投票しかねない",
+    "まとめ：現行の18歳のほうが適切だ"
+   ],
+   "phrases": [
+    {
+     "en": "I hold this view because of ~",
+     "ja": "〜のためにこの考えを持つ"
+    },
+    {
+     "en": "how the government works",
+     "ja": "政府の仕組み"
+    },
+    {
+     "en": "without fully understanding ~",
+     "ja": "〜を十分に理解しないまま"
+    },
+    {
+     "en": "be influenced by ~",
+     "ja": "〜に影響される"
+    },
+    {
+     "en": "form one's own views",
+     "ja": "自分の考えを持つ"
+    }
+   ]
+  },
+  {
+   "id": "p1-w-05",
+   "type": "opinion",
+   "topic": "Agree or disagree: Artificial intelligence will do more harm than good to society",
+   "points": [
+    "Employment",
+    "Medicine",
+    "Privacy",
+    "Productivity"
+   ],
+   "model": [
+    "I disagree with the idea that artificial intelligence will do more harm than good to society. I believe AI will bring great benefits, especially in medicine and productivity.",
+    "First, AI can greatly improve medical care. AI systems can analyze large numbers of medical images and help doctors find diseases at an early stage. This could be especially valuable in rural areas, where there are often not enough specialists to examine every patient carefully.",
+    "Second, AI can increase productivity in many industries. By handling repetitive tasks such as data entry and scheduling, AI allows workers to focus on more creative and meaningful work. This can help companies deal with labor shortages, which are becoming serious in aging societies.",
+    "In conclusion, although AI has some risks, I believe its benefits in medicine and productivity will be far greater than the harm it causes."
+   ],
+   "modelTr": "私は、人工知能は社会にとって益より害のほうが大きいという考えに反対だ。AIは、特に医療と生産性の面で大きな利益をもたらすと考える。\n第一に、AIは医療を大きく改善しうる。AIは大量の医療画像を分析し、医師が病気を早期に見つける手助けができる。これは、すべての患者を丁寧に診る専門医が足りないことの多い地方で、特に価値があるだろう。\n第二に、AIは多くの産業で生産性を高めうる。データ入力や日程調整などの繰り返しの作業を引き受けることで、働く人はより創造的で意義のある仕事に集中できる。これは、高齢化が進む社会で深刻になりつつある人手不足に企業が対処する助けになる。\n結論として、AIにはいくつかの危険があるものの、医療と生産性における利益は、それがもたらす害よりはるかに大きいと考える。",
+   "outline": [
+    "立場：反対（害のほうが大きいとは思わない）",
+    "観点：Medicine / Productivity",
+    "本論1：医療画像の分析で病気の早期発見を助け、専門医の少ない地方で特に役立つ",
+    "本論2：繰り返しの作業を任せて人は創造的な仕事に集中でき、人手不足にも対応できる",
+    "まとめ：危険はあっても、利益のほうがはるかに大きい"
+   ],
+   "phrases": [
+    {
+     "en": "do more harm than good",
+     "ja": "益より害のほうが大きい"
+    },
+    {
+     "en": "at an early stage",
+     "ja": "早い段階で"
+    },
+    {
+     "en": "allow ~ to focus on ...",
+     "ja": "〜が…に集中できるようにする"
+    },
+    {
+     "en": "deal with ~",
+     "ja": "〜に対処する"
+    },
+    {
+     "en": "although A, B",
+     "ja": "Aではあるが、B（反対の論点を認めて結ぶ）"
+    }
+   ]
+  },
+  {
+   "id": "p1-w-06",
+   "type": "opinion",
+   "topic": "Should Japan do more to attract skilled workers from overseas?",
+   "points": [
+    "Labor shortages",
+    "Economic growth",
+    "Cultural diversity",
+    "Social integration"
+   ],
+   "model": [
+    "I believe Japan should do more to attract skilled workers from overseas. This is because it would help solve labor shortages and bring new ideas into Japanese society.",
+    "First, Japan is facing serious labor shortages. As the population ages and the birth rate stays low, the number of working-age people is decreasing. Industries such as nursing care, construction, and information technology already struggle to find enough workers, and skilled people from abroad could fill these gaps.",
+    "Second, workers from different cultural backgrounds can encourage innovation. People who have grown up in other countries often see problems from new angles. When they work together with Japanese employees, companies may develop products and services that appeal to customers around the world.",
+    "In conclusion, attracting more skilled foreign workers would benefit Japan by easing labor shortages and promoting cultural diversity in the workplace."
+   ],
+   "modelTr": "私は、日本は海外から高い技能を持つ働き手を呼び込む努力をもっとすべきだと考える。人手不足の解消に役立ち、日本社会に新しい発想をもたらすからだ。\n第一に、日本は深刻な人手不足に直面している。高齢化が進み出生率が低いままなので、働く世代の人口が減っている。介護、建設、情報技術などの産業はすでに十分な働き手を見つけるのに苦労しており、海外から来る技能の高い人々がその穴を埋められる。\n第二に、異なる文化的背景を持つ働き手は技術革新を促しうる。外国で育った人は、問題を新しい角度から見ることが多い。日本人の社員と一緒に働けば、企業は世界中の顧客に好まれる製品やサービスを生み出せるかもしれない。\n結論として、技能を持つ外国人の働き手をもっと呼び込めば、人手不足を和らげ、職場の文化的多様性を高めることで、日本に利益をもたらすだろう。",
+   "outline": [
+    "立場：賛成",
+    "観点：Labor shortages / Cultural diversity",
+    "本論1：少子高齢化で働く世代が減り、介護・建設・ITなどで人手が足りない",
+    "本論2：異なる背景を持つ人の新しい視点が、世界で通用する製品やサービスを生む",
+    "まとめ：人手不足の緩和と多様性の向上につながる"
+   ],
+   "phrases": [
+    {
+     "en": "face serious ~",
+     "ja": "深刻な〜に直面する"
+    },
+    {
+     "en": "working-age people",
+     "ja": "働く世代の人々"
+    },
+    {
+     "en": "struggle to do",
+     "ja": "〜するのに苦労する"
+    },
+    {
+     "en": "fill the gap(s)",
+     "ja": "穴を埋める・不足を補う"
+    },
+    {
+     "en": "see problems from new angles",
+     "ja": "問題を新しい角度から見る"
+    }
+   ]
+  },
+  {
+   "id": "p1-w-07",
+   "type": "opinion",
+   "topic": "Agree or disagree: Social media companies should be held responsible for false information posted on their platforms",
+   "points": [
+    "Public safety",
+    "Freedom of speech",
+    "Technology",
+    "Trust"
+   ],
+   "model": [
+    "I agree that social media companies should be held responsible for false information posted on their platforms. My reasons are public safety and these companies' ability to take action.",
+    "First, false information can put people in danger. During natural disasters or health crises, untrue posts about safe places or medical treatments can spread quickly. If people believe such posts, they may make decisions that harm their health or even their lives.",
+    "Second, social media companies have the technology to deal with this problem. They already use automated systems to recommend content to users, so they could also use these systems to detect and label misleading posts. Making them responsible would encourage them to invest more in such efforts.",
+    "In conclusion, I believe social media companies should take responsibility for false information because it threatens public safety and they have the means to reduce it."
+   ],
+   "modelTr": "私は、SNSの運営会社は自社のサービスに投稿された偽の情報に責任を負うべきだという意見に賛成だ。理由は、人々の安全と、運営会社に対策をとる力があることの2つだ。\n第一に、偽の情報は人々を危険にさらしうる。自然災害や健康危機のとき、安全な場所や治療法についての誤った投稿はすぐに広がる。人々がそれを信じれば、健康や命さえ損なう判断をしかねない。\n第二に、SNSの運営会社にはこの問題に対処する技術がある。利用者におすすめの投稿を表示するのにすでに自動の仕組みを使っているのだから、それを使って誤解を招く投稿を見つけ、表示を付けることもできるはずだ。責任を負わせれば、そうした取り組みにもっと投資するよう促せる。\n結論として、偽の情報は人々の安全を脅かし、運営会社にはそれを減らす手段があるので、運営会社は責任を負うべきだと考える。",
+   "outline": [
+    "立場：賛成",
+    "観点：Public safety / Technology",
+    "本論1：災害や健康危機の際の偽情報は、人々の健康や命を危険にさらす",
+    "本論2：推薦に使う自動の仕組みを、誤情報の検出や表示にも使える",
+    "まとめ：安全を守るため、手段を持つ運営会社が責任を負うべきだ"
+   ],
+   "phrases": [
+    {
+     "en": "be held responsible for ~",
+     "ja": "〜の責任を問われる"
+    },
+    {
+     "en": "put ~ in danger",
+     "ja": "〜を危険にさらす"
+    },
+    {
+     "en": "spread quickly",
+     "ja": "すぐに広がる"
+    },
+    {
+     "en": "detect and label ~",
+     "ja": "〜を見つけて表示を付ける"
+    },
+    {
+     "en": "have the means to do",
+     "ja": "〜する手段がある"
+    }
+   ]
+  },
+  {
+   "id": "p1-w-08",
+   "type": "opinion",
+   "topic": "Should governments introduce a tax on sugary drinks?",
+   "points": [
+    "Public health",
+    "Personal freedom",
+    "Effectiveness",
+    "Low-income households"
+   ],
+   "model": [
+    "I do not think governments should introduce a tax on sugary drinks. My reasons are related to personal freedom and the effect on low-income households.",
+    "First, people should be free to choose what they eat and drink. Adults are able to decide for themselves whether to enjoy sweet drinks occasionally. If the government uses taxes to control such everyday choices, it may start to interfere too much in people's private lives.",
+    "Second, this kind of tax would place a heavier burden on low-income families. Because the tax is the same for everyone, it takes a larger share of a poor family's budget than a rich family's. As a result, it could increase economic inequality rather than improve public health.",
+    "In conclusion, instead of taxing sugary drinks, governments should focus on health education that respects personal freedom and does not harm low-income households."
+   ],
+   "modelTr": "私は、政府は砂糖入り飲料に税金をかけるべきではないと考える。理由は、個人の自由と、所得の低い世帯への影響に関わるものだ。\n第一に、人は何を食べ、何を飲むかを自由に選べるべきだ。大人は、たまに甘い飲み物を楽しむかどうかを自分で決められる。政府が税金を使ってこうした日々の選択を左右するようになれば、人々の私生活に干渉しすぎるようになりかねない。\n第二に、この種の税は所得の低い家庭により重い負担をかける。税額は誰にとっても同じなので、裕福な家庭より貧しい家庭のほうが、家計に占める割合が大きくなる。その結果、人々の健康を改善するどころか、経済的な格差を広げかねない。\n結論として、政府は砂糖入り飲料に課税するのではなく、個人の自由を尊重し、所得の低い世帯に害を与えない健康教育に力を入れるべきだ。",
+   "outline": [
+    "立場：反対",
+    "観点：Personal freedom / Low-income households",
+    "本論1：飲食は個人が選ぶことで、政府が税で干渉しすぎるべきではない",
+    "本論2：同じ税額でも所得の低い家庭ほど負担が重く、格差を広げる",
+    "まとめ：課税ではなく健康教育に力を入れるべきだ"
+   ],
+   "phrases": [
+    {
+     "en": "be related to ~",
+     "ja": "〜に関係している"
+    },
+    {
+     "en": "decide for oneself",
+     "ja": "自分で決める"
+    },
+    {
+     "en": "interfere in ~",
+     "ja": "〜に干渉する"
+    },
+    {
+     "en": "take a larger share of ~",
+     "ja": "〜に占める割合が大きい"
+    },
+    {
+     "en": "rather than ~",
+     "ja": "〜するどころか・〜ではなく"
+    }
+   ]
+  },
+  {
+   "id": "p1-w-09",
+   "type": "opinion",
+   "topic": "Agree or disagree: The government should pay all university tuition fees",
+   "points": [
+    "Equal opportunity",
+    "Tax burden",
+    "Quality of education",
+    "Student motivation"
+   ],
+   "model": [
+    "I disagree with the idea that the government should pay all university tuition fees. I think this policy would increase the tax burden and could reduce students' motivation.",
+    "First, free university education would be extremely expensive. The money would have to come from taxes, including those paid by people who never attend university. In countries with aging populations, governments already spend huge amounts on pensions and medical care, so adding this cost could put public finances under serious pressure.",
+    "Second, some students might take their studies less seriously if they did not have to pay. When students or their families pay part of the cost, they tend to think carefully about why they are going to university. Without this, some might enroll simply because it is free.",
+    "In conclusion, rather than making university completely free, governments should offer more scholarships to students who truly need financial help."
+   ],
+   "modelTr": "私は、政府が大学の授業料をすべて負担すべきだという考えに反対だ。この政策は税の負担を増やし、学生の意欲を下げかねないと思う。\n第一に、大学の無償化には莫大な費用がかかる。その財源は、大学に通わない人が払う税金も含めて、税金でまかなうしかない。高齢化が進む国では、政府はすでに年金や医療に巨額のお金を使っているので、この費用が加われば国の財政に深刻な圧力がかかりうる。\n第二に、お金を払わなくてよいなら、勉強を真剣に考えなくなる学生もいるかもしれない。学生や家族が費用の一部を負担すると、なぜ大学へ行くのかをよく考える傾向がある。それがなければ、無料だからという理由だけで入学する人も出てくるだろう。\n結論として、政府は大学を完全に無償にするのではなく、本当に経済的な支援を必要とする学生への奨学金を増やすべきだ。",
+   "outline": [
+    "立場：反対",
+    "観点：Tax burden / Student motivation",
+    "本論1：財源は大学に通わない人を含む税金で、年金や医療費に加えて財政を圧迫する",
+    "本論2：自己負担がないと進学の目的を考えず、意欲が下がるおそれがある",
+    "まとめ：無償化ではなく、必要な学生への奨学金を増やすべきだ"
+   ],
+   "phrases": [
+    {
+     "en": "increase the tax burden",
+     "ja": "税の負担を増やす"
+    },
+    {
+     "en": "put ~ under pressure",
+     "ja": "〜に圧力をかける"
+    },
+    {
+     "en": "take ~ seriously",
+     "ja": "〜を真剣に考える"
+    },
+    {
+     "en": "tend to do",
+     "ja": "〜する傾向がある"
+    },
+    {
+     "en": "rather than doing, ~ should ...",
+     "ja": "〜するのではなく…すべきだ（代案を示して結ぶ）"
+    }
+   ]
+  },
+  {
+   "id": "p1-w-10",
+   "type": "opinion",
+   "topic": "Should the number of tourists visiting popular destinations be limited?",
+   "points": [
+    "Local residents",
+    "The environment",
+    "The economy",
+    "Cultural heritage"
+   ],
+   "model": [
+    "I believe the number of tourists visiting popular destinations should be limited. My opinion is based on the needs of local residents and the protection of cultural heritage.",
+    "First, too many tourists can make life difficult for local residents. In crowded areas, buses and trains become so full that residents cannot use them for commuting or shopping. Noise and litter also increase, and some people may even move away because their neighborhoods are no longer comfortable places to live.",
+    "Second, large numbers of visitors can damage historic sites. Old temples, shrines, and buildings are often fragile, and constant crowds can wear down floors, walls, and gardens. Limiting the number of visitors would help preserve these places for future generations.",
+    "In conclusion, setting limits on tourist numbers would protect both the daily lives of residents and the cultural heritage that attracts visitors in the first place."
+   ],
+   "modelTr": "私は、人気の観光地を訪れる観光客の数は制限すべきだと考える。この意見は、地元の住民の暮らしと文化遺産の保護に基づいている。\n第一に、観光客が多すぎると住民の生活が苦しくなる。混雑した地域ではバスや電車が満員になり、住民が通勤や買い物に使えなくなる。騒音やごみも増え、住みにくくなった地域から引っ越す人さえ出るかもしれない。\n第二に、大勢の訪問者は歴史的な場所を傷めうる。古い寺社や建物はもろいことが多く、絶え間ない人混みで床や壁、庭がすり減ることがある。訪問者の数を制限すれば、こうした場所を将来の世代のために守る助けになる。\n結論として、観光客の数に制限を設ければ、住民の日々の暮らしと、そもそも観光客を引きつけている文化遺産の両方を守れるだろう。",
+   "outline": [
+    "立場：賛成",
+    "観点：Local residents / Cultural heritage",
+    "本論1：交通の混雑、騒音やごみで住民の暮らしが損なわれる",
+    "本論2：寺社や古い建物が人混みで傷み、将来に残せなくなる",
+    "まとめ：制限によって住民の暮らしと文化遺産の両方を守れる"
+   ],
+   "phrases": [
+    {
+     "en": "make life difficult for ~",
+     "ja": "〜の生活を苦しくする"
+    },
+    {
+     "en": "no longer ~",
+     "ja": "もはや〜ない"
+    },
+    {
+     "en": "wear down ~",
+     "ja": "〜をすり減らす"
+    },
+    {
+     "en": "preserve ~ for future generations",
+     "ja": "〜を将来の世代のために守る"
+    },
+    {
+     "en": "in the first place",
+     "ja": "そもそも"
+    }
+   ]
+  },
+  {
+   "id": "p1-w-11",
+   "type": "summary",
+   "title": "Green Roofs",
+   "text": [
+    "Cities tend to be warmer than the surrounding countryside, a phenomenon known as the urban heat island effect. Concrete and asphalt absorb heat during the day and release it at night, while air conditioners and vehicles add even more heat. To address this problem, some city governments have begun encouraging building owners to install green roofs, which are roofs covered with soil and plants.",
+    "Supporters argue that green roofs offer several benefits. Plants release water into the air through their leaves, which cools the surrounding area, and the layer of soil helps keep buildings cooler in summer and warmer in winter. This can reduce the amount of energy needed for air conditioning and heating. Green roofs can also absorb rainwater, lowering the risk of flooding during heavy storms, and provide habitats for birds and insects.",
+    "However, green roofs are not without drawbacks. Because soil and water are heavy, many older buildings cannot support them without costly structural reinforcement. Installation is also more expensive than for a conventional roof, and the plants require ongoing maintenance, such as watering and weeding. If they are neglected, the roofs may leak or the plants may die.",
+    "For these reasons, experts suggest that cities should not simply require green roofs everywhere. Instead, they recommend offering financial support and focusing on new buildings designed to carry the extra weight."
+   ],
+   "keys": [
+    "ヒートアイランド現象への対策として、土と植物で屋上を覆う屋上緑化が奨励されている",
+    "利点：周囲を冷やし冷暖房のエネルギーを減らす、雨水を吸収して洪水の危険を下げる、生き物のすみかになる",
+    "欠点と対応：重いため古い建物では高額な補強が必要、設置費と手入れの負担がある → 一律の義務化ではなく、補助と新築中心の導入が勧められる"
+   ],
+   "model": [
+    "To reduce the urban heat island effect, some cities promote green roofs covered with plants. These roofs cool their surroundings, cut energy use, absorb rainwater, and support wildlife. However, they are heavy, so older buildings may need expensive reinforcement, and they are also costly to install and need regular care. Experts therefore recommend financial support and a focus on new buildings rather than requiring them everywhere."
+   ],
+   "modelTr": "ヒートアイランド現象を和らげるため、植物で覆われた屋上緑化を進める都市がある。屋上緑化は周囲を冷やし、エネルギー消費を減らし、雨水を吸収し、野生の生き物を支える。しかし重いため古い建物では高額な補強が要ることがあり、設置費も高く、定期的な手入れも必要だ。そのため専門家は、どこにでも義務づけるのではなく、財政支援を行い、新しい建物を中心に導入することを勧めている。",
+   "phrases": [
+    {
+     "en": "cool their surroundings",
+     "ja": "周囲を冷やす（植物の蒸散の説明を一般化）"
+    },
+    {
+     "en": "cut energy use",
+     "ja": "エネルギー消費を減らす（冷暖房の例をまとめる）"
+    },
+    {
+     "en": "support wildlife",
+     "ja": "野生の生き物を支える（birds and insects の一般化）"
+    },
+    {
+     "en": "need regular care",
+     "ja": "定期的な手入れが必要だ（watering and weeding の一般化）"
+    },
+    {
+     "en": "therefore",
+     "ja": "そのため（最終段落の結論を示す）"
+    }
+   ]
+  },
+  {
+   "id": "p1-w-12",
+   "type": "summary",
+   "title": "Cultivated Meat",
+   "text": [
+    "Cultivated meat, sometimes called lab-grown meat, is produced by growing animal cells in large tanks rather than by raising and slaughtering animals. Scientists take a small number of cells from a living animal and provide them with nutrients so that they multiply and form muscle tissue. Several companies around the world are now trying to bring this product to supermarkets, and a few countries have already approved its sale.",
+    "Advocates believe cultivated meat could solve some major problems linked to livestock farming. Raising cattle and other animals requires vast areas of land for grazing and growing feed, and it is a significant source of greenhouse gases. Producing meat from cells could, in theory, require far less land and cause less environmental damage. It would also reduce the number of animals that suffer on farms. Furthermore, because the meat is produced in clean, controlled conditions, the risk of contamination by harmful bacteria could be lower.",
+    "Nevertheless, there are obstacles to overcome. At present, producing cultivated meat is costly, and companies have struggled to manufacture it on a large scale. Moreover, the process uses a great deal of energy, so its environmental benefits depend on whether that energy comes from clean sources. Consumers may also be reluctant to eat meat they consider unnatural.",
+    "Whether cultivated meat becomes a common food will therefore depend not only on technological progress but also on public acceptance and government regulations."
+   ],
+   "keys": [
+    "培養肉は、家畜を育てるのではなく動物の細胞を増やしてつくる肉で、販売を目指す企業がある",
+    "利点：畜産に比べて土地や温室効果ガスを大きく減らせる可能性があり、苦しむ動物も減る。清潔な環境でつくるので細菌による汚染の危険も低くなりうる",
+    "課題と見通し：生産費が高く大量生産が難しい、エネルギー源しだいで環境面の利点が変わる、消費者の抵抗感 → 普及は技術・受け入れ・規制しだい"
+   ],
+   "model": [
+    "Cultivated meat, which some countries have approved for sale, is made by growing animal cells instead of raising animals. Supporters say it could use much less land, cut greenhouse gas emissions, reduce animal suffering, and be safer. However, it is currently expensive and hard to mass-produce, its environmental benefits depend on clean energy, and some consumers may reject it. Its future depends on technology, public attitudes, and regulations."
+   ],
+   "modelTr": "一部の国で販売が承認された培養肉は、動物を育てる代わりに動物の細胞を増やしてつくられる。支持する人は、使う土地をずっと少なくし、温室効果ガスの排出を減らし、動物の苦しみを減らし、より安全になると言う。しかし、現在は高価で大量生産が難しく、環境面の利点はクリーンなエネルギーしだいであり、受け入れない消費者もいるだろう。その将来は、技術、人々の受け止め方、規制にかかっている。",
+   "phrases": [
+    {
+     "en": "instead of ~",
+     "ja": "〜する代わりに（rather than の言い換え）"
+    },
+    {
+     "en": "mass-produce",
+     "ja": "大量生産する（manufacture on a large scale の言い換え）"
+    },
+    {
+     "en": "reject ~",
+     "ja": "〜を受け入れない（be reluctant to eat の言い換え）"
+    },
+    {
+     "en": "depend on ~",
+     "ja": "〜しだいだ"
+    },
+    {
+     "en": "public attitudes",
+     "ja": "人々の受け止め方（public acceptance の言い換え）"
+    }
+   ]
+  },
+  {
+   "id": "p1-w-13",
+   "type": "summary",
+   "title": "Universal Basic Income",
+   "text": [
+    "Universal basic income, or UBI, is a policy under which the government regularly gives every adult a fixed amount of money, regardless of whether they have a job. The idea has been discussed for many years, but it has attracted renewed attention as people worry that automation may replace many jobs in the future. Some regions have tested similar programs on a small scale to see how people respond.",
+    "Supporters claim that UBI would provide a reliable safety net. Unlike traditional welfare programs, which often involve complicated applications and strict conditions, UBI would reach everyone automatically. This could reduce administrative costs and ensure that no one falls through the gaps. Furthermore, people with a guaranteed income might feel secure enough to change careers, start businesses, or care for family members.",
+    "Critics, however, raise serious concerns. Giving money to every adult would require enormous public spending, which could only be funded through much higher taxes or cuts to other services. Some also worry that a guaranteed income might discourage people from working, although this point is still debated. In addition, a single payment for everyone may not meet the needs of people with disabilities or high medical costs.",
+    "Because of these issues, many experts believe that more research is needed before any country introduces UBI on a national scale, and that any such policy should be introduced gradually."
+   ],
+   "keys": [
+    "ベーシックインカムは、仕事の有無に関係なく全ての大人に一定額を定期的に支給する政策で、自動化で仕事が減る不安から再び注目されている",
+    "支持する側：手続きが簡単で漏れのない安全網になり、事務の費用も減る、収入が保証されれば転職や起業、家族の世話もしやすい",
+    "批判する側と結論：莫大な財源が必要、働く意欲をそぐおそれ、障害や医療費の多い人の必要を満たせない → 国全体での導入前にさらに研究が必要"
+   ],
+   "model": [
+    "Universal basic income would give every adult a regular payment regardless of employment. Supporters say it would be a simple and reliable safety net that lowers administrative costs and lets people change careers or care for family. Critics argue it would be very expensive, might discourage work, and may not help people with greater needs, so experts call for more research first."
+   ],
+   "modelTr": "ベーシックインカムは、仕事の有無にかかわらず全ての大人に定期的にお金を支給するものだ。支持する人は、それが簡単で頼れる安全網となり、事務の費用を下げ、人々が転職したり家族の世話をしたりできるようにすると言う。批判する人は、費用が非常にかかり、働く意欲をそぐかもしれず、より多くの支援を必要とする人の助けにならないかもしれないと主張するので、専門家はまずさらなる研究を求めている。",
+   "phrases": [
+    {
+     "en": "regardless of ~",
+     "ja": "〜にかかわらず"
+    },
+    {
+     "en": "a reliable safety net",
+     "ja": "頼れる安全網"
+    },
+    {
+     "en": "lower administrative costs",
+     "ja": "事務の費用を下げる（reduce の言い換え）"
+    },
+    {
+     "en": "people with greater needs",
+     "ja": "より多くの支援を必要とする人（障害や高い医療費の例の一般化）"
+    },
+    {
+     "en": "call for ~",
+     "ja": "〜を求める（more research is needed の言い換え）"
+    }
+   ]
+  },
+  {
+   "id": "p1-w-14",
+   "type": "summary",
+   "title": "The Gig Economy",
+   "text": [
+    "In recent years, a growing number of people have begun working in what is known as the gig economy. Instead of having a permanent position with one employer, gig workers take on short-term jobs, such as delivering food, driving passengers, or completing design projects, which they usually find through smartphone apps or websites. For some people, gig work is their main source of income, while for others it is a way to earn extra money.",
+    "For many workers, this arrangement offers attractive flexibility. They can choose when and how much to work, which makes it easier to combine work with studying, raising children, or other jobs. Companies also benefit, because they can quickly increase or decrease the number of workers according to demand without paying the costs of full-time staff.",
+    "However, gig work also has significant disadvantages. Because gig workers are often treated as independent contractors rather than employees, they may not receive benefits such as paid holidays, health insurance, or unemployment protection. Their income can also be unstable, since the amount of available work may suddenly drop. In addition, some workers feel pressured by the rating systems used by apps, as low ratings can reduce their chances of getting jobs.",
+    "In response, several governments have started to review labor laws to decide how gig workers should be protected, for example by giving them access to insurance or minimum pay."
+   ],
+   "keys": [
+    "一つの雇い主に属さず、アプリなどで見つけた短期の仕事をするギグエコノミーで働く人が増えている",
+    "利点：働く人は時間や量を選べて勉強や子育てと両立しやすく、企業は需要に合わせて人数を調整でき費用も抑えられる",
+    "欠点と動き：休暇や保険などの保障がない、収入が不安定、アプリの評価の重圧 → 各国で保護のあり方の見直しが始まっている"
+   ],
+   "model": [
+    "In the gig economy, people do short-term jobs found through apps instead of working for a single employer. This gives workers flexibility and lets companies cheaply adjust staff numbers to demand. However, gig workers often lack benefits such as insurance and paid leave, have unstable incomes, and feel pressured by app ratings, so some governments are reconsidering labor laws to protect them."
+   ],
+   "modelTr": "ギグエコノミーでは、人々は一つの雇い主のもとで働くのではなく、アプリで見つけた短期の仕事をする。これは働く人に柔軟さを与え、企業は需要に合わせて安く人数を調整できる。しかし、ギグワーカーは保険や有給休暇などの保障がないことが多く、収入は不安定で、アプリの評価に重圧を感じているので、彼らを守るために労働法を見直している政府もある。",
+   "phrases": [
+    {
+     "en": "This gives ~ flexibility",
+     "ja": "これにより〜は柔軟に働ける（具体的な両立の例をまとめる）"
+    },
+    {
+     "en": "adjust ~ to demand",
+     "ja": "需要に合わせて〜を調整する"
+    },
+    {
+     "en": "lack ~",
+     "ja": "〜がない（may not receive の言い換え）"
+    },
+    {
+     "en": "feel pressured by ~",
+     "ja": "〜に重圧を感じる"
+    },
+    {
+     "en": "reconsider ~",
+     "ja": "〜を見直す（review の言い換え）"
+    }
+   ]
+  },
+  {
+   "id": "p1-w-15",
+   "type": "summary",
+   "title": "Telemedicine",
+   "text": [
+    "Telemedicine refers to the practice of providing medical consultations through video calls, phone calls, or online messages. Although the technology has existed for some time, its use expanded rapidly during the COVID-19 pandemic, when many people wanted to avoid crowded hospitals and clinics. Patients can talk with a doctor from home, receive advice, and in some cases get prescriptions without visiting a clinic.",
+    "One major advantage of telemedicine is that it improves access to health care. People living in remote areas, where hospitals may be far away, can consult doctors without traveling long distances. It is also helpful for elderly people and those with disabilities who find it difficult to leave home. In addition, patients can avoid long waiting times and reduce the risk of catching infections from other patients. Doctors can also check on patients with long-term conditions more often, because short online follow-ups take less time than clinic visits.",
+    "On the other hand, telemedicine has clear limitations. Doctors cannot perform physical examinations or certain tests through a screen, so they may miss important signs of illness. Some elderly patients are also unfamiliar with smartphones and computers, which makes online consultations stressful rather than convenient. Furthermore, sharing sensitive medical information online raises concerns about privacy and data security.",
+    "Many experts therefore believe that telemedicine should be used to support, not replace, face-to-face medical care, for example by combining online follow-ups with regular in-person visits."
+   ],
+   "keys": [
+    "ビデオ通話などで診察を受けるオンライン診療は、新型コロナの流行中に急速に広まった",
+    "利点：へき地の人や外出の難しい人も受診しやすい、待ち時間が減り他の患者からの感染も避けられる",
+    "欠点と結論：体の診察や一部の検査ができず見落としのおそれ、機器に不慣れな高齢者がいる、個人情報の不安 → 対面診療を補うものとして使うべき"
+   ],
+   "model": [
+    "Telemedicine, which allows medical consultations online, spread quickly during the pandemic. It makes health care easier to access for people in remote areas or with limited mobility, shortens waiting times, and lowers infection risks. However, doctors cannot examine patients physically online, some older people struggle with the technology, and privacy is a concern, so experts see it as a supplement to in-person care."
+   ],
+   "modelTr": "ビデオ通話などで診察を受けられるオンライン診療は、パンデミックの間に急速に広まった。へき地に住む人や動くのが不自由な人にとって医療を受けやすくし、待ち時間を短くし、感染の危険を下げる。しかし、オンラインでは医師が患者の体を診察できず、機器の扱いに苦労する高齢者もおり、個人情報の心配もあるので、専門家は対面診療を補うものと見ている。",
+   "phrases": [
+    {
+     "en": "make ~ easier to access",
+     "ja": "〜を利用しやすくする（improve access の言い換え）"
+    },
+    {
+     "en": "people with limited mobility",
+     "ja": "動くのが不自由な人（高齢者や障害のある人の一般化）"
+    },
+    {
+     "en": "struggle with ~",
+     "ja": "〜に苦労する（be unfamiliar with の言い換え）"
+    },
+    {
+     "en": "A is a concern",
+     "ja": "Aが心配だ（raise concerns about の言い換え）"
+    },
+    {
+     "en": "see A as B",
+     "ja": "AをBと見なす"
+    }
+   ]
+  },
+  {
+   "id": "p1-w-16",
+   "type": "summary",
+   "title": "Rewilding",
+   "text": [
+    "Rewilding is an approach to nature conservation that aims to restore ecosystems by allowing natural processes to take over. Rather than carefully managing land, rewilding projects may remove fences, let rivers follow their original paths, and sometimes reintroduce animals that once lived in the area but disappeared due to human activity. The idea is that nature, if given enough space and time, can often repair itself more effectively than human management can.",
+    "Supporters argue that rewilding can bring damaged ecosystems back to life. For example, large predators such as wolves can control the populations of deer, which might otherwise eat too many young trees and plants. When vegetation recovers, it can provide food and shelter for many other species. Restored wetlands and forests can also store carbon and reduce flooding.",
+    "However, rewilding often meets resistance from local communities. Farmers fear that predators may attack their sheep and cattle, and some residents worry about their own safety. Others are concerned that land used for rewilding will no longer be available for farming, which could affect local jobs and food production. In some cases, conflicts between residents and conservation groups have delayed or stopped projects.",
+    "To succeed, experts say, rewilding projects must involve local people from the beginning, for example by compensating farmers for losses and creating new jobs in areas such as nature tourism, so that residents can share in the benefits."
+   ],
+   "keys": [
+    "リワイルディングは、自然の働きに任せて生態系を回復させる保全の方法で、いなくなった動物を戻すこともある",
+    "利点：捕食者が草食動物の数を抑えて植生が戻り、多くの生き物のすみかになる、湿地や森が炭素をため洪水を減らす",
+    "課題と条件：家畜の被害や身の安全、農地や仕事が減ることへの地元の反発 → 補償や新しい仕事づくりで、初めから住民を巻き込む必要がある"
+   ],
+   "model": [
+    "Rewilding restores damaged ecosystems by letting nature take its course, sometimes by bringing back lost animals. Supporters say predators keep plant-eating animals in check, allowing vegetation and other species to recover, while restored forests and wetlands capture carbon and limit flooding. However, locals fear for their livestock, safety, and jobs, so experts stress involving communities from the start through compensation and new employment."
+   ],
+   "modelTr": "リワイルディングは、自然の成り行きに任せ、ときにはいなくなった動物を呼び戻すことで、傷ついた生態系を回復させる。支持する人は、捕食者が草食動物の数を抑えることで植生や他の生き物が回復し、よみがえった森や湿地が炭素をためて洪水を減らすと言う。しかし、地元の人々は家畜や身の安全、仕事を心配しているので、専門家は補償や新たな雇用を通して最初から地域を巻き込むことが重要だと強調する。",
+   "phrases": [
+    {
+     "en": "let nature take its course",
+     "ja": "自然の成り行きに任せる（allow natural processes to take over の言い換え）"
+    },
+    {
+     "en": "bring back ~",
+     "ja": "〜を呼び戻す（reintroduce の言い換え）"
+    },
+    {
+     "en": "keep ~ in check",
+     "ja": "〜を抑える（control の言い換え）"
+    },
+    {
+     "en": "plant-eating animals",
+     "ja": "草食動物（deer の一般化）"
+    },
+    {
+     "en": "stress doing",
+     "ja": "〜することを強調する"
+    }
+   ]
+  },
+  {
+   "id": "p1-w-17",
+   "type": "summary",
+   "title": "Going Cashless",
+   "text": [
+    "In many countries, people are using cash less and less. Instead, they pay with credit cards, smartphones, or other electronic methods. Some governments are actively encouraging this shift, and a growing number of shops and restaurants no longer accept cash at all. In some places, it is possible to go through a whole day without using any cash.",
+    "Cashless payments offer clear advantages. Customers can pay quickly without carrying coins and notes, and they can easily keep track of their spending through apps. For businesses, going cashless reduces the time needed to count money and lowers the risk of theft. Governments also benefit because electronic transactions leave records, making it harder for people to avoid paying taxes.",
+    "However, a completely cashless society could leave some people behind. Elderly people who are not comfortable with digital technology, as well as people without bank accounts, may find it difficult to buy everyday items. Moreover, electronic payment systems depend on electricity and networks, so they may stop working during power outages or natural disasters. Cyberattacks and fraud are another risk, as criminals may try to steal personal or payment information. Some people are also uneasy about companies and governments being able to see detailed records of what they buy.",
+    "For these reasons, many experts argue that cash should remain available as an option even as electronic payments become more common."
+   ],
+   "keys": [
+    "多くの国で現金を使う人が減り、カードやスマートフォンでの支払いが広がっている",
+    "利点：客は素早く払え支出も管理しやすい、店は現金を数える手間や盗難の危険が減る、政府は記録が残り脱税を防ぎやすい",
+    "欠点と結論：機器に不慣れな高齢者や口座のない人が取り残される、停電や災害で使えない、サイバー攻撃や詐欺の危険、購入記録を見られる不安 → 現金も選べるよう残すべき"
+   ],
+   "model": [
+    "Many people now pay electronically rather than with cash. Cashless payments are fast and help people track spending, save businesses time and reduce theft, and make tax evasion harder. However, they can exclude elderly people and those without bank accounts, fail during power outages or disasters, and raise privacy and security concerns. Therefore, many experts say cash should still be offered as a choice."
+   ],
+   "modelTr": "今では多くの人が、現金ではなく電子的な方法で支払っている。キャッシュレス決済は速く、支出の管理に役立ち、店の手間を省いて盗難を減らし、脱税を難しくする。しかし、高齢者や銀行口座のない人を締め出し、停電や災害のときには使えなくなり、プライバシーや安全面の心配も生む。そのため多くの専門家は、現金も選べるように残すべきだと言う。",
+   "phrases": [
+    {
+     "en": "pay electronically",
+     "ja": "電子的な方法で払う（credit cards, smartphones の一般化）"
+    },
+    {
+     "en": "track spending",
+     "ja": "支出を管理する（keep track of の言い換え）"
+    },
+    {
+     "en": "tax evasion",
+     "ja": "脱税（avoid paying taxes の名詞化）"
+    },
+    {
+     "en": "exclude ~",
+     "ja": "〜を締め出す（leave ~ behind の言い換え）"
+    },
+    {
+     "en": "raise privacy concerns",
+     "ja": "プライバシーの心配を生む"
+    }
+   ]
+  },
+  {
+   "id": "p1-w-18",
+   "type": "summary",
+   "title": "Compact Cities",
+   "text": [
+    "As Japan's population shrinks, many regional towns face a difficult problem. Their populations are declining, but homes are spread across wide areas, so the cost of maintaining roads, water pipes, and public transportation for each resident keeps rising. Bus routes have been cut in many areas, and some residents must drive long distances to reach a hospital or supermarket. In response, some local governments are trying to create compact cities by encouraging people to live closer to town centers.",
+    "The idea has several potential benefits. When homes, hospitals, shops, and public facilities are concentrated in one area, local governments can provide services more efficiently and reduce maintenance costs. Residents, especially elderly people who can no longer drive, can reach what they need on foot or by public transportation. A busier town center may also help local shops stay in business.",
+    "However, creating a compact city is not easy. Many residents have lived in their homes for generations and are unwilling to move, even if the government offers financial support. Others worry that outlying areas will receive fewer services and gradually be abandoned. In addition, some people value the quiet life and large gardens that suburban or rural homes offer. Moving people and facilities also requires large investments, and the benefits may take decades to appear.",
+    "Therefore, experts emphasize that local governments need to discuss plans carefully with residents and proceed step by step."
+   ],
+   "keys": [
+    "人口が減る地方の町では、広い範囲の道路や水道などの維持費が増えるため、中心部に人を集めるコンパクトシティが目指されている",
+    "利点：行政サービスが効率化し維持費が減る、車を運転しない高齢者も徒歩や公共交通で用が足せる、中心部の商店が続けやすい",
+    "課題と結論：住み慣れた家を離れたくない人が多い、周辺部が取り残される不安、多額の投資と長い時間が必要 → 住民と丁寧に話し合い段階的に進める"
+   ],
+   "model": [
+    "Shrinking regional towns in Japan face rising costs to maintain infrastructure across wide areas, so some are trying to concentrate residents near town centers. This allows more efficient services, helps elderly people reach facilities without cars, and supports local shops. However, many residents do not want to move, people in outlying areas fear being neglected, and costs are high, so careful discussion and gradual change are needed."
+   ],
+   "modelTr": "人口が減る日本の地方の町は、広い範囲のインフラを維持する費用の増加に直面しており、住民を中心部の近くに集めようとしている町もある。これによりサービスが効率的になり、高齢者は車がなくても施設に行けるようになり、地元の店も支えられる。しかし、引っ越したくない住民は多く、周辺部の住民は見捨てられることを心配し、費用も高いので、丁寧な話し合いと段階的な変化が必要だ。",
+   "phrases": [
+    {
+     "en": "infrastructure",
+     "ja": "インフラ（roads, water pipes の一般化）"
+    },
+    {
+     "en": "concentrate ~ near ...",
+     "ja": "〜を…の近くに集める"
+    },
+    {
+     "en": "without cars",
+     "ja": "車がなくても（who can no longer drive の言い換え）"
+    },
+    {
+     "en": "fear neglect",
+     "ja": "見捨てられることを心配する（be abandoned の言い換え）"
+    },
+    {
+     "en": "gradual change",
+     "ja": "段階的な変化（proceed step by step の名詞化）"
+    }
+   ]
+  },
+  {
+   "id": "p1-w-19",
+   "type": "summary",
+   "title": "Facial Recognition in Public Spaces",
+   "text": [
+    "Facial recognition technology can identify people by analyzing the features of their faces in photographs or video. Thanks to advances in artificial intelligence, the technology has become far more accurate, and it is now used in places such as airports, stadiums, and some city streets. Some smartphones also use it so that owners can unlock their devices simply by looking at the screen.",
+    "Supporters argue that the technology can make society safer and more convenient. Police can use it to find missing persons or identify suspects in large crowds, which would be almost impossible for human officers alone. At airports, travelers can pass through security and boarding gates more quickly because they do not need to show their passports repeatedly. Some shops have also tested systems that let customers pay without cash or cards by showing their faces.",
+    "However, the technology has raised serious concerns. Critics warn that widespread use of cameras with facial recognition could allow governments or companies to track people's movements without their knowledge, threatening their privacy and freedom. In addition, some systems have been found to be less accurate for certain groups of people, which could lead to innocent people being wrongly identified as suspects.",
+    "As a result, some cities and countries have introduced rules to restrict how facial recognition can be used, while others continue to expand its use, arguing that the benefits outweigh the risks."
+   ],
+   "keys": [
+    "顔の特徴から人を見分ける顔認識技術は、AIの進歩で精度が上がり、空港や街中で使われている",
+    "利点：警察が人混みの中で行方不明者や容疑者を見つけられる、空港の手続きや店での支払いが速くなる",
+    "懸念と動き：本人の知らないうちに行動を追跡されプライバシーや自由が脅かされる、特定の集団で精度が低く誤認のおそれ → 使用を制限する所と拡大する所に分かれている"
+   ],
+   "model": [
+    "Facial recognition technology, which identifies people from their faces, has become more accurate and widely used. It can help police find missing people or suspects and speed up procedures at airports and shops. However, critics fear it could be used to monitor people secretly, threatening privacy, and that errors affecting certain groups may lead to false accusations. Consequently, some places restrict it while others expand it."
+   ],
+   "modelTr": "顔から人を見分ける顔認識技術は、精度が上がり広く使われるようになった。警察が行方不明者や容疑者を見つける助けになり、空港や店での手続きを速くできる。しかし批判する人は、ひそかに人々を監視するのに使われてプライバシーが脅かされること、また特定の集団に起こる誤りが無実の人への疑いにつながりうることを恐れている。その結果、それを制限する所もあれば、拡大する所もある。",
+   "phrases": [
+    {
+     "en": "speed up ~",
+     "ja": "〜を速くする（pass through more quickly の言い換え）"
+    },
+    {
+     "en": "monitor ~ secretly",
+     "ja": "〜をひそかに監視する（track without their knowledge の言い換え）"
+    },
+    {
+     "en": "false accusations",
+     "ja": "無実の人への疑い・誤った告発（wrongly identified の言い換え）"
+    },
+    {
+     "en": "Consequently, ~",
+     "ja": "その結果〜（最終段落の動きを示す）"
+    },
+    {
+     "en": "some ~ while others ...",
+     "ja": "〜するところもあれば…するところもある"
+    }
+   ]
+  },
+  {
+   "id": "p1-w-20",
+   "type": "summary",
+   "title": "Vertical Farming",
+   "text": [
+    "Vertical farming is a method of growing crops indoors in stacked layers, often inside buildings in or near cities. Instead of sunlight, the plants receive light from LED lamps, and temperature, humidity, and nutrients are controlled by computers. Leafy vegetables such as lettuce are the most common crops grown in this way. Because the layers are stacked, a vertical farm can produce a large amount of food on a small piece of land.",
+    "This method has several advantages over traditional farming. Because the crops are grown indoors, they are not affected by bad weather, so farmers can harvest them throughout the year. Pesticides are rarely needed, since insects can be kept out more easily. In addition, vertical farms can be built close to consumers, which reduces transportation time and allows vegetables to be delivered fresh.",
+    "Nevertheless, vertical farming faces major challenges. Running LED lights and air-conditioning systems requires large amounts of electricity, which makes production costly. As a result, it is currently difficult to grow crops such as rice or wheat profitably, because these crops need a lot of space and sell at low prices. Several vertical farming companies have also gone out of business due to high operating costs.",
+    "Experts believe that the future of vertical farming will depend on reducing energy costs, possibly through more efficient lighting and renewable energy, as well as on developing ways to grow a wider variety of crops."
+   ],
+   "keys": [
+    "垂直農法は、屋内で棚を重ね、LEDの光とコンピューター制御で作物を育てる方法で、主にレタスなどの葉物が作られている",
+    "利点：狭い土地で多く生産できる、天候に左右されず一年中収穫できる、農薬がほとんど要らない、消費者の近くで作れ新鮮なまま届けられる",
+    "課題と見通し：電気を大量に使い生産費が高い、米や麦などの安い作物は採算が合わない、経営に行き詰まった企業もある → エネルギー費の削減が鍵"
+   ],
+   "model": [
+    "Vertical farming grows crops indoors in stacked layers under artificial light and computer-controlled conditions. It allows year-round harvests unaffected by weather, uses little land, needs few pesticides, and can supply fresh produce near consumers. However, it uses a lot of electricity, making it expensive and unsuitable for low-priced staple crops, and some companies have failed. Its future depends on lowering energy costs through better technology."
+   ],
+   "modelTr": "垂直農法は、人工の光とコンピューターで管理された環境のもと、屋内で棚を重ねて作物を育てる。天候に左右されず一年中収穫でき、使う土地は少なく、農薬もほとんど要らず、消費者の近くで新鮮な農産物を供給できる。しかし、電気を多く使うので費用が高く、安い主食用の作物には向かず、行き詰まった企業もある。その将来は、よりよい技術でエネルギー費を下げられるかにかかっている。",
+   "phrases": [
+    {
+     "en": "year-round harvests",
+     "ja": "一年中の収穫（harvest throughout the year の名詞化）"
+    },
+    {
+     "en": "unaffected by ~",
+     "ja": "〜に左右されない"
+    },
+    {
+     "en": "fresh produce",
+     "ja": "新鮮な農産物"
+    },
+    {
+     "en": "staple crops",
+     "ja": "主食用の作物（rice or wheat の一般化）"
+    },
+    {
+     "en": "fail",
+     "ja": "（企業が）行き詰まる（go out of business の言い換え）"
+    }
+   ]
+  }
+ ]
+}
