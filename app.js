@@ -1,6 +1,6 @@
 'use strict';
 /* 英語ドリームマスター　本体（ビルド不要。問題は data/<級>/<科目>.json） */
-const VER = '0.1.0';
+const VER = '0.2.0';
 const KEY = 'eigo-keiko-v1';
 
 /* ---------- 小道具 ---------- */
@@ -179,6 +179,9 @@ const VIEWS = {
     <ul class="list" style="margin-top:10px">${rows}</ul>
     <h2 class="sec">模試<small>本番と同じ問題数・制限時間</small></h2>
     <ul class="list"><li><button class="item" data-act="mock-intro"><span class="t"><b>通しで解く</b><small>筆記 ${G.mock.rw}分（英作文2題を含む）のあと、リスニング。答え合わせは最後にまとめて</small></span><span class="go">始める</span></button></li></ul>
+    <h2 class="sec">遊びながら覚える<small>正答率や復習の予定には数えない</small></h2>
+    <ul class="list"><li><button class="item" data-act="pz-intro" data-k="match"><span class="t"><b>ことば合わせ</b><small>英語と意味を組にしていく。${MATCH_N}組×${MATCH_BOARDS}面のタイムを計る</small></span><span class="go">選ぶ</span></button></li>
+    <li><button class="item" data-act="pz-intro" data-k="spell"><span class="t"><b>つづり組み立て</b><small>意味と例文を手がかりに、ばらばらの文字から単語を組み立てる。1回${SPELL_N}語</small></span><span class="go">選ぶ</span></button></li></ul>
     <p class="note" style="margin-top:14px">間違えた問題は翌日、3日後、7日後にもう一度出ます。7日後にも正解できたら復習を終えます。</p>
     ${saveOK ? '' : '<p class="warn" role="alert">このブラウザでは記録を保存できません。閉じると進み具合が消えます。</p>'}
     <p style="margin-top:20px"><button class="back" data-act="grade-pick">級を変える（いま ${G.name}）</button></p>`;
@@ -710,6 +713,152 @@ function importRec() {
   inp.click();
 }
 
+/* ---------- 遊びながら覚える（ことば合わせ・つづり組み立て） ----------
+   正答率や復習の予定には数えない。語は、復習中の語（間違えた語）を多めに混ぜる */
+const PZ_T = { match: 'ことば合わせ', spell: 'つづり組み立て' };
+const PZ_SRC = { vocab: '単語', idiom: '熟語' };
+const MATCH_N = 6, MATCH_BOARDS = 3, SPELL_N = 8;
+let PZ = null;
+function pzRec(g) { S.puz = S.puz || {}; const r = (S.puz[g] = S.puz[g] || {}); r.match = r.match || {}; r.spell = r.spell || {}; return r; }
+function pzPick(g, s, n, ok) {
+  const seenW = new Set(), seenJ = new Set(), out = [];
+  const all = (DATA[g + '/' + s] || []).filter(ok);
+  const rev = shuffle(all.filter(u => S.items[u.id] && S.items[u.id].st >= 1));
+  const other = shuffle(all.filter(u => !(S.items[u.id] && S.items[u.id].st >= 1)));
+  const take = (list, max) => { for (const u of list) { if (out.length >= max) break; const w = u.w.toLowerCase(), j = u.ja; if (seenW.has(w) || seenJ.has(j)) continue; seenW.add(w); seenJ.add(j); out.push(u); } };
+  take(rev, Math.ceil(n / 2)); take(other, n); take(rev, n);
+  return shuffle(out);
+}
+const spellOK = u => /^[a-z]{4,12}$/.test(u.c[0]);
+async function pzStart(k, s) {
+  const g = S.grade; await load(g, s);
+  if (k === 'match') {
+    const words = pzPick(g, s, MATCH_N * MATCH_BOARDS, () => true);
+    const boards = []; for (let i = 0; i < MATCH_BOARDS; i++) boards.push(words.slice(i * MATCH_N, (i + 1) * MATCH_N));
+    PZ = { k, g, s, words, boards, b: 0, done: new Set(), selL: null, selR: null, miss: 0, start: Date.now(), end: 0 };
+    pzBoard();
+  } else {
+    const words = pzPick(g, 'vocab', SPELL_N, spellOK).map(u => {
+      const t = u.c[0]; let tiles;
+      for (let n = 0; n < 8; n++) { tiles = shuffle([...t].map((ch, j) => ({ ch, j }))); if (tiles.map(x => x.ch).join('') !== t) break; }
+      return { u, t, tiles, placed: [], state: '', hint: 0, miss: 0 };
+    });
+    PZ = { k, g, s: 'vocab', words, i: 0, start: Date.now(), end: 0 };
+  }
+  stack = [{ name: 'home' }, { name: 'pzIntro', arg: k }, { name: k }]; render(true);
+}
+function pzBoard() { const bw = PZ.boards[PZ.b]; PZ.L = shuffle(bw.map((_, i) => i)); PZ.R = shuffle(bw.map((_, i) => i)); PZ.done = new Set(); PZ.selL = PZ.selR = null; PZ.flash = null; }
+function pzTimer() {
+  const st = PZ; if (!st || st.end) return;
+  const tick = () => { const e = document.getElementById('ptime'); if (e && PZ === st) e.textContent = mmss((Date.now() - st.start) / 1000); };
+  const t = setInterval(tick, 500); tick(); HOOK.leave = () => clearInterval(t);
+}
+AFTER.match = pzTimer; AFTER.spell = pzTimer;
+function pzQuitBar(label) { return `<div class="qbar"><span>${label}</span><span class="ptime" id="ptime">0:00</span><button class="back" data-act="pz-quit">やめる</button></div>`; }
+
+VIEWS.pzIntro = k => {
+  if (!S.grade) return VIEWS.grades();
+  const g = S.grade, r = pzRec(g)[k];
+  const best = s => { const b = r[s]; return b && b.plays ? (k === 'match' ? `最短 ${mmss(b.best)}・${b.plays}回` : `自力で ${b.best} / ${SPELL_N}語・${b.plays}回`) : 'まだ'; };
+  const btn = (s, t, sub) => `<li><button class="item" data-act="pz-start" data-k="${k}" data-s="${s}"><span class="t"><b>${t}</b><small>${sub}</small></span><span class="n">${best(s)}</span></button></li>`;
+  const desc = k === 'match'
+    ? `左の英語と右の意味を、組になるように一つずつ押していきます。${MATCH_N}組で1面、${MATCH_BOARDS}面を解き終えるまでの時間を計ります。`
+    : `意味と例文を手がかりに、ばらばらの文字を押して単語を組み立てます。1回${SPELL_N}語。キーボードがあれば文字を打っても入ります。`;
+  return `${backBtn()}<p class="lead ja">${PZ_T[k]}</p><p class="note">${desc}語は英検 ${GRADES[g].name} の問題から選び、復習中の語を多めに混ぜます。ここでの結果は、正答率や復習の予定には数えません。</p>
+  <ul class="list" style="margin-top:12px">${k === 'match'
+    ? btn('vocab', '単語で', `${GRADES[g].name}の語彙から${MATCH_N * MATCH_BOARDS}語`) + btn('idiom', '熟語で', `${GRADES[g].name}の熟語・句動詞から${MATCH_N * MATCH_BOARDS}語`)
+    : btn('vocab', '単語で', `${GRADES[g].name}の語彙から${SPELL_N}語（4〜12文字の語）`)}</ul>`;
+};
+
+VIEWS.match = () => {
+  const bw = PZ.boards[PZ.b], f = PZ.flash || {};
+  const cls = (side, i) => ['mt', side === 'L' ? 'en' : 'ja', PZ.done.has(i) ? 'done' : '', (side === 'L' ? PZ.selL : PZ.selR) === i ? 'sel' : '', (side === 'L' ? f.l : f.r) === i ? 'bad' : ''].filter(Boolean).join(' ');
+  const L = PZ.L.map(i => `<button class="${cls('L', i)}" data-act="pz-l" data-i="${i}"${PZ.done.has(i) ? ' disabled' : ''}>${esc(bw[i].w)}</button>`).join('');
+  const R = PZ.R.map(i => `<button class="${cls('R', i)}" data-act="pz-r" data-i="${i}"${PZ.done.has(i) ? ' disabled' : ''}>${esc(bw[i].ja)}</button>`).join('');
+  return pzQuitBar(`${PZ_T.match}（${PZ_SRC[PZ.s]}）　${PZ.b + 1} / ${PZ.boards.length}面`)
+    + `<p class="note">英語を押してから、その意味を押します。　組にした数 ${PZ.done.size} / ${bw.length}　間違い ${PZ.miss}回</p>
+    <div class="mgrid"><div class="mcol">${L}</div><div class="mcol">${R}</div></div>`;
+};
+function matchTap(side, i) {
+  if (PZ.done.has(i) || PZ.flash) return;
+  if (side === 'L') PZ.selL = PZ.selL === i ? null : i; else PZ.selR = PZ.selR === i ? null : i;
+  if (PZ.selL != null && PZ.selR != null) {
+    const l = PZ.selL, r = PZ.selR; PZ.selL = PZ.selR = null;
+    if (l === r) {
+      PZ.done.add(l);
+      if (PZ.done.size === PZ.boards[PZ.b].length) {
+        if (PZ.b + 1 < PZ.boards.length) { PZ.b++; pzBoard(); render(false); return; }
+        return pzFinish();
+      }
+    } else {
+      PZ.miss++; PZ.flash = { l, r }; const st = PZ;
+      setTimeout(() => { if (PZ === st && cur().name === 'match') { st.flash = null; render(false); } }, 550);
+    }
+  }
+  render(false);
+}
+
+VIEWS.spell = () => {
+  const w = PZ.words[PZ.i], u = w.u, fin = w.state === 'ok' || w.state === 'give';
+  const slots = [...w.t].map((ch, k) => fin ? `<span class="slot">${esc(w.t[k])}</span>` : w.placed[k] != null ? `<button class="slot" data-act="sp-slot" data-k="${k}" aria-label="${k + 1}文字目を外す">${esc(w.tiles[w.placed[k]].ch)}</button>` : `<span class="slot"></span>`).join('');
+  const used = new Set(w.placed);
+  const tiles = fin ? '' : `<div class="tiles">${w.tiles.map((t, k) => `<button class="tile" data-act="sp-tile" data-i="${k}"${used.has(k) ? ' disabled' : ''}>${esc(t.ch)}</button>`).join('')}</div>`;
+  const msg = w.state === 'ng' ? `<p class="warn" role="status">つづりが違います。文字を押して外し、並べ直してください。</p>` : '';
+  const inflect = w.t !== u.w.toLowerCase() ? `<small>文の形に合わせて書きます（もとの形は ${fin ? esc(u.w) : '答えのあとで表示'}）</small>` : '';
+  const after = fin ? `<div class="exp ${w.state === 'ok' ? 'ok' : 'ng'}"><p><b>${w.state === 'ok' ? (w.hint ? `正解（ヒント ${w.hint}回）` : '正解') : '答え'}</b>　<span class="en">${esc(u.w)}</span>　${esc(u.ja)}</p><p class="note">${esc(u.tr || '')}</p></div>
+    <div class="qfoot"><button class="btn pri big" data-act="sp-next">${PZ.i + 1 < PZ.words.length ? '次の語へ' : '結果を見る'}</button></div>`
+    : `<div class="row" style="margin-top:14px"><button class="btn quiet" data-act="sp-clear"${w.placed.length ? '' : ' disabled'}>全部外す</button><button class="btn quiet" data-act="sp-hint">1文字ヒント</button><button class="btn quiet" data-act="sp-give">答えを見る</button></div>`;
+  return pzQuitBar(`${PZ_T.spell}　${PZ.i + 1} / ${PZ.words.length}語`)
+    + `<p class="spell-ja"><b>${esc(u.ja)}</b><small>${esc(u.pos || '')}・${w.t.length}文字</small>${inflect}</p>
+    <div class="stem" style="margin-top:10px">${stemHtml(u.q, fin ? w.t : '')}</div>
+    <div class="slots${w.state === 'ok' ? ' ok' : w.state === 'ng' ? ' ng' : ''}" style="--n:${w.t.length}">${slots}</div>${msg}${tiles}${after}`;
+};
+function spellPlace(k) {
+  const w = PZ.words[PZ.i]; if (w.state === 'ok' || w.state === 'give' || w.placed.includes(k) || w.placed.length >= w.t.length) return;
+  w.placed.push(k); w.state = '';
+  if (w.placed.length === w.t.length) {
+    if (w.placed.map(x => w.tiles[x].ch).join('') === w.t) w.state = 'ok'; else { w.state = 'ng'; w.miss++; }
+  }
+  render(false);
+}
+function spellUnplace(k) { const w = PZ.words[PZ.i]; if (w.state === 'ok' || w.state === 'give' || !w.placed.length) return; if (k == null) w.placed.pop(); else w.placed.splice(k, 1); w.state = ''; render(false); }
+function spellHint() {
+  const w = PZ.words[PZ.i]; if (w.state === 'ok' || w.state === 'give') return;
+  let n = 0; while (n < w.placed.length && w.tiles[w.placed[n]].ch === w.t[n]) n++;
+  w.placed = w.placed.slice(0, n);
+  const used = new Set(w.placed), k = w.tiles.findIndex((t, x) => !used.has(x) && t.ch === w.t[n]);
+  w.hint++; w.state = ''; if (k >= 0) spellPlace(k); else render(false);
+}
+function spellKey(ch) {
+  const w = PZ.words[PZ.i]; const used = new Set(w.placed);
+  const k = w.tiles.findIndex((t, x) => !used.has(x) && t.ch === ch); if (k >= 0) spellPlace(k);
+}
+
+function pzFinish() {
+  PZ.end = Date.now(); const sec = Math.round((PZ.end - PZ.start) / 1000);
+  const r = pzRec(PZ.g)[PZ.k], b = (r[PZ.s] = r[PZ.s] || { plays: 0, best: null });
+  b.plays++;
+  if (PZ.k === 'match') { PZ.newBest = b.best == null || sec < b.best; if (PZ.newBest) b.best = sec; }
+  else { const self = PZ.words.filter(w => w.state === 'ok' && !w.hint).length; PZ.self = self; PZ.newBest = b.best == null || self > b.best; if (PZ.newBest) b.best = self; }
+  PZ.sec = sec; save();
+  stack = [{ name: 'home' }, { name: 'pzIntro', arg: PZ.k }, { name: 'pzResult' }]; render(true);
+}
+VIEWS.pzResult = () => {
+  const k = PZ.k, r = pzRec(PZ.g)[k][PZ.s];
+  let head, list;
+  if (k === 'match') {
+    head = `<p class="score">${mmss(PZ.sec)}<small>　間違い ${PZ.miss}回</small></p><p class="note">${PZ.newBest ? 'これまでで一番速い記録です。' : `これまでの最短は ${mmss(r.best)}。`}</p>`;
+    list = PZ.words.map(u => `<li><span class="m ok">　</span><span><span class="en">${esc(u.w)}</span><small>${esc(u.ja)}</small></span></li>`).join('');
+  } else {
+    const ok = PZ.words.filter(w => w.state === 'ok').length;
+    head = `<p class="score">${PZ.self}<small>/ ${PZ.words.length} 語を自力で</small></p><p class="note">ヒントを使って正解 ${ok - PZ.self}語、答えを見た語 ${PZ.words.length - ok}語。かかった時間 ${mmss(PZ.sec)}。${PZ.newBest ? 'これまでで一番よい記録です。' : ''}</p>`;
+    list = PZ.words.map(w => { const m = w.state === 'ok' && !w.hint ? ['ok', '自力'] : w.state === 'ok' ? ['ok', 'ヒント'] : ['ng', '答え']; return `<li><span class="m ${m[0]}">${m[1]}</span><span><span class="en">${esc(w.u.w)}</span><small>${esc(w.u.ja)}</small></span></li>`; }).join('');
+  }
+  return `<p class="lead ja">${PZ_T[k]}${k === 'match' ? `（${PZ_SRC[PZ.s]}）` : ''}　まとめ</p>${head}
+  <h2 class="sec">今回の語</h2><ul class="res pz">${list}</ul>
+  <div class="stack" style="margin-top:20px"><button class="btn pri big" data-act="pz-start" data-k="${k}" data-s="${PZ.s}">もう一回</button><button class="btn quiet" data-act="home">はじめの画面へ</button></div>`;
+};
+
 /* ---------- 操作 ---------- */
 document.addEventListener('click', e => {
   const b = e.target.closest('[data-act]'); if (!b || b.disabled) return;
@@ -756,14 +905,26 @@ document.addEventListener('click', e => {
     case 'voice-test': voiceTest(); break;
     case 'export': exportRec(); break;
     case 'import': importRec(); break;
+    case 'pz-intro': if (S.grade) Promise.all([load(S.grade, 'vocab'), load(S.grade, 'idiom')]).catch(() => { }); go('pzIntro', d.k); break;
+    case 'pz-start': pzStart(d.k, d.s).catch(err => toast(err.message)); break;
+    case 'pz-quit': confirmDlg('やめますか', 'ここまでの結果は残りません。', 'やめる', () => { closeDlg(); PZ = null; stack = [{ name: 'home' }, { name: 'pzIntro', arg: cur().name === 'spell' ? 'spell' : 'match' }]; render(true); }); break;
+    case 'pz-l': matchTap('L', +d.i); break;
+    case 'pz-r': matchTap('R', +d.i); break;
+    case 'sp-tile': { const w = PZ.words[PZ.i]; const at = w.placed.indexOf(+d.i); if (at < 0) spellPlace(+d.i); break; }
+    case 'sp-slot': spellUnplace(+d.k); break;
+    case 'sp-clear': { const w = PZ.words[PZ.i]; if (w.state !== 'ok' && w.state !== 'give') { w.placed = []; w.state = ''; render(false); } break; }
+    case 'sp-hint': spellHint(); break;
+    case 'sp-give': { const w = PZ.words[PZ.i]; w.state = 'give'; render(false); break; }
+    case 'sp-next': if (PZ.i + 1 < PZ.words.length) { PZ.i++; render(true); } else pzFinish(); break;
     case 'reset': confirmDlg('記録を消しますか', 'すべての級の、解いた記録・英作文・模試の結果が消えます。元に戻せません。', '消す', () => { const set = S.set; S = { v: 1, grade: null, items: {}, days: {}, writings: {}, drafts: {}, mocks: [], set }; save(); closeDlg(); home(); }); break;
   }
 });
 document.addEventListener('change', e => { const c = e.target.closest('[data-ck]'); if (c && WS) WS.checks[+c.dataset.ck] = c.checked; });
 document.addEventListener('keydown', e => {
-  if (e.target.matches('textarea,input')) return;
+  if (e.target.closest && e.target.closest('textarea,input')) return;
+  if (cur().name === 'spell' && PZ && !e.metaKey && !e.ctrlKey) { if (/^[a-zA-Z]$/.test(e.key)) { spellKey(e.key.toLowerCase()); return; } if (e.key === 'Backspace') { e.preventDefault(); spellUnplace(); return; } }
   if (/^[1-4]$/.test(e.key)) { const n = +e.key - 1, v = cur().name; if (v === 'quiz' && !SES.answered && SES.queue[SES.i].kind !== 'order') answerChoice(n); else if (v === 'reading' && RS.qi < RS.u.qs.length) readingPick(n); }
-  else if (e.key === 'Enter') { const n = document.querySelector('[data-act=next],[data-act=rnext]'); if (n) n.click(); }
+  else if (e.key === 'Enter') { const n = document.querySelector('[data-act=next],[data-act=rnext],[data-act=sp-next]'); if (n) n.click(); }
 });
 
 /* ---------- 起動 ---------- */

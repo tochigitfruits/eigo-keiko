@@ -1,376 +1,2046 @@
 {
-  "subject": "listening",
-  "grade": "g2",
-  "items": [
+ "subject": "listening",
+ "grade": "g2",
+ "items": [
+  {
+   "id": "g2-l-001",
+   "part": 1,
+   "lines": [
+    [
+     "W",
+     "Excuse me, Mr. Harris. I haven't finished my history report yet. Could I hand it in on Monday instead of Friday?"
+    ],
+    [
+     "M",
+     "Hmm. Is there a reason you need more time, Lisa?"
+    ],
+    [
+     "W",
+     "I was sick for three days this week, so I couldn't go to the library to look for books."
+    ],
+    [
+     "M",
+     "I see. All right, Monday is fine. But please bring me a note from your parents about your illness."
+    ],
+    [
+     "W",
+     "Of course. Thank you so much."
+    ],
+    [
+     "M",
+     "And if you have trouble finding information, you can ask the librarian for help."
+    ]
+   ],
+   "qs": [
     {
-      "id": "g2-l-001",
-      "part": 1,
-      "lines": [
-        ["W", "Excuse me, Mr. Harris. I haven't finished my history report yet. Could I hand it in on Monday instead of Friday?"],
-        ["M", "Hmm. Is there a reason you need more time, Lisa?"],
-        ["W", "I was sick for three days this week, so I couldn't go to the library to look for books."],
-        ["M", "I see. All right, Monday is fine. But please bring me a note from your parents about your illness."],
-        ["W", "Of course. Thank you so much."],
-        ["M", "And if you have trouble finding information, you can ask the librarian for help."]
-      ],
-      "qs": [
-        {
-          "q": "What does Mr. Harris tell Lisa to do?",
-          "qtr": "ハリス先生はリサに何をするように言っているか。",
-          "c": ["Give him a letter from her parents.", "Finish her report by this Friday.", "See a doctor before next Monday.", "Choose a different topic for her report."],
-          "exp": "先生は「病気について親からのメモを持ってきて」と言っている。提出は月曜日に延びたので2つ目は誤り。医者に行くことや題材の変更は話していない。司書に助けを求めることは勧めているが、選択肢にはない。"
-        }
-      ],
-      "tr": "女：すみません、ハリス先生。歴史のレポートがまだ終わっていません。金曜日ではなく月曜日に提出してもいいですか。\n男：うーん。時間が必要な理由があるのかな、リサ。\n女：今週3日間病気だったので、図書館に本を探しに行けなかったんです。\n男：なるほど。わかった、月曜日でいいよ。でも、病気についてご両親からのメモを持ってきてね。\n女：もちろんです。本当にありがとうございます。\n男：それから、情報を探すのに困ったら、司書の人に手伝ってもらうといいよ。"
-    },
-    {
-      "id": "g2-l-002",
-      "part": 1,
-      "lines": [
-        ["M", "Hi. I bought these running shoes here last week, but they're too tight. Can I exchange them for a bigger size?"],
-        ["W", "I'm sorry, sir, but we don't have that model in a larger size right now. Would you like a refund instead?"],
-        ["M", "Actually, I really like this design. When will you get more?"],
-        ["W", "We're expecting a delivery next Tuesday. I can put a pair aside for you if you like."],
-        ["M", "That would be great. I'll come back on Wednesday, then."],
-        ["W", "Sure. Just remember to bring your receipt with you."]
-      ],
-      "qs": [
-        {
-          "q": "What will the man probably do next week?",
-          "qtr": "男性は来週おそらく何をするか。",
-          "c": ["Return to the store for new shoes.", "Get his money back from the store.", "Choose a pair with a different design.", "Order a larger pair on the Internet."],
-          "exp": "店員が来週火曜日に入荷すると言い、取り置きを申し出たので、男性は「水曜日にまた来る」と答えている。デザインが気に入っているので返金も別デザインも選ばない。ネット注文の話はない。"
-        }
-      ],
-      "tr": "男：こんにちは。先週ここでこのランニングシューズを買ったんですが、きつすぎるんです。大きいサイズと交換できますか。\n女：申し訳ございませんが、そのモデルの大きいサイズは今ございません。代わりに返金はいかがですか。\n男：実はこのデザインがとても気に入っているんです。次はいつ入りますか。\n女：来週の火曜日に入荷の予定です。よろしければ1足お取り置きしておきます。\n男：それは助かります。では水曜日にまた来ます。\n女：かしこまりました。レシートを忘れずにお持ちください。"
-    },
-    {
-      "id": "g2-l-003",
-      "part": 1,
-      "lines": [
-        ["W", "Tom, are you busy tomorrow afternoon? I have a meeting with a client at two, but my son's school just called. He has a fever."],
-        ["M", "I hope he's OK. Do you want me to meet the client for you?"],
-        ["W", "Would you? I need to take him to the doctor tomorrow. All the documents are ready. They're in the blue folder on my desk."],
-        ["M", "No problem. Should I call you after the meeting?"],
-        ["W", "Yes, please. I'll have my phone with me all day."],
-        ["M", "Got it. Take care of your son."]
-      ],
-      "qs": [
-        {
-          "q": "Why can't the woman go to the meeting?",
-          "qtr": "女性はなぜ会議に行けないのか。",
-          "c": ["She has to look after her child.", "She has not prepared the documents.", "She must meet a different client.", "She has lost her phone somewhere."],
-          "exp": "息子が熱を出し、明日医者に連れて行かなければならないと言っている。書類は準備ができており、電話も一日中持っていると言うので2つ目と4つ目は誤り。別の顧客との予定は話していない。"
-        }
-      ],
-      "tr": "女：トム、明日の午後は忙しい？2時にお客さんと打ち合わせがあるんだけど、今息子の学校から電話があって、熱が出たの。\n男：大丈夫だといいね。代わりに僕がお客さんに会おうか。\n女：お願いできる？明日は息子を病院に連れて行かないといけないの。書類は全部準備できてる。机の上の青いファイルに入ってるわ。\n男：いいよ。打ち合わせの後で電話しようか。\n女：ええ、お願い。一日中電話を持っているから。\n男：わかった。息子さんを大事にね。"
-    },
-    {
-      "id": "g2-l-004",
-      "part": 1,
-      "lines": [
-        ["M", "I'd like to change my reservation. I'm booked for two nights from March 3rd, but my flight was canceled."],
-        ["W", "I'm sorry to hear that. When would you like to arrive instead?"],
-        ["M", "The airline put me on a flight the next day, so I'd like to check in on the 4th and leave on the 6th."],
-        ["W", "Let me check. Yes, we have a room, but the rate is a little higher."],
-        ["M", "That's fine. I don't really have a choice."],
-        ["W", "All right. I've changed your reservation and will e-mail you the details."]
-      ],
-      "qs": [
-        {
-          "q": "What will the man do?",
-          "qtr": "男性はどうするか。",
-          "c": ["Arrive at the hotel one day later.", "Stay at the hotel for fewer nights.", "Look for a hotel that is cheaper.", "Cancel his hotel reservation."],
-          "exp": "予約は3日から2泊だったが、飛行機が翌日の便になったので4日にチェックインして6日に出たいと言っている。泊数は2泊のままなので2つ目は誤り。料金が少し高くなっても構わないと言っており、別のホテル探しや取り消しはしない。"
-        }
-      ],
-      "tr": "男：予約を変更したいのですが。3月3日から2泊で予約していますが、飛行機が欠航になってしまって。\n女：それはお気の毒です。代わりにいつご到着なさいますか。\n男：航空会社が翌日の便に振り替えてくれたので、4日にチェックインして6日に出発したいんです。\n女：確認いたします。はい、お部屋がございますが、料金が少し高くなります。\n男：構いません。ほかにどうしようもないので。\n女：承知しました。ご予約を変更いたしましたので、詳細をメールでお送りします。"
-    },
-    {
-      "id": "g2-l-005",
-      "part": 1,
-      "lines": [
-        ["W", "You look great, Ken. Have you been exercising?"],
-        ["M", "Thanks, Sarah. I started riding my bike to work three months ago instead of driving."],
-        ["W", "Really? Isn't your office pretty far from your house?"],
-        ["M", "It's about ten kilometers, so it takes around forty minutes. But I save money on gas and parking."],
-        ["W", "That's smart. I'd like to try it, but I don't have a bike."],
-        ["M", "There's a shop near the station that rents bikes by the month. You could try that first."]
-      ],
-      "qs": [
-        {
-          "q": "What does the man suggest the woman do?",
-          "qtr": "男性は女性に何をするよう提案しているか。",
-          "c": ["Use a rental bike for a while.", "Drive to her office less often.", "Buy a bike at a shop by the station.", "Start walking to the station."],
-          "exp": "自転車を持っていないという女性に、男性は「駅の近くに月単位で自転車を貸す店がある。まずそれを試せば」と言っている。勧めたのは買うことではなく借りることなので3つ目は誤り。車の回数を減らすことや駅まで歩くことは提案していない。"
-        }
-      ],
-      "tr": "女：元気そうね、ケン。運動してるの？\n男：ありがとう、サラ。3か月前から、車じゃなくて自転車で通勤し始めたんだ。\n女：本当？会社は家からかなり遠いんじゃない？\n男：10キロくらいだから、40分ぐらいかかるよ。でもガソリン代と駐車代が浮くんだ。\n女：賢いわね。私もやってみたいけど、自転車を持っていないの。\n男：駅の近くに、月単位で自転車を貸してくれる店があるよ。まずはそれを試してみたら。"
-    },
-    {
-      "id": "g2-l-006",
-      "part": 1,
-      "lines": [
-        ["M", "Hi, Ms. Lee. Are you joining the park cleanup this Sunday?"],
-        ["W", "I'd like to, but I promised to visit my mother that day. What time does it start?"],
-        ["M", "Nine in the morning. It should be finished by noon."],
-        ["W", "Well, my mother lives nearby, so maybe I can help for the first hour and then go to her place."],
-        ["M", "That would be a big help. We still need people to pick up cans and bottles."],
-        ["W", "OK. I'll bring my own gloves, then."]
-      ],
-      "qs": [
-        {
-          "q": "What will the woman do on Sunday morning?",
-          "qtr": "女性は日曜日の朝に何をするか。",
-          "c": ["Help clean the park for a short time.", "Stay at the park until it is noon.", "Bring her mother to the park.", "Buy gloves for all the volunteers."],
-          "exp": "女性は「最初の1時間だけ手伝って、それから母の家に行く」と言っている。正午までいるわけではない。母親を連れてくる話はなく、手袋は自分の分を持ってくるだけ。"
-        }
-      ],
-      "tr": "男：こんにちは、リーさん。今度の日曜日の公園の清掃に参加しますか。\n女：参加したいんですけど、その日は母のところへ行く約束をしているんです。何時に始まりますか。\n男：朝9時です。お昼までには終わるはずです。\n女：そうですね、母は近くに住んでいるので、最初の1時間だけ手伝って、それから母の家に行けるかもしれません。\n男：それはとても助かります。缶やびんを拾う人がまだ足りないんです。\n女：わかりました。じゃあ、自分の手袋を持っていきますね。"
-    },
-    {
-      "id": "g2-l-007",
-      "part": 1,
-      "lines": [
-        ["W", "Welcome to Bella Pasta. Do you have a reservation?"],
-        ["M", "No, we don't. Is there a table for four?"],
-        ["W", "I'm afraid all our tables are full at the moment. The wait is about thirty minutes."],
-        ["M", "Thirty minutes? Our kids are really hungry. Can we order takeout instead?"],
-        ["W", "Of course. Here's a menu. If you order now, your food will be ready in about fifteen minutes."],
-        ["M", "Great. We'll eat in the park across the street, then."]
-      ],
-      "qs": [
-        {
-          "q": "What will the man's family probably do?",
-          "qtr": "男性の家族はおそらくどうするか。",
-          "c": ["Have their meal outdoors.", "Wait for a table inside.", "Go to another restaurant.", "Make a reservation for later."],
-          "exp": "30分待ちと聞いた男性は持ち帰りを注文し、「通りの向かいの公園で食べる」と言っている。店内で待つことも、別の店に行くことも、予約することもしない。"
-        }
-      ],
-      "tr": "女：ベラ・パスタへようこそ。ご予約はございますか。\n男：いいえ、していません。4人用のテーブルはありますか。\n女：申し訳ございませんが、ただいま満席でございます。30分ほどお待ちいただきます。\n男：30分ですか。子どもたちがとてもおなかをすかせているんです。代わりに持ち帰りを注文できますか。\n女：もちろんです。こちらがメニューです。今ご注文いただければ、15分ほどでご用意できます。\n男：よかった。じゃあ、通りの向かいの公園で食べます。"
-    },
-    {
-      "id": "g2-l-008",
-      "part": 1,
-      "lines": [
-        ["M", "Jessica, my computer keeps freezing. Do you know who I should talk to?"],
-        ["W", "The IT department, but they're very busy this week. They're moving everyone to the new software."],
-        ["M", "I see. The problem is, I have to send an important report this afternoon."],
-        ["W", "Why don't you use the laptop in the meeting room? Nobody's using it today."],
-        ["M", "Good idea. Do I need a password for it?"],
-        ["W", "Yes. Ask the manager. She has it."]
-      ],
-      "qs": [
-        {
-          "q": "What does the woman suggest the man do?",
-          "qtr": "女性は男性に何をするよう提案しているか。",
-          "c": ["Use another computer for now.", "Wait until the IT staff are free.", "Send his report tomorrow.", "Install the new software himself."],
-          "exp": "女性は「会議室のノートパソコンを使ったら」と提案している。IT部門は忙しいと言っただけで、待つようには勧めていない。報告書は今日の午後に送る必要がある。ソフトを自分で入れる話はない。"
-        }
-      ],
-      "tr": "男：ジェシカ、僕のパソコンが何度も固まるんだ。誰に相談すればいいかわかる？\n女：IT部門よ。でも今週はとても忙しいの。全員の新しいソフトへの切り替えをしているから。\n男：そうか。困ったことに、今日の午後に大事な報告書を送らないといけないんだ。\n女：会議室のノートパソコンを使ったら？今日は誰も使っていないわ。\n男：いい考えだ。パスワードはいるのかな。\n女：ええ。部長に聞いて。彼女が知っているわ。"
-    },
-    {
-      "id": "g2-l-009",
-      "part": 1,
-      "lines": [
-        ["W", "Honey, did you know the city is changing its garbage rules next month?"],
-        ["M", "No. What's changing?"],
-        ["W", "Plastic bottles will be collected on Wednesdays instead of Fridays. And we'll have to take the labels off before we put them out."],
-        ["M", "That sounds like a lot of work."],
-        ["W", "It's not so bad. Also, the city is going to give every home a free bin for food waste."],
-        ["M", "Oh, that's nice. We can use it for vegetable scraps, then."]
-      ],
-      "qs": [
-        {
-          "q": "What is one change to the city's garbage rules?",
-          "qtr": "市のごみの決まりの変更の1つは何か。",
-          "c": ["Bottles will be picked up on another day.", "Food waste will no longer be collected.", "Each home must buy a new garbage bin.", "Bottles must be washed before collection."],
-          "exp": "ペットボトルの回収日が金曜日から水曜日に変わると言っている。生ごみ用の容器が無料で配られるので、2つ目と3つ目は誤り。求められているのはラベルをはがすことで、洗うことではない。"
-        }
-      ],
-      "tr": "女：ねえ、市が来月ごみの決まりを変えるって知ってた？\n男：いや。何が変わるの？\n女：ペットボトルの回収が金曜日じゃなくて水曜日になるの。それに、出す前にラベルをはがさないといけないのよ。\n男：手間がかかりそうだね。\n女：そうでもないわ。それと、市が全部の家に生ごみ用の容器を無料で配ってくれるの。\n男：へえ、それはいいね。じゃあ野菜くずに使えるね。"
-    },
-    {
-      "id": "g2-l-010",
-      "part": 1,
-      "lines": [
-        ["M", "Mom, can I quit my piano lessons? I'd rather join the soccer team at school."],
-        ["W", "Hmm. You've been playing the piano for five years, Jake. Are you sure?"],
-        ["M", "Soccer practice is on Tuesdays and Thursdays. That's when I have my lessons."],
-        ["W", "What if I ask your teacher to move your lessons to Saturdays?"],
-        ["M", "That would work. Then I could do both."],
-        ["W", "All right. I'll call her tonight."]
-      ],
-      "qs": [
-        {
-          "q": "What will the woman do tonight?",
-          "qtr": "女性は今夜何をするか。",
-          "c": ["Contact her son's piano teacher.", "Take her son to soccer practice.", "Cancel her son's piano lessons.", "Ask the coach to change practice days."],
-          "exp": "母親はレッスンを土曜日に移してもらえるよう先生に頼むと言い、最後に「今夜彼女（先生）に電話する」と言っている。ピアノはやめずに続けるので3つ目は誤り。サッカーのコーチに頼む話はない。"
-        }
-      ],
-      "tr": "男：お母さん、ピアノのレッスンをやめてもいい？学校のサッカー部に入りたいんだ。\n女：うーん。ピアノを5年も続けてきたのよ、ジェイク。本当にいいの？\n男：サッカーの練習は火曜日と木曜日なんだ。ちょうどレッスンがある日なんだよ。\n女：先生に、レッスンを土曜日に変えてもらえないか頼んでみたらどう？\n男：それなら大丈夫。両方できるよ。\n女：わかった。今夜先生に電話するわね。"
-    },
-    {
-      "id": "g2-l-011",
-      "part": 2,
-      "lines": [
-        ["N", "Amy Clark is a university student who works part-time at a bakery near her home. When she was in high school, she often made cookies for her friends, using recipes that she had created herself. One day, she brought some to the bakery for her coworkers to try. The manager liked them so much that he asked her to bake them for the shop. Now, Amy's cookies are sold every weekend, and they usually sell out by noon. Amy hopes to open her own bakery after she graduates."]
-      ],
-      "qs": [
-        {
-          "q": "What happened after Amy brought cookies to the bakery?",
-          "qtr": "エイミーがパン屋にクッキーを持って行った後、何が起きたか。",
-          "c": ["Her manager wanted to sell them in the shop.", "Her coworkers asked her to teach them her recipes.", "She was offered a full-time job at the bakery.", "She decided to leave university to bake."],
-          "exp": "店長がクッキーをとても気に入り、店のために焼いてほしいと頼んだ。今は毎週末売られている。同僚がレシピを習いたがった、正社員になった、大学をやめた、とは言っていない。卒業後に店を開きたいと言っているので4つ目は誤り。"
-        }
-      ],
-      "tr": "エイミー・クラークは、家の近くのパン屋でアルバイトをしている大学生だ。高校生のころ、彼女は自分で考えたレシピで、よく友達にクッキーを作っていた。ある日、同僚に味見してもらおうと、彼女はクッキーをパン屋に持って行った。店長はそれをとても気に入り、店のために焼いてほしいと彼女に頼んだ。今ではエイミーのクッキーは毎週末に売られ、たいてい昼までに売り切れる。エイミーは卒業したら自分のパン屋を開きたいと思っている。"
-    },
-    {
-      "id": "g2-l-012",
-      "part": 2,
-      "lines": [
-        ["N", "Octopuses are known as some of the most intelligent animals in the sea. They have eight arms and can change the color of their skin to hide from enemies. Scientists have also seen octopuses use objects in clever ways. For example, some have been seen carrying shells and hiding inside them when danger comes near. In aquariums, octopuses have learned to open jars to get food. Because of this, some aquariums give their octopuses puzzles and toys to keep them from getting bored."]
-      ],
-      "qs": [
-        {
-          "q": "Why do some aquariums give their octopuses puzzles?",
-          "qtr": "一部の水族館はなぜタコにパズルを与えるのか。",
-          "c": ["To keep the animals interested.", "To find out which one is smartest.", "To teach them to change color.", "To help them find food in the sea."],
-          "exp": "最後の文に「退屈しないように」パズルやおもちゃを与えるとある。それを「動物が興味を持ち続けるように」と言い換えた選択肢が正解。どのタコがいちばん賢いか調べる、色の変え方を教える、という話はない。水族館の話なので海で食べ物を探すのも合わない。"
-        }
-      ],
-      "tr": "タコは海でもっとも賢い動物の一つとして知られている。8本の腕を持ち、敵から隠れるために皮膚の色を変えることができる。科学者たちは、タコが物を賢く使う様子も見てきた。たとえば、貝殻を持ち運び、危険が近づくとその中に隠れるタコが見られている。水族館では、タコはえさを取るためにびんのふたを開けることを覚えた。このため、タコが退屈しないように、パズルやおもちゃを与えている水族館もある。"
-    },
-    {
-      "id": "g2-l-013",
-      "part": 2,
-      "lines": [
-        ["N", "Attention, shoppers. Thank you for shopping at Greenway Supermarket. Today only, all fresh fruit is 20 percent off. Also, we will hold a cooking demonstration in front of the bakery section at 3 p.m. Our chef will show you how to make a simple summer salad, and you can taste it for free. Please note that our parking lot will be closed tomorrow morning for repairs. Customers who come by car are asked to use the city parking lot next to the library. Thank you."]
-      ],
-      "qs": [
-        {
-          "q": "What are customers asked to do tomorrow morning?",
-          "qtr": "客は明日の朝、何をするよう求められているか。",
-          "c": ["Leave their cars in a different place.", "Come to the store before 3 p.m.", "Buy fruit while it is on sale.", "Visit the bakery section for a salad."],
-          "exp": "明日の朝は店の駐車場が修理で閉まるので、車で来る客は図書館の隣の市営駐車場を使うよう求められている。果物の割引は今日だけ、料理の実演も今日の午後3時の話で、明日の朝のことではない。"
-        }
-      ],
-      "tr": "お客様にお知らせいたします。グリーンウェイ・スーパーマーケットをご利用いただき、ありがとうございます。本日に限り、生の果物はすべて2割引きです。また、午後3時からパン売り場の前で料理の実演を行います。シェフが簡単な夏のサラダの作り方をご紹介し、無料で試食していただけます。なお、明日の朝は修理のため当店の駐車場が閉鎖されますのでご注意ください。お車でお越しのお客様は、図書館の隣の市営駐車場をご利用ください。ありがとうございました。"
-    },
-    {
-      "id": "g2-l-014",
-      "part": 2,
-      "lines": [
-        ["N", "Before electric refrigerators became common, people had to find other ways to keep food cold. In the 19th century, workers in some cold areas cut large blocks of ice from frozen lakes during the winter. The ice was kept in special buildings called icehouses, where it was covered with sawdust to stop it from melting. Some of it was even sent by ship to warm countries. However, as electric refrigerators spread in the 20th century, this business gradually disappeared, and icehouses were no longer needed."]
-      ],
-      "qs": [
-        {
-          "q": "What was sawdust used for?",
-          "qtr": "おがくずは何のために使われたか。",
-          "c": ["To help the ice stay frozen longer.", "To make the ice easier to cut.", "To clean the ice before it was sold.", "To build the walls of the ships."],
-          "exp": "氷はおがくずで覆われ、溶けるのを防いでいた。これを「氷が長く凍ったままでいられるように」と言い換えた選択肢が正解。切りやすくする、きれいにする、船の壁を作る、とは言っていない。"
-        }
-      ],
-      "tr": "電気冷蔵庫が普及する前、人々は食べ物を冷たく保つほかの方法を見つけなければならなかった。19世紀には、寒い地域の労働者が冬の間に凍った湖から大きな氷のかたまりを切り出した。氷は氷室と呼ばれる特別な建物に保管され、溶けないようにおがくずで覆われた。その一部は、船で暖かい国にまで送られた。しかし、20世紀に電気冷蔵庫が広まるにつれて、この商売は次第に姿を消し、氷室も必要なくなった。"
-    },
-    {
-      "id": "g2-l-015",
-      "part": 2,
-      "lines": [
-        ["N", "Robert Hayes worked as an engineer for over 30 years. After he retired last year, he wanted to do something useful for his community. Now, every Saturday, he holds a free bicycle repair class at the local community center. Children and their parents bring broken bikes, and Robert shows them how to fix flat tires and adjust brakes. At first, only a few people came, but the class has become so popular that Robert is now looking for other volunteers to help him."]
-      ],
-      "qs": [
-        {
-          "q": "What is Robert trying to do now?",
-          "qtr": "ロバートは今、何をしようとしているか。",
-          "c": ["Find more people to help with his class.", "Open his own bicycle repair shop.", "Hold his class on weekdays as well.", "Go back to his job as an engineer."],
-          "exp": "教室の人気が高まったので、ロバートは今「手伝ってくれるほかのボランティアを探している」。店を開く、平日にも開く、仕事に戻る、という話はない。"
-        }
-      ],
-      "tr": "ロバート・ヘイズは30年以上エンジニアとして働いた。昨年退職した後、彼は地域のために何か役に立つことをしたいと考えた。今では毎週土曜日に、地元の公民館で無料の自転車修理教室を開いている。子どもたちと親が壊れた自転車を持ってきて、ロバートはパンクの直し方やブレーキの調整の仕方を教える。最初は数人しか来なかったが、教室はとても人気が出たので、ロバートは今、手伝ってくれるほかのボランティアを探している。"
-    },
-    {
-      "id": "g2-l-016",
-      "part": 2,
-      "lines": [
-        ["N", "Many people today spend most of the day sitting, whether they are at work, at school, or at home in front of a screen. Health experts warn that sitting for long periods without moving can lead to problems such as back pain and poor blood flow. To avoid this, many experts recommend standing up and moving around for a few minutes at least once an hour. Some offices now hold short exercise breaks, and some people set alarms on their phones to remind them to stand up."]
-      ],
-      "qs": [
-        {
-          "q": "What do many health experts recommend?",
-          "qtr": "多くの健康の専門家は何を勧めているか。",
-          "c": ["Taking short breaks to move regularly.", "Doing hard exercise every morning.", "Using smartphones less often at work.", "Buying special chairs for the office."],
-          "exp": "専門家は「少なくとも1時間に1回、数分間立ち上がって動き回る」ことを勧めている。それを「定期的に短い休憩を取って体を動かす」と言い換えた選択肢が正解。毎朝の激しい運動や特別ないすの話はない。スマートフォンは立ち上がる合図に使う例として出ているだけ。"
-        }
-      ],
-      "tr": "今日、多くの人は、職場でも学校でも、家で画面の前にいるときでも、一日の大半を座って過ごしている。健康の専門家は、動かずに長時間座っていると、腰痛や血行不良などの問題につながりかねないと警告している。これを避けるため、多くの専門家は、少なくとも1時間に1回は立ち上がって数分間動き回るよう勧めている。今では短い運動の休憩を取る職場もあり、立ち上がるのを忘れないよう携帯電話にアラームを設定する人もいる。"
-    },
-    {
-      "id": "g2-l-017",
-      "part": 2,
-      "lines": [
-        ["N", "Attention, passengers. The 10:45 express train to Lakeside has been delayed because of heavy snow along the line. We expect it to leave about forty minutes late, at around 11:25. Passengers who need to reach Lakeside sooner may take the local train leaving from Platform 3 at 11:00, although it will stop at every station. Passengers on the delayed express can get hot drinks free of charge at the café on the second floor. Please listen for further announcements. We apologize for the inconvenience."]
-      ],
-      "qs": [
-        {
-          "q": "What can passengers on the express train do?",
-          "qtr": "急行列車の乗客は何をすることができるか。",
-          "c": ["Get a free drink upstairs.", "Receive a refund for their tickets.", "Change to a bus at Platform 3.", "Take the express from Platform 3."],
-          "exp": "遅れている急行の乗客は「2階のカフェで温かい飲み物を無料でもらえる」。払い戻しの話はない。3番線から出るのはバスでも急行でもなく、各駅に止まる普通列車。"
-        }
-      ],
-      "tr": "乗客の皆様にお知らせします。10時45分発レイクサイド行きの急行列車は、沿線の大雪のため遅れています。発車は約40分遅れの11時25分ごろになる見込みです。レイクサイドに早く着く必要のあるお客様は、11時に3番線から発車する普通列車をご利用いただけますが、各駅に停車いたします。遅れている急行にご乗車のお客様は、2階のカフェで温かいお飲み物を無料でお受け取りいただけます。今後の放送にご注意ください。ご迷惑をおかけして申し訳ございません。"
-    },
-    {
-      "id": "g2-l-018",
-      "part": 2,
-      "lines": [
-        ["N", "In some cities, people have set up refrigerators on the street that anyone can use. These are called community fridges. People who have more food than they need, such as restaurants and local farmers, put it inside, and anyone who needs food can take it for free. Supporters say that community fridges help reduce food waste while also helping families who have trouble buying enough food. However, volunteers must check the fridges every day to make sure that the food inside is still safe to eat."]
-      ],
-      "qs": [
-        {
-          "q": "What must volunteers do?",
-          "qtr": "ボランティアは何をしなければならないか。",
-          "c": ["Make sure the food is in good condition.", "Cook meals for families in the area.", "Collect money from people who use them.", "Bring food from local farms every day."],
-          "exp": "最後の文に、ボランティアは毎日冷蔵庫を確認し、中の食べ物がまだ安全に食べられるか確かめなければならないとある。食べ物は無料なのでお金を集めることはない。料理を作る、農家から毎日運ぶ、という話はない。"
-        }
-      ],
-      "tr": "いくつかの都市では、誰でも使える冷蔵庫が通りに設置されている。これはコミュニティ冷蔵庫と呼ばれている。飲食店や地元の農家など、必要以上の食べ物を持っている人がそれを中に入れ、食べ物が必要な人は誰でも無料で持って行くことができる。支持する人々は、コミュニティ冷蔵庫は食品の無駄を減らすと同時に、十分な食べ物を買うのに苦労している家庭の助けにもなると言う。しかし、ボランティアは中の食べ物がまだ安全に食べられるか確かめるため、毎日冷蔵庫を確認しなければならない。"
-    },
-    {
-      "id": "g2-l-019",
-      "part": 2,
-      "lines": [
-        ["N", "Yuki is a high school student who spent last summer in Canada on a homestay program. Before she left, she was worried because she was not confident about speaking English. During the first week, she hardly talked with her host family. Then her host mother asked her to teach the family how to cook a Japanese dish. Yuki made curry and rice for them, and while they were cooking together, she found it easier to talk. By the end of her stay, she was chatting with them every evening."]
-      ],
-      "qs": [
-        {
-          "q": "What helped Yuki feel more comfortable speaking English?",
-          "qtr": "ユキが英語を話すのに慣れるのに役立ったのは何か。",
-          "c": ["Preparing a meal with her host family.", "Taking an English class in Canada.", "Talking with other students from Japan.", "Watching movies with her host family."],
-          "exp": "ホストマザーに日本料理を教えてほしいと頼まれ、一緒にカレーライスを作っているうちに話しやすくなった。英語の授業、日本人の生徒との会話、映画を見ることは言っていない。"
-        }
-      ],
-      "tr": "ユキは、昨年の夏にホームステイのプログラムでカナダに滞在した高校生だ。出発前、彼女は英語を話すことに自信がなく、不安だった。最初の1週間、彼女はホストファミリーとほとんど話さなかった。そんなとき、ホストマザーが家族に日本料理の作り方を教えてほしいと頼んだ。ユキは家族のためにカレーライスを作り、一緒に料理をしているうちに、話すのが楽になった。滞在の終わりには、毎晩家族とおしゃべりをするようになっていた。"
-    },
-    {
-      "id": "g2-l-020",
-      "part": 2,
-      "lines": [
-        ["N", "Farmers in many countries are now using drones, small flying machines that are controlled from the ground. Drones can take pictures of large fields from the sky, which allows farmers to quickly find areas where plants are not growing well. Some drones can also spray water or fertilizer on crops from the air. Because of this, farmers can save time and use fewer chemicals. However, drones are still expensive to buy, so some small farms share one drone with their neighbors."]
-      ],
-      "qs": [
-        {
-          "q": "Why do some small farms share drones?",
-          "qtr": "一部の小さな農場はなぜドローンを共有しているのか。",
-          "c": ["Drones cost a lot of money.", "Drones can only fly for a short time.", "Farmers find them hard to control.", "Drones are not allowed in some areas."],
-          "exp": "最後の文に、ドローンはまだ高価なので、近所と1台を共有する小さな農場もあるとある。飛行時間、操作の難しさ、規制については言っていない。"
-        }
-      ],
-      "tr": "今、多くの国の農家がドローンを使っている。ドローンとは、地上から操作する小型の飛行機械だ。ドローンは広い畑を空から撮影できるので、農家は作物の育ちが悪い場所をすばやく見つけられる。空から作物に水や肥料をまけるドローンもある。このため、農家は時間を節約し、使う薬剤を減らすことができる。しかし、ドローンはまだ高価なので、近所の農家と1台を共有している小さな農場もある。"
+     "q": "What does Mr. Harris tell Lisa to do?",
+     "qtr": "ハリス先生はリサに何をするように言っているか。",
+     "c": [
+      "Give him a letter from her parents.",
+      "Finish her report by this Friday.",
+      "See a doctor before next Monday.",
+      "Choose a different topic for her report."
+     ],
+     "exp": "先生は「病気について親からのメモを持ってきて」と言っている。提出は月曜日に延びたので2つ目は誤り。医者に行くことや題材の変更は話していない。司書に助けを求めることは勧めているが、選択肢にはない。"
     }
-  ]
+   ],
+   "tr": "女：すみません、ハリス先生。歴史のレポートがまだ終わっていません。金曜日ではなく月曜日に提出してもいいですか。\n男：うーん。時間が必要な理由があるのかな、リサ。\n女：今週3日間病気だったので、図書館に本を探しに行けなかったんです。\n男：なるほど。わかった、月曜日でいいよ。でも、病気についてご両親からのメモを持ってきてね。\n女：もちろんです。本当にありがとうございます。\n男：それから、情報を探すのに困ったら、司書の人に手伝ってもらうといいよ。"
+  },
+  {
+   "id": "g2-l-002",
+   "part": 1,
+   "lines": [
+    [
+     "M",
+     "Hi. I bought these running shoes here last week, but they're too tight. Can I exchange them for a bigger size?"
+    ],
+    [
+     "W",
+     "I'm sorry, sir, but we don't have that model in a larger size right now. Would you like a refund instead?"
+    ],
+    [
+     "M",
+     "Actually, I really like this design. When will you get more?"
+    ],
+    [
+     "W",
+     "We're expecting a delivery next Tuesday. I can put a pair aside for you if you like."
+    ],
+    [
+     "M",
+     "That would be great. I'll come back on Wednesday, then."
+    ],
+    [
+     "W",
+     "Sure. Just remember to bring your receipt with you."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What will the man probably do next week?",
+     "qtr": "男性は来週おそらく何をするか。",
+     "c": [
+      "Return to the store for new shoes.",
+      "Get his money back from the store.",
+      "Choose a pair with a different design.",
+      "Order a larger pair on the Internet."
+     ],
+     "exp": "店員が来週火曜日に入荷すると言い、取り置きを申し出たので、男性は「水曜日にまた来る」と答えている。デザインが気に入っているので返金も別デザインも選ばない。ネット注文の話はない。"
+    }
+   ],
+   "tr": "男：こんにちは。先週ここでこのランニングシューズを買ったんですが、きつすぎるんです。大きいサイズと交換できますか。\n女：申し訳ございませんが、そのモデルの大きいサイズは今ございません。代わりに返金はいかがですか。\n男：実はこのデザインがとても気に入っているんです。次はいつ入りますか。\n女：来週の火曜日に入荷の予定です。よろしければ1足お取り置きしておきます。\n男：それは助かります。では水曜日にまた来ます。\n女：かしこまりました。レシートを忘れずにお持ちください。"
+  },
+  {
+   "id": "g2-l-003",
+   "part": 1,
+   "lines": [
+    [
+     "W",
+     "Tom, are you busy tomorrow afternoon? I have a meeting with a client at two, but my son's school just called. He has a fever."
+    ],
+    [
+     "M",
+     "I hope he's OK. Do you want me to meet the client for you?"
+    ],
+    [
+     "W",
+     "Would you? I need to take him to the doctor tomorrow. All the documents are ready. They're in the blue folder on my desk."
+    ],
+    [
+     "M",
+     "No problem. Should I call you after the meeting?"
+    ],
+    [
+     "W",
+     "Yes, please. I'll have my phone with me all day."
+    ],
+    [
+     "M",
+     "Got it. Take care of your son."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "Why can't the woman go to the meeting?",
+     "qtr": "女性はなぜ会議に行けないのか。",
+     "c": [
+      "She has to look after her child.",
+      "She has not prepared the documents.",
+      "She must meet a different client.",
+      "She has lost her phone somewhere."
+     ],
+     "exp": "息子が熱を出し、明日医者に連れて行かなければならないと言っている。書類は準備ができており、電話も一日中持っていると言うので2つ目と4つ目は誤り。別の顧客との予定は話していない。"
+    }
+   ],
+   "tr": "女：トム、明日の午後は忙しい？2時にお客さんと打ち合わせがあるんだけど、今息子の学校から電話があって、熱が出たの。\n男：大丈夫だといいね。代わりに僕がお客さんに会おうか。\n女：お願いできる？明日は息子を病院に連れて行かないといけないの。書類は全部準備できてる。机の上の青いファイルに入ってるわ。\n男：いいよ。打ち合わせの後で電話しようか。\n女：ええ、お願い。一日中電話を持っているから。\n男：わかった。息子さんを大事にね。"
+  },
+  {
+   "id": "g2-l-004",
+   "part": 1,
+   "lines": [
+    [
+     "M",
+     "I'd like to change my reservation. I'm booked for two nights from March 3rd, but my flight was canceled."
+    ],
+    [
+     "W",
+     "I'm sorry to hear that. When would you like to arrive instead?"
+    ],
+    [
+     "M",
+     "The airline put me on a flight the next day, so I'd like to check in on the 4th and leave on the 6th."
+    ],
+    [
+     "W",
+     "Let me check. Yes, we have a room, but the rate is a little higher."
+    ],
+    [
+     "M",
+     "That's fine. I don't really have a choice."
+    ],
+    [
+     "W",
+     "All right. I've changed your reservation and will e-mail you the details."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What will the man do?",
+     "qtr": "男性はどうするか。",
+     "c": [
+      "Arrive at the hotel one day later.",
+      "Stay at the hotel for fewer nights.",
+      "Look for a hotel that is cheaper.",
+      "Cancel his hotel reservation."
+     ],
+     "exp": "予約は3日から2泊だったが、飛行機が翌日の便になったので4日にチェックインして6日に出たいと言っている。泊数は2泊のままなので2つ目は誤り。料金が少し高くなっても構わないと言っており、別のホテル探しや取り消しはしない。"
+    }
+   ],
+   "tr": "男：予約を変更したいのですが。3月3日から2泊で予約していますが、飛行機が欠航になってしまって。\n女：それはお気の毒です。代わりにいつご到着なさいますか。\n男：航空会社が翌日の便に振り替えてくれたので、4日にチェックインして6日に出発したいんです。\n女：確認いたします。はい、お部屋がございますが、料金が少し高くなります。\n男：構いません。ほかにどうしようもないので。\n女：承知しました。ご予約を変更いたしましたので、詳細をメールでお送りします。"
+  },
+  {
+   "id": "g2-l-005",
+   "part": 1,
+   "lines": [
+    [
+     "W",
+     "You look great, Ken. Have you been exercising?"
+    ],
+    [
+     "M",
+     "Thanks, Sarah. I started riding my bike to work three months ago instead of driving."
+    ],
+    [
+     "W",
+     "Really? Isn't your office pretty far from your house?"
+    ],
+    [
+     "M",
+     "It's about ten kilometers, so it takes around forty minutes. But I save money on gas and parking."
+    ],
+    [
+     "W",
+     "That's smart. I'd like to try it, but I don't have a bike."
+    ],
+    [
+     "M",
+     "There's a shop near the station that rents bikes by the month. You could try that first."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What does the man suggest the woman do?",
+     "qtr": "男性は女性に何をするよう提案しているか。",
+     "c": [
+      "Use a rental bike for a while.",
+      "Drive to her office less often.",
+      "Buy a bike at a shop by the station.",
+      "Start walking to the station."
+     ],
+     "exp": "自転車を持っていないという女性に、男性は「駅の近くに月単位で自転車を貸す店がある。まずそれを試せば」と言っている。勧めたのは買うことではなく借りることなので3つ目は誤り。車の回数を減らすことや駅まで歩くことは提案していない。"
+    }
+   ],
+   "tr": "女：元気そうね、ケン。運動してるの？\n男：ありがとう、サラ。3か月前から、車じゃなくて自転車で通勤し始めたんだ。\n女：本当？会社は家からかなり遠いんじゃない？\n男：10キロくらいだから、40分ぐらいかかるよ。でもガソリン代と駐車代が浮くんだ。\n女：賢いわね。私もやってみたいけど、自転車を持っていないの。\n男：駅の近くに、月単位で自転車を貸してくれる店があるよ。まずはそれを試してみたら。"
+  },
+  {
+   "id": "g2-l-006",
+   "part": 1,
+   "lines": [
+    [
+     "M",
+     "Hi, Ms. Lee. Are you joining the park cleanup this Sunday?"
+    ],
+    [
+     "W",
+     "I'd like to, but I promised to visit my mother that day. What time does it start?"
+    ],
+    [
+     "M",
+     "Nine in the morning. It should be finished by noon."
+    ],
+    [
+     "W",
+     "Well, my mother lives nearby, so maybe I can help for the first hour and then go to her place."
+    ],
+    [
+     "M",
+     "That would be a big help. We still need people to pick up cans and bottles."
+    ],
+    [
+     "W",
+     "OK. I'll bring my own gloves, then."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What will the woman do on Sunday morning?",
+     "qtr": "女性は日曜日の朝に何をするか。",
+     "c": [
+      "Help clean the park for a short time.",
+      "Stay at the park until it is noon.",
+      "Bring her mother to the park.",
+      "Buy gloves for all the volunteers."
+     ],
+     "exp": "女性は「最初の1時間だけ手伝って、それから母の家に行く」と言っている。正午までいるわけではない。母親を連れてくる話はなく、手袋は自分の分を持ってくるだけ。"
+    }
+   ],
+   "tr": "男：こんにちは、リーさん。今度の日曜日の公園の清掃に参加しますか。\n女：参加したいんですけど、その日は母のところへ行く約束をしているんです。何時に始まりますか。\n男：朝9時です。お昼までには終わるはずです。\n女：そうですね、母は近くに住んでいるので、最初の1時間だけ手伝って、それから母の家に行けるかもしれません。\n男：それはとても助かります。缶やびんを拾う人がまだ足りないんです。\n女：わかりました。じゃあ、自分の手袋を持っていきますね。"
+  },
+  {
+   "id": "g2-l-007",
+   "part": 1,
+   "lines": [
+    [
+     "W",
+     "Welcome to Bella Pasta. Do you have a reservation?"
+    ],
+    [
+     "M",
+     "No, we don't. Is there a table for four?"
+    ],
+    [
+     "W",
+     "I'm afraid all our tables are full at the moment. The wait is about thirty minutes."
+    ],
+    [
+     "M",
+     "Thirty minutes? Our kids are really hungry. Can we order takeout instead?"
+    ],
+    [
+     "W",
+     "Of course. Here's a menu. If you order now, your food will be ready in about fifteen minutes."
+    ],
+    [
+     "M",
+     "Great. We'll eat in the park across the street, then."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What will the man's family probably do?",
+     "qtr": "男性の家族はおそらくどうするか。",
+     "c": [
+      "Have their meal outdoors.",
+      "Wait for a table inside.",
+      "Go to another restaurant.",
+      "Make a reservation for later."
+     ],
+     "exp": "30分待ちと聞いた男性は持ち帰りを注文し、「通りの向かいの公園で食べる」と言っている。店内で待つことも、別の店に行くことも、予約することもしない。"
+    }
+   ],
+   "tr": "女：ベラ・パスタへようこそ。ご予約はございますか。\n男：いいえ、していません。4人用のテーブルはありますか。\n女：申し訳ございませんが、ただいま満席でございます。30分ほどお待ちいただきます。\n男：30分ですか。子どもたちがとてもおなかをすかせているんです。代わりに持ち帰りを注文できますか。\n女：もちろんです。こちらがメニューです。今ご注文いただければ、15分ほどでご用意できます。\n男：よかった。じゃあ、通りの向かいの公園で食べます。"
+  },
+  {
+   "id": "g2-l-008",
+   "part": 1,
+   "lines": [
+    [
+     "M",
+     "Jessica, my computer keeps freezing. Do you know who I should talk to?"
+    ],
+    [
+     "W",
+     "The IT department, but they're very busy this week. They're moving everyone to the new software."
+    ],
+    [
+     "M",
+     "I see. The problem is, I have to send an important report this afternoon."
+    ],
+    [
+     "W",
+     "Why don't you use the laptop in the meeting room? Nobody's using it today."
+    ],
+    [
+     "M",
+     "Good idea. Do I need a password for it?"
+    ],
+    [
+     "W",
+     "Yes. Ask the manager. She has it."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What does the woman suggest the man do?",
+     "qtr": "女性は男性に何をするよう提案しているか。",
+     "c": [
+      "Use another computer for now.",
+      "Wait until the IT staff are free.",
+      "Send his report tomorrow.",
+      "Install the new software himself."
+     ],
+     "exp": "女性は「会議室のノートパソコンを使ったら」と提案している。IT部門は忙しいと言っただけで、待つようには勧めていない。報告書は今日の午後に送る必要がある。ソフトを自分で入れる話はない。"
+    }
+   ],
+   "tr": "男：ジェシカ、僕のパソコンが何度も固まるんだ。誰に相談すればいいかわかる？\n女：IT部門よ。でも今週はとても忙しいの。全員の新しいソフトへの切り替えをしているから。\n男：そうか。困ったことに、今日の午後に大事な報告書を送らないといけないんだ。\n女：会議室のノートパソコンを使ったら？今日は誰も使っていないわ。\n男：いい考えだ。パスワードはいるのかな。\n女：ええ。部長に聞いて。彼女が知っているわ。"
+  },
+  {
+   "id": "g2-l-009",
+   "part": 1,
+   "lines": [
+    [
+     "W",
+     "Honey, did you know the city is changing its garbage rules next month?"
+    ],
+    [
+     "M",
+     "No. What's changing?"
+    ],
+    [
+     "W",
+     "Plastic bottles will be collected on Wednesdays instead of Fridays. And we'll have to take the labels off before we put them out."
+    ],
+    [
+     "M",
+     "That sounds like a lot of work."
+    ],
+    [
+     "W",
+     "It's not so bad. Also, the city is going to give every home a free bin for food waste."
+    ],
+    [
+     "M",
+     "Oh, that's nice. We can use it for vegetable scraps, then."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What is one change to the city's garbage rules?",
+     "qtr": "市のごみの決まりの変更の1つは何か。",
+     "c": [
+      "Bottles will be picked up on another day.",
+      "Food waste will no longer be collected.",
+      "Each home must buy a new garbage bin.",
+      "Bottles must be washed before collection."
+     ],
+     "exp": "ペットボトルの回収日が金曜日から水曜日に変わると言っている。生ごみ用の容器が無料で配られるので、2つ目と3つ目は誤り。求められているのはラベルをはがすことで、洗うことではない。"
+    }
+   ],
+   "tr": "女：ねえ、市が来月ごみの決まりを変えるって知ってた？\n男：いや。何が変わるの？\n女：ペットボトルの回収が金曜日じゃなくて水曜日になるの。それに、出す前にラベルをはがさないといけないのよ。\n男：手間がかかりそうだね。\n女：そうでもないわ。それと、市が全部の家に生ごみ用の容器を無料で配ってくれるの。\n男：へえ、それはいいね。じゃあ野菜くずに使えるね。"
+  },
+  {
+   "id": "g2-l-010",
+   "part": 1,
+   "lines": [
+    [
+     "M",
+     "Mom, can I quit my piano lessons? I'd rather join the soccer team at school."
+    ],
+    [
+     "W",
+     "Hmm. You've been playing the piano for five years, Jake. Are you sure?"
+    ],
+    [
+     "M",
+     "Soccer practice is on Tuesdays and Thursdays. That's when I have my lessons."
+    ],
+    [
+     "W",
+     "What if I ask your teacher to move your lessons to Saturdays?"
+    ],
+    [
+     "M",
+     "That would work. Then I could do both."
+    ],
+    [
+     "W",
+     "All right. I'll call her tonight."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What will the woman do tonight?",
+     "qtr": "女性は今夜何をするか。",
+     "c": [
+      "Contact her son's piano teacher.",
+      "Take her son to soccer practice.",
+      "Cancel her son's piano lessons.",
+      "Ask the coach to change practice days."
+     ],
+     "exp": "母親はレッスンを土曜日に移してもらえるよう先生に頼むと言い、最後に「今夜彼女（先生）に電話する」と言っている。ピアノはやめずに続けるので3つ目は誤り。サッカーのコーチに頼む話はない。"
+    }
+   ],
+   "tr": "男：お母さん、ピアノのレッスンをやめてもいい？学校のサッカー部に入りたいんだ。\n女：うーん。ピアノを5年も続けてきたのよ、ジェイク。本当にいいの？\n男：サッカーの練習は火曜日と木曜日なんだ。ちょうどレッスンがある日なんだよ。\n女：先生に、レッスンを土曜日に変えてもらえないか頼んでみたらどう？\n男：それなら大丈夫。両方できるよ。\n女：わかった。今夜先生に電話するわね。"
+  },
+  {
+   "id": "g2-l-011",
+   "part": 2,
+   "lines": [
+    [
+     "N",
+     "Amy Clark is a university student who works part-time at a bakery near her home. When she was in high school, she often made cookies for her friends, using recipes that she had created herself. One day, she brought some to the bakery for her coworkers to try. The manager liked them so much that he asked her to bake them for the shop. Now, Amy's cookies are sold every weekend, and they usually sell out by noon. Amy hopes to open her own bakery after she graduates."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What happened after Amy brought cookies to the bakery?",
+     "qtr": "エイミーがパン屋にクッキーを持って行った後、何が起きたか。",
+     "c": [
+      "Her manager wanted to sell them in the shop.",
+      "Her coworkers asked her to teach them her recipes.",
+      "She was offered a full-time job at the bakery.",
+      "She decided to leave university to bake."
+     ],
+     "exp": "店長がクッキーをとても気に入り、店のために焼いてほしいと頼んだ。今は毎週末売られている。同僚がレシピを習いたがった、正社員になった、大学をやめた、とは言っていない。卒業後に店を開きたいと言っているので4つ目は誤り。"
+    }
+   ],
+   "tr": "エイミー・クラークは、家の近くのパン屋でアルバイトをしている大学生だ。高校生のころ、彼女は自分で考えたレシピで、よく友達にクッキーを作っていた。ある日、同僚に味見してもらおうと、彼女はクッキーをパン屋に持って行った。店長はそれをとても気に入り、店のために焼いてほしいと彼女に頼んだ。今ではエイミーのクッキーは毎週末に売られ、たいてい昼までに売り切れる。エイミーは卒業したら自分のパン屋を開きたいと思っている。"
+  },
+  {
+   "id": "g2-l-012",
+   "part": 2,
+   "lines": [
+    [
+     "N",
+     "Octopuses are known as some of the most intelligent animals in the sea. They have eight arms and can change the color of their skin to hide from enemies. Scientists have also seen octopuses use objects in clever ways. For example, some have been seen carrying shells and hiding inside them when danger comes near. In aquariums, octopuses have learned to open jars to get food. Because of this, some aquariums give their octopuses puzzles and toys to keep them from getting bored."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "Why do some aquariums give their octopuses puzzles?",
+     "qtr": "一部の水族館はなぜタコにパズルを与えるのか。",
+     "c": [
+      "To keep the animals interested.",
+      "To find out which one is smartest.",
+      "To teach them to change color.",
+      "To help them find food in the sea."
+     ],
+     "exp": "最後の文に「退屈しないように」パズルやおもちゃを与えるとある。それを「動物が興味を持ち続けるように」と言い換えた選択肢が正解。どのタコがいちばん賢いか調べる、色の変え方を教える、という話はない。水族館の話なので海で食べ物を探すのも合わない。"
+    }
+   ],
+   "tr": "タコは海でもっとも賢い動物の一つとして知られている。8本の腕を持ち、敵から隠れるために皮膚の色を変えることができる。科学者たちは、タコが物を賢く使う様子も見てきた。たとえば、貝殻を持ち運び、危険が近づくとその中に隠れるタコが見られている。水族館では、タコはえさを取るためにびんのふたを開けることを覚えた。このため、タコが退屈しないように、パズルやおもちゃを与えている水族館もある。"
+  },
+  {
+   "id": "g2-l-013",
+   "part": 2,
+   "lines": [
+    [
+     "N",
+     "Attention, shoppers. Thank you for shopping at Greenway Supermarket. Today only, all fresh fruit is 20 percent off. Also, we will hold a cooking demonstration in front of the bakery section at 3 p.m. Our chef will show you how to make a simple summer salad, and you can taste it for free. Please note that our parking lot will be closed tomorrow morning for repairs. Customers who come by car are asked to use the city parking lot next to the library. Thank you."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What are customers asked to do tomorrow morning?",
+     "qtr": "客は明日の朝、何をするよう求められているか。",
+     "c": [
+      "Leave their cars in a different place.",
+      "Come to the store before 3 p.m.",
+      "Buy fruit while it is on sale.",
+      "Visit the bakery section for a salad."
+     ],
+     "exp": "明日の朝は店の駐車場が修理で閉まるので、車で来る客は図書館の隣の市営駐車場を使うよう求められている。果物の割引は今日だけ、料理の実演も今日の午後3時の話で、明日の朝のことではない。"
+    }
+   ],
+   "tr": "お客様にお知らせいたします。グリーンウェイ・スーパーマーケットをご利用いただき、ありがとうございます。本日に限り、生の果物はすべて2割引きです。また、午後3時からパン売り場の前で料理の実演を行います。シェフが簡単な夏のサラダの作り方をご紹介し、無料で試食していただけます。なお、明日の朝は修理のため当店の駐車場が閉鎖されますのでご注意ください。お車でお越しのお客様は、図書館の隣の市営駐車場をご利用ください。ありがとうございました。"
+  },
+  {
+   "id": "g2-l-014",
+   "part": 2,
+   "lines": [
+    [
+     "N",
+     "Before electric refrigerators became common, people had to find other ways to keep food cold. In the 19th century, workers in some cold areas cut large blocks of ice from frozen lakes during the winter. The ice was kept in special buildings called icehouses, where it was covered with sawdust to stop it from melting. Some of it was even sent by ship to warm countries. However, as electric refrigerators spread in the 20th century, this business gradually disappeared, and icehouses were no longer needed."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What was sawdust used for?",
+     "qtr": "おがくずは何のために使われたか。",
+     "c": [
+      "To help the ice stay frozen longer.",
+      "To make the ice easier to cut.",
+      "To clean the ice before it was sold.",
+      "To build the walls of the ships."
+     ],
+     "exp": "氷はおがくずで覆われ、溶けるのを防いでいた。これを「氷が長く凍ったままでいられるように」と言い換えた選択肢が正解。切りやすくする、きれいにする、船の壁を作る、とは言っていない。"
+    }
+   ],
+   "tr": "電気冷蔵庫が普及する前、人々は食べ物を冷たく保つほかの方法を見つけなければならなかった。19世紀には、寒い地域の労働者が冬の間に凍った湖から大きな氷のかたまりを切り出した。氷は氷室と呼ばれる特別な建物に保管され、溶けないようにおがくずで覆われた。その一部は、船で暖かい国にまで送られた。しかし、20世紀に電気冷蔵庫が広まるにつれて、この商売は次第に姿を消し、氷室も必要なくなった。"
+  },
+  {
+   "id": "g2-l-015",
+   "part": 2,
+   "lines": [
+    [
+     "N",
+     "Robert Hayes worked as an engineer for over 30 years. After he retired last year, he wanted to do something useful for his community. Now, every Saturday, he holds a free bicycle repair class at the local community center. Children and their parents bring broken bikes, and Robert shows them how to fix flat tires and adjust brakes. At first, only a few people came, but the class has become so popular that Robert is now looking for other volunteers to help him."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What is Robert trying to do now?",
+     "qtr": "ロバートは今、何をしようとしているか。",
+     "c": [
+      "Find more people to help with his class.",
+      "Open his own bicycle repair shop.",
+      "Hold his class on weekdays as well.",
+      "Go back to his job as an engineer."
+     ],
+     "exp": "教室の人気が高まったので、ロバートは今「手伝ってくれるほかのボランティアを探している」。店を開く、平日にも開く、仕事に戻る、という話はない。"
+    }
+   ],
+   "tr": "ロバート・ヘイズは30年以上エンジニアとして働いた。昨年退職した後、彼は地域のために何か役に立つことをしたいと考えた。今では毎週土曜日に、地元の公民館で無料の自転車修理教室を開いている。子どもたちと親が壊れた自転車を持ってきて、ロバートはパンクの直し方やブレーキの調整の仕方を教える。最初は数人しか来なかったが、教室はとても人気が出たので、ロバートは今、手伝ってくれるほかのボランティアを探している。"
+  },
+  {
+   "id": "g2-l-016",
+   "part": 2,
+   "lines": [
+    [
+     "N",
+     "Many people today spend most of the day sitting, whether they are at work, at school, or at home in front of a screen. Health experts warn that sitting for long periods without moving can lead to problems such as back pain and poor blood flow. To avoid this, many experts recommend standing up and moving around for a few minutes at least once an hour. Some offices now hold short exercise breaks, and some people set alarms on their phones to remind them to stand up."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What do many health experts recommend?",
+     "qtr": "多くの健康の専門家は何を勧めているか。",
+     "c": [
+      "Taking short breaks to move regularly.",
+      "Doing hard exercise every morning.",
+      "Using smartphones less often at work.",
+      "Buying special chairs for the office."
+     ],
+     "exp": "専門家は「少なくとも1時間に1回、数分間立ち上がって動き回る」ことを勧めている。それを「定期的に短い休憩を取って体を動かす」と言い換えた選択肢が正解。毎朝の激しい運動や特別ないすの話はない。スマートフォンは立ち上がる合図に使う例として出ているだけ。"
+    }
+   ],
+   "tr": "今日、多くの人は、職場でも学校でも、家で画面の前にいるときでも、一日の大半を座って過ごしている。健康の専門家は、動かずに長時間座っていると、腰痛や血行不良などの問題につながりかねないと警告している。これを避けるため、多くの専門家は、少なくとも1時間に1回は立ち上がって数分間動き回るよう勧めている。今では短い運動の休憩を取る職場もあり、立ち上がるのを忘れないよう携帯電話にアラームを設定する人もいる。"
+  },
+  {
+   "id": "g2-l-017",
+   "part": 2,
+   "lines": [
+    [
+     "N",
+     "Attention, passengers. The 10:45 express train to Lakeside has been delayed because of heavy snow along the line. We expect it to leave about forty minutes late, at around 11:25. Passengers who need to reach Lakeside sooner may take the local train leaving from Platform 3 at 11:00, although it will stop at every station. Passengers on the delayed express can get hot drinks free of charge at the café on the second floor. Please listen for further announcements. We apologize for the inconvenience."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What can passengers on the express train do?",
+     "qtr": "急行列車の乗客は何をすることができるか。",
+     "c": [
+      "Get a free drink upstairs.",
+      "Receive a refund for their tickets.",
+      "Change to a bus at Platform 3.",
+      "Take the express from Platform 3."
+     ],
+     "exp": "遅れている急行の乗客は「2階のカフェで温かい飲み物を無料でもらえる」。払い戻しの話はない。3番線から出るのはバスでも急行でもなく、各駅に止まる普通列車。"
+    }
+   ],
+   "tr": "乗客の皆様にお知らせします。10時45分発レイクサイド行きの急行列車は、沿線の大雪のため遅れています。発車は約40分遅れの11時25分ごろになる見込みです。レイクサイドに早く着く必要のあるお客様は、11時に3番線から発車する普通列車をご利用いただけますが、各駅に停車いたします。遅れている急行にご乗車のお客様は、2階のカフェで温かいお飲み物を無料でお受け取りいただけます。今後の放送にご注意ください。ご迷惑をおかけして申し訳ございません。"
+  },
+  {
+   "id": "g2-l-018",
+   "part": 2,
+   "lines": [
+    [
+     "N",
+     "In some cities, people have set up refrigerators on the street that anyone can use. These are called community fridges. People who have more food than they need, such as restaurants and local farmers, put it inside, and anyone who needs food can take it for free. Supporters say that community fridges help reduce food waste while also helping families who have trouble buying enough food. However, volunteers must check the fridges every day to make sure that the food inside is still safe to eat."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What must volunteers do?",
+     "qtr": "ボランティアは何をしなければならないか。",
+     "c": [
+      "Make sure the food is in good condition.",
+      "Cook meals for families in the area.",
+      "Collect money from people who use them.",
+      "Bring food from local farms every day."
+     ],
+     "exp": "最後の文に、ボランティアは毎日冷蔵庫を確認し、中の食べ物がまだ安全に食べられるか確かめなければならないとある。食べ物は無料なのでお金を集めることはない。料理を作る、農家から毎日運ぶ、という話はない。"
+    }
+   ],
+   "tr": "いくつかの都市では、誰でも使える冷蔵庫が通りに設置されている。これはコミュニティ冷蔵庫と呼ばれている。飲食店や地元の農家など、必要以上の食べ物を持っている人がそれを中に入れ、食べ物が必要な人は誰でも無料で持って行くことができる。支持する人々は、コミュニティ冷蔵庫は食品の無駄を減らすと同時に、十分な食べ物を買うのに苦労している家庭の助けにもなると言う。しかし、ボランティアは中の食べ物がまだ安全に食べられるか確かめるため、毎日冷蔵庫を確認しなければならない。"
+  },
+  {
+   "id": "g2-l-019",
+   "part": 2,
+   "lines": [
+    [
+     "N",
+     "Yuki is a high school student who spent last summer in Canada on a homestay program. Before she left, she was worried because she was not confident about speaking English. During the first week, she hardly talked with her host family. Then her host mother asked her to teach the family how to cook a Japanese dish. Yuki made curry and rice for them, and while they were cooking together, she found it easier to talk. By the end of her stay, she was chatting with them every evening."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What helped Yuki feel more comfortable speaking English?",
+     "qtr": "ユキが英語を話すのに慣れるのに役立ったのは何か。",
+     "c": [
+      "Preparing a meal with her host family.",
+      "Taking an English class in Canada.",
+      "Talking with other students from Japan.",
+      "Watching movies with her host family."
+     ],
+     "exp": "ホストマザーに日本料理を教えてほしいと頼まれ、一緒にカレーライスを作っているうちに話しやすくなった。英語の授業、日本人の生徒との会話、映画を見ることは言っていない。"
+    }
+   ],
+   "tr": "ユキは、昨年の夏にホームステイのプログラムでカナダに滞在した高校生だ。出発前、彼女は英語を話すことに自信がなく、不安だった。最初の1週間、彼女はホストファミリーとほとんど話さなかった。そんなとき、ホストマザーが家族に日本料理の作り方を教えてほしいと頼んだ。ユキは家族のためにカレーライスを作り、一緒に料理をしているうちに、話すのが楽になった。滞在の終わりには、毎晩家族とおしゃべりをするようになっていた。"
+  },
+  {
+   "id": "g2-l-020",
+   "part": 2,
+   "lines": [
+    [
+     "N",
+     "Farmers in many countries are now using drones, small flying machines that are controlled from the ground. Drones can take pictures of large fields from the sky, which allows farmers to quickly find areas where plants are not growing well. Some drones can also spray water or fertilizer on crops from the air. Because of this, farmers can save time and use fewer chemicals. However, drones are still expensive to buy, so some small farms share one drone with their neighbors."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "Why do some small farms share drones?",
+     "qtr": "一部の小さな農場はなぜドローンを共有しているのか。",
+     "c": [
+      "Drones cost a lot of money.",
+      "Drones can only fly for a short time.",
+      "Farmers find them hard to control.",
+      "Drones are not allowed in some areas."
+     ],
+     "exp": "最後の文に、ドローンはまだ高価なので、近所と1台を共有する小さな農場もあるとある。飛行時間、操作の難しさ、規制については言っていない。"
+    }
+   ],
+   "tr": "今、多くの国の農家がドローンを使っている。ドローンとは、地上から操作する小型の飛行機械だ。ドローンは広い畑を空から撮影できるので、農家は作物の育ちが悪い場所をすばやく見つけられる。空から作物に水や肥料をまけるドローンもある。このため、農家は時間を節約し、使う薬剤を減らすことができる。しかし、ドローンはまだ高価なので、近所の農家と1台を共有している小さな農場もある。"
+  },
+  {
+   "id": "g2-l-021",
+   "part": 1,
+   "lines": [
+    [
+     "W",
+     "Kevin, could you do me a favor? Could you work my shift at the front desk this Saturday?"
+    ],
+    [
+     "M",
+     "This Saturday? I was planning to visit my parents. What's up?"
+    ],
+    [
+     "W",
+     "My sister is getting married, and I just found out the time of the ceremony was changed to Saturday morning."
+    ],
+    [
+     "M",
+     "Oh, I see. Well, I could visit my parents on Sunday instead. Would you take my Sunday shift, then?"
+    ],
+    [
+     "W",
+     "Sure, no problem. Thanks a lot, Kevin. I'll tell the manager about it today."
+    ],
+    [
+     "M",
+     "Great. Congratulations to your sister, by the way."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What will the man probably do on Sunday?",
+     "qtr": "男性は日曜日におそらく何をするか。",
+     "c": [
+      "Go to see his parents.",
+      "Work at the front desk.",
+      "Attend a wedding ceremony.",
+      "Talk with the manager."
+     ],
+     "exp": "女性の土曜のシフトを代わる代わりに、男性は「両親の家へは日曜に行ける」と言い、日曜のシフトを女性に頼んでいる。受付で働くのは土曜日。結婚式に出るのは女性。店長に話すのも女性なので誤り。"
+    }
+   ],
+   "tr": "女：ケビン、お願いがあるんだけど。今週の土曜日、受付のシフトを代わってもらえない？\n男：今週の土曜？両親の家に行くつもりだったんだ。どうしたの？\n女：姉が結婚するんだけど、式の時間が土曜の朝に変わったってわかったばかりなの。\n男：ああ、なるほど。じゃあ、両親のところへは日曜に行けばいいか。代わりに僕の日曜のシフトに入ってくれる？\n女：もちろん、大丈夫。本当にありがとう、ケビン。今日店長に伝えておくね。\n男：よかった。ところで、お姉さんにおめでとうって伝えて。"
+  },
+  {
+   "id": "g2-l-022",
+   "part": 1,
+   "lines": [
+    [
+     "M",
+     "Excuse me. I think I left my umbrella on the train this morning. Has anyone found one?"
+    ],
+    [
+     "W",
+     "Let me check. What does it look like, and which train were you on?"
+    ],
+    [
+     "M",
+     "It's a long black umbrella with a wooden handle. I took the 8:15 train from Oakdale."
+    ],
+    [
+     "W",
+     "Hmm, we don't have it here. Items found on that line are sent to the main office at Central Station."
+    ],
+    [
+     "M",
+     "I see. Is that office open today?"
+    ],
+    [
+     "W",
+     "Yes, until six. You'll need to show some kind of ID there."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What will the man probably do next?",
+     "qtr": "男性は次におそらく何をするか。",
+     "c": [
+      "Go to the office at Central Station.",
+      "Take the 8:15 train again tomorrow.",
+      "Buy a new umbrella at the station.",
+      "Wait for the office to call him."
+     ],
+     "exp": "その路線の忘れ物は中央駅の本部事務所に送られると言われ、男性は今日開いているかを確かめているので、そこへ行くと考えられる。8時15分の電車は今朝乗った電車。新しい傘を買う、事務所からの連絡を待つ、という話はない。"
+    }
+   ],
+   "tr": "男：すみません。今朝、電車に傘を忘れたと思うんです。だれか見つけていませんか。\n女：確認しますね。どんな傘で、どの電車に乗っていましたか。\n男：木の持ち手のついた、黒い長い傘です。オークデール発8時15分の電車に乗りました。\n女：うーん、ここにはありませんね。その路線で見つかった物は中央駅の本部事務所に送られるんです。\n男：そうですか。その事務所は今日開いていますか。\n女：はい、6時までです。そこでは何か身分証明書を見せる必要があります。"
+  },
+  {
+   "id": "g2-l-023",
+   "part": 1,
+   "lines": [
+    [
+     "W",
+     "Hello, this is Megan Porter. I have an appointment with Dr. Klein tomorrow at three, but I need to change it."
+    ],
+    [
+     "M",
+     "Certainly, Ms. Porter. Is there a day that works better for you?"
+    ],
+    [
+     "W",
+     "Any day next week would be fine, but it has to be after five because of my job."
+    ],
+    [
+     "M",
+     "Let's see. I'm afraid Dr. Klein doesn't work in the evenings. But Dr. Ortiz is free at 5:30 next Thursday."
+    ],
+    [
+     "W",
+     "That's fine. I don't mind seeing a different dentist."
+    ],
+    [
+     "M",
+     "All right. Please come ten minutes early to fill out a form."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What will the woman do next Thursday?",
+     "qtr": "女性は来週の木曜日に何をするか。",
+     "c": [
+      "See a different dentist.",
+      "Meet Dr. Klein at three.",
+      "Visit the office before five.",
+      "Call to change the time again."
+     ],
+     "exp": "クライン先生は夕方の診察をしないので、オルティス先生の木曜5時半の枠を勧められ、女性は「別の歯医者でもかまわない」と受けている。クライン先生の3時は明日の予約で、変更したもの。仕事のため5時より後でなければならない。再び時間を変えるとは言っていない。"
+    }
+   ],
+   "tr": "女：もしもし、メーガン・ポーターです。明日3時にクライン先生の予約があるのですが、変更したいんです。\n男：かしこまりました、ポーター様。ご都合のよい日はありますか。\n女：来週ならどの日でも大丈夫ですが、仕事の関係で5時より後でないといけないんです。\n男：ええと、あいにくクライン先生は夕方は診察をしていないんです。でも、オルティス先生なら来週木曜の5時半が空いています。\n女：それで大丈夫です。別の歯医者さんでもかまいません。\n男：承知しました。用紙に記入していただくので、10分早く来てください。"
+  },
+  {
+   "id": "g2-l-024",
+   "part": 1,
+   "lines": [
+    [
+     "M",
+     "Sophie, Grandma's 80th birthday is next month. Do you have any ideas for a present?"
+    ],
+    [
+     "W",
+     "How about a photo album? We could put in pictures from when she was young."
+    ],
+    [
+     "M",
+     "That's a nice idea, but she already has lots of albums. She says she has no room for more things."
+    ],
+    [
+     "W",
+     "Then why don't we take her somewhere special? She's always talked about visiting the flower garden in Hillsborough."
+    ],
+    [
+     "M",
+     "Good thinking. We could all go together and have lunch there, too."
+    ],
+    [
+     "W",
+     "Great. I'll look up the opening hours online."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What will the family probably give the grandmother?",
+     "qtr": "家族はおそらく祖母に何を贈るか。",
+     "c": [
+      "A day out at a garden.",
+      "A new photo album.",
+      "A large box of flowers.",
+      "A dinner party at home."
+     ],
+     "exp": "アルバムはもう十分あり、物を置く場所もないと言われたので、娘は祖母が行きたがっていたヒルズボロの花の庭園へ連れて行くことを提案し、父も賛成している。アルバムは断られた案。花そのものを贈る話や、家での夕食会の話はない。"
+    }
+   ],
+   "tr": "男：ソフィー、来月はおばあちゃんの80歳の誕生日だね。プレゼントに何かいい考えはあるかな。\n女：アルバムはどう？おばあちゃんが若いころの写真を入れられるよ。\n男：いい考えだけど、アルバムはもうたくさん持っているんだ。これ以上物を置く場所がないって言っているよ。\n女：じゃあ、どこか特別な所に連れて行くのはどう？ヒルズボロの花の庭園に行きたいって、ずっと話していたよね。\n男：いいね。みんなで一緒に行って、そこでお昼も食べられるね。\n女：よかった。開いている時間をネットで調べておくね。"
+  },
+  {
+   "id": "g2-l-025",
+   "part": 1,
+   "lines": [
+    [
+     "W",
+     "Mr. Ford, is it too late to join the brass band? I'd love to play the trumpet."
+    ],
+    [
+     "M",
+     "Not at all, Naomi. But we're getting ready for a contest in June, so we practice every day after school."
+    ],
+    [
+     "W",
+     "Every day? I have a part-time job on Tuesdays and Thursdays."
+    ],
+    [
+     "M",
+     "Hmm. Then it might be better to join after the contest. In the meantime, you could come and watch us practice."
+    ],
+    [
+     "W",
+     "OK. Could I try the trumpet when I visit?"
+    ],
+    [
+     "M",
+     "Sure. One of the older students can show you how to hold it."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What does Mr. Ford suggest Naomi do?",
+     "qtr": "フォード先生はナオミに何をするよう提案しているか。",
+     "c": [
+      "Watch the band practice for now.",
+      "Quit her part-time job soon.",
+      "Play in the contest in June.",
+      "Choose a different instrument."
+     ],
+     "exp": "毎日練習があるがナオミは火・木にアルバイトがあるので、先生はコンクール後の入部を勧め、それまでは練習を見に来るよう言っている。アルバイトをやめるようには言っていない。コンクールの後に入るので6月の出場は誤り。楽器を変える話はない。"
+    }
+   ],
+   "tr": "女：フォード先生、吹奏楽部に入るにはもう遅いですか。トランペットを吹いてみたいんです。\n男：全然そんなことはないよ、ナオミ。でも6月のコンクールに向けて準備しているから、放課後は毎日練習があるんだ。\n女：毎日ですか。私、火曜と木曜はアルバイトがあるんです。\n男：うーん。それならコンクールが終わってから入るほうがいいかもしれないね。それまでは練習を見に来るといいよ。\n女：わかりました。見に行ったとき、トランペットを吹いてみてもいいですか。\n男：もちろん。上級生が持ち方を教えてくれるよ。"
+  },
+  {
+   "id": "g2-l-026",
+   "part": 1,
+   "lines": [
+    [
+     "M",
+     "Hi. I'd like to borrow these books, please."
+    ],
+    [
+     "W",
+     "I'm sorry, but you can only borrow ten books at a time. You have twelve."
+    ],
+    [
+     "M",
+     "Oh, I didn't know that. They're all for a research project. Can I take them all somehow?"
+    ],
+    [
+     "W",
+     "You could ask a family member with a library card to borrow two of them for you."
+    ],
+    [
+     "M",
+     "My brother has a card, but he's at work now. I'll take ten today and come back with him tomorrow."
+    ],
+    [
+     "W",
+     "Good idea. I can keep the other two at the desk until then."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What will the man do tomorrow?",
+     "qtr": "男性は明日何をするか。",
+     "c": [
+      "Come back with his brother.",
+      "Return all twelve books.",
+      "Make a new library card.",
+      "Finish his research project."
+     ],
+     "exp": "一度に借りられるのは10冊までなので、男性は今日10冊借り、明日、図書館カードを持っている兄弟と一緒に来て残りの2冊を借りると言っている。本を返す、新しいカードを作る、研究を終える、とは言っていない。"
+    }
+   ],
+   "tr": "男：こんにちは。この本を借りたいのですが。\n女：申し訳ありませんが、一度に借りられるのは10冊までです。12冊ありますね。\n男：あ、知りませんでした。全部、研究課題に使うんです。何とか全部借りられませんか。\n女：図書館カードをお持ちのご家族に、2冊を借りてもらうという方法がありますよ。\n男：兄がカードを持っていますが、今は仕事中なんです。今日は10冊借りて、明日兄と一緒に来ます。\n女：いい考えですね。それまで残りの2冊はカウンターで取っておきますよ。"
+  },
+  {
+   "id": "g2-l-027",
+   "part": 1,
+   "lines": [
+    [
+     "W",
+     "Hi, Mr. Lopez. I'm going to Spain on vacation for two weeks. Could you water my plants while I'm away?"
+    ],
+    [
+     "M",
+     "Sure, Ms. Bell. How often do they need water?"
+    ],
+    [
+     "W",
+     "The ones on the balcony need water every two days, but the ones inside only need it once a week."
+    ],
+    [
+     "M",
+     "No problem. Should I come in through the front door?"
+    ],
+    [
+     "W",
+     "Yes. I'll leave a key in your mailbox on Friday morning before I leave."
+    ],
+    [
+     "M",
+     "All right. Have a wonderful trip."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "How often should the man water the plants on the balcony?",
+     "qtr": "男性はベランダの植物にどのくらいの間隔で水をやればよいか。",
+     "c": [
+      "Every other day.",
+      "Once a week.",
+      "Every morning.",
+      "Twice a month."
+     ],
+     "exp": "ベランダの植物は「2日ごとに」水が必要だと言っている。every two days を every other day（1日おきに）と言い換えた選択肢が正解。週に1回は室内の植物。毎朝、月に2回はどちらも合わない。"
+    }
+   ],
+   "tr": "女：こんにちは、ロペスさん。休暇で2週間スペインに行くんです。留守の間、植物に水をやっていただけませんか。\n男：いいですよ、ベルさん。どのくらいの間隔で水をやればいいですか。\n女：ベランダのものは2日ごとに水が必要ですが、室内のものは週に1回で大丈夫です。\n男：わかりました。玄関から入ればいいですか。\n女：はい。金曜の朝、出かける前にお宅の郵便受けに鍵を入れておきます。\n男：了解です。すてきな旅を。"
+  },
+  {
+   "id": "g2-l-028",
+   "part": 1,
+   "lines": [
+    [
+     "M",
+     "Linda, have you signed up for the computer skills seminar next month?"
+    ],
+    [
+     "W",
+     "Not yet. I heard it's only for people who joined the company this year."
+    ],
+    [
+     "M",
+     "That was true last year, but now anyone can join. I'm going to learn how to make better charts for our reports."
+    ],
+    [
+     "W",
+     "Really? I'd like to go, too. How do I sign up?"
+    ],
+    [
+     "M",
+     "You have to fill out a form on the company website by Friday. There are only twenty seats."
+    ],
+    [
+     "W",
+     "Then I'd better do it right after lunch."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What will the woman do after lunch?",
+     "qtr": "女性は昼食の後に何をするか。",
+     "c": [
+      "Apply for the seminar online.",
+      "Make charts for a report.",
+      "Ask her boss for permission.",
+      "Teach a computer class."
+     ],
+     "exp": "申し込みは金曜までに会社のウェブサイトで用紙に記入する必要があり、席も20しかないと聞いて、女性は「昼食後すぐにやる」と言っている。グラフ作りはセミナーで男性が学びたいこと。上司の許可や授業を教える話はない。"
+    }
+   ],
+   "tr": "男：リンダ、来月のパソコン技能セミナーにはもう申し込んだ？\n女：まだよ。今年入社した人だけが対象だって聞いたけど。\n男：それは去年の話で、今はだれでも参加できるんだ。僕は報告書用にもっといいグラフの作り方を学ぶつもりだよ。\n女：本当？私も行きたいな。どうやって申し込むの？\n男：金曜までに会社のウェブサイトで用紙に記入しないといけないんだ。席は20しかないよ。\n女：じゃあ、昼食の後すぐにやっておかないと。"
+  },
+  {
+   "id": "g2-l-029",
+   "part": 1,
+   "lines": [
+    [
+     "W",
+     "Honey, where should we go this summer? I was thinking about the beach again."
+    ],
+    [
+     "M",
+     "We went to the beach last year. How about camping in the mountains? It's cooler there."
+    ],
+    [
+     "W",
+     "But we don't have any camping equipment, and it's expensive to buy."
+    ],
+    [
+     "M",
+     "My friend Greg has a tent and sleeping bags. I'm sure he'll lend them to us."
+    ],
+    [
+     "W",
+     "Well, if we don't have to buy anything, let's try it."
+    ],
+    [
+     "M",
+     "Great. I'll call him tonight."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "Why was the woman worried about going camping?",
+     "qtr": "女性はなぜキャンプに行くことを心配していたか。",
+     "c": [
+      "Buying the equipment would cost a lot.",
+      "It would be too cold in the mountains.",
+      "Greg would not be able to come with them.",
+      "They had already gone camping last year."
+     ],
+     "exp": "女性は「キャンプ用品を持っておらず、買うと高い」と言っている。山は「涼しい」と言われているだけで寒すぎるとは言っていない。グレッグは道具を貸してくれる友人で、一緒に行く話ではない。去年行ったのは海。"
+    }
+   ],
+   "tr": "女：ねえ、この夏はどこに行こうか。また海はどうかなって思っていたんだけど。\n男：海は去年行ったよ。山でキャンプはどう？向こうのほうが涼しいよ。\n女：でも、キャンプ用品が何もないし、買うと高いよ。\n男：友達のグレッグがテントと寝袋を持っているんだ。きっと貸してくれるよ。\n女：まあ、何も買わなくていいなら、やってみようか。\n男：よかった。今夜彼に電話するよ。"
+  },
+  {
+   "id": "g2-l-030",
+   "part": 1,
+   "lines": [
+    [
+     "M",
+     "Ms. Wong, I'm thinking about entering the English speech contest. Do you think I'm ready?"
+    ],
+    [
+     "W",
+     "Of course, Ryan. Your English has improved a lot. What will your speech be about?"
+    ],
+    [
+     "M",
+     "I want to talk about my experience volunteering at a hospital. But my speech is too long right now."
+    ],
+    [
+     "W",
+     "How long is it?"
+    ],
+    [
+     "M",
+     "About seven minutes, but the limit is five."
+    ],
+    [
+     "W",
+     "Bring it to me tomorrow, and we can decide together which parts to cut."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What is Ryan's problem?",
+     "qtr": "ライアンの問題は何か。",
+     "c": [
+      "His speech is longer than allowed.",
+      "He cannot choose a topic to talk about.",
+      "His English is not good enough yet.",
+      "He missed the deadline for the contest."
+     ],
+     "exp": "スピーチが約7分あるが、制限は5分だと言っている。話題は病院でのボランティア経験に決まっている。先生は英語がとても上達したと言っている。締め切りを過ぎた話はない。"
+    }
+   ],
+   "tr": "男：ウォン先生、英語スピーチコンテストに出ようかと考えているんです。準備はできていると思いますか。\n女：もちろんよ、ライアン。英語がとても上達したもの。スピーチは何についてにするの？\n男：病院でボランティアをした経験について話したいんです。でも、今のままだとスピーチが長すぎて。\n女：どのくらいの長さなの？\n男：7分くらいですが、制限は5分なんです。\n女：明日持ってきてね。どの部分を削るか一緒に決めましょう。"
+  },
+  {
+   "id": "g2-l-031",
+   "part": 1,
+   "lines": [
+    [
+     "W",
+     "Hi. My bicycle makes a strange noise when I use the brakes. Could you take a look at it?"
+    ],
+    [
+     "M",
+     "Sure. It looks like the brake pads are worn out. We'll need to replace them."
+    ],
+    [
+     "W",
+     "How long will that take? I need my bike to get to work tomorrow."
+    ],
+    [
+     "M",
+     "We're pretty busy today, so it won't be ready until tomorrow afternoon. But we can lend you a bike until then."
+    ],
+    [
+     "W",
+     "Oh, that would be very helpful. Is there a charge for that?"
+    ],
+    [
+     "M",
+     "No, it's free for repair customers."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What will the woman probably do tomorrow morning?",
+     "qtr": "女性は明日の朝おそらく何をするか。",
+     "c": [
+      "Ride a borrowed bike to work.",
+      "Pick up her own bicycle.",
+      "Take a bus to her office.",
+      "Replace the brake pads herself."
+     ],
+     "exp": "修理は明日の午後までかかるが、それまで自転車を無料で貸すと言われ、女性は喜んでいる。明日の朝はその借りた自転車で通勤すると考えられる。自分の自転車ができるのは明日の午後。バスや自分で部品を替える話はない。"
+    }
+   ],
+   "tr": "女：こんにちは。ブレーキをかけると自転車が変な音を立てるんです。見ていただけますか。\n男：いいですよ。ブレーキパッドがすり減っているようですね。交換する必要があります。\n女：どのくらいかかりますか。明日、仕事に行くのに自転車が要るんです。\n男：今日はかなり混んでいるので、明日の午後までできません。でも、それまで自転車をお貸しできますよ。\n女：まあ、それはとても助かります。料金はかかりますか。\n男：いいえ、修理のお客様は無料です。"
+  },
+  {
+   "id": "g2-l-032",
+   "part": 1,
+   "lines": [
+    [
+     "M",
+     "Hello. I'm interested in joining this gym. How much is the monthly fee?"
+    ],
+    [
+     "W",
+     "It's 60 dollars a month. That lets you use the gym any time from 6 a.m. to 11 p.m."
+    ],
+    [
+     "M",
+     "Hmm, that's a little expensive. I can only come on weekday mornings anyway."
+    ],
+    [
+     "W",
+     "In that case, our morning plan might suit you. It's 35 dollars, and you can come before noon on weekdays."
+    ],
+    [
+     "M",
+     "That sounds perfect. Can I try it before I decide?"
+    ],
+    [
+     "W",
+     "Yes, you can use the gym for free today. Just fill out this form first."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "Why does the woman suggest the morning plan?",
+     "qtr": "女性はなぜ朝のプランを勧めているか。",
+     "c": [
+      "It fits the times the man can come.",
+      "It includes lessons with a trainer.",
+      "It lets members come on weekends.",
+      "It is cheaper than other gyms nearby."
+     ],
+     "exp": "男性が「どうせ平日の朝しか来られない」と言ったので、女性は平日の正午前に使える朝のプランを勧めている。トレーナーのレッスンの話はない。朝のプランは平日のみ。ほかのジムとの値段の比較はしていない。"
+    }
+   ],
+   "tr": "男：こんにちは。このジムに入会したいと思っているんですが、月会費はいくらですか。\n女：月60ドルです。午前6時から午後11時まで、いつでもご利用いただけます。\n男：うーん、少し高いですね。どうせ平日の朝しか来られないんです。\n女：それでしたら、朝のプランが合うかもしれません。35ドルで、平日の正午前に来られます。\n男：それはぴったりですね。決める前に試すことはできますか。\n女：はい、今日は無料でジムをご利用いただけます。まずこの用紙にご記入ください。"
+  },
+  {
+   "id": "g2-l-033",
+   "part": 1,
+   "lines": [
+    [
+     "W",
+     "Jake, I've started taking a cooking class at the community center. You should come, too."
+    ],
+    [
+     "M",
+     "Me? I can't even cook rice. I always buy my meals at the convenience store."
+    ],
+    [
+     "W",
+     "That's exactly why you should come. It's for beginners, and the teacher is really patient."
+    ],
+    [
+     "M",
+     "Hmm. When is it?"
+    ],
+    [
+     "W",
+     "Every Wednesday evening at seven. And you get to eat everything you make."
+    ],
+    [
+     "M",
+     "I work late on Wednesdays, but I'll ask my boss if I can leave early next week."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What will Jake probably do?",
+     "qtr": "ジェイクはおそらく何をするか。",
+     "c": [
+      "Talk to his boss about his hours.",
+      "Cook dinner for the woman tonight.",
+      "Find a cooking class on another day.",
+      "Teach a class for beginners."
+     ],
+     "exp": "料理教室は水曜の夜7時だが、ジェイクは水曜は遅くまで仕事なので「来週早く帰れるか上司に聞いてみる」と言っている。女性に夕食を作る、別の曜日の教室を探す、初心者に教える、とは言っていない。"
+    }
+   ],
+   "tr": "女：ジェイク、私、コミュニティーセンターで料理教室に通い始めたの。あなたも来るといいよ。\n男：僕が？ご飯も炊けないよ。食事はいつもコンビニで買っているんだ。\n女：だからこそ来るべきなのよ。初心者向けだし、先生がとても辛抱強いの。\n男：うーん。いつあるの？\n女：毎週水曜日の夜7時。それに、作ったものは全部食べられるのよ。\n男：水曜は遅くまで仕事なんだけど、来週早く帰ってもいいか上司に聞いてみるよ。"
+  },
+  {
+   "id": "g2-l-034",
+   "part": 1,
+   "lines": [
+    [
+     "M",
+     "Mom, my favorite band is coming to town in May. Can you lend me some money for a ticket?"
+    ],
+    [
+     "W",
+     "How much is it?"
+    ],
+    [
+     "M",
+     "Eighty dollars. I only have thirty."
+    ],
+    [
+     "W",
+     "That's a lot of money, Ben. Why don't you earn it yourself? Mrs. Clark next door is looking for someone to walk her dog."
+    ],
+    [
+     "M",
+     "Really? How much does she pay?"
+    ],
+    [
+     "W",
+     "Ten dollars a walk, I think. If you do it a few times a week, you'll have enough by May."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What does the mother suggest Ben do?",
+     "qtr": "母親はベンに何をするよう提案しているか。",
+     "c": [
+      "Work for their neighbor.",
+      "Borrow money from a friend.",
+      "Buy a cheaper ticket.",
+      "Get a dog of his own."
+     ],
+     "exp": "母親は自分でお金を稼ぐよう言い、隣のクラークさんが犬の散歩をしてくれる人を探していると教えている。隣人の犬の散歩をすることを「隣人のために働く」と言い換えた選択肢が正解。友達から借りる、安い券を買う、自分の犬を飼う話はない。"
+    }
+   ],
+   "tr": "男：お母さん、大好きなバンドが5月に町に来るんだ。チケット代を少し貸してくれない？\n女：いくらなの？\n男：80ドル。30ドルしか持っていないんだ。\n女：それは大金ね、ベン。自分で稼いだらどう？隣のクラークさんが犬の散歩をしてくれる人を探しているわよ。\n男：本当？いくら払ってくれるの？\n女：1回10ドルだと思うわ。週に何回かやれば、5月までには足りるわよ。"
+  },
+  {
+   "id": "g2-l-035",
+   "part": 1,
+   "lines": [
+    [
+     "W",
+     "Hello. I'd like to send this package to my friend in Australia. How long will it take?"
+    ],
+    [
+     "M",
+     "By airmail, about one week. By sea mail, it could take up to two months, but it's much cheaper."
+    ],
+    [
+     "W",
+     "Her birthday is in ten days, so I'd better use airmail."
+    ],
+    [
+     "M",
+     "All right. What's inside the package?"
+    ],
+    [
+     "W",
+     "Some books and a scarf. Oh, and a box of chocolates."
+    ],
+    [
+     "M",
+     "OK. Please write all of that on this customs form, and I'll weigh the package."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "Why does the woman choose airmail?",
+     "qtr": "女性はなぜ航空便を選ぶのか。",
+     "c": [
+      "It will arrive before a special day.",
+      "It costs less than sea mail.",
+      "Sea mail does not go to Australia.",
+      "The package is too heavy for sea mail."
+     ],
+     "exp": "友人の誕生日が10日後なので、約1週間で着く航空便を選んでいる。それを「特別な日の前に着く」と言い換えた選択肢が正解。安いのは船便。船便がオーストラリアに届かない、荷物が重すぎる、とは言っていない。"
+    }
+   ],
+   "tr": "女：こんにちは。この荷物をオーストラリアの友達に送りたいんです。どのくらいかかりますか。\n男：航空便でおよそ1週間です。船便だと最長2か月かかることもありますが、ずっと安いですよ。\n女：彼女の誕生日が10日後なので、航空便にしたほうがいいですね。\n男：かしこまりました。中身は何ですか。\n女：本とスカーフです。あ、それとチョコレートを1箱。\n男：わかりました。それを全部この税関用の用紙に書いてください。荷物の重さを量ります。"
+  },
+  {
+   "id": "g2-l-036",
+   "part": 1,
+   "lines": [
+    [
+     "M",
+     "Hi, Carol. It's Paul. I just missed the bus, and the next one doesn't come for forty minutes."
+    ],
+    [
+     "W",
+     "Oh no. The meeting with the clients starts at ten. Where are you now?"
+    ],
+    [
+     "M",
+     "I'm at the bus stop near the city park. Could you possibly pick me up on your way to the office?"
+    ],
+    [
+     "W",
+     "I'm already at the office, I'm afraid. Why don't you take a taxi? The company will pay for it."
+    ],
+    [
+     "M",
+     "Really? I didn't know that."
+    ],
+    [
+     "W",
+     "Yes, as long as it's for work. Just keep the receipt."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What will Paul probably do?",
+     "qtr": "ポールはおそらく何をするか。",
+     "c": [
+      "Take a taxi to the office.",
+      "Wait for the next bus.",
+      "Walk through the city park.",
+      "Get a ride from Carol."
+     ],
+     "exp": "キャロルはもう会社にいて迎えに行けないので、会社が代金を払うからタクシーを使うよう勧めている。次のバスは40分後で会議に間に合わない。公園を歩く話はない。キャロルの車に乗せてもらうのは断られている。"
+    }
+   ],
+   "tr": "男：もしもし、キャロル。ポールだよ。バスに乗り遅れて、次のは40分来ないんだ。\n女：あら大変。取引先との会議は10時からよ。今どこにいるの？\n男：市立公園の近くのバス停だよ。会社に来る途中で拾ってもらえないかな。\n女：悪いけど、もう会社に着いているの。タクシーに乗ったら？会社が払ってくれるわよ。\n男：本当？知らなかった。\n女：ええ、仕事のためならね。領収書だけはなくさないで。"
+  },
+  {
+   "id": "g2-l-037",
+   "part": 1,
+   "lines": [
+    [
+     "W",
+     "Dan, I'm volunteering at the animal shelter this Saturday. Do you want to join me?"
+    ],
+    [
+     "M",
+     "I'd love to, but I'm allergic to cats. Will there be many cats there?"
+    ],
+    [
+     "W",
+     "Yes, quite a lot. But they're kept in a separate building from the dogs."
+    ],
+    [
+     "M",
+     "Then maybe I could help with the dogs."
+    ],
+    [
+     "W",
+     "Sure. Volunteers take the dogs for walks and clean their cages."
+    ],
+    [
+     "M",
+     "That sounds fun. I'll bring some old clothes to wear."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What will Dan probably do on Saturday?",
+     "qtr": "ダンは土曜日におそらく何をするか。",
+     "c": [
+      "Take care of dogs at a shelter.",
+      "Play with cats in another building.",
+      "Take a dog home from the shelter.",
+      "Buy some new clothes to wear."
+     ],
+     "exp": "ダンは猫アレルギーだが、猫は犬とは別の建物にいると聞いて「犬の世話なら手伝える」と言い、犬の散歩やおりの掃除をすることになる。猫の世話はしない。犬を引き取る話はない。持って行くのは古い服。"
+    }
+   ],
+   "tr": "女：ダン、今度の土曜日に動物保護施設でボランティアをするの。一緒に来ない？\n男：行きたいけど、僕は猫アレルギーなんだ。そこには猫がたくさんいるの？\n女：ええ、かなりいるわ。でも、猫は犬とは別の建物にいるの。\n男：それなら、犬の手伝いならできるかもしれない。\n女：もちろん。ボランティアは犬を散歩に連れて行ったり、おりを掃除したりするのよ。\n男：楽しそうだね。着るための古い服を持って行くよ。"
+  },
+  {
+   "id": "g2-l-038",
+   "part": 1,
+   "lines": [
+    [
+     "M",
+     "Excuse me. My phone's battery runs out very quickly these days. Do I need a new phone?"
+    ],
+    [
+     "W",
+     "Not necessarily. How long have you had it?"
+    ],
+    [
+     "M",
+     "About three years."
+    ],
+    [
+     "W",
+     "Then the battery is probably just old. We can replace it for 50 dollars. A new phone would cost much more."
+    ],
+    [
+     "M",
+     "That's good to hear. How long does it take?"
+    ],
+    [
+     "W",
+     "About an hour. You can do some shopping and come back."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What does the woman suggest?",
+     "qtr": "女性は何を提案しているか。",
+     "c": [
+      "Putting a new battery in the phone.",
+      "Buying a newer model of phone.",
+      "Charging the phone more often.",
+      "Sending the phone to its maker."
+     ],
+     "exp": "3年使っているならバッテリーが古いだけだろうと言い、50ドルで交換できると勧めている。新しい電話はずっと高くつくと言っているので、買い替えは勧めていない。充電の回数やメーカーに送る話はない。"
+    }
+   ],
+   "tr": "男：すみません。最近、電話のバッテリーがすぐになくなるんです。新しい電話が必要でしょうか。\n女：そうとは限りませんよ。どのくらい使っていますか。\n男：3年くらいです。\n女：それならたぶんバッテリーが古くなっているだけです。50ドルで交換できますよ。新しい電話だとずっと高くつきます。\n男：それはよかった。どのくらいかかりますか。\n女：1時間ほどです。買い物でもして戻ってきてください。"
+  },
+  {
+   "id": "g2-l-039",
+   "part": 1,
+   "lines": [
+    [
+     "W",
+     "Alex, we need to decide who does what for our science presentation."
+    ],
+    [
+     "M",
+     "Right. I'm good at drawing, so I can make the posters."
+    ],
+    [
+     "W",
+     "Great. Then I'll collect the data from our experiment and write the report."
+    ],
+    [
+     "M",
+     "What about the speech? Someone has to present it to the class."
+    ],
+    [
+     "W",
+     "Let's ask Hana. She's the best speaker in our group, and she hasn't been given a job yet."
+    ],
+    [
+     "M",
+     "Good idea. I'll send her a message after class."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What will Alex do after class?",
+     "qtr": "アレックスは授業の後に何をするか。",
+     "c": [
+      "Send a message to Hana.",
+      "Write a report on the data.",
+      "Practice giving a speech.",
+      "Do the experiment again."
+     ],
+     "exp": "発表はグループでいちばん話すのが上手なハナに頼むことになり、アレックスは「授業の後に彼女にメッセージを送る」と言っている。報告書を書くのは女性。スピーチはハナに頼む。実験をやり直す話はない。"
+    }
+   ],
+   "tr": "女：アレックス、理科の発表でだれが何をするか決めないと。\n男：そうだね。僕は絵が得意だから、ポスターを作れるよ。\n女：いいね。じゃあ私は実験のデータを集めて、報告書を書くね。\n男：スピーチはどうする？だれかがクラスで発表しないと。\n女：ハナに頼もうよ。グループでいちばん話すのが上手だし、まだ役割がないから。\n男：いい考えだね。授業の後に彼女にメッセージを送るよ。"
+  },
+  {
+   "id": "g2-l-040",
+   "part": 1,
+   "lines": [
+    [
+     "M",
+     "Yuko, how do you always know exactly when the bus will come?"
+    ],
+    [
+     "W",
+     "I use the city's bus app. It shows where each bus is in real time."
+    ],
+    [
+     "M",
+     "Really? I usually just wait at the stop. Sometimes I wait for twenty minutes."
+    ],
+    [
+     "W",
+     "You should download it. It also tells you if a bus is late or full."
+    ],
+    [
+     "M",
+     "Is it free?"
+    ],
+    [
+     "W",
+     "Yes. And if you register, you can even pay your fare with it."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What is one thing the app does?",
+     "qtr": "そのアプリができることの一つは何か。",
+     "c": [
+      "It shows if a bus is delayed.",
+      "It sells tickets for trains.",
+      "It finds the nearest bus stop.",
+      "It gives discounts on fares."
+     ],
+     "exp": "アプリはバスの現在地を示し、遅れや満員も知らせると言っている。late を delayed と言い換えた選択肢が正解。電車の切符、最寄りのバス停探し、運賃の割引は出てこない。登録すれば運賃を払えるが、割引とは言っていない。"
+    }
+   ],
+   "tr": "男：ユウコ、どうしていつもバスが来る時間がぴったりわかるの？\n女：市のバスアプリを使っているの。それぞれのバスが今どこにいるか表示されるのよ。\n男：本当？僕はたいていバス停で待つだけだよ。20分待つこともある。\n女：ダウンロードしたほうがいいわよ。バスが遅れているか満員かも教えてくれるの。\n男：無料なの？\n女：ええ。それに登録すれば、運賃もそれで払えるのよ。"
+  },
+  {
+   "id": "g2-l-041",
+   "part": 2,
+   "lines": [
+    [
+     "N",
+     "Emily Turner runs a small café in her hometown. Last year, a man who could not hear began coming to the café every morning. At first, he ordered by pointing at the menu, and Emily felt sorry that she could not talk with him. So she decided to take a sign language class at a community center. After a few months, she was able to have simple conversations with him. Now, Emily teaches her staff some basic signs, and she has added pictures to the menu so that everyone can order easily."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "Why did Emily take a sign language class?",
+     "qtr": "エミリーはなぜ手話の教室に通ったのか。",
+     "c": [
+      "She wanted to talk with a customer.",
+      "Her staff asked her to teach them.",
+      "She hoped to become a teacher.",
+      "The community center needed help."
+     ],
+     "exp": "耳の聞こえない男性客が毎朝来るようになり、話ができないのを残念に思って手話を習うことにした。スタッフに手話を教えているのは習った後のことで、頼まれたからではない。先生になりたい、センターが人手を求めていた、という話はない。"
+    }
+   ],
+   "tr": "エミリー・ターナーは故郷の町で小さなカフェを営んでいる。去年、耳の聞こえない男性が毎朝カフェに来るようになった。初めのうち、彼はメニューを指さして注文していて、エミリーは彼と話せないことを残念に思った。そこで、彼女はコミュニティーセンターで手話の教室に通うことにした。数か月後、彼女は彼と簡単な会話ができるようになった。今、エミリーはスタッフに基本的な手話をいくつか教えており、だれでも簡単に注文できるようにメニューに絵も加えた。"
+  },
+  {
+   "id": "g2-l-042",
+   "part": 2,
+   "lines": [
+    [
+     "N",
+     "Camels are well known for living in hot, dry deserts. Many people believe that camels store water in their humps, but this is not true. A camel's hump is actually filled with fat. When food is hard to find, the camel's body can use this fat for energy. Camels can also go for a long time without drinking. When they do find water, they can drink a large amount very quickly. Because of these abilities, people in desert areas have used camels to carry goods for thousands of years."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What is inside a camel's hump?",
+     "qtr": "ラクダのこぶの中には何があるか。",
+     "c": [
+      "Fat that the body can use.",
+      "Water that the camel saves.",
+      "Food that is not yet digested.",
+      "Air that keeps the body cool."
+     ],
+     "exp": "こぶの中身は脂肪で、食べ物が少ないときに体がエネルギーとして使うと述べている。水をためていると多くの人が信じているが、それは誤りだと言っているので2つ目は誤り。消化前の食べ物や空気の話はない。"
+    }
+   ],
+   "tr": "ラクダは暑く乾いた砂漠にすむことでよく知られている。ラクダはこぶに水をためていると多くの人が信じているが、これは正しくない。ラクダのこぶの中身は、実は脂肪だ。食べ物が見つかりにくいとき、ラクダの体はこの脂肪をエネルギーとして使うことができる。ラクダはまた、長い間水を飲まずにいられる。水を見つけると、大量の水をとても速く飲むことができる。こうした能力のため、砂漠地帯の人々は何千年もの間、荷物を運ぶのにラクダを使ってきた。"
+  },
+  {
+   "id": "g2-l-043",
+   "part": 2,
+   "lines": [
+    [
+     "N",
+     "Attention, visitors. Thank you for coming to the Westfield History Museum. Please note that the museum will close in thirty minutes, at 5 p.m. The gift shop on the first floor will stay open until 5:30, so you will still have time to buy souvenirs. Also, from tomorrow, the second floor will be closed for one week while we prepare a new exhibition about life in Egypt long ago. Visitors who buy tickets this week will receive a free pass to the new exhibition, which opens next Saturday. Thank you."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What will visitors who buy tickets this week receive?",
+     "qtr": "今週入場券を買った来館者は何をもらえるか。",
+     "c": [
+      "Free entry to a new exhibition.",
+      "A discount at the gift shop.",
+      "A guided tour of the second floor.",
+      "A book about life in Egypt."
+     ],
+     "exp": "今週入場券を買った人は、来週土曜に始まる新しい展示の無料入場券をもらえると言っている。売店は5時半まで開いているだけで割引の話はない。2階は明日から閉まる。エジプトの本はもらえない。"
+    }
+   ],
+   "tr": "ご来館の皆様にお知らせいたします。ウェストフィールド歴史博物館にお越しいただき、ありがとうございます。当館はあと30分、午後5時に閉館いたしますのでご注意ください。1階の売店は5時30分まで営業しておりますので、まだお土産をお買い求めいただけます。また、明日から1週間、昔のエジプトの暮らしについての新しい展示の準備のため、2階を閉鎖いたします。今週入場券をお買い求めのお客様には、来週土曜日に始まる新しい展示の無料入場券を差し上げます。ありがとうございました。"
+  },
+  {
+   "id": "g2-l-044",
+   "part": 2,
+   "lines": [
+    [
+     "N",
+     "The sandwich is one of the most popular foods in the world, but where did its name come from? It is said to come from John Montagu, the fourth Earl of Sandwich, who lived in England in the 18th century. According to a famous story, he loved playing cards so much that he did not want to stop for meals. So he asked for meat to be served between two pieces of bread, which he could eat with one hand. However, some historians believe that he was actually busy working at his desk."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "According to the famous story, why did John Montagu eat meat between pieces of bread?",
+     "qtr": "有名な話によると、ジョン・モンタギューはなぜ肉をパンにはさんで食べたのか。",
+     "c": [
+      "He did not want to stop playing cards.",
+      "He did not have any plates at home.",
+      "He wanted to invent a new kind of food.",
+      "He had to keep working at his desk."
+     ],
+     "exp": "有名な話では、トランプが大好きで食事のために中断したくなかったからだとされる。机で仕事をしていたというのは、一部の歴史家の別の見方で、「有名な話」の内容ではない。皿がなかった、新しい料理を作りたかった、という話はない。"
+    }
+   ],
+   "tr": "サンドイッチは世界でもっとも人気のある食べ物の一つだが、その名前はどこから来たのだろうか。18世紀のイギリスに住んでいた第4代サンドイッチ伯爵、ジョン・モンタギューに由来すると言われている。有名な話によると、彼はトランプが大好きで、食事のために手を止めたくなかった。そこで、片手で食べられるよう、2枚のパンの間に肉をはさんで出すよう頼んだという。しかし、彼は実は机で仕事をするのに忙しかったのだと考える歴史家もいる。"
+  },
+  {
+   "id": "g2-l-045",
+   "part": 2,
+   "lines": [
+    [
+     "N",
+     "Emperor penguins live in Antarctica, one of the coldest places on Earth. Unlike most birds, they lay their eggs in winter. After the female lays an egg, she passes it to the male and goes to the sea to find food. The male keeps the egg warm on top of his feet, under a fold of skin, for about two months. During this time, he eats nothing. The males stand close together in large groups to protect themselves from the cold wind. When the chick hatches, the female returns to help feed it."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What does the male penguin do after the female lays an egg?",
+     "qtr": "メスが卵を産んだ後、オスのペンギンは何をするか。",
+     "c": [
+      "He keeps the egg warm without eating.",
+      "He goes to the sea to look for food.",
+      "He builds a nest to hide the egg.",
+      "He brings fish back for the female."
+     ],
+     "exp": "オスは卵を足の上にのせ、皮膚のひだの下で約2か月温め、その間何も食べない。海へえさを取りに行くのはメス。巣を作る、メスに魚を運ぶ、という話はない。"
+    }
+   ],
+   "tr": "コウテイペンギンは、地球上でもっとも寒い場所の一つである南極大陸にすんでいる。ほとんどの鳥と違い、彼らは冬に卵を産む。メスは卵を産むと、それをオスに渡し、えさを探しに海へ行く。オスは卵を足の上にのせ、皮膚のひだの下で約2か月の間温める。この間、オスは何も食べない。オスたちは冷たい風から身を守るため、大きな群れになって身を寄せ合って立つ。ひなが生まれると、メスが戻ってきてえさやりを手伝う。"
+  },
+  {
+   "id": "g2-l-046",
+   "part": 2,
+   "lines": [
+    [
+     "N",
+     "Grace Miller is a nurse who works at a busy hospital. Two years ago, she felt tired all the time and decided to start running to get more exercise. At first, she could only run for five minutes without stopping. However, she ran a little farther each week, and she joined a running club near her home. Last spring, she finished her first marathon. Grace says that running has given her more energy at work. Now, she is planning a running event to raise money for the children's ward at her hospital."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What is Grace planning to do?",
+     "qtr": "グレースは何をする計画を立てているか。",
+     "c": [
+      "Hold an event to collect money.",
+      "Start her own running club.",
+      "Run in a race in another country.",
+      "Change jobs and become a coach."
+     ],
+     "exp": "最後の文で、病院の小児病棟のための資金を集めるランニングイベントを計画していると述べている。ランニングクラブには入っただけで、自分で作るとは言っていない。海外のレースやコーチへの転職の話はない。"
+    }
+   ],
+   "tr": "グレース・ミラーは、忙しい病院で働く看護師だ。2年前、彼女はいつも疲れを感じていたので、もっと運動するために走り始めることにした。初めは、止まらずに5分しか走れなかった。しかし、毎週少しずつ距離をのばし、家の近くのランニングクラブに入った。この春、彼女は初めてのマラソンを完走した。走ることで仕事中も元気が出るようになったとグレースは言う。今、彼女は勤める病院の小児病棟のために資金を集めるランニングイベントを計画している。"
+  },
+  {
+   "id": "g2-l-047",
+   "part": 2,
+   "lines": [
+    [
+     "N",
+     "Good morning, everyone, and welcome to Maple Hill Zoo. We have some exciting events for you today. At eleven o'clock, you can watch our keepers feed the sea lions in the Ocean Area. At two o'clock, there will be a talk about elephants near the main gate. Unfortunately, the giraffe house is closed today because one of our giraffes is about to have a baby. We will share news about the baby on our website, so please check it later. Enjoy your day at the zoo!"
+    ]
+   ],
+   "qs": [
+    {
+     "q": "Why is the giraffe house closed today?",
+     "qtr": "キリン舎は今日なぜ閉まっているのか。",
+     "c": [
+      "A giraffe is going to have a baby.",
+      "The building is being repaired.",
+      "The giraffes have become sick.",
+      "A talk is being held inside it."
+     ],
+     "exp": "キリンの1頭がもうすぐ赤ちゃんを産むので閉まっていると言っている。be about to have a baby を be going to have a baby と言い換えた選択肢が正解。修理中、病気の話はない。講演はゾウについてで、場所は正門の近く。"
+    }
+   ],
+   "tr": "皆さん、おはようございます。メープルヒル動物園へようこそ。今日は楽しい催しがいくつかあります。11時には、海のエリアで飼育員がアシカにえさをやる様子をご覧いただけます。2時には、正門の近くでゾウについてのお話があります。あいにく、キリンの1頭がもうすぐ赤ちゃんを産むため、キリン舎は本日閉まっております。赤ちゃんについてのニュースはウェブサイトでお知らせしますので、後ほどご覧ください。動物園での一日をお楽しみください。"
+  },
+  {
+   "id": "g2-l-048",
+   "part": 2,
+   "lines": [
+    [
+     "N",
+     "Braille is a writing system that allows people who cannot see to read with their fingers. It was created by Louis Braille, a Frenchman who lost his sight after an accident when he was three years old. At a school for blind children in Paris, he learned about a system of raised dots that had been developed for soldiers to read messages at night. The system was difficult to use, so Braille made a simpler one that used only six dots. He was still a teenager when he created it. Today, his system is used all over the world."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What did Louis Braille do?",
+     "qtr": "ルイ・ブライユは何をしたか。",
+     "c": [
+      "He made an older system easier to use.",
+      "He taught soldiers to read at night.",
+      "He opened a school for blind children.",
+      "He invented a machine for writing."
+     ],
+     "exp": "兵士が夜に読むために作られた点の仕組みは使いにくかったので、ブライユは6つの点だけを使う、より簡単なものを作った。兵士に教えた、盲学校を開いた（彼はそこの生徒だった）、筆記用の機械を発明した、とは言っていない。"
+    }
+   ],
+   "tr": "点字は、目の見えない人が指で読むことのできる文字の仕組みだ。点字を作ったのはルイ・ブライユというフランス人で、彼は3歳のときに事故で視力を失った。パリの盲学校で、彼は兵士が夜に伝言を読むために作られた、浮き出た点を使う仕組みを知った。その仕組みは使いにくかったので、ブライユは6つの点だけを使う、より簡単なものを作った。それを作ったとき、彼はまだ10代だった。今日、彼の仕組みは世界中で使われている。"
+  },
+  {
+   "id": "g2-l-049",
+   "part": 2,
+   "lines": [
+    [
+     "N",
+     "Many people use their smartphones in bed before going to sleep. However, some experts say that this habit can make it harder to fall asleep. One reason is that the bright light from screens may tell the brain that it is still daytime. Another reason is that reading messages or watching videos can keep the mind active. For these reasons, some experts suggest putting smartphones away about an hour before bedtime. Instead, people can read a paper book, listen to quiet music, or take a warm bath to relax."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "Why can using a smartphone in bed be a problem?",
+     "qtr": "ベッドでスマートフォンを使うことはなぜ問題になりうるのか。",
+     "c": [
+      "It may stop people from falling asleep easily.",
+      "It may cause serious damage to people's eyes.",
+      "It may make the phone's battery get too hot.",
+      "It may wake up other people in the family."
+     ],
+     "exp": "寝る前にベッドで使う習慣は寝つきを悪くすることがあると述べ、画面の光と頭が活発になることを理由に挙げている。目への害、バッテリーの発熱、家族を起こすことには触れていない。"
+    }
+   ],
+   "tr": "多くの人が、眠る前にベッドでスマートフォンを使う。しかし、この習慣は寝つきを悪くすることがあると言う専門家もいる。理由の一つは、画面の明るい光が、まだ昼間だと脳に伝えてしまうかもしれないことだ。もう一つの理由は、メッセージを読んだり動画を見たりすると、頭が活発なままになることだ。こうした理由から、寝る1時間ほど前にはスマートフォンをしまうよう勧める専門家もいる。その代わりに、紙の本を読んだり、静かな音楽を聞いたり、温かいお風呂に入ったりしてくつろぐとよい。"
+  },
+  {
+   "id": "g2-l-050",
+   "part": 2,
+   "lines": [
+    [
+     "N",
+     "Sea otters live in the ocean along the coasts of the North Pacific. Unlike many sea animals, they do not have a thick layer of fat. Instead, they have very thick fur that keeps them warm in cold water. Sea otters sleep while floating on their backs. To avoid drifting away while they sleep, they sometimes wrap themselves in long seaweed called kelp, or hold paws with other otters. Sea otters are also known for using tools. They often use rocks to break open the shells of clams and other food."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "Why do sea otters sometimes wrap themselves in kelp?",
+     "qtr": "ラッコはなぜ時々ケルプを体に巻きつけるのか。",
+     "c": [
+      "To stay in one place while sleeping.",
+      "To keep their fur clean and dry.",
+      "To hide from larger sea animals.",
+      "To stay warm in the cold water."
+     ],
+     "exp": "眠っている間に流されないように、ケルプを体に巻きつけたり、仲間と手をつないだりすると述べている。冷たい水の中で体を温かく保つのは厚い毛皮の役目なので4つ目は誤り。毛皮をきれいにする、敵から隠れる、という話はない。"
+    }
+   ],
+   "tr": "ラッコは北太平洋の沿岸の海にすんでいる。多くの海の動物と違い、ラッコには厚い脂肪の層がない。その代わり、冷たい水の中で体を温かく保つ、とても密な毛皮を持っている。ラッコはあお向けに浮かんだまま眠る。眠っている間に流されないように、ケルプと呼ばれる長い海藻を体に巻きつけたり、ほかのラッコと手をつないだりすることがある。ラッコは道具を使うことでも知られている。二枚貝などの殻を割るのに、よく石を使う。"
+  },
+  {
+   "id": "g2-l-051",
+   "part": 2,
+   "lines": [
+    [
+     "N",
+     "In the small town of Fairmont, a summer festival was held every year for over fifty years. However, as more young people moved to cities, there were not enough volunteers to organize it, and the festival was stopped. Then, three university students who had grown up in the town decided to bring it back. They used social media to ask for help, and many former residents returned to support them. Last August, the festival was held again for the first time in six years. Thousands of people came, and the town now plans to hold it every year."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "Why was the festival stopped?",
+     "qtr": "祭りはなぜ中止されたのか。",
+     "c": [
+      "There were not enough people to run it.",
+      "The town did not have enough money.",
+      "The students wanted to change it.",
+      "Too many tourists came to the town."
+     ],
+     "exp": "若い人が都市へ移り、運営するボランティアが足りなくなったために中止されたと述べている。資金不足の話はない。学生たちは祭りを復活させた人々。多すぎる観光客は理由として出てこない。"
+    }
+   ],
+   "tr": "小さな町フェアモントでは、50年以上にわたり毎年夏祭りが開かれていた。しかし、都市へ移り住む若者が増えるにつれ、祭りを運営するボランティアが足りなくなり、祭りは中止された。そこで、町で育った3人の大学生が祭りを復活させることにした。彼らはソーシャルメディアで協力を呼びかけ、かつての住民が大勢戻ってきて手伝った。この8月、祭りは6年ぶりに再び開かれた。何千人もの人が訪れ、町は今では毎年開くことを計画している。"
+  },
+  {
+   "id": "g2-l-052",
+   "part": 2,
+   "lines": [
+    [
+     "N",
+     "QR codes can now be seen everywhere, from restaurant menus to train tickets. They were developed in Japan in 1994 to be used in factories that made car parts. At that time, factory workers used barcodes to keep track of the parts, but barcodes could not hold much information. QR codes can hold much more information, and they can be read very quickly. In fact, \"QR\" stands for \"quick response.\" The company that developed them decided to let anyone use the technology for free, and this helped QR codes spread around the world."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What helped QR codes spread around the world?",
+     "qtr": "QRコードが世界中に広まるのに役立ったことは何か。",
+     "c": [
+      "Anyone could use them without paying.",
+      "Car companies began to print them.",
+      "They were cheaper than paper menus.",
+      "Train companies helped to create them."
+     ],
+     "exp": "開発した会社がだれでも無料でその技術を使えるようにしたことが、世界に広まる助けになったと述べている。自動車部品の工場で使うために開発されたが、車の会社が印刷し始めたとは言っていない。紙のメニューより安い、鉄道会社が開発に協力した、という話はない。"
+    }
+   ],
+   "tr": "QRコードは今では、レストランのメニューから電車の切符まで、いたるところで見られる。QRコードは1994年に日本で、自動車部品を作る工場で使うために開発された。当時、工場の作業員は部品を管理するのにバーコードを使っていたが、バーコードは多くの情報を持つことができなかった。QRコードはずっと多くの情報を持つことができ、とても速く読み取れる。実際、「QR」は「クイック・レスポンス（素早い反応）」の略だ。開発した会社がだれでも無料でその技術を使えるようにしたことで、QRコードは世界中に広まった。"
+  },
+  {
+   "id": "g2-l-053",
+   "part": 2,
+   "lines": [
+    [
+     "N",
+     "When Daniel was ten years old, his grandfather taught him how to make things out of wood. Together, they built a birdhouse and put it in the garden. Daniel was excited to see birds use it the next spring. After that, he started making more birdhouses, each with a different design. His neighbors liked them so much that they asked to buy them. Daniel, who is now fifteen, sells his birdhouses at a local market every month. He gives half of the money to a group that takes care of injured wild birds."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What does Daniel do with some of the money he earns?",
+     "qtr": "ダニエルは稼いだお金の一部をどうしているか。",
+     "c": [
+      "He gives it to a group that helps birds.",
+      "He uses it to buy more wood for building.",
+      "He saves it to give to his grandfather.",
+      "He spends it on things at a local market."
+     ],
+     "exp": "最後の文で、お金の半分をけがをした野鳥の世話をする団体に寄付していると述べている。木材を買う、祖父のためにためる、という話はない。地元の市場は巣箱を売る場所で、そこでお金を使うとは言っていない。"
+    }
+   ],
+   "tr": "ダニエルが10歳のとき、祖父が木で物を作る方法を教えてくれた。2人は一緒に巣箱を作り、庭に置いた。次の春、鳥がそれを使うのを見て、ダニエルはわくわくした。その後、彼はそれぞれ違うデザインの巣箱をもっと作り始めた。近所の人たちはそれをとても気に入り、買いたいと言ってきた。現在15歳のダニエルは、毎月地元の市場で巣箱を売っている。彼はその売り上げの半分を、けがをした野鳥の世話をする団体に寄付している。"
+  },
+  {
+   "id": "g2-l-054",
+   "part": 2,
+   "lines": [
+    [
+     "N",
+     "Bamboo is one of the fastest-growing plants in the world. Some kinds of bamboo can grow almost one meter in a single day. Although bamboo is tall and hard like a tree, it is actually a type of grass. Because it grows quickly and is very strong, bamboo has been used for building houses, bridges, and furniture in many parts of Asia. Today, some companies make products such as toothbrushes and cups from bamboo instead of plastic. They say that this is better for the planet because new bamboo can be grown quickly."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "Why do some companies use bamboo instead of plastic?",
+     "qtr": "一部の会社はなぜプラスチックの代わりに竹を使うのか。",
+     "c": [
+      "It grows back in a short time.",
+      "It is softer than plastic.",
+      "It is cheaper to turn into products.",
+      "It is a kind of tree from Asia."
+     ],
+     "exp": "竹はすぐに新しく育てられるので地球にとってよいと会社は言っている。それを「短い期間でまた生える」と言い換えた選択肢が正解。竹はとても丈夫だと述べており、柔らかいとは言っていない。値段の話はない。竹は木のようだが実は草の一種。"
+    }
+   ],
+   "tr": "竹は世界でもっとも成長の速い植物の一つだ。竹の種類によっては、1日で1メートル近くのびるものもある。竹は木のように高くて硬いが、実は草の一種だ。成長が速くてとても丈夫なので、アジアの多くの地域で、竹は家や橋、家具を作るのに使われてきた。今日、プラスチックの代わりに竹で歯ブラシやコップなどの製品を作る会社もある。新しい竹はすぐに育てられるので、そのほうが地球によいと彼らは言う。"
+  },
+  {
+   "id": "g2-l-055",
+   "part": 2,
+   "lines": [
+    [
+     "N",
+     "Thank you for visiting the Riverside Community Center. We would like to tell you about our new classes for spring. Starting in April, we will offer yoga on Monday evenings, Chinese cooking on Wednesday afternoons, and photography on Saturday mornings. Each class costs 40 dollars for eight lessons. Classes are small, so please sign up early at the front desk. If you sign up before March 15th, you will get a ten-percent discount. For more information, please pick up a brochure near the entrance."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "How can people get a lower price for a class?",
+     "qtr": "教室をより安い料金で受けるにはどうすればよいか。",
+     "c": [
+      "By signing up before a certain date.",
+      "By taking two classes at the same time.",
+      "By joining a class on Saturday mornings.",
+      "By bringing a brochure to the front desk."
+     ],
+     "exp": "3月15日より前に申し込めば1割引になると言っている。2つの教室を同時に受ける割引の話はない。土曜の朝は写真教室の時間で、値段とは関係ない。パンフレットは入り口近くで受け取るもので、持って行くと割引になるとは言っていない。"
+    }
+   ],
+   "tr": "リバーサイド・コミュニティーセンターにお越しいただき、ありがとうございます。春の新しい教室についてお知らせします。4月から、月曜の夜にヨガ、水曜の午後に中華料理、土曜の朝に写真の教室を開きます。どの教室も8回で40ドルです。少人数制ですので、お早めに受付でお申し込みください。3月15日より前にお申し込みいただくと、10パーセント割引になります。詳しくは、入り口近くのパンフレットをお取りください。"
+  },
+  {
+   "id": "g2-l-056",
+   "part": 2,
+   "lines": [
+    [
+     "N",
+     "Sticky notes are small pieces of paper that can be stuck to things and removed easily. They were invented by accident. In 1968, a scientist at an American company was trying to make a very strong glue, but he made a weak one instead. For years, no one knew how to use it. Then, another worker at the company had an idea. He sang in a church choir, and the paper he used to mark pages in his songbook kept falling out. He used the weak glue to make bookmarks that stayed in place but did not tear the pages."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What gave the worker the idea to use the weak glue?",
+     "qtr": "その社員に弱い接着剤を使うことを思いつかせたのは何か。",
+     "c": [
+      "Paper kept falling out of his songbook.",
+      "He needed to fix a broken old book.",
+      "His own glue was too strong to remove.",
+      "His choir asked him for new songbooks."
+     ],
+     "exp": "聖歌隊で使う歌の本にはさんだしおりの紙がいつも落ちてしまうことから、弱い接着剤でしおりを作ることを思いついた。壊れた本を直す、聖歌隊に新しい本を頼まれた、という話はない。強い接着剤を作ろうとしたのは別の科学者で、できたのは弱い接着剤。"
+    }
+   ],
+   "tr": "付せんは、物に貼ってかんたんにはがせる小さな紙だ。付せんは偶然から生まれた。1968年、アメリカのある会社の科学者が、とても強い接着剤を作ろうとしていたが、代わりに弱い接着剤ができてしまった。何年もの間、その使い道はだれにもわからなかった。やがて、その会社の別の社員がある考えを思いついた。彼は教会の聖歌隊で歌っていて、歌の本のページの目印に使っていた紙がいつも落ちてしまっていた。彼はその弱い接着剤を使って、ずれ落ちず、しかもページを破らないしおりを作った。"
+  },
+  {
+   "id": "g2-l-057",
+   "part": 2,
+   "lines": [
+    [
+     "N",
+     "Mia used to be very shy. In junior high school, she was too nervous to speak in front of her class. When she entered high school, her English teacher suggested that she join the debate club. Mia did not want to at first, but she decided to give it a try. In debates, she had to research topics carefully and explain her ideas clearly. Little by little, she became more confident. Last month, her team won second place in a city tournament. Mia now hopes to become a lawyer in the future."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "How did Mia change after joining the debate club?",
+     "qtr": "ミアはディベート部に入った後、どのように変わったか。",
+     "c": [
+      "She became more sure of herself.",
+      "She decided to become a teacher.",
+      "She started to study English harder.",
+      "She won first place in a tournament."
+     ],
+     "exp": "少しずつ自信がついたと述べている。became more confident を became more sure of herself と言い換えた選択肢が正解。将来なりたいのは弁護士。英語の勉強を頑張り始めたとは言っていない。市の大会の成績は2位。"
+    }
+   ],
+   "tr": "ミアは以前、とても内気だった。中学校では、緊張しすぎてクラスの前で話すことができなかった。高校に入ると、英語の先生がディベート部に入るよう勧めてくれた。ミアは初めは気が進まなかったが、やってみることにした。ディベートでは、話題を注意深く調べ、自分の考えをはっきり説明しなければならなかった。少しずつ、彼女は自信をつけていった。先月、彼女のチームは市の大会で2位になった。ミアは今、将来弁護士になりたいと思っている。"
+  },
+  {
+   "id": "g2-l-058",
+   "part": 2,
+   "lines": [
+    [
+     "N",
+     "In many cities, bright lights make it difficult to see the stars at night. This problem, called light pollution, can also cause trouble for animals. For example, baby sea turtles usually hatch at night on beaches. They find their way to the ocean by moving toward the brightest area, which is normally the sky over the sea. However, lights from hotels and roads near beaches can make them go the wrong way. To help the turtles, some beach towns ask people to turn off or cover their lights during the nesting season."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "Why do some baby sea turtles go the wrong way?",
+     "qtr": "ウミガメの子どもの中には、なぜ間違った方向へ行くものがいるのか。",
+     "c": [
+      "They are confused by lights on land.",
+      "They cannot see the stars in the sky.",
+      "They are chased by other animals.",
+      "They hatch in the middle of the day."
+     ],
+     "exp": "ウミガメの子どもはいちばん明るい方へ進んで海を目指すが、浜辺近くのホテルや道路の明かりのせいで間違った方へ行ってしまうと述べている。星が見えないのは都市の人々の問題として述べたもの。ほかの動物に追われる話はない。子ガメはふつう夜にかえる。"
+    }
+   ],
+   "tr": "多くの都市では、明るい照明のせいで夜に星を見るのが難しい。光害と呼ばれるこの問題は、動物にも害を与えることがある。たとえば、ウミガメの子どもはふつう夜に浜辺でかえる。子ガメはいちばん明るい方向へ進むことで海への道を見つけるが、そこはふだんなら海の上の空だ。しかし、浜辺の近くのホテルや道路の明かりのせいで、子ガメが間違った方向へ行ってしまうことがある。カメを助けるため、産卵の時期には明かりを消したり覆ったりするよう住民に呼びかけている海辺の町もある。"
+  },
+  {
+   "id": "g2-l-059",
+   "part": 2,
+   "lines": [
+    [
+     "N",
+     "Mark Davis used to drive to his office every day. The trip took about thirty minutes, but there was often heavy traffic, and he usually arrived at work feeling stressed. Last year, his company built a bicycle parking area and showers for its workers. Mark decided to try riding his bike to work instead. Now, his trip takes about forty minutes, but he enjoys the fresh air and feels healthier. He has also saved a lot of money on gas. Some of his coworkers have started cycling to work, too."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What made it easier for Mark to cycle to work?",
+     "qtr": "マークが自転車で通勤しやすくなったのは何のおかげか。",
+     "c": [
+      "His company added things for cyclists.",
+      "The trip by bicycle became shorter.",
+      "His coworkers lent him a new bike.",
+      "The price of gas suddenly went up."
+     ],
+     "exp": "会社が従業員のために駐輪場とシャワーを作ったので、自転車通勤を試すことにした。自転車だと約40分で、車の約30分より長い。同僚が自転車を貸した話はない。ガソリン代は節約できたと言っているだけで、値上がりの話はない。"
+    }
+   ],
+   "tr": "マーク・デイビスは以前、毎日車で会社に通っていた。通勤には30分ほどかかったが、よく道が混んでいて、たいていストレスを感じながら職場に着いた。去年、彼の会社は従業員のために駐輪場とシャワーを作った。マークは代わりに自転車で通勤してみることにした。今では通勤に40分ほどかかるが、新鮮な空気を楽しみ、前より健康になったと感じている。ガソリン代もかなり節約できた。同僚の中にも、自転車で通勤し始めた人がいる。"
+  },
+  {
+   "id": "g2-l-060",
+   "part": 2,
+   "lines": [
+    [
+     "N",
+     "Honeybees live together in large groups, and they work as a team to collect food. When a bee finds a good place with many flowers, it returns to its hive and performs a special movement called the \"waggle dance.\" By moving its body in a certain direction, the bee shows the other bees which way to fly to find the flowers. The length of the dance tells them how far away the flowers are. Thanks to this dance, other bees can find food without having to search for it themselves."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What does the waggle dance tell other bees?",
+     "qtr": "尻振りダンスはほかのハチに何を伝えるか。",
+     "c": [
+      "Where they can find flowers.",
+      "When danger is coming near.",
+      "Which bee is their leader.",
+      "How much honey is in the hive."
+     ],
+     "exp": "体を動かす向きで花のある方角を、ダンスの長さで花までの距離を伝えると述べている。つまり花の場所を教えている。危険、リーダー、巣の中のはちみつの量の話はない。"
+    }
+   ],
+   "tr": "ミツバチは大きな集団で暮らし、チームとして働いて食べ物を集める。1匹のハチが花のたくさんある良い場所を見つけると、巣に戻って「尻振りダンス」と呼ばれる特別な動きをする。体をある方向に動かすことで、そのハチは花を見つけるにはどちらへ飛べばよいかをほかのハチに示す。ダンスの長さは、花までどのくらい離れているかを伝える。このダンスのおかげで、ほかのハチは自分で探さなくても食べ物を見つけることができる。"
+  }
+ ]
 }

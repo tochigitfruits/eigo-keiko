@@ -453,6 +453,231 @@
    ]
   },
   {
+   "id": "g2-w-21",
+   "type": "opinion",
+   "topic": "Some people say that convenience stores should not be open 24 hours a day. Do you agree with this opinion?",
+   "points": [
+    "Safety",
+    "Workers",
+    "Convenience"
+   ],
+   "model": [
+    "I do not agree that convenience stores should stop staying open 24 hours a day. I have two reasons.",
+    "First, convenience stores help keep towns safe at night. When people walk home late and feel scared, they can go into a store for help. Store staff can also call the police or an ambulance in an emergency.",
+    "Second, many people need to shop late at night. For example, nurses and factory workers often finish work after midnight. They can buy food on their way home.",
+    "For these reasons, I think convenience stores should stay open all night."
+   ],
+   "modelTr": "私は、コンビニは24時間営業をすべきでないという意見に反対だ。理由は2つある。\n第一に、コンビニは夜の町の安全を守るのに役立つ。夜遅く歩いて帰る人は、怖いと感じたら店に駆け込んで助けを求められる。緊急時には店員が警察や救急車を呼ぶこともできる。\n第二に、夜遅くに買い物をする必要がある人は多い。たとえば看護師や工場で働く人は、真夜中過ぎに仕事を終えることがよくある。帰り道に食べ物を買える。\nこれらの理由から、コンビニは夜通し営業すべきだと思う。",
+   "outline": [
+    "立場：反対（24時間営業を続けるべき）",
+    "理由1：夜の安全（怖いときに駆け込める、緊急時の通報）",
+    "理由2：夜に働く人の買い物（看護師、工場勤務）",
+    "まとめ：夜通しの営業を続けるべきだ"
+   ],
+   "phrases": [
+    {
+     "en": "stay open 24 hours a day",
+     "ja": "24時間営業する"
+    },
+    {
+     "en": "keep ~ safe",
+     "ja": "〜を安全に保つ"
+    },
+    {
+     "en": "in an emergency",
+     "ja": "緊急時に"
+    },
+    {
+     "en": "on one's way home",
+     "ja": "帰り道に"
+    },
+    {
+     "en": "feel scared",
+     "ja": "怖いと感じる"
+    }
+   ]
+  },
+  {
+   "id": "g2-w-22",
+   "type": "opinion",
+   "topic": "Today, more and more electric cars are being sold. Do you think most people will drive electric cars in the future?",
+   "points": [
+    "The environment",
+    "Cost",
+    "Technology"
+   ],
+   "model": [
+    "I think most people will drive electric cars in the future. I have two reasons.",
+    "First, electric cars are better for the environment. They do not produce exhaust gas while they are running, so they can help make the air in cities cleaner. Many people want to choose products that are environmentally friendly.",
+    "Second, the technology is improving quickly. Batteries are becoming cheaper and can store more energy than before. As a result, electric cars will travel longer distances at lower prices.",
+    "Therefore, I believe electric cars will become the most common type of car."
+   ],
+   "modelTr": "私は、将来ほとんどの人が電気自動車に乗るようになると思う。理由は2つある。\n第一に、電気自動車は環境によりよい。走行中に排気ガスを出さないので、都市の空気をきれいにするのに役立つ。環境にやさしい製品を選びたいと考える人は多い。\n第二に、技術は急速に進歩している。電池は安くなり、以前より多くのエネルギーをためられるようになっている。その結果、電気自動車はより安い価格でより長い距離を走れるようになるだろう。\nしたがって、電気自動車は最も一般的な車になると思う。",
+   "outline": [
+    "立場：そう思う（電気自動車が主流になる）",
+    "理由1：環境によい（走行中に排気ガスを出さない）",
+    "理由2：技術の進歩（電池が安く高性能に、走行距離が伸びる）",
+    "まとめ：最も一般的な車になる"
+   ],
+   "phrases": [
+    {
+     "en": "exhaust gas",
+     "ja": "排気ガス"
+    },
+    {
+     "en": "environmentally friendly",
+     "ja": "環境にやさしい"
+    },
+    {
+     "en": "improve quickly",
+     "ja": "急速に進歩する"
+    },
+    {
+     "en": "as a result",
+     "ja": "その結果"
+    },
+    {
+     "en": "travel long distances",
+     "ja": "長い距離を移動する"
+    }
+   ]
+  },
+  {
+   "id": "g2-w-23",
+   "type": "opinion",
+   "topic": "Some people say that museums should be free for everyone. Do you agree with this opinion?",
+   "points": [
+    "Education",
+    "Cost",
+    "Tourism"
+   ],
+   "model": [
+    "I agree that museums should be free for everyone. I have two reasons.",
+    "First, free museums give everyone a chance to learn. Families who do not have much money often cannot pay for tickets. If entry is free, their children can enjoy art and history as much as other children.",
+    "Second, free museums can attract more tourists to a town. Visitors who come to see a museum often eat at local restaurants and buy souvenirs. This brings money into the local economy.",
+    "For these reasons, I think museums should not charge entrance fees."
+   ],
+   "modelTr": "私は、博物館や美術館は誰でも無料にすべきだという意見に賛成だ。理由は2つある。\n第一に、無料の博物館は誰にでも学ぶ機会を与える。あまりお金のない家庭は、入場券を買えないことが多い。入場が無料なら、その家庭の子どもも他の子どもと同じように美術や歴史を楽しめる。\n第二に、無料の博物館は町に観光客を多く呼び込める。博物館を見に来た人は、地元の飲食店で食事をしたり土産を買ったりすることが多い。これが地域の経済にお金をもたらす。\nこれらの理由から、博物館は入場料を取るべきではないと思う。",
+   "outline": [
+    "立場：賛成（無料にすべき）",
+    "理由1：誰にでも学ぶ機会（お金のない家庭の子どもも楽しめる）",
+    "理由2：観光客を呼び込む（飲食や土産で地域にお金が落ちる）",
+    "まとめ：入場料を取るべきでない"
+   ],
+   "phrases": [
+    {
+     "en": "give ~ a chance to do",
+     "ja": "〜に…する機会を与える"
+    },
+    {
+     "en": "as much as ~",
+     "ja": "〜と同じくらい"
+    },
+    {
+     "en": "attract tourists",
+     "ja": "観光客を呼び込む"
+    },
+    {
+     "en": "the local economy",
+     "ja": "地域の経済"
+    },
+    {
+     "en": "charge an entrance fee",
+     "ja": "入場料を取る"
+    }
+   ]
+  },
+  {
+   "id": "g2-w-24",
+   "type": "opinion",
+   "topic": "Some people say that high school students should have part-time jobs. Do you agree with this opinion?",
+   "points": [
+    "Experience",
+    "Money",
+    "Studying"
+   ],
+   "model": [
+    "I agree that high school students should have part-time jobs. I have two reasons.",
+    "First, students can learn important skills at work. For example, they learn how to speak politely to customers and why it is important to arrive on time. These skills will help them after they graduate.",
+    "Second, students can understand the value of money. When they earn money by working hard, they think more carefully before they spend it. Some students also save money for their university costs.",
+    "For these reasons, I think part-time jobs are good for high school students."
+   ],
+   "modelTr": "私は、高校生はアルバイトをすべきだという意見に賛成だ。理由は2つある。\n第一に、生徒は職場で大切な力を身につけられる。たとえば、客に丁寧に話す方法や、時間どおりに来ることの大切さを学ぶ。こうした力は卒業後に役立つ。\n第二に、生徒はお金の価値を理解できる。一生懸命働いてお金を稼ぐと、使う前によく考えるようになる。大学の費用のために貯金する生徒もいる。\nこれらの理由から、アルバイトは高校生にとってよいことだと思う。",
+   "outline": [
+    "立場：賛成",
+    "理由1：職場で大切な力を学ぶ（丁寧な話し方、時間を守る大切さ）",
+    "理由2：お金の価値が分かる（使い方を考える、大学の費用をためる）",
+    "まとめ：アルバイトは高校生によい"
+   ],
+   "phrases": [
+    {
+     "en": "have a part-time job",
+     "ja": "アルバイトをする"
+    },
+    {
+     "en": "speak politely to ~",
+     "ja": "〜に丁寧に話す"
+    },
+    {
+     "en": "arrive on time",
+     "ja": "時間どおりに着く"
+    },
+    {
+     "en": "the value of money",
+     "ja": "お金の価値"
+    },
+    {
+     "en": "save money for ~",
+     "ja": "〜のためにお金をためる"
+    }
+   ]
+  },
+  {
+   "id": "g2-w-25",
+   "type": "opinion",
+   "topic": "Some people say that Japan should have more national holidays. Do you agree with this opinion?",
+   "points": [
+    "Tourism",
+    "Business",
+    "Rest"
+   ],
+   "model": [
+    "I do not agree that Japan should have more national holidays. I have two reasons.",
+    "First, more holidays would make tourist spots even more crowded. On national holidays, many people travel at the same time, so trains are full and hotels become expensive. It is hard to relax in such places.",
+    "Second, more holidays could cause problems for some businesses. Small companies may lose sales when they have to close more often. In addition, workers who are paid by the hour may earn less money.",
+    "For these reasons, I think Japan does not need more national holidays."
+   ],
+   "modelTr": "私は、日本は祝日を増やすべきだという意見に反対だ。理由は2つある。\n第一に、祝日が増えると観光地がいっそう混雑する。祝日には多くの人が同時に出かけるので、電車は満員になり、ホテルの料金も高くなる。そのような場所でくつろぐのは難しい。\n第二に、祝日が増えると一部の企業が困る。小さな会社は、休業日が増えると売り上げを失うかもしれない。さらに、時給で働く人は収入が減るおそれがある。\nこれらの理由から、日本に祝日を増やす必要はないと思う。",
+   "outline": [
+    "立場：反対（祝日を増やす必要はない）",
+    "理由1：観光地の混雑（電車が満員、ホテルが高い）",
+    "理由2：企業や働く人への悪影響（売り上げ減、時給の人の収入減）",
+    "まとめ：祝日を増やす必要はない"
+   ],
+   "phrases": [
+    {
+     "en": "national holiday",
+     "ja": "祝日"
+    },
+    {
+     "en": "even more crowded",
+     "ja": "いっそう混雑した"
+    },
+    {
+     "en": "cause problems for ~",
+     "ja": "〜に問題を引き起こす"
+    },
+    {
+     "en": "lose sales",
+     "ja": "売り上げを失う"
+    },
+    {
+     "en": "be paid by the hour",
+     "ja": "時給で支払われる"
+    }
+   ]
+  },
+  {
    "id": "g2-w-11",
    "type": "summary",
    "title": "Community Gardens",
@@ -859,6 +1084,211 @@
     {
      "en": "without mutual respect",
      "ja": "互いを尊重しなければ"
+    }
+   ]
+  },
+  {
+   "id": "g2-w-26",
+   "type": "summary",
+   "title": "Food Delivery Apps",
+   "text": [
+    "In recent years, food delivery apps have become popular in many cities. With these apps, people can order meals from many different restaurants on their smartphones. Delivery workers then pick up the food and bring it to the customers' homes. Customers can pay through the app, so they do not need to have cash ready.",
+    "These apps are helpful for both customers and restaurants. People who are busy with work or who cannot go out easily, such as elderly people, can enjoy restaurant meals at home. Small restaurants can also find new customers without opening another shop.",
+    "However, the apps have some problems as well. Restaurants must pay a fee to the app company for each order, so their profits can become smaller. In addition, some delivery workers ride too fast in order to deliver more orders, and this can lead to traffic accidents."
+   ],
+   "keys": [
+    "スマホのアプリで飲食店の料理を注文し、配達員が自宅まで届けるサービスが広まっている",
+    "利点：忙しい人や外出しにくい人が家で店の料理を楽しめ、小さな店も新しい客を得られる",
+    "欠点：店はアプリ会社に手数料を払うため利益が減り、配達員の急ぎすぎが事故につながりうる"
+   ],
+   "model": [
+    "Food delivery apps let people order restaurant meals and have them brought home. They help busy people and those who cannot go out easily, and they allow small restaurants to reach new customers. However, restaurants must pay fees that reduce their profits, and some delivery workers ride dangerously fast, which can cause accidents."
+   ],
+   "modelTr": "料理宅配アプリを使えば、店の料理を注文して家まで届けてもらえる。忙しい人や外出しにくい人の助けになり、小さな店も新しい客を獲得できる。しかし、店は利益を減らす手数料を払わなければならず、危険なほど速く走る配達員もいて、事故の原因になりうる。",
+   "phrases": [
+    {
+     "en": "have ~ brought home",
+     "ja": "〜を家まで届けてもらう（deliver の説明をまとめる）"
+    },
+    {
+     "en": "those who ~",
+     "ja": "〜する人々（people who の言い換え）"
+    },
+    {
+     "en": "reach new customers",
+     "ja": "新しい客を獲得する（find new customers の言い換え）"
+    },
+    {
+     "en": "fees that reduce their profits",
+     "ja": "利益を減らす手数料（2文を関係代名詞で1つにまとめる）"
+    },
+    {
+     "en": "dangerously fast",
+     "ja": "危険なほど速く（ride too fast の言い換え）"
+    }
+   ]
+  },
+  {
+   "id": "g2-w-27",
+   "type": "summary",
+   "title": "Students Cleaning Their Schools",
+   "text": [
+    "In Japan and some other countries, students clean their own schools. Every day, they spend a short time sweeping floors, wiping desks, and cleaning the bathrooms. In many other countries, however, schools usually hire cleaning staff to do this work, and students do not clean at all.",
+    "There are several good points about this custom. When students clean their classrooms themselves, they learn to take responsibility and to work together as a team. Also, they are less likely to make a mess, because they know how hard it is to clean it up.",
+    "On the other hand, there are some problems. Cleaning takes time that students could use for studying or resting. Moreover, some parents think that cleaning toilets is not suitable for children, and students cannot always clean as carefully as professional staff can."
+   ],
+   "keys": [
+    "日本などでは、生徒が毎日自分たちで学校を掃除する",
+    "利点：責任感やチームで協力することを学び、掃除の大変さを知るので汚さなくなる",
+    "欠点：勉強や休息に使える時間が減り、トイレ掃除は子どもにふさわしくないと考える親もいて、専門の職員ほど丁寧には掃除できない"
+   ],
+   "model": [
+    "In some countries, students clean their own schools every day. This teaches them responsibility and teamwork, and they make less mess because they know cleaning is hard work. However, cleaning takes time away from studying or resting, some parents think children should not clean toilets, and students may not clean as well as professionals."
+   ],
+   "modelTr": "いくつかの国では、生徒が毎日自分たちで学校を掃除している。これによって生徒は責任感と協調性を学び、掃除が大変な仕事だと知っているので、あまり汚さなくなる。しかし、掃除をすると勉強や休息の時間が奪われ、子どもにトイレ掃除をさせるべきではないと考える親もいて、生徒は専門の職員ほど上手に掃除できないかもしれない。",
+   "phrases": [
+    {
+     "en": "teach ~ responsibility",
+     "ja": "〜に責任感を教える（learn to take responsibility の言い換え）"
+    },
+    {
+     "en": "teamwork",
+     "ja": "協調性（work together as a team を1語に）"
+    },
+    {
+     "en": "make less mess",
+     "ja": "あまり汚さない（are less likely to make a mess の言い換え）"
+    },
+    {
+     "en": "take time away from ~",
+     "ja": "〜の時間を奪う（takes time that students could use for ~ の言い換え）"
+    },
+    {
+     "en": "think children should not ~",
+     "ja": "子どもは〜すべきでないと考える（think ~ is not suitable for children の言い換え）"
+    }
+   ]
+  },
+  {
+   "id": "g2-w-28",
+   "type": "summary",
+   "title": "Keeping Bees in Cities",
+   "text": [
+    "Beekeeping is usually done in the countryside, but it has become a hobby for some people in cities. They keep boxes of honeybees on the roofs of buildings or in their gardens. In some places, office buildings and hotels also keep bees and sell the honey.",
+    "People who support urban beekeeping say that it has some advantages. Bees carry pollen from flower to flower, so they help fruit trees and vegetable plants in city gardens produce more food. Beekeepers can also teach children about nature through their bees. In addition, honey made in a city can become a popular local product.",
+    "However, urban beekeeping can cause trouble. Some neighbors are afraid of being stung, especially when a large group of bees leaves the hive at once. Also, some experts worry that if there are too many hives in one area, honeybees may take food from wild bees."
+   ],
+   "keys": [
+    "都市でも建物の屋上や庭でミツバチを飼う人がいる",
+    "利点：花粉を運んで都市の果樹や野菜の実りを助け、子どもへの自然教育になり、蜂蜜が地元の名産になる",
+    "欠点：近所の人が刺されることを心配し、巣箱が多すぎると野生のハチの食べ物を奪うおそれがある"
+   ],
+   "model": [
+    "Some people in cities keep honeybees on roofs or in gardens. Supporters say the bees improve harvests in city gardens, give children a chance to learn about nature, and make honey that can become a local product. However, neighbors may fear being stung, and too many hives may leave less food for wild bees."
+   ],
+   "modelTr": "都市でも屋上や庭でミツバチを飼う人がいる。支持する人によれば、ミツバチは都市の菜園の収穫を増やし、子どもが自然について学ぶ機会を与え、地元の名産になりうる蜂蜜を作る。しかし、近所の人は刺されることを怖がるかもしれず、巣箱が多すぎると野生のハチの食べ物が減るおそれがある。",
+   "phrases": [
+    {
+     "en": "improve harvests",
+     "ja": "収穫を増やす（花粉を運ぶ説明をまとめる）"
+    },
+    {
+     "en": "Supporters say ~",
+     "ja": "支持する人は〜と言う（利点の段落の導入をまとめる）"
+    },
+    {
+     "en": "fear being stung",
+     "ja": "刺されることを怖がる（are afraid of の言い換え）"
+    },
+    {
+     "en": "leave less food for ~",
+     "ja": "〜の食べ物を減らす（take food from の言い換え）"
+    },
+    {
+     "en": "However, ~",
+     "ja": "しかし〜（欠点に話を移す）"
+    }
+   ]
+  },
+  {
+   "id": "g2-w-29",
+   "type": "summary",
+   "title": "Self-Driving Buses in Small Towns",
+   "text": [
+    "In many small towns, the number of bus drivers is falling, and some bus routes have been stopped. This is a serious problem for elderly people who no longer drive. To solve it, some towns have started testing self-driving buses that use cameras and sensors to travel along fixed routes.",
+    "Self-driving buses have several merits. Because no driver is needed, bus companies can keep running routes even when they cannot hire enough workers. Elderly residents can then continue to go shopping or visit hospitals by themselves.",
+    "However, there are still some problems. The buses are expensive, and many small towns cannot pay for them without help from the national government. In addition, the buses sometimes have difficulty in heavy snow or when cars are parked on the road, so a staff member often has to ride on the bus to take control."
+   ],
+   "keys": [
+    "運転手不足で路線が減る小さな町で、カメラやセンサーで走る自動運転バスの試験が始まっている",
+    "利点：運転手を雇えなくても路線を維持でき、車を運転しない高齢者が自分で買い物や通院を続けられる",
+    "欠点：費用が高く国の支援がないと導入が難しい、大雪や路上駐車に弱く係員の同乗が必要なことが多い"
+   ],
+   "model": [
+    "Some small towns facing a shortage of bus drivers are testing self-driving buses. They allow routes to continue without drivers, so elderly people can shop and see doctors on their own. However, the buses are costly without government help, and they struggle with heavy snow or parked cars, so staff often ride along."
+   ],
+   "modelTr": "バスの運転手不足に直面する小さな町の中には、自動運転バスを試しているところがある。運転手がいなくても路線を続けられるので、高齢者は自分で買い物や通院ができる。しかし、このバスは国の支援がなければ費用の負担が大きく、大雪や駐車中の車に対応しにくいため、係員が同乗する必要があることが多い。",
+   "phrases": [
+    {
+     "en": "facing a shortage of ~",
+     "ja": "〜の不足に直面している（the number of ~ is falling の言い換え）"
+    },
+    {
+     "en": "allow ~ to continue",
+     "ja": "〜が続くようにする（keep running routes の言い換え）"
+    },
+    {
+     "en": "see doctors",
+     "ja": "医者にかかる（visit hospitals の言い換え）"
+    },
+    {
+     "en": "on one's own",
+     "ja": "自分で（by themselves の言い換え）"
+    },
+    {
+     "en": "struggle with ~",
+     "ja": "〜に苦労する・うまく対応できない（have difficulty in の言い換え）"
+    }
+   ]
+  },
+  {
+   "id": "g2-w-30",
+   "type": "summary",
+   "title": "Local Food in School Lunches",
+   "text": [
+    "In some areas, schools are trying to use more food grown by local farmers in their school lunches. For example, rice, vegetables, and milk are bought from farms in the same town or city and delivered to school kitchens. Some schools even serve a special lunch made only with local food once a month.",
+    "This idea has a number of benefits. Because the food does not have to travel far, it is fresh and tastes good. Students can also learn about farming when farmers visit their schools to talk about how they grow vegetables. Moreover, local farmers can earn a steady income by selling their products to schools.",
+    "However, using local food is not always easy. Local food sometimes costs more than food bought from large companies. Also, the amount of vegetables that farmers can harvest changes with the season and the weather, so schools cannot always get enough of the food they need."
+   ],
+   "keys": [
+    "給食に地元の農家が育てた食材を多く使おうとする地域がある",
+    "利点：新鮮でおいしい、農家の話を通して農業を学べる、農家が安定した収入を得られる",
+    "欠点：大企業から買う食材より高いことがある、季節や天候で収穫量が変わり必要な量をそろえにくい"
+   ],
+   "model": [
+    "Some schools use more food from local farmers in their lunches. The food is fresh and tasty, students can learn about farming from visiting farmers, and farmers gain a steady income. However, local food can be more expensive, and harvests depend on the season and weather, so supplies are not always enough."
+   ],
+   "modelTr": "給食に地元の農家の食材を多く使う学校がある。食材は新鮮でおいしく、生徒は学校を訪れる農家から農業について学べ、農家は安定した収入を得られる。しかし、地元の食材は値段が高くなることがあり、収穫量は季節や天候に左右されるため、いつも十分な量が手に入るとは限らない。",
+   "phrases": [
+    {
+     "en": "fresh and tasty",
+     "ja": "新鮮でおいしい（fresh and tastes good の言い換え）"
+    },
+    {
+     "en": "gain a steady income",
+     "ja": "安定した収入を得る（earn の言い換え）"
+    },
+    {
+     "en": "can be more expensive",
+     "ja": "より高くなることがある（sometimes costs more の言い換え）"
+    },
+    {
+     "en": "depend on ~",
+     "ja": "〜に左右される（changes with の言い換え）"
+    },
+    {
+     "en": "supplies",
+     "ja": "供給量（the food they need の一般化）"
     }
    ]
   }

@@ -190,3 +190,25 @@ table.tbl{width:100%;border-collapse:collapse;font-size:.9375rem;font-variant-nu
 details{border-top:1px solid var(--line);padding:6px 0}
 details summary{cursor:pointer;min-height:40px;display:flex;align-items:center;font-weight:700;font-size:.9375rem}
 @media(max-width:360px){.brand small{display:none}.stem{font-size:1.125rem}}
+
+/* 遊びながら覚える */
+.ptime{font-variant-numeric:tabular-nums;font-weight:700;color:var(--ink)}
+.mgrid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}
+.mcol{display:grid;gap:8px;align-content:start}
+.mt{min-height:58px;padding:8px 10px;background:var(--card);border:1px solid var(--ink);border-radius:var(--r);text-align:left;line-height:1.35;touch-action:manipulation}
+.mt.en{font-family:var(--serif);font-size:1.0625rem}
+.mt.ja{font-size:.875rem}
+.mt.sel{background:var(--navy-weak);border-color:var(--navy);box-shadow:inset 0 0 0 1px var(--navy)}
+.mt.done{background:var(--ok-weak);border-color:var(--ok);color:var(--ok);cursor:default}
+.mt.bad{background:var(--ng-weak);border-color:var(--ng);color:var(--ng)}
+.spell-ja b{display:block;font-size:1.125rem}
+.spell-ja small{display:block;color:var(--sub);font-size:.8125rem}
+.slots{display:grid;grid-template-columns:repeat(var(--n),minmax(0,40px));gap:4px;margin:18px 0 12px}
+.slot{height:50px;display:flex;align-items:center;justify-content:center;padding:0;font-family:var(--serif);font-size:1.5rem;background:none;border:0;border-bottom:2px solid var(--ink);border-radius:0;touch-action:manipulation}
+.slots.ok .slot{color:var(--ok);border-color:var(--ok)}
+.slots.ng .slot{color:var(--ng);border-color:var(--ng)}
+.tiles{display:flex;flex-wrap:wrap;gap:8px}
+.tile{width:46px;height:50px;font-family:var(--serif);font-size:1.375rem;background:var(--card);border:1px solid var(--ink);border-radius:var(--r);touch-action:manipulation}
+.tile[disabled]{visibility:hidden}
+.exp.ok{border-left-color:var(--ok)}.exp.ng{border-left-color:var(--ng)}
+.res.pz li{grid-template-columns:3.4em 1fr}

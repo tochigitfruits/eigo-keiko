@@ -301,6 +301,4206 @@
    ],
    "tr": "市は、新しい空港の騒音についての苦情を調査すると約束した。",
    "exp": "look into は「〜を調査する」。look out「気をつける」、pass for「〜で通る」、turn over「〜をひっくり返す」。"
+  },
+  {
+   "id": "p1-i-021",
+   "w": "in the wake of",
+   "tag": "熟語",
+   "ja": "〜の後に、〜の結果として",
+   "q": "___ the flood, many residents had to stay in temporary shelters for several weeks.",
+   "c": [
+    "In the wake of",
+    "On the verge of",
+    "In lieu of",
+    "At odds with"
+   ],
+   "tr": "洪水の後、多くの住民が数週間、仮設の避難所で暮らさなければならなかった。",
+   "exp": "in the wake of は「〜の後に、〜の結果として」。on the verge of「今にも〜しそうで」、in lieu of「〜の代わりに」、at odds with「〜と食い違って」。"
+  },
+  {
+   "id": "p1-i-022",
+   "w": "on the verge of",
+   "tag": "熟語",
+   "ja": "今にも〜しそうで",
+   "q": "After losing her job and her apartment in the same month, Maria was ___ tears when she called her sister.",
+   "c": [
+    "on the verge of",
+    "in the wake of",
+    "by virtue of",
+    "in pursuit of"
+   ],
+   "tr": "同じ月に仕事と住まいを失い、マリアは姉に電話したとき今にも泣き出しそうだった。",
+   "exp": "on the verge of は「今にも〜しそうで」。in the wake of「〜の後に、〜の結果として」、by virtue of「〜のおかげで、〜によって」、in pursuit of「〜を求めて」。"
+  },
+  {
+   "id": "p1-i-023",
+   "w": "in the face of",
+   "tag": "熟語",
+   "ja": "〜に直面して、〜にもかかわらず",
+   "q": "The small bookstore managed to survive ___ strong competition from online retailers.",
+   "c": [
+    "in the face of",
+    "in lieu of",
+    "on the verge of",
+    "for fear of"
+   ],
+   "tr": "その小さな書店は、ネット通販業者との激しい競争に直面しながらも何とか生き残った。",
+   "exp": "in the face of は「〜に直面して、〜にもかかわらず」。in lieu of「〜の代わりに」、on the verge of「今にも〜しそうで」、for fear of「〜を恐れて」。"
+  },
+  {
+   "id": "p1-i-024",
+   "w": "in light of",
+   "tag": "熟語",
+   "ja": "〜を考慮して",
+   "q": "___ the recent rise in accidents, the city has decided to lower the speed limit near schools.",
+   "c": [
+    "In light of",
+    "In lieu of",
+    "In excess of",
+    "At the mercy of"
+   ],
+   "tr": "最近の事故の増加を考慮して、市は学校付近の制限速度を下げることにした。",
+   "exp": "in light of は「〜を考慮して」。in lieu of「〜の代わりに」、in excess of「〜を超えて」、at the mercy of「〜のなすがままで」。"
+  },
+  {
+   "id": "p1-i-025",
+   "w": "by virtue of",
+   "tag": "熟語",
+   "ja": "〜のおかげで、〜によって",
+   "q": "___ her long experience in the field, Dr. Kato was chosen to lead the new research team.",
+   "c": [
+    "By virtue of",
+    "At the mercy of",
+    "In the wake of",
+    "For fear of"
+   ],
+   "tr": "その分野での長い経験によって、カトウ博士は新しい研究チームの責任者に選ばれた。",
+   "exp": "by virtue of は「〜のおかげで、〜によって」。at the mercy of「〜のなすがままで」、in the wake of「〜の後に、〜の結果として」、for fear of「〜を恐れて」。"
+  },
+  {
+   "id": "p1-i-026",
+   "w": "on the grounds that",
+   "tag": "熟語",
+   "ja": "〜という理由で",
+   "q": "The proposal to build a new stadium was rejected ___ it would cost too much to maintain.",
+   "c": [
+    "on the grounds that",
+    "in the event that",
+    "so long as",
+    "on condition that"
+   ],
+   "tr": "新スタジアム建設の提案は、維持費がかかりすぎるという理由で却下された。",
+   "exp": "on the grounds that は「〜という理由で」。後ろに節（主語＋動詞）が続く。in the event that「万一〜の場合には」、so long as「〜しさえすれば」、on condition that「〜という条件で」。"
+  },
+  {
+   "id": "p1-i-027",
+   "w": "at the mercy of",
+   "tag": "熟語",
+   "ja": "〜のなすがままで",
+   "q": "Without a proper roof, the old farmhouse was ___ the wind and rain.",
+   "c": [
+    "at the mercy of",
+    "in pursuit of",
+    "on a par with",
+    "with a view to"
+   ],
+   "tr": "きちんとした屋根がなかったので、その古い農家は風雨にさらされるままだった。",
+   "exp": "at the mercy of は「〜のなすがままで」。in pursuit of「〜を求めて」、on a par with「〜と同等で」、with a view to「〜する目的で」。"
+  },
+  {
+   "id": "p1-i-028",
+   "w": "in the event of",
+   "tag": "熟語",
+   "ja": "万一〜の場合には",
+   "q": "___ a power failure, the hospital's backup generator will start automatically.",
+   "c": [
+    "In the event of",
+    "In lieu of",
+    "On a par with",
+    "With a view to"
+   ],
+   "tr": "万一停電が起きた場合、病院の予備発電機が自動で作動する。",
+   "exp": "in the event of は「万一〜の場合には」。in lieu of「〜の代わりに」、on a par with「〜と同等で」、with a view to「〜する目的で」。"
+  },
+  {
+   "id": "p1-i-029",
+   "w": "in accordance with",
+   "tag": "熟語",
+   "ja": "〜に従って",
+   "q": "All waste from the laboratory must be disposed of ___ the safety regulations.",
+   "c": [
+    "in accordance with",
+    "at odds with",
+    "in excess of",
+    "on the verge of"
+   ],
+   "tr": "実験室から出る廃棄物はすべて、安全規則に従って処分しなければならない。",
+   "exp": "in accordance with は「〜に従って」。at odds with「〜と食い違って」、in excess of「〜を超えて」、on the verge of「今にも〜しそうで」。"
+  },
+  {
+   "id": "p1-i-030",
+   "w": "at odds with",
+   "tag": "熟語",
+   "ja": "〜と食い違って",
+   "q": "The witness's latest statement is ___ what she told the police last week, so the detectives are not sure whom to believe.",
+   "c": [
+    "at odds with",
+    "in accordance with",
+    "on a par with",
+    "in conjunction with"
+   ],
+   "tr": "目撃者の最新の証言は先週警察に話した内容と食い違っているので、刑事たちは誰を信じればよいか分からない。",
+   "exp": "at odds with は「〜と食い違って」。「誰を信じればよいか分からない」と合う。in accordance with「〜に従って」、on a par with「〜と同等で」、in conjunction with「〜と連携して」。"
+  },
+  {
+   "id": "p1-i-031",
+   "w": "in vain",
+   "tag": "熟語",
+   "ja": "むだに",
+   "q": "Lucy tried ___ to persuade her brother to stay; he had already decided to move abroad.",
+   "c": [
+    "in vain",
+    "in bulk",
+    "in the red",
+    "at large"
+   ],
+   "tr": "ルーシーは兄弟に残るよう説得したが無駄だった。彼はすでに海外へ移ることを決めていた。",
+   "exp": "in vain は「むだに」。in bulk「大量に、まとめて」、in the red「赤字で」、at large「（犯人が）逃走中で」。"
+  },
+  {
+   "id": "p1-i-032",
+   "w": "at stake",
+   "tag": "熟語",
+   "ja": "危機にひんして、かかって",
+   "q": "With the championship ___, both teams played with great intensity in the final minutes.",
+   "c": [
+    "at stake",
+    "at large",
+    "in bulk",
+    "on end"
+   ],
+   "tr": "優勝がかかっていたので、両チームとも最後の数分間は非常に激しくプレーした。",
+   "exp": "at stake は「危機にひんして、かかって」。at large「（犯人が）逃走中で」、in bulk「大量に、まとめて」、on end「続けて」。"
+  },
+  {
+   "id": "p1-i-033",
+   "w": "by and large",
+   "tag": "熟語",
+   "ja": "概して",
+   "q": "There were a few minor problems at the event, but ___ it was a great success.",
+   "c": [
+    "by and large",
+    "once and for all",
+    "by word of mouth",
+    "all but"
+   ],
+   "tr": "そのイベントではいくつか小さな問題があったが、概して大成功だった。",
+   "exp": "by and large は「概して」。once and for all「きっぱりと、これを最後に」、by word of mouth「口コミで」、all but「ほとんど」。"
+  },
+  {
+   "id": "p1-i-034",
+   "w": "for good",
+   "tag": "熟語",
+   "ja": "永久に、これを最後に",
+   "q": "After living abroad for twenty years, Mr. Ito returned to his hometown ___ and opened a small café.",
+   "c": [
+    "for good",
+    "in vain",
+    "in bulk",
+    "on end"
+   ],
+   "tr": "20年間海外で暮らした後、イトウさんは故郷に戻ってそのまま住むことにし、小さなカフェを開いた。",
+   "exp": "for good は「永久に、これを最後に」。in vain「むだに」、in bulk「大量に、まとめて」、on end「続けて」。"
+  },
+  {
+   "id": "p1-i-035",
+   "w": "on end",
+   "tag": "熟語",
+   "ja": "続けて",
+   "q": "During the rainy season, it sometimes rains for days ___ in this region.",
+   "c": [
+    "on end",
+    "at large",
+    "in bulk",
+    "for good"
+   ],
+   "tr": "雨季には、この地域では何日も続けて雨が降ることがある。",
+   "exp": "on end は「続けて」。for days on end の形でよく使う。at large「（犯人が）逃走中で」、in bulk「大量に、まとめて」、for good「永久に」。"
+  },
+  {
+   "id": "p1-i-036",
+   "w": "in retrospect",
+   "tag": "熟語",
+   "ja": "振り返ってみると",
+   "q": "___, quitting my stable job to start a business was the best decision I ever made.",
+   "c": [
+    "In retrospect",
+    "In the dark",
+    "In bulk",
+    "In vain"
+   ],
+   "tr": "振り返ってみると、安定した仕事を辞めて起業したのは、私がこれまでにした最良の決断だった。",
+   "exp": "in retrospect は「振り返ってみると」。in the dark「知らされずに」、in bulk「大量に、まとめて」、in vain「むだに」。"
+  },
+  {
+   "id": "p1-i-037",
+   "w": "out of the question",
+   "tag": "熟語",
+   "ja": "不可能で、論外で",
+   "q": "With only two days left before the deadline, taking a vacation this week is ___.",
+   "c": [
+    "out of the question",
+    "out of the blue",
+    "on the house",
+    "in the red"
+   ],
+   "tr": "締め切りまで2日しかないので、今週休暇を取るなど論外だ。",
+   "exp": "out of the question は「不可能で、論外で」。out of the blue「突然、思いがけなく」、on the house「店のおごりで」、in the red「赤字で」。"
+  },
+  {
+   "id": "p1-i-038",
+   "w": "beside the point",
+   "tag": "熟語",
+   "ja": "的外れで、関係なくて",
+   "q": "A: But the hotel has a beautiful pool!\nB: That's ___. We're going there for a business meeting, not a holiday.",
+   "c": [
+    "beside the point",
+    "out of hand",
+    "in short supply",
+    "under way"
+   ],
+   "tr": "A: でもそのホテルにはきれいなプールがあるよ！\nB: それは関係ないよ。休暇じゃなくて商談で行くんだから。",
+   "exp": "beside the point は「的外れで、関係なくて」。out of hand「手に負えなくなって」、in short supply「不足して」、under way「進行中で」。"
+  },
+  {
+   "id": "p1-i-039",
+   "w": "off the record",
+   "tag": "熟語",
+   "ja": "非公式に、オフレコで",
+   "q": "The minister told the journalist ___ that the plan would probably be canceled, so the comment was not printed.",
+   "c": [
+    "off the record",
+    "in bulk",
+    "at stake",
+    "on end"
+   ],
+   "tr": "大臣はその計画がおそらく中止になると記者に非公式に話したので、その発言は記事にならなかった。",
+   "exp": "off the record は「非公式に、オフレコで」。in bulk「大量に、まとめて」、at stake「危機にひんして、かかって」、on end「続けて」。"
+  },
+  {
+   "id": "p1-i-040",
+   "w": "in bulk",
+   "tag": "熟語",
+   "ja": "大量に、まとめて",
+   "q": "Restaurants usually buy rice and cooking oil ___ because it is much cheaper.",
+   "c": [
+    "in bulk",
+    "in vain",
+    "in retrospect",
+    "in the dark"
+   ],
+   "tr": "飲食店はたいてい米や食用油をまとめ買いする。そのほうがずっと安いからだ。",
+   "exp": "in bulk は「大量に、まとめて」。in vain「むだに」、in retrospect「振り返ってみると」、in the dark「知らされずに」。"
+  },
+  {
+   "id": "p1-i-041",
+   "w": "at short notice",
+   "tag": "熟語",
+   "ja": "急な知らせで",
+   "q": "I'm sorry to ask you ___, but could you give tomorrow's presentation in my place?",
+   "c": [
+    "at short notice",
+    "at large",
+    "at stake",
+    "at odds"
+   ],
+   "tr": "急なお願いで申し訳ないのですが、明日のプレゼンを私の代わりにしてもらえませんか。",
+   "exp": "at short notice は「急な知らせで」。on short notice とも言う。at large「（犯人が）逃走中で」、at stake「危機にひんして、かかって」、at odds「不和で、対立して」。"
+  },
+  {
+   "id": "p1-i-042",
+   "w": "in the nick of time",
+   "tag": "熟語",
+   "ja": "ぎりぎり間に合って",
+   "q": "The firefighters arrived ___ and pulled the family out just before the roof collapsed.",
+   "c": [
+    "in the nick of time",
+    "out of hand",
+    "in the red",
+    "at large"
+   ],
+   "tr": "消防士たちはぎりぎりで到着し、屋根が崩れ落ちる直前に一家を救い出した。",
+   "exp": "in the nick of time は「ぎりぎり間に合って」。out of hand「手に負えなくなって」、in the red「赤字で」、at large「（犯人が）逃走中で」。"
+  },
+  {
+   "id": "p1-i-043",
+   "w": "in pursuit of",
+   "tag": "熟語",
+   "ja": "〜を求めて",
+   "q": "Thousands of young people move to the capital every year ___ better job opportunities.",
+   "c": [
+    "in pursuit of",
+    "in lieu of",
+    "at odds with",
+    "on a par with"
+   ],
+   "tr": "毎年何千人もの若者が、よりよい仕事の機会を求めて首都に移り住む。",
+   "exp": "in pursuit of は「〜を求めて」。in lieu of「〜の代わりに」、at odds with「〜と食い違って」、on a par with「〜と同等で」。"
+  },
+  {
+   "id": "p1-i-044",
+   "w": "in excess of",
+   "tag": "熟語",
+   "ja": "〜を超えて",
+   "q": "Passengers carrying baggage ___ 20 kilograms will have to pay an extra fee.",
+   "c": [
+    "in excess of",
+    "in lieu of",
+    "in the wake of",
+    "at the mercy of"
+   ],
+   "tr": "20キロを超える荷物を持つ乗客は追加料金を払わなければならない。",
+   "exp": "in excess of は「〜を超えて」。in lieu of「〜の代わりに」、in the wake of「〜の後に、〜の結果として」、at the mercy of「〜のなすがままで」。"
+  },
+  {
+   "id": "p1-i-045",
+   "w": "in the absence of",
+   "tag": "熟語",
+   "ja": "〜がないので、〜がいない時に",
+   "q": "___ clear evidence, the court had no choice but to release the suspect.",
+   "c": [
+    "In the absence of",
+    "In the event of",
+    "In excess of",
+    "In pursuit of"
+   ],
+   "tr": "明確な証拠がないため、裁判所は容疑者を釈放するしかなかった。",
+   "exp": "in the absence of は「〜がないので、〜がいない時に」。in the event of「万一〜の場合には」、in excess of「〜を超えて」、in pursuit of「〜を求めて」。"
+  },
+  {
+   "id": "p1-i-046",
+   "w": "under way",
+   "tag": "熟語",
+   "ja": "進行中で",
+   "q": "Construction of the new bridge is already ___, and it is expected to open in two years.",
+   "c": [
+    "under way",
+    "on the house",
+    "at large",
+    "beside the point"
+   ],
+   "tr": "新しい橋の建設はすでに進んでおり、2年後に開通する見込みだ。",
+   "exp": "under way は「進行中で」。on the house「店のおごりで」、at large「（犯人が）逃走中で」、beside the point「的外れで、関係なくて」。"
+  },
+  {
+   "id": "p1-i-047",
+   "w": "under no circumstances",
+   "tag": "熟語",
+   "ja": "どんなことがあっても〜ない",
+   "q": "___ should you open this door while the machine is running.",
+   "c": [
+    "Under no circumstances",
+    "In no time",
+    "By all means",
+    "At any rate"
+   ],
+   "tr": "機械が動いている間は、どんなことがあってもこの扉を開けてはいけない。",
+   "exp": "under no circumstances は「どんなことがあっても〜ない」。否定の語句が文頭に来ているので should you と倒置になる。in no time「すぐに」、by all means「ぜひどうぞ、必ず」、at any rate「とにかく」。"
+  },
+  {
+   "id": "p1-i-048",
+   "w": "at one's disposal",
+   "tag": "熟語",
+   "ja": "〜が自由に使える",
+   "q": "During the conference, participants will have a car and driver ___ at all times.",
+   "c": [
+    "at their disposal",
+    "at their wits' end",
+    "on their behalf",
+    "in their shoes"
+   ],
+   "tr": "会議の期間中、参加者はいつでも車と運転手を自由に使える。",
+   "exp": "at one's disposal は「〜が自由に使える」。at one's wits' end「途方に暮れて」、on one's behalf「〜の代わりに、〜のために」、in one's shoes「〜の立場になって」。"
+  },
+  {
+   "id": "p1-i-049",
+   "w": "at the discretion of",
+   "tag": "熟語",
+   "ja": "〜の判断で",
+   "q": "Refunds are given only ___ the store manager, so not every customer will receive one.",
+   "c": [
+    "at the discretion of",
+    "in excess of",
+    "in pursuit of",
+    "on the verge of"
+   ],
+   "tr": "返金は店長の判断でのみ行われるので、すべての客が受けられるわけではない。",
+   "exp": "at the discretion of は「〜の判断で」。in excess of「〜を超えて」、in pursuit of「〜を求めて」、on the verge of「今にも〜しそうで」。"
+  },
+  {
+   "id": "p1-i-050",
+   "w": "with a view to",
+   "tag": "熟語",
+   "ja": "〜する目的で",
+   "q": "The company bought the land ___ building a new factory there.",
+   "c": [
+    "with a view to",
+    "in the wake of",
+    "at the mercy of",
+    "on a par with"
+   ],
+   "tr": "その会社は、新しい工場を建てる目的でその土地を買った。",
+   "exp": "with a view to は「〜する目的で」。to は前置詞なので後ろは動名詞。in the wake of「〜の後に、〜の結果として」、at the mercy of「〜のなすがままで」、on a par with「〜と同等で」。"
+  },
+  {
+   "id": "p1-i-051",
+   "w": "for fear of",
+   "tag": "熟語",
+   "ja": "〜を恐れて",
+   "q": "Many people did not report the problem ___ losing their jobs.",
+   "c": [
+    "for fear of",
+    "in favor of",
+    "in lieu of",
+    "by virtue of"
+   ],
+   "tr": "多くの人が職を失うことを恐れて、その問題を報告しなかった。",
+   "exp": "for fear of は「〜を恐れて」。in favor of「〜に賛成して」、in lieu of「〜の代わりに」、by virtue of「〜のおかげで、〜によって」。"
+  },
+  {
+   "id": "p1-i-052",
+   "w": "in conjunction with",
+   "tag": "熟語",
+   "ja": "〜と連携して",
+   "q": "The festival is organized by the city ___ local businesses and volunteer groups.",
+   "c": [
+    "in conjunction with",
+    "at odds with",
+    "in excess of",
+    "at the mercy of"
+   ],
+   "tr": "その祭りは、市が地元企業やボランティア団体と連携して運営している。",
+   "exp": "in conjunction with は「〜と連携して」。at odds with「〜と食い違って」、in excess of「〜を超えて」、at the mercy of「〜のなすがままで」。"
+  },
+  {
+   "id": "p1-i-053",
+   "w": "in the interest of",
+   "tag": "熟語",
+   "ja": "〜のために",
+   "q": "___ safety, all visitors to the factory are required to wear helmets.",
+   "c": [
+    "In the interest of",
+    "In the absence of",
+    "In excess of",
+    "At the mercy of"
+   ],
+   "tr": "安全のため、工場の見学者は全員ヘルメットの着用が義務づけられている。",
+   "exp": "in the interest of は「〜のために」。in the absence of「〜がないので、〜がいない時に」、in excess of「〜を超えて」、at the mercy of「〜のなすがままで」。"
+  },
+  {
+   "id": "p1-i-054",
+   "w": "irrespective of",
+   "tag": "熟語",
+   "ja": "〜に関係なく",
+   "q": "The scholarship is open to all students ___ their nationality or family income.",
+   "c": [
+    "irrespective of",
+    "in pursuit of",
+    "at odds with",
+    "on the verge of"
+   ],
+   "tr": "その奨学金は、国籍や家庭の収入に関係なくすべての学生が応募できる。",
+   "exp": "irrespective of は「〜に関係なく」。regardless of とほぼ同じ意味。in pursuit of「〜を求めて」、at odds with「〜と食い違って」、on the verge of「今にも〜しそうで」。"
+  },
+  {
+   "id": "p1-i-055",
+   "w": "in lieu of",
+   "tag": "熟語",
+   "ja": "〜の代わりに",
+   "q": "Employees who work on national holidays can take another day off ___ extra pay.",
+   "c": [
+    "in lieu of",
+    "in excess of",
+    "in the wake of",
+    "on the grounds of"
+   ],
+   "tr": "祝日に働いた従業員は、割増賃金の代わりに別の日に休みを取ることができる。",
+   "exp": "in lieu of は「〜の代わりに」。in excess of「〜を超えて」、in the wake of「〜の後に、〜の結果として」、on the grounds of「〜という理由で」。"
+  },
+  {
+   "id": "p1-i-056",
+   "w": "on a par with",
+   "tag": "熟語",
+   "ja": "〜と同等で",
+   "q": "Some experts say the quality of the city's public schools is now ___ that of expensive private schools.",
+   "c": [
+    "on a par with",
+    "at odds with",
+    "in lieu of",
+    "in the wake of"
+   ],
+   "tr": "市の公立学校の質は今や高額な私立学校と同等だと言う専門家もいる。",
+   "exp": "on a par with は「〜と同等で」。at odds with「〜と食い違って」、in lieu of「〜の代わりに」、in the wake of「〜の後に、〜の結果として」。"
+  },
+  {
+   "id": "p1-i-057",
+   "w": "at large",
+   "tag": "熟語",
+   "ja": "（犯人などが）逃走中で",
+   "q": "Police warned residents to lock their doors because the escaped prisoner was still ___.",
+   "c": [
+    "at large",
+    "at stake",
+    "in bulk",
+    "on end"
+   ],
+   "tr": "脱走した囚人がまだ逃走中だったので、警察は住民に戸締まりをするよう警告した。",
+   "exp": "at large は「（犯人などが）逃走中で」。at stake「危機にひんして、かかって」、in bulk「大量に、まとめて」、on end「続けて」。"
+  },
+  {
+   "id": "p1-i-058",
+   "w": "in short supply",
+   "tag": "熟語",
+   "ja": "不足して",
+   "q": "After the earthquake, bottled water and batteries were ___ in many stores.",
+   "c": [
+    "in short supply",
+    "in the red",
+    "on end",
+    "at large"
+   ],
+   "tr": "地震の後、多くの店でペットボトルの水や電池が不足した。",
+   "exp": "in short supply は「不足して」。in the red「赤字で」、on end「続けて」、at large「（犯人が）逃走中で」。"
+  },
+  {
+   "id": "p1-i-059",
+   "w": "out of hand",
+   "tag": "熟語",
+   "ja": "手に負えなくなって",
+   "q": "The party got ___ when uninvited guests started arriving, and the neighbors called the police.",
+   "c": [
+    "out of hand",
+    "out of the question",
+    "in short supply",
+    "under way"
+   ],
+   "tr": "招待していない客がやって来始めてパーティーは手に負えなくなり、近所の人が警察を呼んだ。",
+   "exp": "out of hand は「手に負えなくなって」。out of the question「不可能で、論外で」、in short supply「不足して」、under way「進行中で」。"
+  },
+  {
+   "id": "p1-i-060",
+   "w": "at the outset",
+   "tag": "熟語",
+   "ja": "最初に",
+   "q": "The coach made it clear ___ that anyone who missed practice would not play in the next game.",
+   "c": [
+    "at the outset",
+    "at large",
+    "on end",
+    "in bulk"
+   ],
+   "tr": "コーチは最初に、練習を休んだ者は次の試合に出さないとはっきり伝えた。",
+   "exp": "at the outset は「最初に」。at large「（犯人が）逃走中で」、on end「続けて」、in bulk「大量に、まとめて」。"
+  },
+  {
+   "id": "p1-i-061",
+   "w": "by the same token",
+   "tag": "熟語",
+   "ja": "同様に",
+   "q": "Parents should praise their children when they behave well. ___, they should calmly explain why bad behavior is wrong.",
+   "c": [
+    "By the same token",
+    "Out of the blue",
+    "In the nick of time",
+    "On the house"
+   ],
+   "tr": "親は子どもが行儀よくしたときにはほめるべきだ。同様に、悪い行いについてはなぜいけないのかを落ち着いて説明すべきだ。",
+   "exp": "by the same token は「同様に」。out of the blue「突然、思いがけなく」、in the nick of time「ぎりぎり間に合って」、on the house「店のおごりで」。"
+  },
+  {
+   "id": "p1-i-062",
+   "w": "once and for all",
+   "tag": "熟語",
+   "ja": "きっぱりと、これを最後に",
+   "q": "Let's settle this argument ___ so we don't have to talk about it again.",
+   "c": [
+    "once and for all",
+    "by and large",
+    "in the nick of time",
+    "out of the blue"
+   ],
+   "tr": "この口論にきっぱり決着をつけて、二度と話し合わなくて済むようにしよう。",
+   "exp": "once and for all は「きっぱりと、これを最後に」。by and large「概して」、in the nick of time「ぎりぎり間に合って」、out of the blue「突然、思いがけなく」。"
+  },
+  {
+   "id": "p1-i-063",
+   "w": "all but",
+   "tag": "熟語",
+   "ja": "ほとんど",
+   "q": "By the time the ambulance arrived, the storm had ___ stopped, and the sun was beginning to come out.",
+   "c": [
+    "all but",
+    "anything but",
+    "nothing but",
+    "but for"
+   ],
+   "tr": "救急車が到着する頃には嵐はほとんどやみ、日が差し始めていた。",
+   "exp": "all but は「ほとんど」。all but＋動詞・形容詞で「ほとんど〜」。anything but「決して〜ではない」、nothing but「〜だけ、〜にすぎない」、but for「〜がなければ」。"
+  },
+  {
+   "id": "p1-i-064",
+   "w": "let alone",
+   "tag": "熟語",
+   "ja": "（否定文で）〜は言うまでもなく",
+   "q": "My grandfather can barely use a cell phone, ___ a tablet computer.",
+   "c": [
+    "let alone",
+    "so to speak",
+    "as such",
+    "all but"
+   ],
+   "tr": "祖父は携帯電話もろくに使えないのだから、タブレットなどなおさらだ。",
+   "exp": "let alone は「（否定文で）〜は言うまでもなく」。前の否定的な内容（barely）を受ける。so to speak「いわば」、as such「それ自体としては、そういうものとして」、all but「ほとんど」。"
+  },
+  {
+   "id": "p1-i-065",
+   "w": "as opposed to",
+   "tag": "熟語",
+   "ja": "〜ではなく、〜とは対照的に",
+   "q": "The new rule applies only to full-time workers, ___ part-time staff.",
+   "c": [
+    "as opposed to",
+    "let alone",
+    "so to speak",
+    "all but"
+   ],
+   "tr": "新しい規則はパート職員ではなく、正社員だけに適用される。",
+   "exp": "as opposed to は「〜ではなく、〜とは対照的に」。let alone は否定文で使うので、ここでは合わない。let alone「（否定文で）〜は言うまでもなく」、so to speak「いわば」、all but「ほとんど」。"
+  },
+  {
+   "id": "p1-i-066",
+   "w": "by word of mouth",
+   "tag": "熟語",
+   "ja": "口コミで",
+   "q": "The small restaurant never advertises; news of its excellent food spreads ___.",
+   "c": [
+    "by word of mouth",
+    "by and large",
+    "in the nick of time",
+    "at the outset"
+   ],
+   "tr": "その小さなレストランは広告を一切出さない。料理がおいしいという評判は口コミで広がっている。",
+   "exp": "by word of mouth は「口コミで」。by and large「概して」、in the nick of time「ぎりぎり間に合って」、at the outset「最初に」。"
+  },
+  {
+   "id": "p1-i-067",
+   "w": "in the red",
+   "tag": "熟語",
+   "ja": "赤字で",
+   "q": "The airline has been ___ for three years and may have to cut more routes.",
+   "c": [
+    "in the red",
+    "in the dark",
+    "at large",
+    "in bulk"
+   ],
+   "tr": "その航空会社は3年間赤字が続いており、さらに路線を減らさなければならないかもしれない。",
+   "exp": "in the red は「赤字で」。in the dark「知らされずに」、at large「（犯人が）逃走中で」、in bulk「大量に、まとめて」。"
+  },
+  {
+   "id": "p1-i-068",
+   "w": "in full swing",
+   "tag": "熟語",
+   "ja": "真っ最中で",
+   "q": "When we arrived at the festival, it was already ___, with music playing and crowds dancing in the streets.",
+   "c": [
+    "in full swing",
+    "in short supply",
+    "in the red",
+    "at stake"
+   ],
+   "tr": "私たちが祭りに着いたとき、すでに真っ盛りで、音楽が鳴り、人々が通りで踊っていた。",
+   "exp": "in full swing は「真っ最中で」。in short supply「不足して」、in the red「赤字で」、at stake「危機にひんして、かかって」。"
+  },
+  {
+   "id": "p1-i-069",
+   "w": "in good faith",
+   "tag": "熟語",
+   "ja": "誠意をもって、善意で",
+   "q": "Kevin signed the contract ___, not knowing that the seller had hidden serious problems with the house.",
+   "c": [
+    "in good faith",
+    "in the red",
+    "at large",
+    "on end"
+   ],
+   "tr": "ケビンは、売り手がその家の深刻な欠陥を隠していたとは知らずに、誠意をもって契約に署名した。",
+   "exp": "in good faith は「誠意をもって、善意で」。in the red「赤字で」、at large「（犯人が）逃走中で」、on end「続けて」。"
+  },
+  {
+   "id": "p1-i-070",
+   "w": "at all costs",
+   "tag": "熟語",
+   "ja": "何としても",
+   "q": "The general manager told the team that the project had to be finished by March ___.",
+   "c": [
+    "at all costs",
+    "at large",
+    "in bulk",
+    "on the house"
+   ],
+   "tr": "部長は、そのプロジェクトを何としても3月までに終わらせなければならないとチームに告げた。",
+   "exp": "at all costs は「何としても」。at large「（犯人が）逃走中で」、in bulk「大量に、まとめて」、on the house「店のおごりで」。"
+  },
+  {
+   "id": "p1-i-071",
+   "w": "be prone to",
+   "tag": "形容詞を使う熟語",
+   "ja": "〜しがちな",
+   "q": "This old car is ___ breaking down in cold weather, so I always carry a phone charger.",
+   "c": [
+    "prone to",
+    "averse to",
+    "immune to",
+    "akin to"
+   ],
+   "tr": "この古い車は寒い時期に故障しやすいので、私はいつも充電器を持ち歩いている。",
+   "exp": "be prone to は「〜しがちな」。averse to「〜を嫌う」、immune to「〜に影響されない、免疫がある」、akin to「〜に似た」。"
+  },
+  {
+   "id": "p1-i-072",
+   "w": "be susceptible to",
+   "tag": "形容詞を使う熟語",
+   "ja": "〜の影響を受けやすい",
+   "q": "Young children and older people are especially ___ infections during the winter months.",
+   "c": [
+    "susceptible to",
+    "averse to",
+    "indifferent to",
+    "integral to"
+   ],
+   "tr": "幼い子どもや高齢者は、冬の間とくに感染症にかかりやすい。",
+   "exp": "be susceptible to は「〜の影響を受けやすい」。averse to「〜を嫌う」、indifferent to「〜に無関心な」、integral to「〜に不可欠な」。"
+  },
+  {
+   "id": "p1-i-073",
+   "w": "be subject to",
+   "tag": "形容詞を使う熟語",
+   "ja": "〜を受けることがある、〜次第の",
+   "q": "All prices listed on this website are ___ change without notice.",
+   "c": [
+    "subject to",
+    "averse to",
+    "akin to",
+    "conducive to"
+   ],
+   "tr": "このウェブサイトに掲載されている価格はすべて予告なく変更されることがある。",
+   "exp": "be subject to は「〜を受けることがある、〜次第の」。averse to「〜を嫌う」、akin to「〜に似た」、conducive to「〜に役立つ、〜を促す」。"
+  },
+  {
+   "id": "p1-i-074",
+   "w": "be liable to",
+   "tag": "形容詞を使う熟語",
+   "ja": "〜しがちな、〜しやすい",
+   "q": "If you leave the bread out on the counter, it is ___ go stale by tomorrow.",
+   "c": [
+    "liable to",
+    "averse to",
+    "entitled to",
+    "oblivious to"
+   ],
+   "tr": "パンを台所に出しっぱなしにしておくと、明日には固くなってしまいやすい。",
+   "exp": "be liable to は「〜しがちな、〜しやすい」。後ろに動詞の原形が続く。averse to「〜を嫌う」、entitled to「〜の権利がある」、oblivious to「〜に気づかない」。"
+  },
+  {
+   "id": "p1-i-075",
+   "w": "be indifferent to",
+   "tag": "形容詞を使う熟語",
+   "ja": "〜に無関心な",
+   "q": "Many young voters feel the government is ___ their concerns, so they do not bother to vote.",
+   "c": [
+    "indifferent to",
+    "conducive to",
+    "entitled to",
+    "exempt from"
+   ],
+   "tr": "多くの若い有権者は政府が自分たちの関心事に無関心だと感じているので、わざわざ投票しない。",
+   "exp": "be indifferent to は「〜に無関心な」。conducive to「〜に役立つ、〜を促す」、entitled to「〜の権利がある」、exempt from「〜を免除されて」。"
+  },
+  {
+   "id": "p1-i-076",
+   "w": "be conducive to",
+   "tag": "形容詞を使う熟語",
+   "ja": "〜に役立つ、〜を促す",
+   "q": "A quiet, well-lit room is ___ concentration, so it is ideal for studying.",
+   "c": [
+    "conducive to",
+    "averse to",
+    "oblivious to",
+    "exempt from"
+   ],
+   "tr": "静かで明るい部屋は集中しやすいので、勉強するのに理想的だ。",
+   "exp": "be conducive to は「〜に役立つ、〜を促す」。averse to「〜を嫌う」、oblivious to「〜に気づかない」、exempt from「〜を免除されて」。"
+  },
+  {
+   "id": "p1-i-077",
+   "w": "be tantamount to",
+   "tag": "形容詞を使う熟語",
+   "ja": "〜に等しい",
+   "q": "Some critics argued that cutting the school's budget by half was ___ closing it.",
+   "c": [
+    "tantamount to",
+    "averse to",
+    "oblivious to",
+    "immune to"
+   ],
+   "tr": "学校の予算を半分に減らすのは閉校するに等しいと主張する批評家もいた。",
+   "exp": "be tantamount to は「〜に等しい」。averse to「〜を嫌う」、oblivious to「〜に気づかない」、immune to「〜に影響されない、免疫がある」。"
+  },
+  {
+   "id": "p1-i-078",
+   "w": "be bound to",
+   "tag": "形容詞を使う熟語",
+   "ja": "きっと〜する",
+   "q": "If you keep spending more than you earn, you are ___ get into financial trouble sooner or later.",
+   "c": [
+    "bound to",
+    "averse to",
+    "indifferent to",
+    "akin to"
+   ],
+   "tr": "稼ぐ以上にお金を使い続けていたら、遅かれ早かれきっとお金に困ることになる。",
+   "exp": "be bound to は「きっと〜する」。後ろに動詞の原形が続く。averse to「〜を嫌う」、indifferent to「〜に無関心な」、akin to「〜に似た」。"
+  },
+  {
+   "id": "p1-i-079",
+   "w": "be inclined to",
+   "tag": "形容詞を使う熟語",
+   "ja": "〜したい気がする、〜する傾向がある",
+   "q": "After reading the reviews, I'm ___ agree with you that the hotel is overpriced.",
+   "c": [
+    "inclined to",
+    "averse to",
+    "immune to",
+    "devoid of"
+   ],
+   "tr": "レビューを読んだ後では、あのホテルは高すぎるというあなたの意見に賛成したい気持ちになっている。",
+   "exp": "be inclined to は「〜したい気がする、〜する傾向がある」。後ろに動詞の原形が続く。averse to「〜を嫌う」、immune to「〜に影響されない、免疫がある」、devoid of「〜を欠いた」。"
+  },
+  {
+   "id": "p1-i-080",
+   "w": "be oblivious to",
+   "tag": "形容詞を使う熟語",
+   "ja": "〜に気づかない",
+   "q": "Wearing headphones, Tom was completely ___ the noise of the thunderstorm outside.",
+   "c": [
+    "oblivious to",
+    "conducive to",
+    "entitled to",
+    "eligible for"
+   ],
+   "tr": "ヘッドホンをしていたので、トムは外の雷雨の音にまったく気づかなかった。",
+   "exp": "be oblivious to は「〜に気づかない」。conducive to「〜に役立つ、〜を促す」、entitled to「〜の権利がある」、eligible for「〜の資格がある」。"
+  },
+  {
+   "id": "p1-i-081",
+   "w": "be compatible with",
+   "tag": "形容詞を使う熟語",
+   "ja": "〜と互換性がある、両立する",
+   "q": "Unfortunately, this printer is not ___ older computers, so you may need to update your system.",
+   "c": [
+    "compatible with",
+    "preoccupied with",
+    "fraught with",
+    "content with"
+   ],
+   "tr": "あいにく、このプリンターは古いパソコンには対応していないので、システムを更新する必要があるかもしれない。",
+   "exp": "be compatible with は「〜と互換性がある、両立する」。preoccupied with「〜で頭がいっぱいの」、fraught with「（危険・困難）に満ちた」、content with「〜に満足している」。"
+  },
+  {
+   "id": "p1-i-082",
+   "w": "be consistent with",
+   "tag": "形容詞を使う熟語",
+   "ja": "〜と一致する",
+   "q": "The results of the second experiment were ___ those of the first, which gave the researchers confidence in their theory.",
+   "c": [
+    "consistent with",
+    "fraught with",
+    "preoccupied with",
+    "confronted with"
+   ],
+   "tr": "2回目の実験の結果は1回目の結果と一致し、研究者たちは自分たちの理論に自信を持った。",
+   "exp": "be consistent with は「〜と一致する」。fraught with「（危険・困難）に満ちた」、preoccupied with「〜で頭がいっぱいの」、confronted with「〜に直面して」。"
+  },
+  {
+   "id": "p1-i-083",
+   "w": "be preoccupied with",
+   "tag": "形容詞を使う熟語",
+   "ja": "〜で頭がいっぱいの",
+   "q": "Jenny was so ___ her upcoming job interview that she forgot about her friend's birthday.",
+   "c": [
+    "preoccupied with",
+    "compatible with",
+    "consistent with",
+    "devoid of"
+   ],
+   "tr": "ジェニーは近く控えた就職面接のことで頭がいっぱいで、友人の誕生日を忘れてしまった。",
+   "exp": "be preoccupied with は「〜で頭がいっぱいの」。compatible with「〜と互換性がある、両立する」、consistent with「〜と一致する」、devoid of「〜を欠いた」。"
+  },
+  {
+   "id": "p1-i-084",
+   "w": "be fraught with",
+   "tag": "形容詞を使う熟語",
+   "ja": "（危険・困難）に満ちた",
+   "q": "Crossing the desert on foot was a journey ___ danger, but the explorers reached the oasis safely.",
+   "c": [
+    "fraught with",
+    "compatible with",
+    "content with",
+    "devoid of"
+   ],
+   "tr": "徒歩で砂漠を横断するのは危険に満ちた旅だったが、探検家たちは無事オアシスにたどり着いた。",
+   "exp": "be fraught with は「（危険・困難）に満ちた」。but 以下の「無事に」と対比になる。compatible with「〜と互換性がある、両立する」、content with「〜に満足している」、devoid of「〜を欠いた」。"
+  },
+  {
+   "id": "p1-i-085",
+   "w": "be entitled to",
+   "tag": "形容詞を使う熟語",
+   "ja": "〜の権利がある",
+   "q": "Full-time employees are ___ twenty days of paid leave per year.",
+   "c": [
+    "entitled to",
+    "prone to",
+    "averse to",
+    "akin to"
+   ],
+   "tr": "正社員は年に20日の有給休暇を取る権利がある。",
+   "exp": "be entitled to は「〜の権利がある」。prone to「〜しがちな」、averse to「〜を嫌う」、akin to「〜に似た」。"
+  },
+  {
+   "id": "p1-i-086",
+   "w": "be eligible for",
+   "tag": "形容詞を使う熟語",
+   "ja": "〜の資格がある",
+   "q": "Students whose grades are in the top ten percent are ___ a special scholarship.",
+   "c": [
+    "eligible for",
+    "accountable for",
+    "exempt from",
+    "wary of"
+   ],
+   "tr": "成績が上位10パーセントの学生は、特別奨学金を受ける資格がある。",
+   "exp": "be eligible for は「〜の資格がある」。accountable for「〜に責任がある」、exempt from「〜を免除されて」、wary of「〜に用心する」。"
+  },
+  {
+   "id": "p1-i-087",
+   "w": "be accountable for",
+   "tag": "形容詞を使う熟語",
+   "ja": "〜に責任がある",
+   "q": "Managers should be held ___ the safety of the workers on their team.",
+   "c": [
+    "accountable for",
+    "eligible for",
+    "exempt from",
+    "devoid of"
+   ],
+   "tr": "管理職は自分のチームの作業員の安全に責任を負うべきだ。",
+   "exp": "be accountable for は「〜に責任がある」。eligible for「〜の資格がある」、exempt from「〜を免除されて」、devoid of「〜を欠いた」。"
+  },
+  {
+   "id": "p1-i-088",
+   "w": "be exempt from",
+   "tag": "形容詞を使う熟語",
+   "ja": "〜を免除されて",
+   "q": "Small businesses with fewer than five employees are ___ the new tax.",
+   "c": [
+    "exempt from",
+    "devoid of",
+    "akin to",
+    "conducive to"
+   ],
+   "tr": "従業員が5人未満の小規模事業者は、新しい税を免除されている。",
+   "exp": "be exempt from は「〜を免除されて」。devoid of「〜を欠いた」、akin to「〜に似た」、conducive to「〜に役立つ、〜を促す」。"
+  },
+  {
+   "id": "p1-i-089",
+   "w": "be immune to",
+   "tag": "形容詞を使う熟語",
+   "ja": "〜に影響されない、免疫がある",
+   "q": "No country is ___ the effects of a global economic crisis.",
+   "c": [
+    "immune to",
+    "entitled to",
+    "averse to",
+    "akin to"
+   ],
+   "tr": "世界的な経済危機の影響を受けない国はない。",
+   "exp": "be immune to は「〜に影響されない、免疫がある」。entitled to「〜の権利がある」、averse to「〜を嫌う」、akin to「〜に似た」。"
+  },
+  {
+   "id": "p1-i-090",
+   "w": "be wary of",
+   "tag": "形容詞を使う熟語",
+   "ja": "〜に用心する",
+   "q": "You should be ___ emails that ask for your password, even if they look official.",
+   "c": [
+    "wary of",
+    "devoid of",
+    "envious of",
+    "indicative of"
+   ],
+   "tr": "たとえ公式のものに見えても、パスワードを求めるメールには用心すべきだ。",
+   "exp": "be wary of は「〜に用心する」。devoid of「〜を欠いた」、envious of「〜をうらやむ」、indicative of「〜を示す、〜の兆候である」。"
+  },
+  {
+   "id": "p1-i-091",
+   "w": "be devoid of",
+   "tag": "形容詞を使う熟語",
+   "ja": "〜を欠いた",
+   "q": "The speech was long and completely ___ new ideas, so many in the audience fell asleep.",
+   "c": [
+    "devoid of",
+    "wary of",
+    "envious of",
+    "indicative of"
+   ],
+   "tr": "そのスピーチは長いうえに新しい考えがまったくなかったので、聴衆の多くが眠ってしまった。",
+   "exp": "be devoid of は「〜を欠いた」。wary of「〜に用心する」、envious of「〜をうらやむ」、indicative of「〜を示す、〜の兆候である」。"
+  },
+  {
+   "id": "p1-i-092",
+   "w": "be indicative of",
+   "tag": "形容詞を使う熟語",
+   "ja": "〜を示す、〜の兆候である",
+   "q": "A sudden loss of appetite in a pet can be ___ a serious health problem.",
+   "c": [
+    "indicative of",
+    "devoid of",
+    "wary of",
+    "envious of"
+   ],
+   "tr": "ペットが急に食欲をなくすのは、深刻な病気の兆候であることがある。",
+   "exp": "be indicative of は「〜を示す、〜の兆候である」。devoid of「〜を欠いた」、wary of「〜に用心する」、envious of「〜をうらやむ」。"
+  },
+  {
+   "id": "p1-i-093",
+   "w": "be integral to",
+   "tag": "形容詞を使う熟語",
+   "ja": "〜に不可欠な",
+   "q": "Music and dance are ___ the island's culture, and children learn traditional songs from an early age.",
+   "c": [
+    "integral to",
+    "averse to",
+    "oblivious to",
+    "exempt from"
+   ],
+   "tr": "音楽と踊りはその島の文化に欠かせないもので、子どもたちは幼いころから伝統的な歌を習う。",
+   "exp": "be integral to は「〜に不可欠な」。averse to「〜を嫌う」、oblivious to「〜に気づかない」、exempt from「〜を免除されて」。"
+  },
+  {
+   "id": "p1-i-094",
+   "w": "be akin to",
+   "tag": "形容詞を使う熟語",
+   "ja": "〜に似た",
+   "q": "For many first-time visitors, driving in the city during rush hour is ___ entering a battlefield.",
+   "c": [
+    "akin to",
+    "averse to",
+    "entitled to",
+    "exempt from"
+   ],
+   "tr": "初めて訪れる人の多くにとって、ラッシュアワーにその都市で運転するのは戦場に入るようなものだ。",
+   "exp": "be akin to は「〜に似た」。averse to「〜を嫌う」、entitled to「〜の権利がある」、exempt from「〜を免除されて」。"
+  },
+  {
+   "id": "p1-i-095",
+   "w": "be averse to",
+   "tag": "形容詞を使う熟語",
+   "ja": "〜を嫌う",
+   "q": "My father is not ___ trying new foods, but he refuses to eat insects.",
+   "c": [
+    "averse to",
+    "akin to",
+    "integral to",
+    "conducive to"
+   ],
+   "tr": "父は新しい食べ物を試すのを嫌がりはしないが、虫だけは食べようとしない。",
+   "exp": "be averse to は「〜を嫌う」。akin to「〜に似た」、integral to「〜に不可欠な」、conducive to「〜に役立つ、〜を促す」。"
+  },
+  {
+   "id": "p1-i-096",
+   "w": "be adept at",
+   "tag": "形容詞を使う熟語",
+   "ja": "〜が上手な",
+   "q": "Having grown up in a family of chefs, Leo is ___ preparing meals with whatever is in the fridge.",
+   "c": [
+    "adept at",
+    "devoid of",
+    "eligible for",
+    "oblivious to"
+   ],
+   "tr": "料理人の家庭で育ったので、レオは冷蔵庫にあるもので料理を作るのが上手だ。",
+   "exp": "be adept at は「〜が上手な」。devoid of「〜を欠いた」、eligible for「〜の資格がある」、oblivious to「〜に気づかない」。"
+  },
+  {
+   "id": "p1-i-097",
+   "w": "be committed to",
+   "tag": "形容詞を使う熟語",
+   "ja": "〜に全力で取り組む",
+   "q": "The company says it is ___ reducing its carbon emissions by half by 2035.",
+   "c": [
+    "committed to",
+    "averse to",
+    "immune to",
+    "oblivious to"
+   ],
+   "tr": "その会社は、2035年までに二酸化炭素の排出量を半分に減らすことに全力で取り組むと言っている。",
+   "exp": "be committed to は「〜に全力で取り組む」。to は前置詞なので後ろは動名詞。averse to「〜を嫌う」、immune to「〜に影響されない、免疫がある」、oblivious to「〜に気づかない」。"
+  },
+  {
+   "id": "p1-i-098",
+   "w": "be bent on",
+   "tag": "形容詞を使う熟語",
+   "ja": "〜しようと決意している",
+   "q": "Despite her parents' objections, Hana was ___ becoming a professional dancer.",
+   "c": [
+    "bent on",
+    "devoid of",
+    "exempt from",
+    "akin to"
+   ],
+   "tr": "両親の反対にもかかわらず、ハナはプロのダンサーになろうと固く決めていた。",
+   "exp": "be bent on は「〜しようと決意している」。devoid of「〜を欠いた」、exempt from「〜を免除されて」、akin to「〜に似た」。"
+  },
+  {
+   "id": "p1-i-099",
+   "w": "be apprehensive about",
+   "tag": "形容詞を使う熟語",
+   "ja": "〜を不安に思う",
+   "q": "Many patients feel ___ surgery, so the nurses explain each step carefully beforehand.",
+   "c": [
+    "apprehensive about",
+    "adept at",
+    "devoid of",
+    "exempt from"
+   ],
+   "tr": "手術を不安に思う患者は多いので、看護師が前もって各段階を丁寧に説明する。",
+   "exp": "be apprehensive about は「〜を不安に思う」。adept at「〜が上手な」、devoid of「〜を欠いた」、exempt from「〜を免除されて」。"
+  },
+  {
+   "id": "p1-i-100",
+   "w": "be skeptical of",
+   "tag": "形容詞を使う熟語",
+   "ja": "〜を疑っている",
+   "q": "Scientists remain ___ the new diet's claims because there is little evidence to support them.",
+   "c": [
+    "skeptical of",
+    "indicative of",
+    "eligible for",
+    "adept at"
+   ],
+   "tr": "裏づける証拠がほとんどないため、科学者たちはその新しいダイエット法の主張に依然として懐疑的だ。",
+   "exp": "be skeptical of は「〜を疑っている」。indicative of「〜を示す、〜の兆候である」、eligible for「〜の資格がある」、adept at「〜が上手な」。"
+  },
+  {
+   "id": "p1-i-101",
+   "w": "be engrossed in",
+   "tag": "形容詞を使う熟語",
+   "ja": "〜に没頭した",
+   "q": "The children were so ___ the puppet show that they didn't notice the rain had started.",
+   "c": [
+    "engrossed in",
+    "averse to",
+    "exempt from",
+    "wary of"
+   ],
+   "tr": "子どもたちは人形劇に夢中で、雨が降り出したことに気づかなかった。",
+   "exp": "be engrossed in は「〜に没頭した」。averse to「〜を嫌う」、exempt from「〜を免除されて」、wary of「〜に用心する」。"
+  },
+  {
+   "id": "p1-i-102",
+   "w": "be steeped in",
+   "tag": "形容詞を使う熟語",
+   "ja": "（歴史・伝統など）が深く染み込んだ",
+   "q": "This old port town is ___ history, with centuries-old temples and warehouses on almost every street.",
+   "c": [
+    "steeped in",
+    "devoid of",
+    "averse to",
+    "eligible for"
+   ],
+   "tr": "この古い港町は歴史が色濃く残る町で、ほとんどどの通りにも何百年も前の寺や倉庫がある。",
+   "exp": "be steeped in は「（歴史・伝統など）が深く染み込んだ」。devoid of「〜を欠いた」、averse to「〜を嫌う」、eligible for「〜の資格がある」。"
+  },
+  {
+   "id": "p1-i-103",
+   "w": "be second to none",
+   "tag": "熟語",
+   "ja": "誰にも負けない、最高の",
+   "q": "The hotel's service is ___; the staff remember every guest's name and preferences.",
+   "c": [
+    "second to none",
+    "out of the question",
+    "beside the point",
+    "in short supply"
+   ],
+   "tr": "そのホテルのサービスは最高で、スタッフは宿泊客一人ひとりの名前や好みを覚えている。",
+   "exp": "be second to none は「誰にも負けない、最高の」。out of the question「不可能で、論外で」、beside the point「的外れで、関係なくて」、in short supply「不足して」。"
+  },
+  {
+   "id": "p1-i-104",
+   "w": "be ignorant of",
+   "tag": "形容詞を使う熟語",
+   "ja": "〜を知らない",
+   "q": "Many tourists are ___ local customs and accidentally offend people.",
+   "c": [
+    "ignorant of",
+    "indicative of",
+    "eligible for",
+    "exempt from"
+   ],
+   "tr": "多くの観光客は地元の習慣を知らず、うっかり人を不快にさせてしまう。",
+   "exp": "be ignorant of は「〜を知らない」。indicative of「〜を示す、〜の兆候である」、eligible for「〜の資格がある」、exempt from「〜を免除されて」。"
+  },
+  {
+   "id": "p1-i-105",
+   "w": "be confronted with",
+   "tag": "形容詞を使う熟語",
+   "ja": "〜に直面する",
+   "q": "When ___ a difficult choice, Sam always writes down the pros and cons of each option.",
+   "c": [
+    "confronted with",
+    "compatible with",
+    "consistent with",
+    "content with"
+   ],
+   "tr": "難しい選択に直面すると、サムはいつもそれぞれの選択肢の長所と短所を書き出す。",
+   "exp": "be confronted with は「〜に直面する」。When (he is) confronted with の省略形。compatible with「〜と互換性がある、両立する」、consistent with「〜と一致する」、content with「〜に満足している」。"
+  },
+  {
+   "id": "p1-i-106",
+   "w": "be content with",
+   "tag": "形容詞を使う熟語",
+   "ja": "〜に満足している",
+   "q": "Rather than chasing promotions, Yumi is ___ a quiet job that leaves her time for her family.",
+   "c": [
+    "content with",
+    "fraught with",
+    "confronted with",
+    "compatible with"
+   ],
+   "tr": "昇進を追い求めるより、ユミは家族との時間が持てる落ち着いた仕事で満足している。",
+   "exp": "be content with は「〜に満足している」。fraught with「（危険・困難）に満ちた」、confronted with「〜に直面して」、compatible with「〜と互換性がある、両立する」。"
+  },
+  {
+   "id": "p1-i-107",
+   "w": "be faithful to",
+   "tag": "形容詞を使う熟語",
+   "ja": "〜に忠実な",
+   "q": "The film is ___ the original novel, so fans of the book will not be disappointed.",
+   "c": [
+    "faithful to",
+    "averse to",
+    "exempt from",
+    "oblivious to"
+   ],
+   "tr": "その映画は原作小説に忠実なので、本のファンががっかりすることはないだろう。",
+   "exp": "be faithful to は「〜に忠実な」。averse to「〜を嫌う」、exempt from「〜を免除されて」、oblivious to「〜に気づかない」。"
+  },
+  {
+   "id": "p1-i-108",
+   "w": "be instrumental in",
+   "tag": "形容詞を使う熟語",
+   "ja": "〜に大いに貢献した",
+   "q": "Ms. Grant was ___ setting up the town's first recycling program, and she received an award for her work.",
+   "c": [
+    "instrumental in",
+    "averse to",
+    "devoid of",
+    "exempt from"
+   ],
+   "tr": "グラントさんは町で初めてのリサイクル制度の立ち上げに大きく貢献し、その功績で表彰された。",
+   "exp": "be instrumental in は「〜に大いに貢献した」。averse to「〜を嫌う」、devoid of「〜を欠いた」、exempt from「〜を免除されて」。"
+  },
+  {
+   "id": "p1-i-109",
+   "w": "make allowances for",
+   "tag": "動詞を使う熟語",
+   "ja": "〜を考慮に入れる、大目に見る",
+   "q": "Teachers should make ___ students who are new to the country and still learning the language.",
+   "c": [
+    "allowances for",
+    "a point of",
+    "the most of",
+    "headway in"
+   ],
+   "tr": "教師は、その国に来たばかりでまだ言葉を学んでいる生徒には配慮すべきだ。",
+   "exp": "make allowances for は「〜を考慮に入れる、大目に見る」。a point of「（make a point of）必ず〜するようにしている」、the most of「（make the most of）〜を最大限に活用する」、headway in「（make headway in）〜で進展する」。"
+  },
+  {
+   "id": "p1-i-110",
+   "w": "take ~ into account",
+   "tag": "動詞を使う熟語",
+   "ja": "〜を考慮に入れる",
+   "q": "When choosing a university, you should take the cost of living in that city ___ as well as tuition fees.",
+   "c": [
+    "into account",
+    "for granted",
+    "at bay",
+    "on end"
+   ],
+   "tr": "大学を選ぶときは、授業料だけでなくその都市の生活費も考慮に入れるべきだ。",
+   "exp": "take ~ into account は「〜を考慮に入れる」。for granted「（take 〜 for granted）〜を当然と思う」、at bay「（keep 〜 at bay）〜を寄せつけない」、on end「続けて」。"
+  },
+  {
+   "id": "p1-i-111",
+   "w": "lose track of",
+   "tag": "動詞を使う熟語",
+   "ja": "〜が分からなくなる、〜を見失う",
+   "q": "I was so absorbed in my book that I completely ___ time and missed my train stop.",
+   "c": [
+    "lost track of",
+    "took issue with",
+    "made sense of",
+    "set foot in"
+   ],
+   "tr": "本に夢中になっていて時間をすっかり忘れ、降りる駅を乗り過ごしてしまった。",
+   "exp": "lose track of は「〜が分からなくなる、〜を見失う」。lose track of time で「時間を忘れる」。take issue with「〜に異議を唱える」、make sense of「〜を理解する」、set foot in「〜に足を踏み入れる」。"
+  },
+  {
+   "id": "p1-i-112",
+   "w": "make sense of",
+   "tag": "動詞を使う熟語",
+   "ja": "〜を理解する",
+   "q": "The instructions were written in such complicated language that nobody could ___ them.",
+   "c": [
+    "make sense of",
+    "set foot in",
+    "give rise to",
+    "keep pace with"
+   ],
+   "tr": "説明書はとても複雑な言葉で書かれていたので、誰も理解できなかった。",
+   "exp": "make sense of は「〜を理解する」。set foot in「〜に足を踏み入れる」、give rise to「〜を引き起こす」、keep pace with「〜に遅れずについていく」。"
+  },
+  {
+   "id": "p1-i-113",
+   "w": "take issue with",
+   "tag": "動詞を使う熟語",
+   "ja": "〜に異議を唱える",
+   "q": "Several members of the committee ___ the report's conclusions, arguing that the data were incomplete.",
+   "c": [
+    "took issue with",
+    "took pride in",
+    "kept pace with",
+    "made the most of"
+   ],
+   "tr": "委員会の何人かのメンバーは、データが不完全だと主張して報告書の結論に異議を唱えた。",
+   "exp": "take issue with は「〜に異議を唱える」。take pride in「〜を誇りに思う」、keep pace with「〜に遅れずについていく」、make the most of「〜を最大限に活用する」。"
+  },
+  {
+   "id": "p1-i-114",
+   "w": "make the most of",
+   "tag": "動詞を使う熟語",
+   "ja": "〜を最大限に活用する",
+   "q": "We only have one day in Paris, so let's ___ it and visit as many museums as we can.",
+   "c": [
+    "make the most of",
+    "make allowances for",
+    "take issue with",
+    "lose sight of"
+   ],
+   "tr": "パリには1日しかいられないから、その日を最大限に生かしてできるだけ多くの美術館を回ろう。",
+   "exp": "make the most of は「〜を最大限に活用する」。make allowances for「〜を考慮に入れる、大目に見る」、take issue with「〜に異議を唱える」、lose sight of「（目標など）を見失う」。"
+  },
+  {
+   "id": "p1-i-115",
+   "w": "get the hang of",
+   "tag": "動詞を使う熟語",
+   "ja": "〜のこつをつかむ",
+   "q": "Riding a unicycle seemed impossible at first, but after a week of practice, Ben finally ___ it.",
+   "c": [
+    "got the hang of",
+    "lost track of",
+    "took issue with",
+    "gave rise to"
+   ],
+   "tr": "一輪車に乗るのは最初は無理だと思えたが、1週間練習してベンはついにこつをつかんだ。",
+   "exp": "get the hang of は「〜のこつをつかむ」。lose track of「〜が分からなくなる、〜を見失う」、take issue with「〜に異議を唱える」、give rise to「〜を引き起こす」。"
+  },
+  {
+   "id": "p1-i-116",
+   "w": "give way to",
+   "tag": "動詞を使う熟語",
+   "ja": "〜に取って代わられる",
+   "q": "In the late afternoon, the heavy rain ___ clear skies and a beautiful sunset.",
+   "c": [
+    "gave way to",
+    "took pride in",
+    "set foot in",
+    "made sense of"
+   ],
+   "tr": "夕方になると大雨がやみ、晴れた空と美しい夕焼けに変わった。",
+   "exp": "give way to は「〜に取って代わられる」。take pride in「〜を誇りに思う」、set foot in「〜に足を踏み入れる」、make sense of「〜を理解する」。"
+  },
+  {
+   "id": "p1-i-117",
+   "w": "keep ~ at bay",
+   "tag": "動詞を使う熟語",
+   "ja": "〜を寄せつけない",
+   "q": "Regular exercise and a balanced diet can help keep many illnesses ___.",
+   "c": [
+    "at bay",
+    "for granted",
+    "on end",
+    "at stake"
+   ],
+   "tr": "定期的な運動とバランスのよい食事は、多くの病気を遠ざけるのに役立つ。",
+   "exp": "keep ~ at bay は「〜を寄せつけない」。for granted「（take 〜 for granted）〜を当然と思う」、on end「続けて」、at stake「危機にひんして、かかって」。"
+  },
+  {
+   "id": "p1-i-118",
+   "w": "shed light on",
+   "tag": "動詞を使う熟語",
+   "ja": "〜を解明する",
+   "q": "The newly discovered letters may ___ why the famous painter suddenly stopped working.",
+   "c": [
+    "shed light on",
+    "set foot in",
+    "take pride in",
+    "lose sight of"
+   ],
+   "tr": "新たに見つかった手紙は、その有名な画家がなぜ突然制作をやめたのかを明らかにするかもしれない。",
+   "exp": "shed light on は「〜を解明する」。set foot in「〜に足を踏み入れる」、take pride in「〜を誇りに思う」、lose sight of「（目標など）を見失う」。"
+  },
+  {
+   "id": "p1-i-119",
+   "w": "pave the way for",
+   "tag": "動詞を使う熟語",
+   "ja": "〜への道を開く",
+   "q": "The success of the small trial ___ a larger study involving thousands of patients.",
+   "c": [
+    "paved the way for",
+    "took issue with",
+    "lost track of",
+    "kept pace with"
+   ],
+   "tr": "小規模な試験の成功が、何千人もの患者を対象とするより大規模な研究への道を開いた。",
+   "exp": "pave the way for は「〜への道を開く」。take issue with「〜に異議を唱える」、lose track of「〜が分からなくなる、〜を見失う」、keep pace with「〜に遅れずについていく」。"
+  },
+  {
+   "id": "p1-i-120",
+   "w": "take a toll on",
+   "tag": "動詞を使う熟語",
+   "ja": "〜に打撃を与える",
+   "q": "Years of working night shifts began to ___ his health.",
+   "c": [
+    "take a toll on",
+    "take pride in",
+    "make sense of",
+    "set foot in"
+   ],
+   "tr": "何年も続いた夜勤が彼の健康をむしばみ始めた。",
+   "exp": "take a toll on は「〜に打撃を与える」。take its toll on とも言う。take pride in「〜を誇りに思う」、make sense of「〜を理解する」、set foot in「〜に足を踏み入れる」。"
+  },
+  {
+   "id": "p1-i-121",
+   "w": "come to light",
+   "tag": "動詞を使う熟語",
+   "ja": "明るみに出る",
+   "q": "The scandal ___ when a former employee spoke to a newspaper.",
+   "c": [
+    "came to light",
+    "came into effect",
+    "held true",
+    "gave way"
+   ],
+   "tr": "そのスキャンダルは、元社員が新聞社に話したことで明るみに出た。",
+   "exp": "come to light は「明るみに出る」。come into effect「（法律などが）発効する」、hold true「当てはまる」、give way「崩れる、屈する」。"
+  },
+  {
+   "id": "p1-i-122",
+   "w": "come into effect",
+   "tag": "動詞を使う熟語",
+   "ja": "（法律などが）発効する",
+   "q": "The new law will ___ on April 1, so shops must stop giving out free plastic bags from that date.",
+   "c": [
+    "come into effect",
+    "come to light",
+    "hold true",
+    "give way"
+   ],
+   "tr": "新しい法律は4月1日に施行されるので、店はその日から無料のレジ袋の配布をやめなければならない。",
+   "exp": "come into effect は「（法律などが）発効する」。come to light「明るみに出る」、hold true「当てはまる」、give way「崩れる、屈する」。"
+  },
+  {
+   "id": "p1-i-123",
+   "w": "go to great lengths",
+   "tag": "動詞を使う熟語",
+   "ja": "大いに努力する",
+   "q": "The museum ___ to protect the ancient scrolls from light and moisture.",
+   "c": [
+    "went to great lengths",
+    "came to light",
+    "held true",
+    "gave way"
+   ],
+   "tr": "その博物館は、古い巻物を光と湿気から守るために大変な努力をした。",
+   "exp": "go to great lengths は「大いに努力する」。後ろに to 不定詞が続く。come to light「明るみに出る」、hold true「当てはまる」、give way「崩れる、屈する」。"
+  },
+  {
+   "id": "p1-i-124",
+   "w": "lose sight of",
+   "tag": "動詞を使う熟語",
+   "ja": "（目標など）を見失う",
+   "q": "In the rush to increase profits, the company ___ its original goal of helping local farmers.",
+   "c": [
+    "lost sight of",
+    "took pride in",
+    "made sense of",
+    "kept pace with"
+   ],
+   "tr": "利益を増やそうと急ぐあまり、その会社は地元農家を助けるという当初の目標を見失った。",
+   "exp": "lose sight of は「（目標など）を見失う」。take pride in「〜を誇りに思う」、make sense of「〜を理解する」、keep pace with「〜に遅れずについていく」。"
+  },
+  {
+   "id": "p1-i-125",
+   "w": "set foot in",
+   "tag": "動詞を使う熟語",
+   "ja": "〜に足を踏み入れる",
+   "q": "Although she has written several books about Italy, the author has never actually ___ the country.",
+   "c": [
+    "set foot in",
+    "taken pride in",
+    "given rise to",
+    "kept pace with"
+   ],
+   "tr": "その作家はイタリアについての本を何冊も書いているが、実はその国に足を踏み入れたことが一度もない。",
+   "exp": "set foot in は「〜に足を踏み入れる」。take pride in「〜を誇りに思う」、give rise to「〜を引き起こす」、keep pace with「〜に遅れずについていく」。"
+  },
+  {
+   "id": "p1-i-126",
+   "w": "take pride in",
+   "tag": "動詞を使う熟語",
+   "ja": "〜を誇りに思う",
+   "q": "The bakery ___ using only local flour and butter in all its bread.",
+   "c": [
+    "takes pride in",
+    "sets foot in",
+    "loses track of",
+    "gives rise to"
+   ],
+   "tr": "そのパン屋は、すべてのパンに地元産の小麦粉とバターだけを使っていることを誇りにしている。",
+   "exp": "take pride in は「〜を誇りに思う」。set foot in「〜に足を踏み入れる」、lose track of「〜が分からなくなる、〜を見失う」、give rise to「〜を引き起こす」。"
+  },
+  {
+   "id": "p1-i-127",
+   "w": "fall short of",
+   "tag": "動詞を使う熟語",
+   "ja": "〜に達しない",
+   "q": "Sales this quarter ___ the company's target, so the bonus for staff was reduced.",
+   "c": [
+    "fell short of",
+    "gave rise to",
+    "made sense of",
+    "took pride in"
+   ],
+   "tr": "今四半期の売上は会社の目標に届かなかったので、社員のボーナスが減らされた。",
+   "exp": "fall short of は「〜に達しない」。give rise to「〜を引き起こす」、make sense of「〜を理解する」、take pride in「〜を誇りに思う」。"
+  },
+  {
+   "id": "p1-i-128",
+   "w": "give rise to",
+   "tag": "動詞を使う熟語",
+   "ja": "〜を引き起こす",
+   "q": "The rapid growth of tourism has ___ concerns about rising rents for local residents.",
+   "c": [
+    "given rise to",
+    "fallen short of",
+    "set foot in",
+    "lost track of"
+   ],
+   "tr": "観光業の急成長は、地元住民の家賃上昇への懸念を生んでいる。",
+   "exp": "give rise to は「〜を引き起こす」。fall short of「〜に達しない」、set foot in「〜に足を踏み入れる」、lose track of「〜が分からなくなる、〜を見失う」。"
+  },
+  {
+   "id": "p1-i-129",
+   "w": "run the risk of",
+   "tag": "動詞を使う熟語",
+   "ja": "〜の危険を冒す",
+   "q": "If you don't back up your files regularly, you ___ losing all your work.",
+   "c": [
+    "run the risk of",
+    "make a point of",
+    "take pride in",
+    "keep pace with"
+   ],
+   "tr": "定期的にファイルのバックアップを取らないと、作業したものをすべて失う危険がある。",
+   "exp": "run the risk of は「〜の危険を冒す」。make a point of「必ず〜するようにしている」、take pride in「〜を誇りに思う」、keep pace with「〜に遅れずについていく」。"
+  },
+  {
+   "id": "p1-i-130",
+   "w": "make a point of",
+   "tag": "動詞を使う熟語",
+   "ja": "必ず〜するようにしている",
+   "q": "My grandmother ___ writing a thank-you letter whenever she receives a gift.",
+   "c": [
+    "makes a point of",
+    "falls short of",
+    "gives rise to",
+    "loses sight of"
+   ],
+   "tr": "祖母は贈り物を受け取ると、必ずお礼の手紙を書くようにしている。",
+   "exp": "make a point of は「必ず〜するようにしている」。fall short of「〜に達しない」、give rise to「〜を引き起こす」、lose sight of「（目標など）を見失う」。"
+  },
+  {
+   "id": "p1-i-131",
+   "w": "strike a balance",
+   "tag": "動詞を使う熟語",
+   "ja": "釣り合いをとる",
+   "q": "Working parents often find it hard to ___ between their careers and family life.",
+   "c": [
+    "strike a balance",
+    "hold true",
+    "come to light",
+    "make headway"
+   ],
+   "tr": "共働きの親は、仕事と家庭生活の釣り合いをとるのが難しいと感じることが多い。",
+   "exp": "strike a balance は「釣り合いをとる」。strike a balance between A and B の形でよく使う。hold true「当てはまる」、come to light「明るみに出る」、make headway「進展する」。"
+  },
+  {
+   "id": "p1-i-132",
+   "w": "make headway",
+   "tag": "動詞を使う熟語",
+   "ja": "進展する",
+   "q": "After months of trying, the researchers are finally ___ in developing a cheaper battery.",
+   "c": [
+    "making headway",
+    "making ends meet",
+    "striking a balance",
+    "holding true"
+   ],
+   "tr": "何か月も試みた末、研究者たちはようやく安価な電池の開発で前進しつつある。",
+   "exp": "make headway は「進展する」。make ends meet「収支を合わせる、やりくりする」、strike a balance「釣り合いをとる」、hold true「当てはまる」。"
+  },
+  {
+   "id": "p1-i-133",
+   "w": "get the better of",
+   "tag": "動詞を使う熟語",
+   "ja": "〜に打ち勝つ、（感情が）〜を支配する",
+   "q": "Ryan let his anger ___ him and said something he later regretted.",
+   "c": [
+    "get the better of",
+    "get the hang of",
+    "keep pace with",
+    "make sense of"
+   ],
+   "tr": "ライアンは怒りに負けて、後で後悔するようなことを言ってしまった。",
+   "exp": "get the better of は「〜に打ち勝つ、（感情が）〜を支配する」。get the hang of「〜のこつをつかむ」、keep pace with「〜に遅れずについていく」、make sense of「〜を理解する」。"
+  },
+  {
+   "id": "p1-i-134",
+   "w": "have second thoughts",
+   "tag": "動詞を使う熟語",
+   "ja": "考え直す",
+   "q": "Amy was about to sign the contract, but she ___ when she noticed the high cancellation fee.",
+   "c": [
+    "had second thoughts",
+    "made headway",
+    "held true",
+    "came to light"
+   ],
+   "tr": "エイミーは契約書に署名しようとしていたが、高い解約料に気づいて考え直した。",
+   "exp": "have second thoughts は「考え直す」。make headway「進展する」、hold true「当てはまる」、come to light「明るみに出る」。"
+  },
+  {
+   "id": "p1-i-135",
+   "w": "take the initiative",
+   "tag": "動詞を使う熟語",
+   "ja": "率先して行う",
+   "q": "Nobody knew what to do after the accident, so Mia ___ and phoned for an ambulance.",
+   "c": [
+    "took the initiative",
+    "took a toll",
+    "held true",
+    "came to light"
+   ],
+   "tr": "事故の後、誰もどうしてよいか分からなかったので、ミアが率先して救急車を呼んだ。",
+   "exp": "take the initiative は「率先して行う」。take a toll「（on を伴って）打撃を与える」、hold true「当てはまる」、come to light「明るみに出る」。"
+  },
+  {
+   "id": "p1-i-136",
+   "w": "put an end to",
+   "tag": "動詞を使う熟語",
+   "ja": "〜を終わらせる",
+   "q": "The new traffic lights ___ the frequent accidents at the busy intersection.",
+   "c": [
+    "put an end to",
+    "took pride in",
+    "lost sight of",
+    "set foot in"
+   ],
+   "tr": "新しい信号機によって、交通量の多い交差点で頻発していた事故がなくなった。",
+   "exp": "put an end to は「〜を終わらせる」。take pride in「〜を誇りに思う」、lose sight of「（目標など）を見失う」、set foot in「〜に足を踏み入れる」。"
+  },
+  {
+   "id": "p1-i-137",
+   "w": "hold true",
+   "tag": "動詞を使う熟語",
+   "ja": "当てはまる",
+   "q": "What worked well in the past may not ___ in today's fast-changing market.",
+   "c": [
+    "hold true",
+    "come to light",
+    "give way",
+    "make headway"
+   ],
+   "tr": "過去にうまくいったことが、変化の速い今日の市場でも通用するとは限らない。",
+   "exp": "hold true は「当てはまる」。come to light「明るみに出る」、give way「崩れる、屈する」、make headway「進展する」。"
+  },
+  {
+   "id": "p1-i-138",
+   "w": "draw the line at",
+   "tag": "動詞を使う熟語",
+   "ja": "〜は（しないと）一線を引く",
+   "q": "I don't mind helping my roommate with housework, but I ___ doing his homework for him.",
+   "c": [
+    "draw the line at",
+    "make a point of",
+    "take pride in",
+    "run the risk of"
+   ],
+   "tr": "ルームメイトの家事を手伝うのは構わないが、彼の宿題を代わりにやることまではしない。",
+   "exp": "draw the line at は「〜は（しないと）一線を引く」。make a point of「必ず〜するようにしている」、take pride in「〜を誇りに思う」、run the risk of「〜の危険を冒す」。"
+  },
+  {
+   "id": "p1-i-139",
+   "w": "take ~ at face value",
+   "tag": "動詞を使う熟語",
+   "ja": "〜を額面どおりに受け取る",
+   "q": "Advertisements often exaggerate, so don't take their claims ___.",
+   "c": [
+    "at face value",
+    "at bay",
+    "in mind",
+    "on end"
+   ],
+   "tr": "広告は誇張することが多いので、その主張をうのみにしてはいけない。",
+   "exp": "take ~ at face value は「〜を額面どおりに受け取る」。at bay「（keep 〜 at bay）〜を寄せつけない」、in mind「（bear 〜 in mind）〜を心に留める」、on end「続けて」。"
+  },
+  {
+   "id": "p1-i-140",
+   "w": "call ~ into question",
+   "tag": "動詞を使う熟語",
+   "ja": "〜に疑問を投げかける",
+   "q": "The new findings call ___ the long-held belief that the disease is caused by a virus.",
+   "c": [
+    "into question",
+    "for granted",
+    "at bay",
+    "on end"
+   ],
+   "tr": "新しい研究結果は、その病気はウイルスによって起こるという長年の考えに疑問を投げかけている。",
+   "exp": "call ~ into question は「〜に疑問を投げかける」。目的語が長いので call into question 〜 の語順になっている。for granted「（take 〜 for granted）〜を当然と思う」、at bay「（keep 〜 at bay）〜を寄せつけない」、on end「続けて」。"
+  },
+  {
+   "id": "p1-i-141",
+   "w": "account for",
+   "tag": "句動詞",
+   "ja": "（割合）を占める",
+   "q": "Young people under 30 ___ nearly half of the app's users.",
+   "c": [
+    "account for",
+    "gear up for",
+    "abide by",
+    "fall back on"
+   ],
+   "tr": "30歳未満の若者がそのアプリの利用者のほぼ半数を占めている。",
+   "exp": "account for は「（割合）を占める」。gear up for「〜に向けて準備を整える」、abide by「（規則など）に従う」、fall back on「（いざというときに）〜に頼る」。"
+  },
+  {
+   "id": "p1-i-142",
+   "w": "act up",
+   "tag": "句動詞",
+   "ja": "（機械などが）調子が悪くなる",
+   "q": "My laptop has been ___ again, so I'm taking it to the repair shop this afternoon.",
+   "c": [
+    "acting up",
+    "slipping up",
+    "playing out",
+    "sinking in"
+   ],
+   "tr": "ノートパソコンがまた調子が悪いので、今日の午後修理店に持って行く。",
+   "exp": "act up は「（機械などが）調子が悪くなる」。slip up「うっかりミスをする」、play out「（事態が）展開する」、sink in「（事実などが）実感される」。"
+  },
+  {
+   "id": "p1-i-143",
+   "w": "add up",
+   "tag": "句動詞",
+   "ja": "つじつまが合う",
+   "q": "The suspect's story didn't ___: he said he was at home all evening, but a neighbor saw his car downtown.",
+   "c": [
+    "add up",
+    "set in",
+    "sell out",
+    "let up"
+   ],
+   "tr": "容疑者の話はつじつまが合わなかった。一晩中家にいたと言ったが、近所の人が繁華街で彼の車を見ていたのだ。",
+   "exp": "add up は「つじつまが合う」。set in「（悪いことが）始まる・定着する」、sell out「売り切れる」、let up「（雨・雪などが）弱まる・やむ」。"
+  },
+  {
+   "id": "p1-i-144",
+   "w": "back down",
+   "tag": "句動詞",
+   "ja": "（主張を）引っ込める・譲歩する",
+   "q": "Despite strong protests from residents, the mayor refused to ___ on the new parking fees.",
+   "c": [
+    "back down",
+    "spring up",
+    "black out",
+    "add up"
+   ],
+   "tr": "住民の強い抗議にもかかわらず、市長は新しい駐車料金について譲歩しなかった。",
+   "exp": "back down は「（主張を）引っ込める・譲歩する」。spring up「（急に）次々と現れる」、black out「意識を失う」、add up「つじつまが合う」。"
+  },
+  {
+   "id": "p1-i-145",
+   "w": "back out of",
+   "tag": "句動詞",
+   "ja": "（約束・取引）から手を引く",
+   "q": "The company ___ the deal after discovering serious problems with the other firm's finances.",
+   "c": [
+    "backed out of",
+    "bore with",
+    "swore by",
+    "fell for"
+   ],
+   "tr": "相手企業の財務に深刻な問題が見つかり、その会社は取引から手を引いた。",
+   "exp": "back out of は「（約束・取引）から手を引く」。bear with「〜を辛抱して待つ」、swear by「〜（の効果）を固く信じる」、fall for「〜にだまされる」。"
+  },
+  {
+   "id": "p1-i-146",
+   "w": "bail out",
+   "tag": "句動詞",
+   "ja": "〜を（財政的に）救済する",
+   "q": "The government spent billions of dollars to ___ the country's largest airline during the crisis.",
+   "c": [
+    "bail out",
+    "smooth over",
+    "usher in",
+    "phase in"
+   ],
+   "tr": "危機の間、政府は国内最大の航空会社を救済するために数十億ドルを費やした。",
+   "exp": "bail out は「〜を（財政的に）救済する」。smooth over「（問題・対立）を丸く収める」、usher in「〜の到来を告げる・〜を招き入れる」、phase in「〜を段階的に導入する」。"
+  },
+  {
+   "id": "p1-i-147",
+   "w": "black out",
+   "tag": "句動詞",
+   "ja": "意識を失う",
+   "q": "The heat was so intense that one of the runners ___ just before the finish line.",
+   "c": [
+    "blacked out",
+    "panned out",
+    "leveled off",
+    "branched out"
+   ],
+   "tr": "暑さがあまりに厳しく、走者の1人がゴール直前で意識を失った。",
+   "exp": "black out は「意識を失う」。pan out「（結果として）うまくいく」、level off「横ばいになる」、branch out「（事業などの）手を広げる」。"
+  },
+  {
+   "id": "p1-i-148",
+   "w": "blow over",
+   "tag": "句動詞",
+   "ja": "（騒ぎなどが）おさまる",
+   "q": "The politician hoped the scandal would ___ quickly, but it stayed in the news for weeks.",
+   "c": [
+    "blow over",
+    "kick off",
+    "spring up",
+    "nod off"
+   ],
+   "tr": "その政治家はスキャンダルがすぐにおさまることを望んだが、何週間も報道され続けた。",
+   "exp": "blow over は「（騒ぎなどが）おさまる」。kick off「始まる」、spring up「（急に）次々と現れる」、nod off「うとうと居眠りする」。"
+  },
+  {
+   "id": "p1-i-149",
+   "w": "boil down to",
+   "tag": "句動詞",
+   "ja": "結局〜に行き着く",
+   "q": "In the end, the decision ___ one simple question: could we afford it?",
+   "c": [
+    "boiled down to",
+    "brushed up on",
+    "frowned on",
+    "got through to"
+   ],
+   "tr": "結局、その決定は「私たちにそれを払う余裕があるか」という単純な問題に行き着いた。",
+   "exp": "boil down to は「結局〜に行き着く」。brush up on「〜をやり直して磨く」、frown on「〜にいい顔をしない」、get through to「〜に（話を）分からせる」。"
+  },
+  {
+   "id": "p1-i-150",
+   "w": "bog down",
+   "tag": "句動詞",
+   "ja": "〜を行き詰まらせる（get bogged down の形でよく使う）",
+   "q": "The project got ___ in legal disputes and was delayed for over a year.",
+   "c": [
+    "bogged down",
+    "mapped out",
+    "whipped up",
+    "made out"
+   ],
+   "tr": "その事業は法的な争いで行き詰まり、1年以上遅れた。",
+   "exp": "bog down は「〜を行き詰まらせる（get bogged down の形でよく使う）」。map out「〜を綿密に計画する」、whip up「（食事など）を手早く作る」、make out「〜を見分ける・聞き取る」。"
+  },
+  {
+   "id": "p1-i-151",
+   "w": "bounce back",
+   "tag": "句動詞",
+   "ja": "（困難から）立ち直る",
+   "q": "After losing the first two games of the season, the team ___ and won the championship.",
+   "c": [
+    "bounced back",
+    "died out",
+    "petered out",
+    "nodded off"
+   ],
+   "tr": "シーズン最初の2試合に負けた後、チームは立ち直って優勝した。",
+   "exp": "bounce back は「（困難から）立ち直る」。die out「絶滅する・すたれる」、peter out「次第になくなる・先細りになる」、nod off「うとうと居眠りする」。"
+  },
+  {
+   "id": "p1-i-152",
+   "w": "branch out",
+   "tag": "句動詞",
+   "ja": "（事業などの）手を広げる",
+   "q": "The bakery started by selling only bread but has since ___ into cakes and catering.",
+   "c": [
+    "branched out",
+    "pitched in",
+    "dragged on",
+    "summed up"
+   ],
+   "tr": "そのパン屋はパンだけを売ることから始めたが、その後ケーキやケータリングにも手を広げた。",
+   "exp": "branch out は「（事業などの）手を広げる」。pitch in「（みんなで）協力する」、drag on「だらだらと長引く」、sum up「要約する・まとめる」。"
+  },
+  {
+   "id": "p1-i-153",
+   "w": "brush aside",
+   "tag": "句動詞",
+   "ja": "〜を払いのける・取り合わない",
+   "q": "The CEO ___ concerns about safety, insisting that the new factory was completely safe.",
+   "c": [
+    "brushed aside",
+    "carried over",
+    "set off",
+    "pieced together"
+   ],
+   "tr": "最高経営責任者は新工場は完全に安全だと言い張り、安全面の懸念を取り合わなかった。",
+   "exp": "brush aside は「〜を払いのける・取り合わない」。carry over「〜を持ち越す・繰り越す」、set off「（警報など）を作動させる・引き起こす」、piece together「〜をつなぎ合わせて全体を明らかにする」。"
+  },
+  {
+   "id": "p1-i-154",
+   "w": "butt in",
+   "tag": "句動詞",
+   "ja": "（話に）口をはさむ",
+   "q": "I'm sorry to ___, but I think you have the wrong date for the meeting.",
+   "c": [
+    "butt in",
+    "die down",
+    "bounce back",
+    "fizzle out"
+   ],
+   "tr": "口をはさんですみませんが、会議の日付が違っていると思います。",
+   "exp": "butt in は「（話に）口をはさむ」。die down「（風・騒ぎなどが）静まる」、bounce back「（困難から）立ち直る」、fizzle out「尻すぼみに終わる」。"
+  },
+  {
+   "id": "p1-i-155",
+   "w": "cash in on",
+   "tag": "句動詞",
+   "ja": "〜に便乗して儲ける",
+   "q": "Several shops tried to ___ the town's sudden popularity by selling souvenirs at high prices.",
+   "c": [
+    "cash in on",
+    "lead up to",
+    "own up to",
+    "make off with"
+   ],
+   "tr": "いくつかの店が、町の急な人気に便乗して土産物を高値で売って儲けようとした。",
+   "exp": "cash in on は「〜に便乗して儲ける」。lead up to「〜に至る・〜の前段階となる」、own up to「〜を（素直に）認める」、make off with「〜を持ち逃げする」。"
+  },
+  {
+   "id": "p1-i-156",
+   "w": "cater to",
+   "tag": "句動詞",
+   "ja": "〜の要求に応える・〜向けである",
+   "q": "The hotel mainly ___ business travelers, offering meeting rooms and fast Wi-Fi.",
+   "c": [
+    "caters to",
+    "follows through on",
+    "hinges on",
+    "accounts for"
+   ],
+   "tr": "そのホテルは主に出張客向けで、会議室と高速のWi-Fiを用意している。",
+   "exp": "cater to は「〜の要求に応える・〜向けである」。follow through on「（約束など）を最後までやり遂げる」、hinge on「〜次第である」、account for「（割合）を占める」。"
+  },
+  {
+   "id": "p1-i-157",
+   "w": "chip in",
+   "tag": "句動詞",
+   "ja": "（お金を）出し合う",
+   "q": "Everyone in the office ___ to buy a birthday present for Ms. Lopez.",
+   "c": [
+    "chipped in",
+    "piled up",
+    "held out",
+    "butted in"
+   ],
+   "tr": "ロペスさんへの誕生日プレゼントを買うために、職場の全員がお金を出し合った。",
+   "exp": "chip in は「（お金を）出し合う」。pile up「（仕事・物が）たまる」、hold out「持ちこたえる」、butt in「（話に）口をはさむ」。"
+  },
+  {
+   "id": "p1-i-158",
+   "w": "clamp down on",
+   "tag": "句動詞",
+   "ja": "〜を厳しく取り締まる",
+   "q": "Police have promised to ___ illegal parking near the school.",
+   "c": [
+    "clamp down on",
+    "measure up to",
+    "run up against",
+    "give in to"
+   ],
+   "tr": "警察は学校付近の違法駐車を厳しく取り締まると約束した。",
+   "exp": "clamp down on は「〜を厳しく取り締まる」。measure up to「〜に匹敵する・（基準）に達する」、run up against「（困難など）に直面する」、give in to「〜に屈する」。"
+  },
+  {
+   "id": "p1-i-159",
+   "w": "crop up",
+   "tag": "句動詞",
+   "ja": "（問題などが）不意に生じる",
+   "q": "Several unexpected problems ___ during the first week of using the new system.",
+   "c": [
+    "cropped up",
+    "nodded off",
+    "backed down",
+    "leveled off"
+   ],
+   "tr": "新しいシステムを使い始めた最初の週に、予想外の問題がいくつも生じた。",
+   "exp": "crop up は「（問題などが）不意に生じる」。nod off「うとうと居眠りする」、back down「（主張を）引っ込める・譲歩する」、level off「横ばいになる」。"
+  },
+  {
+   "id": "p1-i-160",
+   "w": "dawn on",
+   "tag": "句動詞",
+   "ja": "（人）にわかってくる",
+   "q": "Halfway to the airport, it suddenly ___ me that I had left my passport at the hotel.",
+   "c": [
+    "dawned on",
+    "pored over",
+    "catered to",
+    "went through with"
+   ],
+   "tr": "空港へ向かう途中で、パスポートをホテルに置いてきたことに突然気づいた。",
+   "exp": "dawn on は「（人）にわかってくる」。pore over「〜をじっくり調べる」、cater to「〜の要求に応える・〜向けである」、go through with「（計画など）を最後までやり通す」。"
+  },
+  {
+   "id": "p1-i-161",
+   "w": "die out",
+   "tag": "句動詞",
+   "ja": "絶滅する・すたれる",
+   "q": "Many local languages are in danger of ___ as young people move to the cities.",
+   "c": [
+    "dying out",
+    "cropping up",
+    "chipping in",
+    "winding down"
+   ],
+   "tr": "若者が都市へ移るにつれて、多くの地域言語が消滅の危機にある。",
+   "exp": "die out は「絶滅する・すたれる」。crop up「（問題などが）不意に生じる」、chip in「（お金を）出し合う」、wind down「くつろぐ・緊張をほぐす」。"
+  },
+  {
+   "id": "p1-i-162",
+   "w": "die down",
+   "tag": "句動詞",
+   "ja": "（風・騒ぎなどが）静まる",
+   "q": "We waited inside the café until the wind ___.",
+   "c": [
+    "died down",
+    "backed down",
+    "paid off",
+    "sold out"
+   ],
+   "tr": "風がおさまるまで私たちはカフェの中で待った。",
+   "exp": "die down は「（風・騒ぎなどが）静まる」。back down「（主張を）引っ込める・譲歩する」、pay off「（努力などが）実を結ぶ」、sell out「売り切れる」。"
+  },
+  {
+   "id": "p1-i-163",
+   "w": "do away with",
+   "tag": "句動詞",
+   "ja": "〜を廃止する",
+   "q": "The school decided to ___ its strict rules on students' hairstyles.",
+   "c": [
+    "do away with",
+    "lag behind",
+    "make off with",
+    "lash out at"
+   ],
+   "tr": "その学校は生徒の髪型に関する厳しい規則を廃止することにした。",
+   "exp": "do away with は「〜を廃止する」。lag behind「〜に遅れをとる」、make off with「〜を持ち逃げする」、lash out at「〜を激しく非難する」。"
+  },
+  {
+   "id": "p1-i-164",
+   "w": "draw on",
+   "tag": "句動詞",
+   "ja": "〜を活用する・〜に基づく",
+   "q": "In her novel, the author ___ her own experiences of growing up on a farm.",
+   "c": [
+    "drew on",
+    "caught up on",
+    "hit upon",
+    "gave in to"
+   ],
+   "tr": "その作家は小説の中で、農場で育った自身の経験を生かした。",
+   "exp": "draw on は「〜を活用する・〜に基づく」。catch up on「（遅れ）を取り戻す」、hit upon「（考えなど）をふと思いつく」、give in to「〜に屈する」。"
+  },
+  {
+   "id": "p1-i-165",
+   "w": "draw up",
+   "tag": "句動詞",
+   "ja": "（計画・文書）を作成する",
+   "q": "The lawyers spent a week ___ the contract for the new partnership.",
+   "c": [
+    "drawing up",
+    "rounding up",
+    "shelling out",
+    "passing up"
+   ],
+   "tr": "弁護士たちは新しい提携の契約書を作成するのに1週間を費やした。",
+   "exp": "draw up は「（計画・文書）を作成する」。round up「〜を寄せ集める」、shell out「（大金）を支払う」、pass up「（機会）を見送る・逃す」。"
+  },
+  {
+   "id": "p1-i-166",
+   "w": "dwell on",
+   "tag": "句動詞",
+   "ja": "〜をくよくよ考える",
+   "q": "There's no point in ___ past mistakes. Focus on what you can do now.",
+   "c": [
+    "dwelling on",
+    "swearing by",
+    "dawning on",
+    "cashing in on"
+   ],
+   "tr": "過去の失敗をくよくよ考えても意味がない。今できることに集中しなさい。",
+   "exp": "dwell on は「〜をくよくよ考える」。swear by「〜（の効果）を固く信じる」、dawn on「（人）にわかってくる」、cash in on「〜に便乗して儲ける」。"
+  },
+  {
+   "id": "p1-i-167",
+   "w": "eke out",
+   "tag": "句動詞",
+   "ja": "（生計）をやっとのことで立てる",
+   "q": "Before his business took off, he ___ a living by working part-time at a gas station.",
+   "c": [
+    "eked out",
+    "racked up",
+    "cordoned off",
+    "whipped up"
+   ],
+   "tr": "事業が軌道に乗る前、彼はガソリンスタンドでアルバイトをしてどうにか生計を立てていた。",
+   "exp": "eke out は「（生計）をやっとのことで立てる」。rack up「（得点・借金など）を積み上げる」、cordon off「〜を封鎖する」、whip up「（食事など）を手早く作る」。"
+  },
+  {
+   "id": "p1-i-168",
+   "w": "embark on",
+   "tag": "句動詞",
+   "ja": "〜に乗り出す",
+   "q": "After retiring, my father ___ a new career as a pottery teacher.",
+   "c": [
+    "embarked on",
+    "splashed out on",
+    "bore with",
+    "lagged behind"
+   ],
+   "tr": "退職後、父は陶芸の講師として新しい仕事に乗り出した。",
+   "exp": "embark on は「〜に乗り出す」。splash out on「〜に大金を使う」、bear with「〜を辛抱して待つ」、lag behind「〜に遅れをとる」。"
+  },
+  {
+   "id": "p1-i-169",
+   "w": "fall back on",
+   "tag": "句動詞",
+   "ja": "（いざというときに）〜に頼る",
+   "q": "If the business fails, at least I have my teaching license to ___.",
+   "c": [
+    "fall back on",
+    "bear with",
+    "opt out of",
+    "see through"
+   ],
+   "tr": "事業が失敗しても、少なくとも頼りにできる教員免許がある。",
+   "exp": "fall back on は「（いざというときに）〜に頼る」。bear with「〜を辛抱して待つ」、opt out of「〜に加わらないことを選ぶ」、see through「〜を見抜く」。"
+  },
+  {
+   "id": "p1-i-170",
+   "w": "fend off",
+   "tag": "句動詞",
+   "ja": "〜をかわす・撃退する",
+   "q": "The actor tried to ___ questions from reporters about his private life.",
+   "c": [
+    "fend off",
+    "scale back",
+    "bog down",
+    "dish out"
+   ],
+   "tr": "その俳優は私生活に関する記者の質問をかわそうとした。",
+   "exp": "fend off は「〜をかわす・撃退する」。scale back「〜を縮小する」、bog down「〜を行き詰まらせる（get bogged down の形でよく使う）」、dish out「〜をどんどん与える」。"
+  },
+  {
+   "id": "p1-i-171",
+   "w": "fizzle out",
+   "tag": "句動詞",
+   "ja": "尻すぼみに終わる",
+   "q": "The protest started with thousands of people, but it soon ___ as the weather turned cold.",
+   "c": [
+    "fizzled out",
+    "caught on",
+    "stepped down",
+    "buckled down"
+   ],
+   "tr": "抗議活動は数千人で始まったが、寒くなるにつれてすぐに尻すぼみになった。",
+   "exp": "fizzle out は「尻すぼみに終わる」。catch on「流行する・広まる」、step down「（職を）辞任する」、buckle down「本腰を入れて取り組む」。"
+  },
+  {
+   "id": "p1-i-172",
+   "w": "flare up",
+   "tag": "句動詞",
+   "ja": "（争い・病気などが）再燃する",
+   "q": "Tension between the two neighbors ___ again when one of them built a fence on the property line.",
+   "c": [
+    "flared up",
+    "fell through",
+    "acted up",
+    "leveled off"
+   ],
+   "tr": "一方が敷地の境界に塀を建てたことで、隣人同士の対立が再燃した。",
+   "exp": "flare up は「（争い・病気などが）再燃する」。fall through「（計画などが）だめになる」、act up「（機械などが）調子が悪くなる」、level off「横ばいになる」。"
+  },
+  {
+   "id": "p1-i-173",
+   "w": "follow through on",
+   "tag": "句動詞",
+   "ja": "（約束など）を最後までやり遂げる",
+   "q": "Voters are waiting to see whether the new leader will ___ her campaign promises.",
+   "c": [
+    "follow through on",
+    "talk down to",
+    "stand in for",
+    "cater to"
+   ],
+   "tr": "有権者は新しい指導者が選挙公約を最後まで実行するかどうかを見守っている。",
+   "exp": "follow through on は「（約束など）を最後までやり遂げる」。talk down to「〜を見下して話す」、stand in for「〜の代わりを務める」、cater to「〜の要求に応える・〜向けである」。"
+  },
+  {
+   "id": "p1-i-174",
+   "w": "fork out",
+   "tag": "句動詞",
+   "ja": "（大金）をしぶしぶ払う",
+   "q": "We had to ___ over $500 to repair the washing machine.",
+   "c": [
+    "fork out",
+    "fend off",
+    "laugh off",
+    "size up"
+   ],
+   "tr": "洗濯機の修理に500ドル以上も払わなければならなかった。",
+   "exp": "fork out は「（大金）をしぶしぶ払う」。fend off「〜をかわす・撃退する」、laugh off「〜を笑い飛ばす」、size up「〜を見定める・評価する」。"
+  },
+  {
+   "id": "p1-i-175",
+   "w": "gear up for",
+   "tag": "句動詞",
+   "ja": "〜に向けて準備を整える",
+   "q": "Stores are ___ the busy holiday shopping season by hiring extra staff.",
+   "c": [
+    "gearing up for",
+    "chipping away at",
+    "standing in for",
+    "dwelling on"
+   ],
+   "tr": "店は臨時の従業員を雇って、忙しい年末の買い物シーズンに備えている。",
+   "exp": "gear up for は「〜に向けて準備を整える」。chip away at「〜を少しずつ崩す・弱める」、stand in for「〜の代わりを務める」、dwell on「〜をくよくよ考える」。"
+  },
+  {
+   "id": "p1-i-176",
+   "w": "get around to",
+   "tag": "句動詞",
+   "ja": "（ようやく）〜に取りかかる",
+   "q": "I've been meaning to clean out the garage, but I never seem to ___ it.",
+   "c": [
+    "get around to",
+    "do without",
+    "lag behind",
+    "tap into"
+   ],
+   "tr": "ガレージを片付けようと思っているのだが、どうしても取りかかれない。",
+   "exp": "get around to は「（ようやく）〜に取りかかる」。do without「〜なしで済ませる」、lag behind「〜に遅れをとる」、tap into「（資源・市場など）を活用する・利用する」。"
+  },
+  {
+   "id": "p1-i-177",
+   "w": "get by",
+   "tag": "句動詞",
+   "ja": "なんとかやっていく",
+   "q": "My Spanish isn't perfect, but I know enough to ___ when I travel in Mexico.",
+   "c": [
+    "get by",
+    "black out",
+    "nod off",
+    "slip up"
+   ],
+   "tr": "私のスペイン語は完璧ではないが、メキシコを旅行するときになんとかやっていける程度には分かる。",
+   "exp": "get by は「なんとかやっていく」。black out「意識を失う」、nod off「うとうと居眠りする」、slip up「うっかりミスをする」。"
+  },
+  {
+   "id": "p1-i-178",
+   "w": "gloss over",
+   "tag": "句動詞",
+   "ja": "〜を取りつくろう・軽く済ませる",
+   "q": "The report ___ the company's environmental problems and focused only on its profits.",
+   "c": [
+    "glossed over",
+    "stood in for",
+    "cashed in on",
+    "measured up to"
+   ],
+   "tr": "報告書は会社の環境問題を軽く済ませ、利益のことばかり取り上げていた。",
+   "exp": "gloss over は「〜を取りつくろう・軽く済ませる」。stand in for「〜の代わりを務める」、cash in on「〜に便乗して儲ける」、measure up to「〜に匹敵する・（基準）に達する」。"
+  },
+  {
+   "id": "p1-i-179",
+   "w": "go through with",
+   "tag": "句動詞",
+   "ja": "（計画など）を最後までやり通す",
+   "q": "Even though her friends tried to stop her, she decided to ___ her plan to quit her job and travel the world.",
+   "c": [
+    "go through with",
+    "stick up for",
+    "settle for",
+    "clamp down on"
+   ],
+   "tr": "友人たちが止めようとしたが、彼女は仕事を辞めて世界を旅する計画を実行に移すことにした。",
+   "exp": "go through with は「（計画など）を最後までやり通す」。stick up for「〜を擁護する・かばう」、settle for「（不満ながら）〜で手を打つ」、clamp down on「〜を厳しく取り締まる」。"
+  },
+  {
+   "id": "p1-i-180",
+   "w": "hammer out",
+   "tag": "句動詞",
+   "ja": "（合意など）を苦労してまとめる",
+   "q": "After hours of discussion, the two sides finally ___ an agreement.",
+   "c": [
+    "hammered out",
+    "set aside",
+    "played down",
+    "drummed up"
+   ],
+   "tr": "何時間もの話し合いの末、両者はついに合意をまとめた。",
+   "exp": "hammer out は「（合意など）を苦労してまとめる」。set aside「（時間・お金）を取っておく」、play down「〜を軽く扱う・重大でないように見せる」、drum up「（支持・関心など）を集める」。"
+  },
+  {
+   "id": "p1-i-181",
+   "w": "hand down",
+   "tag": "句動詞",
+   "ja": "〜を（後の世代に）伝える",
+   "q": "This recipe has been ___ from generation to generation in my family.",
+   "c": [
+    "handed down",
+    "written off",
+    "forked out",
+    "eked out"
+   ],
+   "tr": "このレシピは私の家で代々受け継がれてきた。",
+   "exp": "hand down は「〜を（後の世代に）伝える」。write off「〜を見限る・だめだと決めつける」、fork out「（大金）をしぶしぶ払う」、eke out「（生計）をやっとのことで立てる」。"
+  },
+  {
+   "id": "p1-i-182",
+   "w": "hang on to",
+   "tag": "句動詞",
+   "ja": "〜を手放さずに持っておく",
+   "q": "You should ___ your receipt in case you need to return the item.",
+   "c": [
+    "hang on to",
+    "come down with",
+    "boil down to",
+    "do away with"
+   ],
+   "tr": "商品を返品する場合に備えて、レシートは取っておいたほうがよい。",
+   "exp": "hang on to は「〜を手放さずに持っておく」。come down with「（病気）にかかる」、boil down to「結局〜に行き着く」、do away with「〜を廃止する」。"
+  },
+  {
+   "id": "p1-i-183",
+   "w": "hit upon",
+   "tag": "句動詞",
+   "ja": "（考えなど）をふと思いつく",
+   "q": "While walking her dog, she ___ the idea for her first novel.",
+   "c": [
+    "hit upon",
+    "stood in for",
+    "stemmed from",
+    "catered to"
+   ],
+   "tr": "犬の散歩中に、彼女は最初の小説の着想を思いついた。",
+   "exp": "hit upon は「（考えなど）をふと思いつく」。stand in for「〜の代わりを務める」、stem from「〜から生じる」、cater to「〜の要求に応える・〜向けである」。"
+  },
+  {
+   "id": "p1-i-184",
+   "w": "hold off on",
+   "tag": "句動詞",
+   "ja": "〜を先延ばしにする・控える",
+   "q": "We decided to ___ buying a new car until prices come down.",
+   "c": [
+    "hold off on",
+    "gloss over",
+    "zero in on",
+    "live up to"
+   ],
+   "tr": "価格が下がるまで新車の購入を控えることにした。",
+   "exp": "hold off on は「〜を先延ばしにする・控える」。gloss over「〜を取りつくろう・軽く済ませる」、zero in on「〜に的を絞る」、live up to「（期待など）に応える」。"
+  },
+  {
+   "id": "p1-i-185",
+   "w": "hold out",
+   "tag": "句動詞",
+   "ja": "持ちこたえる",
+   "q": "The soldiers ___ for three weeks before they finally ran out of food.",
+   "c": [
+    "held out",
+    "pitched in",
+    "died out",
+    "chipped in"
+   ],
+   "tr": "兵士たちは3週間持ちこたえたが、ついに食料が尽きた。",
+   "exp": "hold out は「持ちこたえる」。pitch in「（みんなで）協力する」、die out「絶滅する・すたれる」、chip in「（お金を）出し合う」。"
+  },
+  {
+   "id": "p1-i-186",
+   "w": "hold up",
+   "tag": "句動詞",
+   "ja": "〜を遅らせる",
+   "q": "Sorry I'm late. I was ___ by an accident on the highway.",
+   "c": [
+    "held up",
+    "stepped up",
+    "staved off",
+    "ruled out"
+   ],
+   "tr": "遅れてすみません。高速道路の事故で足止めされました。",
+   "exp": "hold up は「〜を遅らせる」。step up「〜を強化する」、stave off「〜を食い止める」、rule out「〜を除外する」。"
+  },
+  {
+   "id": "p1-i-187",
+   "w": "iron out",
+   "tag": "句動詞",
+   "ja": "（問題など）を解消する",
+   "q": "There are still a few problems to ___ before the software is released.",
+   "c": [
+    "iron out",
+    "dish out",
+    "tone down",
+    "lay down"
+   ],
+   "tr": "ソフトウエアの発売前に、解消すべき問題がまだいくつかある。",
+   "exp": "iron out は「（問題など）を解消する」。dish out「〜をどんどん与える」、tone down「〜を和らげる・控えめにする」、lay down「（規則など）を定める」。"
+  },
+  {
+   "id": "p1-i-188",
+   "w": "jot down",
+   "tag": "句動詞",
+   "ja": "〜を手早く書き留める",
+   "q": "Let me ___ your phone number before I forget it.",
+   "c": [
+    "jot down",
+    "bail out",
+    "round up",
+    "cordon off"
+   ],
+   "tr": "忘れないうちにあなたの電話番号を書き留めておきます。",
+   "exp": "jot down は「〜を手早く書き留める」。bail out「〜を（財政的に）救済する」、round up「〜を寄せ集める」、cordon off「〜を封鎖する」。"
+  },
+  {
+   "id": "p1-i-189",
+   "w": "kick off",
+   "tag": "句動詞",
+   "ja": "始まる",
+   "q": "The festival will ___ with a parade through the center of town on Friday evening.",
+   "c": [
+    "kick off",
+    "buckle down",
+    "branch out",
+    "spring up"
+   ],
+   "tr": "祭りは金曜日の夕方、町の中心部を通るパレードで幕を開ける。",
+   "exp": "kick off は「始まる」。buckle down「本腰を入れて取り組む」、branch out「（事業などの）手を広げる」、spring up「（急に）次々と現れる」。"
+  },
+  {
+   "id": "p1-i-190",
+   "w": "lash out at",
+   "tag": "句動詞",
+   "ja": "〜を激しく非難する",
+   "q": "When reporters asked about the loss, the coach ___ the referees, blaming them for the result.",
+   "c": [
+    "lashed out at",
+    "picked up on",
+    "drew on",
+    "came across as"
+   ],
+   "tr": "記者に敗戦について聞かれると、監督は審判を激しく非難し、結果を彼らのせいにした。",
+   "exp": "lash out at は「〜を激しく非難する」。pick up on「〜に気づく・〜を感じ取る」、draw on「〜を活用する・〜に基づく」、come across as「〜という印象を与える」。"
+  },
+  {
+   "id": "p1-i-191",
+   "w": "laugh off",
+   "tag": "句動詞",
+   "ja": "〜を笑い飛ばす",
+   "q": "The singer ___ the criticism of her new album, saying she had never been happier with her music.",
+   "c": [
+    "laughed off",
+    "singled out",
+    "tore down",
+    "brought forward"
+   ],
+   "tr": "その歌手は新しいアルバムへの批判を笑い飛ばし、自分の音楽にこれほど満足したことはないと語った。",
+   "exp": "laugh off は「〜を笑い飛ばす」。single out「〜を選び出す」、tear down「〜を取り壊す」、bring forward「（予定）を前倒しする」。"
+  },
+  {
+   "id": "p1-i-192",
+   "w": "let up",
+   "tag": "句動詞",
+   "ja": "（雨・雪などが）弱まる・やむ",
+   "q": "If the snow doesn't ___ soon, the airport will have to cancel more flights.",
+   "c": [
+    "let up",
+    "sum up",
+    "bounce back",
+    "fall through"
+   ],
+   "tr": "雪がすぐに弱まらなければ、空港はさらに多くの便を欠航にせざるを得ない。",
+   "exp": "let up は「（雨・雪などが）弱まる・やむ」。sum up「要約する・まとめる」、bounce back「（困難から）立ち直る」、fall through「（計画などが）だめになる」。"
+  },
+  {
+   "id": "p1-i-193",
+   "w": "level off",
+   "tag": "句動詞",
+   "ja": "横ばいになる",
+   "q": "After rising sharply for three years, house prices have finally ___.",
+   "c": [
+    "leveled off",
+    "worn off",
+    "sunk in",
+    "caught on"
+   ],
+   "tr": "3年間急上昇した後、住宅価格はようやく横ばいになった。",
+   "exp": "level off は「横ばいになる」。wear off「（効果などが）薄れる」、sink in「（事実などが）実感される」、catch on「流行する・広まる」。"
+  },
+  {
+   "id": "p1-i-194",
+   "w": "make off with",
+   "tag": "句動詞",
+   "ja": "〜を持ち逃げする",
+   "q": "Thieves broke into the museum and ___ several valuable paintings.",
+   "c": [
+    "made off with",
+    "glossed over",
+    "boiled down to",
+    "pored over"
+   ],
+   "tr": "泥棒が美術館に押し入り、貴重な絵画を数点持ち去った。",
+   "exp": "make off with は「〜を持ち逃げする」。gloss over「〜を取りつくろう・軽く済ませる」、boil down to「結局〜に行き着く」、pore over「〜をじっくり調べる」。"
+  },
+  {
+   "id": "p1-i-195",
+   "w": "make out",
+   "tag": "句動詞",
+   "ja": "〜を見分ける・聞き取る",
+   "q": "The sign was so far away that I couldn't ___ what it said.",
+   "c": [
+    "make out",
+    "size up",
+    "track down",
+    "weed out"
+   ],
+   "tr": "看板が遠すぎて、何と書いてあるのか読み取れなかった。",
+   "exp": "make out は「〜を見分ける・聞き取る」。size up「〜を見定める・評価する」、track down「〜を探し出す」、weed out「（不要なもの）を取り除く」。"
+  },
+  {
+   "id": "p1-i-196",
+   "w": "map out",
+   "tag": "句動詞",
+   "ja": "〜を綿密に計画する",
+   "q": "Before starting the business, she carefully ___ her goals for the first five years.",
+   "c": [
+    "mapped out",
+    "tipped off",
+    "pieced together",
+    "brought about"
+   ],
+   "tr": "事業を始める前に、彼女は最初の5年間の目標を綿密に計画した。",
+   "exp": "map out は「〜を綿密に計画する」。tip off「〜に密告する・内報する」、piece together「〜をつなぎ合わせて全体を明らかにする」、bring about「〜を引き起こす」。"
+  },
+  {
+   "id": "p1-i-197",
+   "w": "mull over",
+   "tag": "句動詞",
+   "ja": "〜をじっくり考える",
+   "q": "I need some time to ___ your offer before I give you an answer.",
+   "c": [
+    "mull over",
+    "head off",
+    "draw up",
+    "lay off"
+   ],
+   "tr": "お返事をする前に、ご提案をじっくり考える時間をください。",
+   "exp": "mull over は「〜をじっくり考える」。head off「〜を未然に防ぐ」、draw up「（計画・文書）を作成する」、lay off「〜を一時解雇する」。"
+  },
+  {
+   "id": "p1-i-198",
+   "w": "nod off",
+   "tag": "句動詞",
+   "ja": "うとうと居眠りする",
+   "q": "The lecture was so boring that several students in the back row ___.",
+   "c": [
+    "nodded off",
+    "played out",
+    "sold out",
+    "backed down"
+   ],
+   "tr": "講義があまりに退屈で、後ろの列の学生が何人か居眠りした。",
+   "exp": "nod off は「うとうと居眠りする」。play out「（事態が）展開する」、sell out「売り切れる」、back down「（主張を）引っ込める・譲歩する」。"
+  },
+  {
+   "id": "p1-i-199",
+   "w": "opt out of",
+   "tag": "句動詞",
+   "ja": "〜に加わらないことを選ぶ",
+   "q": "Employees can ___ the company's pension plan if they prefer to save on their own.",
+   "c": [
+    "opt out of",
+    "talk down to",
+    "measure up to",
+    "fall back on"
+   ],
+   "tr": "従業員は自分で貯蓄したい場合、会社の年金制度に加入しないことを選べる。",
+   "exp": "opt out of は「〜に加わらないことを選ぶ」。talk down to「〜を見下して話す」、measure up to「〜に匹敵する・（基準）に達する」、fall back on「（いざというときに）〜に頼る」。"
+  },
+  {
+   "id": "p1-i-200",
+   "w": "own up to",
+   "tag": "句動詞",
+   "ja": "〜を（素直に）認める",
+   "q": "Nobody would ___ breaking the window, so the whole class had to stay after school.",
+   "c": [
+    "own up to",
+    "cater to",
+    "brush up on",
+    "lash out at"
+   ],
+   "tr": "誰も窓を割ったことを認めなかったので、クラス全員が放課後に残らなければならなかった。",
+   "exp": "own up to は「〜を（素直に）認める」。cater to「〜の要求に応える・〜向けである」、brush up on「〜をやり直して磨く」、lash out at「〜を激しく非難する」。"
+  },
+  {
+   "id": "p1-i-201",
+   "w": "pan out",
+   "tag": "句動詞",
+   "ja": "（結果として）うまくいく",
+   "q": "My plan to open a café didn't ___, so I went back to my old job.",
+   "c": [
+    "pan out",
+    "wind down",
+    "get by",
+    "sell out"
+   ],
+   "tr": "カフェを開く計画はうまくいかなかったので、前の仕事に戻った。",
+   "exp": "pan out は「（結果として）うまくいく」。wind down「くつろぐ・緊張をほぐす」、get by「なんとかやっていく」、sell out「売り切れる」。"
+  },
+  {
+   "id": "p1-i-202",
+   "w": "pass up",
+   "tag": "句動詞",
+   "ja": "（機会）を見送る・逃す",
+   "q": "This is a great chance to study abroad. You shouldn't ___ an opportunity like this.",
+   "c": [
+    "pass up",
+    "pin down",
+    "water down",
+    "rein in"
+   ],
+   "tr": "これは留学のすばらしい機会だ。こんなチャンスを逃してはいけない。",
+   "exp": "pass up は「（機会）を見送る・逃す」。pin down「〜を特定する」、water down「〜を骨抜きにする・弱める」、rein in「〜を抑制する」。"
+  },
+  {
+   "id": "p1-i-203",
+   "w": "pay off",
+   "tag": "句動詞",
+   "ja": "（努力などが）実を結ぶ",
+   "q": "All her hard work ___ when she was accepted to her first-choice university.",
+   "c": [
+    "paid off",
+    "kicked off",
+    "butted in",
+    "petered out"
+   ],
+   "tr": "第一志望の大学に合格し、彼女の努力はすべて実を結んだ。",
+   "exp": "pay off は「（努力などが）実を結ぶ」。kick off「始まる」、butt in「（話に）口をはさむ」、peter out「次第になくなる・先細りになる」。"
+  },
+  {
+   "id": "p1-i-204",
+   "w": "peter out",
+   "tag": "句動詞",
+   "ja": "次第になくなる・先細りになる",
+   "q": "The path ___ after a few kilometers, and we had to find our own way through the forest.",
+   "c": [
+    "petered out",
+    "flared up",
+    "blew over",
+    "backed down"
+   ],
+   "tr": "小道は数キロ先で途切れ、私たちは森の中で自分たちで道を探さなければならなかった。",
+   "exp": "peter out は「次第になくなる・先細りになる」。flare up「（争い・病気などが）再燃する」、blow over「（騒ぎなどが）おさまる」、back down「（主張を）引っ込める・譲歩する」。"
+  },
+  {
+   "id": "p1-i-205",
+   "w": "pick up on",
+   "tag": "句動詞",
+   "ja": "〜に気づく・〜を感じ取る",
+   "q": "Children often ___ tension between their parents, even when nothing is said.",
+   "c": [
+    "pick up on",
+    "get around to",
+    "call on",
+    "measure up to"
+   ],
+   "tr": "子どもは、何も言われなくても両親の間の緊張を感じ取ることが多い。",
+   "exp": "pick up on は「〜に気づく・〜を感じ取る」。get around to「（ようやく）〜に取りかかる」、call on「〜に要請する」、measure up to「〜に匹敵する・（基準）に達する」。"
+  },
+  {
+   "id": "p1-i-206",
+   "w": "piece together",
+   "tag": "句動詞",
+   "ja": "〜をつなぎ合わせて全体を明らかにする",
+   "q": "Investigators are trying to ___ what happened in the moments before the crash.",
+   "c": [
+    "piece together",
+    "roll out",
+    "set back",
+    "dish out"
+   ],
+   "tr": "調査官たちは墜落直前に何が起きたのかを解明しようとしている。",
+   "exp": "piece together は「〜をつなぎ合わせて全体を明らかにする」。roll out「（新製品・制度など）を展開する」、set back「〜を遅らせる・後退させる」、dish out「〜をどんどん与える」。"
+  },
+  {
+   "id": "p1-i-207",
+   "w": "pin down",
+   "tag": "句動詞",
+   "ja": "〜を特定する",
+   "q": "Doctors have not been able to ___ the exact cause of her illness.",
+   "c": [
+    "pin down",
+    "shake off",
+    "trip up",
+    "put forward"
+   ],
+   "tr": "医師たちは彼女の病気の正確な原因を特定できていない。",
+   "exp": "pin down は「〜を特定する」。shake off「（病気・不安など）を振り払う」、trip up「〜をつまずかせる・間違わせる」、put forward「（案など）を提出する・提案する」。"
+  },
+  {
+   "id": "p1-i-208",
+   "w": "pitch in",
+   "tag": "句動詞",
+   "ja": "（みんなで）協力する",
+   "q": "If everyone ___, we can finish cleaning the hall in less than an hour.",
+   "c": [
+    "pitches in",
+    "drags on",
+    "adds up",
+    "pans out"
+   ],
+   "tr": "みんなが協力すれば、ホールの掃除は1時間もかからずに終わる。",
+   "exp": "pitch in は「（みんなで）協力する」。drag on「だらだらと長引く」、add up「つじつまが合う」、pan out「（結果として）うまくいく」。"
+  },
+  {
+   "id": "p1-i-209",
+   "w": "play down",
+   "tag": "句動詞",
+   "ja": "〜を軽く扱う・重大でないように見せる",
+   "q": "The government tried to ___ the seriousness of the virus outbreak.",
+   "c": [
+    "play down",
+    "hold up",
+    "hammer out",
+    "cordon off"
+   ],
+   "tr": "政府はウイルス流行の深刻さを小さく見せようとした。",
+   "exp": "play down は「〜を軽く扱う・重大でないように見せる」。hold up「〜を遅らせる」、hammer out「（合意など）を苦労してまとめる」、cordon off「〜を封鎖する」。"
+  },
+  {
+   "id": "p1-i-210",
+   "w": "pore over",
+   "tag": "句動詞",
+   "ja": "〜をじっくり調べる",
+   "q": "The students spent hours ___ old maps in the city archive.",
+   "c": [
+    "poring over",
+    "standing by",
+    "bearing with",
+    "embarking on"
+   ],
+   "tr": "学生たちは市の公文書館で何時間も古地図をじっくり調べた。",
+   "exp": "pore over は「〜をじっくり調べる」。stand by「（決定・発言など）を守る」、bear with「〜を辛抱して待つ」、embark on「〜に乗り出す」。"
+  },
+  {
+   "id": "p1-i-211",
+   "w": "pull off",
+   "tag": "句動詞",
+   "ja": "（難しいこと）をやってのける",
+   "q": "Nobody thought the small team could win, but they ___ a stunning victory.",
+   "c": [
+    "pulled off",
+    "shook up",
+    "brushed aside",
+    "handed down"
+   ],
+   "tr": "その小さなチームが勝つとは誰も思っていなかったが、彼らは見事な勝利をやってのけた。",
+   "exp": "pull off は「（難しいこと）をやってのける」。shake up「〜を刷新する」、brush aside「〜を払いのける・取り合わない」、hand down「〜を（後の世代に）伝える」。"
+  },
+  {
+   "id": "p1-i-212",
+   "w": "pull out of",
+   "tag": "句動詞",
+   "ja": "〜から撤退する",
+   "q": "The company ___ the project because of rising costs.",
+   "c": [
+    "pulled out of",
+    "owned up to",
+    "stemmed from",
+    "picked up on"
+   ],
+   "tr": "費用の高騰のため、その会社は事業から撤退した。",
+   "exp": "pull out of は「〜から撤退する」。own up to「〜を（素直に）認める」、stem from「〜から生じる」、pick up on「〜に気づく・〜を感じ取る」。"
+  },
+  {
+   "id": "p1-i-213",
+   "w": "pull through",
+   "tag": "句動詞",
+   "ja": "（病気・危機を）切り抜ける",
+   "q": "The doctors weren't sure he would survive, but he ___ after two weeks in the hospital.",
+   "c": [
+    "pulled through",
+    "cropped up",
+    "paid off",
+    "sold out"
+   ],
+   "tr": "医師たちは彼が助かるか確信がなかったが、2週間の入院の後、彼は持ち直した。",
+   "exp": "pull through は「（病気・危機を）切り抜ける」。crop up「（問題などが）不意に生じる」、pay off「（努力などが）実を結ぶ」、sell out「売り切れる」。"
+  },
+  {
+   "id": "p1-i-214",
+   "w": "put forward",
+   "tag": "句動詞",
+   "ja": "（案など）を提出する・提案する",
+   "q": "Several members ___ new ideas for raising money at the meeting.",
+   "c": [
+    "put forward",
+    "ironed out",
+    "wiped out",
+    "snapped up"
+   ],
+   "tr": "会合で何人かのメンバーが資金集めの新しい案を出した。",
+   "exp": "put forward は「（案など）を提出する・提案する」。iron out「（問題など）を解消する」、wipe out「〜を全滅させる」、snap up「〜を先を争って買う」。"
+  },
+  {
+   "id": "p1-i-215",
+   "w": "rack up",
+   "tag": "句動詞",
+   "ja": "（得点・借金など）を積み上げる",
+   "q": "He ___ huge credit card debts while he was at university.",
+   "c": [
+    "racked up",
+    "mulled over",
+    "stirred up",
+    "rooted out"
+   ],
+   "tr": "彼は大学在学中に多額のクレジットカードの借金を重ねた。",
+   "exp": "rack up は「（得点・借金など）を積み上げる」。mull over「〜をじっくり考える」、stir up「（騒ぎ・感情）をかき立てる」、root out「〜を根絶する」。"
+  },
+  {
+   "id": "p1-i-216",
+   "w": "rein in",
+   "tag": "句動詞",
+   "ja": "〜を抑制する",
+   "q": "The new manager promised to ___ spending and reduce the company's debt.",
+   "c": [
+    "rein in",
+    "pull off",
+    "eke out",
+    "piece together"
+   ],
+   "tr": "新しい経営者は支出を抑えて会社の借金を減らすと約束した。",
+   "exp": "rein in は「〜を抑制する」。pull off「（難しいこと）をやってのける」、eke out「（生計）をやっとのことで立てる」、piece together「〜をつなぎ合わせて全体を明らかにする」。"
+  },
+  {
+   "id": "p1-i-217",
+   "w": "roll out",
+   "tag": "句動詞",
+   "ja": "（新製品・制度など）を展開する",
+   "q": "The company plans to ___ its new smartphone across Asia next spring.",
+   "c": [
+    "roll out",
+    "play down",
+    "stave off",
+    "bog down"
+   ],
+   "tr": "その会社は来春、新型スマートフォンをアジア全域で展開する計画だ。",
+   "exp": "roll out は「（新製品・制度など）を展開する」。play down「〜を軽く扱う・重大でないように見せる」、stave off「〜を食い止める」、bog down「〜を行き詰まらせる（get bogged down の形でよく使う）」。"
+  },
+  {
+   "id": "p1-i-218",
+   "w": "root out",
+   "tag": "句動詞",
+   "ja": "〜を根絶する",
+   "q": "The new police chief has vowed to ___ corruption in the department.",
+   "c": [
+    "root out",
+    "pass up",
+    "take in",
+    "bring about"
+   ],
+   "tr": "新しい警察署長は署内の汚職を根絶すると誓った。",
+   "exp": "root out は「〜を根絶する」。pass up「（機会）を見送る・逃す」、take in「〜をだます（受け身でよく使う）」、bring about「〜を引き起こす」。"
+  },
+  {
+   "id": "p1-i-219",
+   "w": "round up",
+   "tag": "句動詞",
+   "ja": "〜を寄せ集める",
+   "q": "The farmer used his dogs to ___ the sheep before the storm arrived.",
+   "c": [
+    "round up",
+    "scale back",
+    "scrape together",
+    "mull over"
+   ],
+   "tr": "農場主は嵐が来る前に、犬を使って羊を集めた。",
+   "exp": "round up は「〜を寄せ集める」。scale back「〜を縮小する」、scrape together「（お金など）を苦労してかき集める」、mull over「〜をじっくり考える」。"
+  },
+  {
+   "id": "p1-i-220",
+   "w": "run up against",
+   "tag": "句動詞",
+   "ja": "（困難など）に直面する",
+   "q": "The plan to build a new stadium ___ strong opposition from local residents.",
+   "c": [
+    "ran up against",
+    "catered to",
+    "zeroed in on",
+    "hit upon"
+   ],
+   "tr": "新しい競技場を建設する計画は、地元住民の強い反対に直面した。",
+   "exp": "run up against は「（困難など）に直面する」。cater to「〜の要求に応える・〜向けである」、zero in on「〜に的を絞る」、hit upon「（考えなど）をふと思いつく」。"
+  },
+  {
+   "id": "p1-i-221",
+   "w": "scale back",
+   "tag": "句動詞",
+   "ja": "〜を縮小する",
+   "q": "Because of the economic slowdown, the company had to ___ its plans for overseas expansion.",
+   "c": [
+    "scale back",
+    "hand down",
+    "tip off",
+    "laugh off"
+   ],
+   "tr": "景気の減速のため、その会社は海外展開の計画を縮小せざるを得なかった。",
+   "exp": "scale back は「〜を縮小する」。hand down「〜を（後の世代に）伝える」、tip off「〜に密告する・内報する」、laugh off「〜を笑い飛ばす」。"
+  },
+  {
+   "id": "p1-i-222",
+   "w": "scrape together",
+   "tag": "句動詞",
+   "ja": "（お金など）を苦労してかき集める",
+   "q": "The students managed to ___ enough money for a trip to Kyoto.",
+   "c": [
+    "scrape together",
+    "draw up",
+    "pin down",
+    "tear down"
+   ],
+   "tr": "学生たちはなんとか京都旅行の費用をかき集めた。",
+   "exp": "scrape together は「（お金など）を苦労してかき集める」。draw up「（計画・文書）を作成する」、pin down「〜を特定する」、tear down「〜を取り壊す」。"
+  },
+  {
+   "id": "p1-i-223",
+   "w": "see through",
+   "tag": "句動詞",
+   "ja": "〜を見抜く",
+   "q": "She was able to ___ his excuses immediately; she knew he was lying.",
+   "c": [
+    "see through",
+    "clamp down on",
+    "live up to",
+    "talk down to"
+   ],
+   "tr": "彼女はすぐに彼の言い訳を見抜いた。うそだと分かっていたのだ。",
+   "exp": "see through は「〜を見抜く」。clamp down on「〜を厳しく取り締まる」、live up to「（期待など）に応える」、talk down to「〜を見下して話す」。"
+  },
+  {
+   "id": "p1-i-224",
+   "w": "sell out",
+   "tag": "句動詞",
+   "ja": "売り切れる",
+   "q": "Tickets for the concert ___ within ten minutes of going on sale.",
+   "c": [
+    "sold out",
+    "died down",
+    "set in",
+    "kicked in"
+   ],
+   "tr": "コンサートのチケットは発売から10分以内に売り切れた。",
+   "exp": "sell out は「売り切れる」。die down「（風・騒ぎなどが）静まる」、set in「（悪いことが）始まる・定着する」、kick in「効き始める」。"
+  },
+  {
+   "id": "p1-i-225",
+   "w": "set aside",
+   "tag": "句動詞",
+   "ja": "（時間・お金）を取っておく",
+   "q": "Try to ___ some time each day for exercise.",
+   "c": [
+    "set aside",
+    "fend off",
+    "dish out",
+    "carry over"
+   ],
+   "tr": "毎日運動のための時間を確保するようにしなさい。",
+   "exp": "set aside は「（時間・お金）を取っておく」。fend off「〜をかわす・撃退する」、dish out「〜をどんどん与える」、carry over「〜を持ち越す・繰り越す」。"
+  },
+  {
+   "id": "p1-i-226",
+   "w": "set back",
+   "tag": "句動詞",
+   "ja": "〜を遅らせる・後退させる",
+   "q": "The heavy rain ___ the construction schedule by several weeks.",
+   "c": [
+    "set back",
+    "shook up",
+    "drummed up",
+    "made out"
+   ],
+   "tr": "大雨で工事の予定が数週間遅れた。",
+   "exp": "set back は「〜を遅らせる・後退させる」。shake up「〜を刷新する」、drum up「（支持・関心など）を集める」、make out「〜を見分ける・聞き取る」。"
+  },
+  {
+   "id": "p1-i-227",
+   "w": "set off",
+   "tag": "句動詞",
+   "ja": "（警報など）を作動させる・引き起こす",
+   "q": "Smoke from the toaster ___ the fire alarm.",
+   "c": [
+    "set off",
+    "set aside",
+    "pulled off",
+    "handed down"
+   ],
+   "tr": "トースターの煙で火災報知器が鳴った。",
+   "exp": "set off は「（警報など）を作動させる・引き起こす」。set aside「（時間・お金）を取っておく」、pull off「（難しいこと）をやってのける」、hand down「〜を（後の世代に）伝える」。"
+  },
+  {
+   "id": "p1-i-228",
+   "w": "settle for",
+   "tag": "句動詞",
+   "ja": "（不満ながら）〜で手を打つ",
+   "q": "We wanted a room with an ocean view, but we had to ___ one facing the parking lot.",
+   "c": [
+    "settle for",
+    "lag behind",
+    "stick up for",
+    "splash out on"
+   ],
+   "tr": "海の見える部屋がよかったが、駐車場に面した部屋で我慢しなければならなかった。",
+   "exp": "settle for は「（不満ながら）〜で手を打つ」。lag behind「〜に遅れをとる」、stick up for「〜を擁護する・かばう」、splash out on「〜に大金を使う」。"
+  },
+  {
+   "id": "p1-i-229",
+   "w": "shake off",
+   "tag": "句動詞",
+   "ja": "（病気・不安など）を振り払う",
+   "q": "I've had a cold for over a week, and I just can't ___ this cough.",
+   "c": [
+    "shake off",
+    "trip up",
+    "water down",
+    "hold up"
+   ],
+   "tr": "1週間以上風邪をひいていて、このせきがどうしても治らない。",
+   "exp": "shake off は「（病気・不安など）を振り払う」。trip up「〜をつまずかせる・間違わせる」、water down「〜を骨抜きにする・弱める」、hold up「〜を遅らせる」。"
+  },
+  {
+   "id": "p1-i-230",
+   "w": "shake up",
+   "tag": "句動詞",
+   "ja": "〜を刷新する",
+   "q": "The new president is expected to ___ the management team.",
+   "c": [
+    "shake up",
+    "shake off",
+    "map out",
+    "hammer out"
+   ],
+   "tr": "新社長は経営陣を刷新すると見られている。",
+   "exp": "shake up は「〜を刷新する」。shake off「（病気・不安など）を振り払う」、map out「〜を綿密に計画する」、hammer out「（合意など）を苦労してまとめる」。"
+  },
+  {
+   "id": "p1-i-231",
+   "w": "shell out",
+   "tag": "句動詞",
+   "ja": "（大金）を支払う",
+   "q": "Fans had to ___ over 200 dollars for a ticket to the final.",
+   "c": [
+    "shell out",
+    "rein in",
+    "step up",
+    "smooth over"
+   ],
+   "tr": "ファンは決勝戦のチケットに200ドル以上も払わなければならなかった。",
+   "exp": "shell out は「（大金）を支払う」。rein in「〜を抑制する」、step up「〜を強化する」、smooth over「（問題・対立）を丸く収める」。"
+  },
+  {
+   "id": "p1-i-232",
+   "w": "shrug off",
+   "tag": "句動詞",
+   "ja": "〜を気にせずやり過ごす",
+   "q": "The striker ___ a minor injury and played the full ninety minutes.",
+   "c": [
+    "shrugged off",
+    "whipped up",
+    "tipped off",
+    "rooted out"
+   ],
+   "tr": "そのストライカーは軽いけがをものともせず、90分間フル出場した。",
+   "exp": "shrug off は「〜を気にせずやり過ごす」。whip up「（食事など）を手早く作る」、tip off「〜に密告する・内報する」、root out「〜を根絶する」。"
+  },
+  {
+   "id": "p1-i-233",
+   "w": "shy away from",
+   "tag": "句動詞",
+   "ja": "〜を避ける・しりごみする",
+   "q": "Good journalists don't ___ asking difficult questions.",
+   "c": [
+    "shy away from",
+    "hang on to",
+    "fall for",
+    "dawn on"
+   ],
+   "tr": "優れた記者は難しい質問をすることから逃げない。",
+   "exp": "shy away from は「〜を避ける・しりごみする」。hang on to「〜を手放さずに持っておく」、fall for「〜にだまされる」、dawn on「（人）にわかってくる」。"
+  },
+  {
+   "id": "p1-i-234",
+   "w": "sift through",
+   "tag": "句動詞",
+   "ja": "〜を丹念に調べる",
+   "q": "It took the team several weeks to ___ thousands of documents.",
+   "c": [
+    "sift through",
+    "follow through on",
+    "frown on",
+    "back out of"
+   ],
+   "tr": "チームは何千もの書類を丹念に調べるのに数週間かかった。",
+   "exp": "sift through は「〜を丹念に調べる」。follow through on「（約束など）を最後までやり遂げる」、frown on「〜にいい顔をしない」、back out of「（約束・取引）から手を引く」。"
+  },
+  {
+   "id": "p1-i-235",
+   "w": "size up",
+   "tag": "句動詞",
+   "ja": "〜を見定める・評価する",
+   "q": "Experienced teachers can quickly ___ a new class on the first day.",
+   "c": [
+    "size up",
+    "snap up",
+    "weed out",
+    "usher in"
+   ],
+   "tr": "経験豊かな教師は、初日に新しいクラスの様子をすぐに見極められる。",
+   "exp": "size up は「〜を見定める・評価する」。snap up「〜を先を争って買う」、weed out「（不要なもの）を取り除く」、usher in「〜の到来を告げる・〜を招き入れる」。"
+  },
+  {
+   "id": "p1-i-236",
+   "w": "sink in",
+   "tag": "句動詞",
+   "ja": "（事実などが）実感される",
+   "q": "It took a few days for the news of her victory to ___.",
+   "c": [
+    "sink in",
+    "pile up",
+    "pull through",
+    "step down"
+   ],
+   "tr": "彼女が勝ったという知らせが実感としてわくまでに数日かかった。",
+   "exp": "sink in は「（事実などが）実感される」。pile up「（仕事・物が）たまる」、pull through「（病気・危機を）切り抜ける」、step down「（職を）辞任する」。"
+  },
+  {
+   "id": "p1-i-237",
+   "w": "slip up",
+   "tag": "句動詞",
+   "ja": "うっかりミスをする",
+   "q": "The accountant ___ and sent the wrong figures to the tax office.",
+   "c": [
+    "slipped up",
+    "let up",
+    "fell through",
+    "died down"
+   ],
+   "tr": "会計士がうっかりミスをして、税務署に誤った数字を送ってしまった。",
+   "exp": "slip up は「うっかりミスをする」。let up「（雨・雪などが）弱まる・やむ」、fall through「（計画などが）だめになる」、die down「（風・騒ぎなどが）静まる」。"
+  },
+  {
+   "id": "p1-i-238",
+   "w": "snap up",
+   "tag": "句動詞",
+   "ja": "〜を先を争って買う",
+   "q": "Shoppers ___ the discounted TVs within an hour of the store opening.",
+   "c": [
+    "snapped up",
+    "rounded up",
+    "set off",
+    "shelled out"
+   ],
+   "tr": "開店から1時間以内に、買い物客が値下げされたテレビを先を争って買っていった。",
+   "exp": "snap up は「〜を先を争って買う」。round up「〜を寄せ集める」、set off「（警報など）を作動させる・引き起こす」、shell out「（大金）を支払う」。"
+  },
+  {
+   "id": "p1-i-239",
+   "w": "spell out",
+   "tag": "句動詞",
+   "ja": "〜を詳しく説明する・明記する",
+   "q": "The new contract clearly ___ the responsibilities of each employee.",
+   "c": [
+    "spells out",
+    "singles out",
+    "forks out",
+    "brings forward"
+   ],
+   "tr": "新しい契約書には各従業員の責任が明確に記されている。",
+   "exp": "spell out は「〜を詳しく説明する・明記する」。single out「〜を選び出す」、fork out「（大金）をしぶしぶ払う」、bring forward「（予定）を前倒しする」。"
+  },
+  {
+   "id": "p1-i-240",
+   "w": "splash out on",
+   "tag": "句動詞",
+   "ja": "〜に大金を使う",
+   "q": "For their anniversary, they ___ a luxury dinner cruise.",
+   "c": [
+    "splashed out on",
+    "caught up on",
+    "bore with",
+    "touched on"
+   ],
+   "tr": "結婚記念日に、2人はぜいたくなディナークルーズに大金を使った。",
+   "exp": "splash out on は「〜に大金を使う」。catch up on「（遅れ）を取り戻す」、bear with「〜を辛抱して待つ」、touch on「〜に簡単に触れる」。"
+  },
+  {
+   "id": "p1-i-241",
+   "w": "spring up",
+   "tag": "句動詞",
+   "ja": "（急に）次々と現れる",
+   "q": "New coffee shops have ___ all over the neighborhood in recent years.",
+   "c": [
+    "sprung up",
+    "pulled through",
+    "leveled off",
+    "dragged on"
+   ],
+   "tr": "近年、その地区のあちこちに新しいコーヒー店が次々とできた。",
+   "exp": "spring up は「（急に）次々と現れる」。pull through「（病気・危機を）切り抜ける」、level off「横ばいになる」、drag on「だらだらと長引く」。"
+  },
+  {
+   "id": "p1-i-242",
+   "w": "stand by",
+   "tag": "句動詞",
+   "ja": "（決定・発言など）を守る",
+   "q": "The minister said she would ___ her decision despite the criticism.",
+   "c": [
+    "stand by",
+    "give in to",
+    "cash in on",
+    "zero in on"
+   ],
+   "tr": "大臣は批判があっても自分の決定を貫くと述べた。",
+   "exp": "stand by は「（決定・発言など）を守る」。give in to「〜に屈する」、cash in on「〜に便乗して儲ける」、zero in on「〜に的を絞る」。"
+  },
+  {
+   "id": "p1-i-243",
+   "w": "stand in for",
+   "tag": "句動詞",
+   "ja": "〜の代わりを務める",
+   "q": "Mr. Davis will ___ our regular teacher while she is on maternity leave.",
+   "c": [
+    "stand in for",
+    "get through to",
+    "come across as",
+    "gear up for"
+   ],
+   "tr": "いつもの先生が産休の間、デイビス先生が代わりを務める。",
+   "exp": "stand in for は「〜の代わりを務める」。get through to「〜に（話を）分からせる」、come across as「〜という印象を与える」、gear up for「〜に向けて準備を整える」。"
+  },
+  {
+   "id": "p1-i-244",
+   "w": "step down",
+   "tag": "句動詞",
+   "ja": "（職を）辞任する",
+   "q": "The chairman announced that he would ___ at the end of the year.",
+   "c": [
+    "step down",
+    "sum up",
+    "add up",
+    "pile up"
+   ],
+   "tr": "会長は年末で退任すると発表した。",
+   "exp": "step down は「（職を）辞任する」。sum up「要約する・まとめる」、add up「つじつまが合う」、pile up「（仕事・物が）たまる」。"
+  },
+  {
+   "id": "p1-i-245",
+   "w": "step up",
+   "tag": "句動詞",
+   "ja": "〜を強化する",
+   "q": "Police have ___ patrols in the area after a series of break-ins.",
+   "c": [
+    "stepped up",
+    "racked up",
+    "set back",
+    "shrugged off"
+   ],
+   "tr": "相次ぐ空き巣被害を受けて、警察はその地域のパトロールを強化した。",
+   "exp": "step up は「〜を強化する」。rack up「（得点・借金など）を積み上げる」、set back「〜を遅らせる・後退させる」、shrug off「〜を気にせずやり過ごす」。"
+  },
+  {
+   "id": "p1-i-246",
+   "w": "stick up for",
+   "tag": "句動詞",
+   "ja": "〜を擁護する・かばう",
+   "q": "When the other kids made fun of me, my older brother always ___ me.",
+   "c": [
+    "stuck up for",
+    "accounted for",
+    "tapped into",
+    "did away with"
+   ],
+   "tr": "ほかの子たちにからかわれると、兄はいつも私をかばってくれた。",
+   "exp": "stick up for は「〜を擁護する・かばう」。account for「（割合）を占める」、tap into「（資源・市場など）を活用する・利用する」、do away with「〜を廃止する」。"
+  },
+  {
+   "id": "p1-i-247",
+   "w": "stir up",
+   "tag": "句動詞",
+   "ja": "（騒ぎ・感情）をかき立てる",
+   "q": "The politician's comments ___ anger among farmers.",
+   "c": [
+    "stirred up",
+    "brushed aside",
+    "jotted down",
+    "phased out"
+   ],
+   "tr": "その政治家の発言は農家の怒りをかき立てた。",
+   "exp": "stir up は「（騒ぎ・感情）をかき立てる」。brush aside「〜を払いのける・取り合わない」、jot down「〜を手早く書き留める」、phase out「〜を段階的に廃止する」。"
+  },
+  {
+   "id": "p1-i-248",
+   "w": "sum up",
+   "tag": "句動詞",
+   "ja": "要約する・まとめる",
+   "q": "To ___, the survey shows that most students want more online classes.",
+   "c": [
+    "sum up",
+    "kick in",
+    "pitch in",
+    "back down"
+   ],
+   "tr": "要するに、調査ではほとんどの学生がもっとオンライン授業を望んでいることが分かる。",
+   "exp": "sum up は「要約する・まとめる」。kick in「効き始める」、pitch in「（みんなで）協力する」、back down「（主張を）引っ込める・譲歩する」。"
+  },
+  {
+   "id": "p1-i-249",
+   "w": "swear by",
+   "tag": "句動詞",
+   "ja": "〜（の効果）を固く信じる",
+   "q": "My grandmother ___ ginger tea as a cure for colds.",
+   "c": [
+    "swears by",
+    "runs up against",
+    "dwells on",
+    "draws on"
+   ],
+   "tr": "祖母は風邪にはしょうが湯が効くと固く信じている。",
+   "exp": "swear by は「〜（の効果）を固く信じる」。run up against「（困難など）に直面する」、dwell on「〜をくよくよ考える」、draw on「〜を活用する・〜に基づく」。"
+  },
+  {
+   "id": "p1-i-250",
+   "w": "take in",
+   "tag": "句動詞",
+   "ja": "〜をだます（受け身でよく使う）",
+   "q": "Many elderly people were ___ by the fake charity's emails.",
+   "c": [
+    "taken in",
+    "laughed off",
+    "cordoned off",
+    "headed off"
+   ],
+   "tr": "多くの高齢者が偽の慈善団体のメールにだまされた。",
+   "exp": "take in は「〜をだます（受け身でよく使う）」。laugh off「〜を笑い飛ばす」、cordon off「〜を封鎖する」、head off「〜を未然に防ぐ」。"
+  },
+  {
+   "id": "p1-i-251",
+   "w": "talk down to",
+   "tag": "句動詞",
+   "ja": "〜を見下して話す",
+   "q": "Good teachers never ___ their students, even when they make simple mistakes.",
+   "c": [
+    "talk down to",
+    "opt out of",
+    "shy away from",
+    "come down with"
+   ],
+   "tr": "よい教師は、生徒が簡単な間違いをしても決して見下すような話し方をしない。",
+   "exp": "talk down to は「〜を見下して話す」。opt out of「〜に加わらないことを選ぶ」、shy away from「〜を避ける・しりごみする」、come down with「（病気）にかかる」。"
+  },
+  {
+   "id": "p1-i-252",
+   "w": "tap into",
+   "tag": "句動詞",
+   "ja": "（資源・市場など）を活用する・利用する",
+   "q": "The company hopes to ___ young people's interest in outdoor activities by opening a camping store.",
+   "c": [
+    "tap into",
+    "hinge on",
+    "pull out of",
+    "chip away at"
+   ],
+   "tr": "その会社はキャンプ用品店を開いて、若者のアウトドアへの関心を取り込みたいと考えている。",
+   "exp": "tap into は「（資源・市場など）を活用する・利用する」。hinge on「〜次第である」、pull out of「〜から撤退する」、chip away at「〜を少しずつ崩す・弱める」。"
+  },
+  {
+   "id": "p1-i-253",
+   "w": "tear down",
+   "tag": "句動詞",
+   "ja": "〜を取り壊す",
+   "q": "The old cinema was ___ to make room for an apartment building.",
+   "c": [
+    "torn down",
+    "ironed out",
+    "jotted down",
+    "weighed up"
+   ],
+   "tr": "古い映画館はマンションを建てるために取り壊された。",
+   "exp": "tear down は「〜を取り壊す」。iron out「（問題など）を解消する」、jot down「〜を手早く書き留める」、weigh up「〜を比較検討する」。"
+  },
+  {
+   "id": "p1-i-254",
+   "w": "tip off",
+   "tag": "句動詞",
+   "ja": "〜に密告する・内報する",
+   "q": "Someone ___ the police about the planned robbery.",
+   "c": [
+    "tipped off",
+    "rolled out",
+    "smoothed over",
+    "bailed out"
+   ],
+   "tr": "誰かが強盗の計画を警察に密告した。",
+   "exp": "tip off は「〜に密告する・内報する」。roll out「（新製品・制度など）を展開する」、smooth over「（問題・対立）を丸く収める」、bail out「〜を（財政的に）救済する」。"
+  },
+  {
+   "id": "p1-i-255",
+   "w": "tone down",
+   "tag": "句動詞",
+   "ja": "〜を和らげる・控えめにする",
+   "q": "The editor asked the writer to ___ some of the harsh language in the article.",
+   "c": [
+    "tone down",
+    "spell out",
+    "stir up",
+    "track down"
+   ],
+   "tr": "編集者は筆者に、記事の中のきつい表現を和らげるよう求めた。",
+   "exp": "tone down は「〜を和らげる・控えめにする」。spell out「〜を詳しく説明する・明記する」、stir up「（騒ぎ・感情）をかき立てる」、track down「〜を探し出す」。"
+  },
+  {
+   "id": "p1-i-256",
+   "w": "touch on",
+   "tag": "句動詞",
+   "ja": "〜に簡単に触れる",
+   "q": "The speaker only briefly ___ the issue of climate change.",
+   "c": [
+    "touched on",
+    "hinged on",
+    "banked on",
+    "led up to"
+   ],
+   "tr": "講演者は気候変動の問題に少し触れただけだった。",
+   "exp": "touch on は「〜に簡単に触れる」。hinge on「〜次第である」、bank on「〜を当てにする」、lead up to「〜に至る・〜の前段階となる」。"
+  },
+  {
+   "id": "p1-i-257",
+   "w": "track down",
+   "tag": "句動詞",
+   "ja": "〜を探し出す",
+   "q": "It took me months to ___ a copy of the out-of-print book.",
+   "c": [
+    "track down",
+    "bog down",
+    "size up",
+    "lay off"
+   ],
+   "tr": "絶版になったその本を1冊見つけ出すのに何か月もかかった。",
+   "exp": "track down は「〜を探し出す」。bog down「〜を行き詰まらせる（get bogged down の形でよく使う）」、size up「〜を見定める・評価する」、lay off「〜を一時解雇する」。"
+  },
+  {
+   "id": "p1-i-258",
+   "w": "usher in",
+   "tag": "句動詞",
+   "ja": "〜の到来を告げる・〜を招き入れる",
+   "q": "The invention of the smartphone ___ a new era of communication.",
+   "c": [
+    "ushered in",
+    "bore out",
+    "put forward",
+    "pulled off"
+   ],
+   "tr": "スマートフォンの発明は通信の新時代の幕開けとなった。",
+   "exp": "usher in は「〜の到来を告げる・〜を招き入れる」。bear out「〜を裏付ける」、put forward「（案など）を提出する・提案する」、pull off「（難しいこと）をやってのける」。"
+  },
+  {
+   "id": "p1-i-259",
+   "w": "water down",
+   "tag": "句動詞",
+   "ja": "〜を骨抜きにする・弱める",
+   "q": "Under pressure from industry, lawmakers ___ the new environmental law.",
+   "c": [
+    "watered down",
+    "tipped off",
+    "rounded up",
+    "laughed off"
+   ],
+   "tr": "業界からの圧力を受けて、議員たちは新しい環境法を骨抜きにした。",
+   "exp": "water down は「〜を骨抜きにする・弱める」。tip off「〜に密告する・内報する」、round up「〜を寄せ集める」、laugh off「〜を笑い飛ばす」。"
+  },
+  {
+   "id": "p1-i-260",
+   "w": "weed out",
+   "tag": "句動詞",
+   "ja": "（不要なもの）を取り除く",
+   "q": "The first interview is designed to ___ candidates who lack basic skills.",
+   "c": [
+    "weed out",
+    "bog down",
+    "hammer out",
+    "hand down"
+   ],
+   "tr": "1次面接は基本的な能力に欠ける応募者をふるい落とすためのものだ。",
+   "exp": "weed out は「（不要なもの）を取り除く」。bog down「〜を行き詰まらせる（get bogged down の形でよく使う）」、hammer out「（合意など）を苦労してまとめる」、hand down「〜を（後の世代に）伝える」。"
+  },
+  {
+   "id": "p1-i-261",
+   "w": "weigh up",
+   "tag": "句動詞",
+   "ja": "〜を比較検討する",
+   "q": "You need to ___ the costs and benefits before you make a decision.",
+   "c": [
+    "weigh up",
+    "stir up",
+    "smooth over",
+    "single out"
+   ],
+   "tr": "決断する前に費用と利点を比較検討する必要がある。",
+   "exp": "weigh up は「〜を比較検討する」。stir up「（騒ぎ・感情）をかき立てる」、smooth over「（問題・対立）を丸く収める」、single out「〜を選び出す」。"
+  },
+  {
+   "id": "p1-i-262",
+   "w": "whip up",
+   "tag": "句動詞",
+   "ja": "（食事など）を手早く作る",
+   "q": "My father can ___ a delicious meal with whatever is in the fridge.",
+   "c": [
+    "whip up",
+    "size up",
+    "bog down",
+    "set off"
+   ],
+   "tr": "父は冷蔵庫にあるもので手早くおいしい料理を作ることができる。",
+   "exp": "whip up は「（食事など）を手早く作る」。size up「〜を見定める・評価する」、bog down「〜を行き詰まらせる（get bogged down の形でよく使う）」、set off「（警報など）を作動させる・引き起こす」。"
+  },
+  {
+   "id": "p1-i-263",
+   "w": "wind down",
+   "tag": "句動詞",
+   "ja": "くつろぐ・緊張をほぐす",
+   "q": "After a stressful day at work, I like to ___ by taking a hot bath.",
+   "c": [
+    "wind down",
+    "step down",
+    "sell out",
+    "kick off"
+   ],
+   "tr": "仕事で疲れた日には、熱い風呂に入ってくつろぐのが好きだ。",
+   "exp": "wind down は「くつろぐ・緊張をほぐす」。step down「（職を）辞任する」、sell out「売り切れる」、kick off「始まる」。"
+  },
+  {
+   "id": "p1-i-264",
+   "w": "wipe out",
+   "tag": "句動詞",
+   "ja": "〜を全滅させる",
+   "q": "The flood ___ almost all of the village's rice fields.",
+   "c": [
+    "wiped out",
+    "played down",
+    "laid down",
+    "cordoned off"
+   ],
+   "tr": "洪水で村の田んぼのほぼすべてが壊滅した。",
+   "exp": "wipe out は「〜を全滅させる」。play down「〜を軽く扱う・重大でないように見せる」、lay down「（規則など）を定める」、cordon off「〜を封鎖する」。"
+  },
+  {
+   "id": "p1-i-265",
+   "w": "write off",
+   "tag": "句動詞",
+   "ja": "〜を見限る・だめだと決めつける",
+   "q": "Many experts had ___ the team, but it went on to win the league.",
+   "c": [
+    "written off",
+    "stepped up",
+    "tipped off",
+    "borne out"
+   ],
+   "tr": "多くの専門家がそのチームを見限っていたが、チームはその後リーグ優勝を果たした。",
+   "exp": "write off は「〜を見限る・だめだと決めつける」。step up「〜を強化する」、tip off「〜に密告する・内報する」、bear out「〜を裏付ける」。"
+  },
+  {
+   "id": "p1-i-266",
+   "w": "zero in on",
+   "tag": "句動詞",
+   "ja": "〜に的を絞る",
+   "q": "Researchers have ___ a gene that may be linked to the disease.",
+   "c": [
+    "zeroed in on",
+    "made off with",
+    "done without",
+    "sifted through"
+   ],
+   "tr": "研究者たちはその病気に関係しているかもしれない遺伝子に的を絞った。",
+   "exp": "zero in on は「〜に的を絞る」。make off with「〜を持ち逃げする」、do without「〜なしで済ませる」、sift through「〜を丹念に調べる」。"
+  },
+  {
+   "id": "p1-i-267",
+   "w": "head off",
+   "tag": "句動詞",
+   "ja": "〜を未然に防ぐ",
+   "q": "The central bank lowered interest rates to ___ a recession.",
+   "c": [
+    "head off",
+    "dish out",
+    "weed out",
+    "fork out"
+   ],
+   "tr": "中央銀行は景気後退を未然に防ぐために金利を引き下げた。",
+   "exp": "head off は「〜を未然に防ぐ」。dish out「〜をどんどん与える」、weed out「（不要なもの）を取り除く」、fork out「（大金）をしぶしぶ払う」。"
+  },
+  {
+   "id": "p1-i-268",
+   "w": "bear out",
+   "tag": "句動詞",
+   "ja": "〜を裏付ける",
+   "q": "The results of the experiment ___ the scientist's theory.",
+   "c": [
+    "bore out",
+    "brought forward",
+    "tracked down",
+    "racked up"
+   ],
+   "tr": "実験の結果はその科学者の理論を裏付けた。",
+   "exp": "bear out は「〜を裏付ける」。bring forward「（予定）を前倒しする」、track down「〜を探し出す」、rack up「（得点・借金など）を積み上げる」。"
+  },
+  {
+   "id": "p1-i-269",
+   "w": "bear with",
+   "tag": "句動詞",
+   "ja": "〜を辛抱して待つ",
+   "q": "Please ___ us while we fix the technical problem.",
+   "c": [
+    "bear with",
+    "cash in on",
+    "swear by",
+    "see through"
+   ],
+   "tr": "技術的な問題を直している間、しばらくお待ちください。",
+   "exp": "bear with は「〜を辛抱して待つ」。cash in on「〜に便乗して儲ける」、swear by「〜（の効果）を固く信じる」、see through「〜を見抜く」。"
+  },
+  {
+   "id": "p1-i-270",
+   "w": "buckle down",
+   "tag": "句動詞",
+   "ja": "本腰を入れて取り組む",
+   "q": "If you want to pass the exam, you'll need to ___ and study every day.",
+   "c": [
+    "buckle down",
+    "die out",
+    "pay off",
+    "peter out"
+   ],
+   "tr": "試験に合格したいなら、本腰を入れて毎日勉強する必要がある。",
+   "exp": "buckle down は「本腰を入れて取り組む」。die out「絶滅する・すたれる」、pay off「（努力などが）実を結ぶ」、peter out「次第になくなる・先細りになる」。"
+  },
+  {
+   "id": "p1-i-271",
+   "w": "carry over",
+   "tag": "句動詞",
+   "ja": "〜を持ち越す・繰り越す",
+   "q": "Unused vacation days can be ___ to the following year.",
+   "c": [
+    "carried over",
+    "fended off",
+    "tripped up",
+    "shaken up"
+   ],
+   "tr": "使わなかった休暇は翌年に繰り越せる。",
+   "exp": "carry over は「〜を持ち越す・繰り越す」。fend off「〜をかわす・撃退する」、trip up「〜をつまずかせる・間違わせる」、shake up「〜を刷新する」。"
+  },
+  {
+   "id": "p1-i-272",
+   "w": "drag on",
+   "tag": "句動詞",
+   "ja": "だらだらと長引く",
+   "q": "The meeting ___ for three hours without reaching any decisions.",
+   "c": [
+    "dragged on",
+    "bounced back",
+    "set in",
+    "chipped in"
+   ],
+   "tr": "会議は何も決まらないまま3時間もだらだら続いた。",
+   "exp": "drag on は「だらだらと長引く」。bounce back「（困難から）立ち直る」、set in「（悪いことが）始まる・定着する」、chip in「（お金を）出し合う」。"
+  },
+  {
+   "id": "p1-i-273",
+   "w": "drum up",
+   "tag": "句動詞",
+   "ja": "（支持・関心など）を集める",
+   "q": "The candidates visited every town to ___ support before the election.",
+   "c": [
+    "drum up",
+    "laugh off",
+    "pass up",
+    "tip off"
+   ],
+   "tr": "候補者たちは選挙前に支持を集めるため、すべての町を回った。",
+   "exp": "drum up は「（支持・関心など）を集める」。laugh off「〜を笑い飛ばす」、pass up「（機会）を見送る・逃す」、tip off「〜に密告する・内報する」。"
+  },
+  {
+   "id": "p1-i-274",
+   "w": "fall for",
+   "tag": "句動詞",
+   "ja": "〜にだまされる",
+   "q": "Don't ___ that trick. No bank will ever ask for your password by email.",
+   "c": [
+    "fall for",
+    "clamp down on",
+    "sift through",
+    "splash out on"
+   ],
+   "tr": "そんな手口にだまされてはいけない。銀行がメールで暗証番号を尋ねることは決してない。",
+   "exp": "fall for は「〜にだまされる」。clamp down on「〜を厳しく取り締まる」、sift through「〜を丹念に調べる」、splash out on「〜に大金を使う」。"
+  },
+  {
+   "id": "p1-i-275",
+   "w": "hinge on",
+   "tag": "句動詞",
+   "ja": "〜次第である",
+   "q": "Whether the outdoor concert goes ahead ___ the weather.",
+   "c": [
+    "hinges on",
+    "cuts back on",
+    "stands in for",
+    "hangs on to"
+   ],
+   "tr": "野外コンサートが行われるかどうかは天気次第だ。",
+   "exp": "hinge on は「〜次第である」。cut back on「〜を減らす」、stand in for「〜の代わりを務める」、hang on to「〜を手放さずに持っておく」。"
+  },
+  {
+   "id": "p1-i-276",
+   "w": "lag behind",
+   "tag": "句動詞",
+   "ja": "〜に遅れをとる",
+   "q": "Rural areas still ___ cities in access to high-speed internet.",
+   "c": [
+    "lag behind",
+    "swear by",
+    "bank on",
+    "boil down to"
+   ],
+   "tr": "農村部は高速インターネットの利用で依然として都市部に遅れをとっている。",
+   "exp": "lag behind は「〜に遅れをとる」。swear by「〜（の効果）を固く信じる」、bank on「〜を当てにする」、boil down to「結局〜に行き着く」。"
+  },
+  {
+   "id": "p1-i-277",
+   "w": "lead up to",
+   "tag": "句動詞",
+   "ja": "〜に至る・〜の前段階となる",
+   "q": "In the weeks ___ the election, both parties spent millions on advertising.",
+   "c": [
+    "leading up to",
+    "getting around to",
+    "chipping away at",
+    "talking down to"
+   ],
+   "tr": "選挙に至るまでの数週間、両党は広告に数百万ドルを費やした。",
+   "exp": "lead up to は「〜に至る・〜の前段階となる」。get around to「（ようやく）〜に取りかかる」、chip away at「〜を少しずつ崩す・弱める」、talk down to「〜を見下して話す」。"
+  },
+  {
+   "id": "p1-i-278",
+   "w": "measure up to",
+   "tag": "句動詞",
+   "ja": "〜に匹敵する・（基準）に達する",
+   "q": "Sadly, the sequel didn't ___ the original movie.",
+   "c": [
+    "measure up to",
+    "brush up on",
+    "bear with",
+    "get through to"
+   ],
+   "tr": "残念ながら、続編は1作目の映画に及ばなかった。",
+   "exp": "measure up to は「〜に匹敵する・（基準）に達する」。brush up on「〜をやり直して磨く」、bear with「〜を辛抱して待つ」、get through to「〜に（話を）分からせる」。"
+  },
+  {
+   "id": "p1-i-279",
+   "w": "phase in",
+   "tag": "句動詞",
+   "ja": "〜を段階的に導入する",
+   "q": "The new tax will be ___ over three years to give businesses time to prepare.",
+   "c": [
+    "phased in",
+    "pieced together",
+    "laid off",
+    "set aside"
+   ],
+   "tr": "企業に準備の時間を与えるため、新しい税は3年かけて段階的に導入される。",
+   "exp": "phase in は「〜を段階的に導入する」。piece together「〜をつなぎ合わせて全体を明らかにする」、lay off「〜を一時解雇する」、set aside「（時間・お金）を取っておく」。"
+  },
+  {
+   "id": "p1-i-280",
+   "w": "pile up",
+   "tag": "句動詞",
+   "ja": "（仕事・物が）たまる",
+   "q": "Work has been ___ while I was on vacation.",
+   "c": [
+    "piling up",
+    "sinking in",
+    "catching on",
+    "blowing over"
+   ],
+   "tr": "休暇中に仕事がたまっていた。",
+   "exp": "pile up は「（仕事・物が）たまる」。sink in「（事実などが）実感される」、catch on「流行する・広まる」、blow over「（騒ぎなどが）おさまる」。"
+  },
+  {
+   "id": "p1-i-281",
+   "w": "play out",
+   "tag": "句動詞",
+   "ja": "（事態が）展開する",
+   "q": "It will be interesting to see how the negotiations ___ over the next few weeks.",
+   "c": [
+    "play out",
+    "sell out",
+    "nod off",
+    "slip up"
+   ],
+   "tr": "今後数週間で交渉がどう展開するか見ものだ。",
+   "exp": "play out は「（事態が）展開する」。sell out「売り切れる」、nod off「うとうと居眠りする」、slip up「うっかりミスをする」。"
+  },
+  {
+   "id": "p1-i-282",
+   "w": "smooth over",
+   "tag": "句動詞",
+   "ja": "（問題・対立）を丸く収める",
+   "q": "She tried to ___ the disagreement between her two friends.",
+   "c": [
+    "smooth over",
+    "hand down",
+    "scale back",
+    "snap up"
+   ],
+   "tr": "彼女は2人の友人の間の意見の対立を丸く収めようとした。",
+   "exp": "smooth over は「（問題・対立）を丸く収める」。hand down「〜を（後の世代に）伝える」、scale back「〜を縮小する」、snap up「〜を先を争って買う」。"
+  },
+  {
+   "id": "p1-i-283",
+   "w": "stave off",
+   "tag": "句動詞",
+   "ja": "〜を食い止める",
+   "q": "The company cut costs to ___ bankruptcy.",
+   "c": [
+    "stave off",
+    "set back",
+    "usher in",
+    "take in"
+   ],
+   "tr": "その会社は倒産を食い止めるために経費を削減した。",
+   "exp": "stave off は「〜を食い止める」。set back「〜を遅らせる・後退させる」、usher in「〜の到来を告げる・〜を招き入れる」、take in「〜をだます（受け身でよく使う）」。"
+  },
+  {
+   "id": "p1-i-284",
+   "w": "trip up",
+   "tag": "句動詞",
+   "ja": "〜をつまずかせる・間違わせる",
+   "q": "The tricky last question ___ many of the students.",
+   "c": [
+    "tripped up",
+    "reined in",
+    "phased in",
+    "shrugged off"
+   ],
+   "tr": "最後のひっかけ問題で多くの生徒がつまずいた。",
+   "exp": "trip up は「〜をつまずかせる・間違わせる」。rein in「〜を抑制する」、phase in「〜を段階的に導入する」、shrug off「〜を気にせずやり過ごす」。"
+  },
+  {
+   "id": "p1-i-285",
+   "w": "abide by",
+   "tag": "句動詞",
+   "ja": "（規則など）に従う",
+   "q": "All players must ___ the rules of the tournament.",
+   "c": [
+    "abide by",
+    "lash out at",
+    "stick up for",
+    "chip away at"
+   ],
+   "tr": "すべての選手は大会の規則に従わなければならない。",
+   "exp": "abide by は「（規則など）に従う」。lash out at「〜を激しく非難する」、stick up for「〜を擁護する・かばう」、chip away at「〜を少しずつ崩す・弱める」。"
+  },
+  {
+   "id": "p1-i-286",
+   "w": "bank on",
+   "tag": "句動詞",
+   "ja": "〜を当てにする",
+   "q": "Don't ___ getting a bonus this year; sales have been poor.",
+   "c": [
+    "bank on",
+    "account for",
+    "shy away from",
+    "give in to"
+   ],
+   "tr": "今年はボーナスを当てにしないほうがいい。売り上げが悪いから。",
+   "exp": "bank on は「〜を当てにする」。account for「（割合）を占める」、shy away from「〜を避ける・しりごみする」、give in to「〜に屈する」。"
+  },
+  {
+   "id": "p1-i-287",
+   "w": "frown on",
+   "tag": "句動詞",
+   "ja": "〜にいい顔をしない",
+   "q": "In some companies, leaving work before your boss is still ___.",
+   "c": [
+    "frowned on",
+    "dwelt on",
+    "drawn on",
+    "gone through with"
+   ],
+   "tr": "会社によっては、上司より先に退社することは今でもよく思われない。",
+   "exp": "frown on は「〜にいい顔をしない」。dwell on「〜をくよくよ考える」、draw on「〜を活用する・〜に基づく」、go through with「（計画など）を最後までやり通す」。"
+  },
+  {
+   "id": "p1-i-288",
+   "w": "get through to",
+   "tag": "句動詞",
+   "ja": "〜に（話を）分からせる",
+   "q": "I tried to explain the danger, but I just couldn't ___ him.",
+   "c": [
+    "get through to",
+    "run up against",
+    "hinge on",
+    "catch up on"
+   ],
+   "tr": "危険を説明しようとしたが、どうしても彼に分かってもらえなかった。",
+   "exp": "get through to は「〜に（話を）分からせる」。run up against「（困難など）に直面する」、hinge on「〜次第である」、catch up on「（遅れ）を取り戻す」。"
+  },
+  {
+   "id": "p1-i-289",
+   "w": "bring forward",
+   "tag": "句動詞",
+   "ja": "（予定）を前倒しする",
+   "q": "The meeting has been ___ from Friday to Wednesday.",
+   "c": [
+    "brought forward",
+    "pinned down",
+    "headed off",
+    "jotted down"
+   ],
+   "tr": "会議は金曜日から水曜日に前倒しされた。",
+   "exp": "bring forward は「（予定）を前倒しする」。pin down「〜を特定する」、head off「〜を未然に防ぐ」、jot down「〜を手早く書き留める」。"
+  },
+  {
+   "id": "p1-i-290",
+   "w": "call on",
+   "tag": "句動詞",
+   "ja": "〜に要請する",
+   "q": "Environmental groups have ___ the government to ban single-use plastics.",
+   "c": [
+    "called on",
+    "lagged behind",
+    "pulled out of",
+    "hit upon"
+   ],
+   "tr": "環境団体は政府に使い捨てプラスチックの禁止を求めている。",
+   "exp": "call on は「〜に要請する」。lag behind「〜に遅れをとる」、pull out of「〜から撤退する」、hit upon「（考えなど）をふと思いつく」。"
+  },
+  {
+   "id": "p1-i-291",
+   "w": "chip away at",
+   "tag": "句動詞",
+   "ja": "〜を少しずつ崩す・弱める",
+   "q": "Years of small budget cuts have ___ the quality of public education.",
+   "c": [
+    "chipped away at",
+    "lagged behind",
+    "cashed in on",
+    "embarked on"
+   ],
+   "tr": "長年の小幅な予算削減が、公教育の質を少しずつむしばんできた。",
+   "exp": "chip away at は「〜を少しずつ崩す・弱める」。lag behind「〜に遅れをとる」、cash in on「〜に便乗して儲ける」、embark on「〜に乗り出す」。"
+  },
+  {
+   "id": "p1-i-292",
+   "w": "dish out",
+   "tag": "句動詞",
+   "ja": "〜をどんどん与える",
+   "q": "My uncle loves to ___ advice, whether anyone asks for it or not.",
+   "c": [
+    "dish out",
+    "phase out",
+    "bring about",
+    "tone down"
+   ],
+   "tr": "おじは頼まれてもいないのに助言をするのが大好きだ。",
+   "exp": "dish out は「〜をどんどん与える」。phase out「〜を段階的に廃止する」、bring about「〜を引き起こす」、tone down「〜を和らげる・控えめにする」。"
+  },
+  {
+   "id": "p1-i-293",
+   "w": "kick in",
+   "tag": "句動詞",
+   "ja": "効き始める",
+   "q": "The painkiller took about thirty minutes to ___.",
+   "c": [
+    "kick in",
+    "play out",
+    "get by",
+    "branch out"
+   ],
+   "tr": "鎮痛剤が効き始めるまで30分ほどかかった。",
+   "exp": "kick in は「効き始める」。play out「（事態が）展開する」、get by「なんとかやっていく」、branch out「（事業などの）手を広げる」。"
+  },
+  {
+   "id": "p1-i-294",
+   "w": "lay down",
+   "tag": "句動詞",
+   "ja": "（規則など）を定める",
+   "q": "The guidelines ___ by the committee must be followed by all members.",
+   "c": [
+    "laid down",
+    "whipped up",
+    "carried over",
+    "shelled out"
+   ],
+   "tr": "委員会が定めた指針には全会員が従わなければならない。",
+   "exp": "lay down は「（規則など）を定める」。whip up「（食事など）を手早く作る」、carry over「〜を持ち越す・繰り越す」、shell out「（大金）を支払う」。"
+  },
+  {
+   "id": "p1-i-295",
+   "w": "set in",
+   "tag": "句動詞",
+   "ja": "（悪いことが）始まる・定着する",
+   "q": "Winter ___ early this year, and the lake froze in November.",
+   "c": [
+    "set in",
+    "acted up",
+    "fizzled out",
+    "held out"
+   ],
+   "tr": "今年は冬の訪れが早く、11月に湖が凍った。",
+   "exp": "set in は「（悪いことが）始まる・定着する」。act up「（機械などが）調子が悪くなる」、fizzle out「尻すぼみに終わる」、hold out「持ちこたえる」。"
+  },
+  {
+   "id": "p1-i-296",
+   "w": "catch on",
+   "tag": "句動詞",
+   "ja": "流行する・広まる",
+   "q": "The idea of working from home ___ quickly during the pandemic.",
+   "c": [
+    "caught on",
+    "butted in",
+    "wore off",
+    "flared up"
+   ],
+   "tr": "在宅勤務という考え方は感染症の大流行の間に急速に広まった。",
+   "exp": "catch on は「流行する・広まる」。butt in「（話に）口をはさむ」、wear off「（効果などが）薄れる」、flare up「（争い・病気などが）再燃する」。"
+  },
+  {
+   "id": "p1-i-297",
+   "w": "come across as",
+   "tag": "句動詞",
+   "ja": "〜という印象を与える",
+   "q": "He didn't mean to be rude, but he ___ a bit arrogant in the interview.",
+   "c": [
+    "came across as",
+    "saw through",
+    "led up to",
+    "owned up to"
+   ],
+   "tr": "失礼にするつもりはなかったが、面接で彼は少し傲慢な印象を与えた。",
+   "exp": "come across as は「〜という印象を与える」。see through「〜を見抜く」、lead up to「〜に至る・〜の前段階となる」、own up to「〜を（素直に）認める」。"
+  },
+  {
+   "id": "p1-i-298",
+   "w": "cordon off",
+   "tag": "句動詞",
+   "ja": "〜を封鎖する",
+   "q": "Police ___ the street after a suspicious bag was found.",
+   "c": [
+    "cordoned off",
+    "spelled out",
+    "scraped together",
+    "watered down"
+   ],
+   "tr": "不審なかばんが見つかった後、警察はその通りを封鎖した。",
+   "exp": "cordon off は「〜を封鎖する」。spell out「〜を詳しく説明する・明記する」、scrape together「（お金など）を苦労してかき集める」、water down「〜を骨抜きにする・弱める」。"
+  },
+  {
+   "id": "p1-i-299",
+   "w": "give in to",
+   "tag": "句動詞",
+   "ja": "〜に屈する",
+   "q": "The company finally ___ the workers' demands for higher pay.",
+   "c": [
+    "gave in to",
+    "glossed over",
+    "did without",
+    "fell for"
+   ],
+   "tr": "会社はついに労働者の賃上げ要求に屈した。",
+   "exp": "give in to は「〜に屈する」。gloss over「〜を取りつくろう・軽く済ませる」、do without「〜なしで済ませる」、fall for「〜にだまされる」。"
+  },
+  {
+   "id": "p1-i-300",
+   "w": "do without",
+   "tag": "句動詞",
+   "ja": "〜なしで済ませる",
+   "q": "Money is tight, so we'll have to ___ a summer vacation this year.",
+   "c": [
+    "do without",
+    "pore over",
+    "touch on",
+    "dawn on"
+   ],
+   "tr": "お金に余裕がないので、今年は夏休みの旅行なしで我慢しなければならない。",
+   "exp": "do without は「〜なしで済ませる」。pore over「〜をじっくり調べる」、touch on「〜に簡単に触れる」、dawn on「（人）にわかってくる」。"
   }
  ]
 }

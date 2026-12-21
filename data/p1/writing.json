@@ -473,6 +473,241 @@
    ]
   },
   {
+   "id": "p1-w-21",
+   "type": "opinion",
+   "topic": "Agree or disagree: Single-use plastic products should be banned",
+   "points": [
+    "The environment",
+    "Cost",
+    "Convenience",
+    "Innovation"
+   ],
+   "model": [
+    "I agree that single-use plastic products should be banned. I believe this because a ban would reduce environmental damage and encourage companies to develop better alternatives.",
+    "First, single-use plastics cause serious harm to the environment. Items such as straws, cups, and shopping bags are used for only a few minutes, but they can remain in nature for many years. Much of this waste ends up in rivers and oceans, where it can injure sea animals and break down into tiny pieces that are difficult to remove.",
+    "Second, a ban would drive innovation. When companies can no longer rely on cheap plastic, they have a strong reason to invest in packaging made from paper, plants, or reusable materials. As demand for these products grows, their prices are likely to fall.",
+    "In conclusion, I support a ban on single-use plastics because it would protect the environment and promote innovation."
+   ],
+   "modelTr": "私は、使い捨てのプラスチック製品を禁止すべきだという意見に賛成だ。禁止すれば環境への害が減り、企業がよりよい代替品を開発するよう促されるからだ。\n第一に、使い捨てプラスチックは環境に深刻な害を与える。ストローやカップ、レジ袋などはほんの数分しか使われないのに、自然の中に長年残り続けることがある。こうしたごみの多くは川や海に流れ着き、海の生き物を傷つけたり、取り除くのが難しい細かな破片になったりする。\n第二に、禁止は技術革新を後押しする。安いプラスチックに頼れなくなれば、企業には紙や植物、繰り返し使える素材でできた包装に投資する強い理由が生まれる。こうした製品の需要が増えれば、価格も下がっていくだろう。\n結論として、環境を守り、技術革新を促すので、私は使い捨てプラスチックの禁止を支持する。",
+   "outline": [
+    "立場：賛成",
+    "観点：The environment / Innovation",
+    "本論1：数分しか使わないのに自然に長く残り、海の生き物を傷つけ、細かな破片になる",
+    "本論2：安いプラスチックに頼れなくなり、紙・植物・再利用素材の包装への投資が進み、価格も下がる",
+    "まとめ：環境保護と技術革新のために禁止を支持する"
+   ],
+   "phrases": [
+    {
+     "en": "end up in ~",
+     "ja": "最終的に〜に行き着く"
+    },
+    {
+     "en": "break down into ~",
+     "ja": "分解されて〜になる"
+    },
+    {
+     "en": "drive innovation",
+     "ja": "技術革新を後押しする"
+    },
+    {
+     "en": "rely on ~",
+     "ja": "〜に頼る"
+    },
+    {
+     "en": "be likely to do",
+     "ja": "〜しそうだ"
+    }
+   ]
+  },
+  {
+   "id": "p1-w-22",
+   "type": "opinion",
+   "topic": "Should elderly drivers be required to retake their driving test regularly?",
+   "points": [
+    "Road safety",
+    "Independence",
+    "Health",
+    "Public transportation"
+   ],
+   "model": [
+    "I agree that elderly drivers should be required to retake their driving test regularly. I believe this because it would improve road safety and help capable older people keep their independence.",
+    "First, regular tests would make roads safer. As people age, their eyesight and reaction time often decline, but many drivers do not notice these changes themselves. A practical test every few years could identify drivers who are no longer able to drive safely before they cause a serious accident.",
+    "Second, regular tests would actually protect the independence of older drivers who are still capable. At present, some elderly people feel pressure from their families to give up their licenses simply because of their age. Passing an official test would give them clear proof that they can continue driving.",
+    "In conclusion, I believe regular driving tests for elderly drivers are necessary for both safety and independence."
+   ],
+   "modelTr": "私は、高齢の運転者に定期的な運転試験の再受験を義務づけるべきだという意見に賛成だ。道路の安全が高まり、運転能力のある高齢者が自立した生活を保つ助けにもなるからだ。\n第一に、定期的な試験は道路をより安全にする。年を取ると視力や反応の速さが衰えることが多いが、本人はその変化に気づかないことが多い。数年ごとの実技試験があれば、安全に運転できなくなった人を、重大な事故を起こす前に見つけられる。\n第二に、定期的な試験は、まだ運転できる高齢者の自立をむしろ守る。今は、年齢だけを理由に家族から免許の返納を迫られていると感じる高齢者もいる。公式の試験に合格すれば、運転を続けられるというはっきりした証明になる。\n結論として、高齢の運転者の定期的な試験は、安全と自立の両方のために必要だと考える。",
+   "outline": [
+    "立場：賛成",
+    "観点：Road safety / Independence",
+    "本論1：視力や反応速度の衰えに本人は気づきにくく、定期的な実技試験で事故の前に見つけられる",
+    "本論2：年齢だけで免許返納を迫られる高齢者にとって、合格が運転を続けてよい証明になる",
+    "まとめ：安全と自立の両方のために必要だ"
+   ],
+   "phrases": [
+    {
+     "en": "be required to do",
+     "ja": "〜することを義務づけられる"
+    },
+    {
+     "en": "As people age, ~",
+     "ja": "人は年を取るにつれて〜"
+    },
+    {
+     "en": "no longer",
+     "ja": "もはや〜ない"
+    },
+    {
+     "en": "give up one's license",
+     "ja": "免許を返納する・手放す"
+    },
+    {
+     "en": "give ~ clear proof that ...",
+     "ja": "〜に…というはっきりした証明を与える"
+    }
+   ]
+  },
+  {
+   "id": "p1-w-23",
+   "type": "opinion",
+   "topic": "Agree or disagree: Online learning will eventually replace traditional classroom education",
+   "points": [
+    "Motivation",
+    "Social skills",
+    "Access",
+    "Cost"
+   ],
+   "model": [
+    "I disagree that online learning will eventually replace traditional classroom education. I believe this because classrooms support students' motivation and help them develop social skills.",
+    "First, many students find it difficult to stay motivated when they study alone online. At school, teachers can notice when a student is struggling and offer encouragement immediately. Studying alongside classmates also creates a sense of healthy competition, which pushes students to work harder.",
+    "Second, schools are important places for learning how to get along with others. Through group projects, club activities, and even everyday conversations, students learn to cooperate, resolve conflicts, and respect different opinions. These skills are difficult to develop fully through a computer screen.",
+    "In conclusion, I do not think online learning will replace classrooms, because face-to-face education is essential for motivation and social development."
+   ],
+   "modelTr": "私は、オンライン学習がいずれ従来の教室での教育に取って代わるという意見に反対だ。教室は生徒のやる気を支え、社会性を育てるのに役立つからだ。\n第一に、オンラインで一人で勉強すると、やる気を保つのが難しいと感じる生徒は多い。学校では、教師が生徒のつまずきに気づき、すぐに励ますことができる。また、同級生と並んで学ぶことで健全な競争意識が生まれ、生徒はより努力するようになる。\n第二に、学校は他者とうまく付き合う方法を学ぶ大切な場だ。グループでの課題や部活動、日々の会話を通して、生徒は協力し、もめごとを解決し、異なる意見を尊重することを学ぶ。こうした力は、コンピューターの画面越しでは十分に育てにくい。\n結論として、対面の教育はやる気と社会性の発達に欠かせないので、オンライン学習が教室に取って代わることはないと思う。",
+   "outline": [
+    "立場：反対（取って代わらない）",
+    "観点：Motivation / Social skills",
+    "本論1：一人ではやる気を保ちにくい。教師がすぐ励まし、同級生との健全な競争が努力を促す",
+    "本論2：グループ課題・部活動・日々の会話で協力や対立の解決、異なる意見の尊重を学ぶ",
+    "まとめ：対面教育はやる気と社会性に不可欠で、教室は残る"
+   ],
+   "phrases": [
+    {
+     "en": "stay motivated",
+     "ja": "やる気を保つ"
+    },
+    {
+     "en": "offer encouragement",
+     "ja": "励ます"
+    },
+    {
+     "en": "a sense of healthy competition",
+     "ja": "健全な競争意識"
+    },
+    {
+     "en": "get along with ~",
+     "ja": "〜とうまく付き合う"
+    },
+    {
+     "en": "resolve conflicts",
+     "ja": "対立・もめごとを解決する"
+    }
+   ]
+  },
+  {
+   "id": "p1-w-24",
+   "type": "opinion",
+   "topic": "Should Japan introduce daylight saving time?",
+   "points": [
+    "Energy",
+    "Health",
+    "Cost",
+    "Leisure"
+   ],
+   "model": [
+    "I do not think Japan should introduce daylight saving time. I believe this because changing the clocks would harm people's health and impose significant costs on society.",
+    "First, moving the clocks forward by one hour can disturb people's sleep patterns. Even a small change in daily schedules can leave people tired for several days, which may reduce their concentration at work or school and increase the risk of accidents. In Japan's hot and humid summers, poor sleep could also make people more vulnerable to heatstroke.",
+    "Second, introducing the system would be expensive. Computer systems used by banks, transportation companies, and hospitals would all need to be updated to handle the time change. Errors in these systems could cause serious confusion.",
+    "In conclusion, I am against daylight saving time in Japan because of its negative effects on health and its high costs."
+   ],
+   "modelTr": "私は、日本はサマータイムを導入すべきではないと思う。時計を変えることは人々の健康を損ない、社会に大きな費用を負わせるからだ。\n第一に、時計を1時間進めると睡眠のリズムが乱れるおそれがある。日々の予定が少し変わるだけでも数日間疲れが残ることがあり、仕事や勉強での集中力が下がり、事故の危険が高まりかねない。日本の蒸し暑い夏には、睡眠不足で熱中症にもかかりやすくなるおそれがある。\n第二に、制度の導入には費用がかかる。銀行や交通機関、病院が使うコンピューターのシステムは、どれも時刻の変更に対応できるよう改修しなければならない。こうしたシステムに不具合が起これば、深刻な混乱を招きかねない。\n結論として、健康への悪影響と高い費用のため、私は日本のサマータイムに反対だ。",
+   "outline": [
+    "立場：反対（導入すべきでない）",
+    "観点：Health / Cost",
+    "本論1：睡眠のリズムが乱れ、集中力の低下や事故の危険、蒸し暑い夏の熱中症にもつながりうる",
+    "本論2：銀行・交通・病院などのシステム改修に費用がかかり、不具合が起これば混乱を招く",
+    "まとめ：健康と費用の面から反対だ"
+   ],
+   "phrases": [
+    {
+     "en": "impose costs on ~",
+     "ja": "〜に費用を負わせる"
+    },
+    {
+     "en": "disturb one's sleep patterns",
+     "ja": "睡眠のリズムを乱す"
+    },
+    {
+     "en": "leave ~ tired",
+     "ja": "〜を疲れた状態にする"
+    },
+    {
+     "en": "be vulnerable to ~",
+     "ja": "〜にかかりやすい・弱い"
+    },
+    {
+     "en": "I am against ~ because of ...",
+     "ja": "…のために〜に反対だ"
+    }
+   ]
+  },
+  {
+   "id": "p1-w-25",
+   "type": "opinion",
+   "topic": "Agree or disagree: Professional athletes are paid too much",
+   "points": [
+    "Career length",
+    "Entertainment",
+    "Talent",
+    "Social values"
+   ],
+   "model": [
+    "I disagree that professional athletes are paid too much. I believe this because their careers are short and they create great value as entertainers.",
+    "First, most professional athletes can only compete at the highest level for a limited number of years. Injuries can end their careers suddenly, and many retire in their thirties with few other qualifications. High salaries allow them to support themselves and their families after they stop playing.",
+    "Second, top athletes generate huge amounts of money for their teams and leagues. Millions of fans buy tickets, watch broadcasts, and purchase goods because they want to see these players perform. Their salaries simply reflect the income that they help to produce.",
+    "In conclusion, I do not believe athletes are overpaid, because their careers are short and their performances bring great economic value."
+   ],
+   "modelTr": "私は、プロのスポーツ選手は報酬をもらいすぎているという意見に反対だ。選手生活は短く、娯楽の担い手として大きな価値を生み出しているからだ。\n第一に、ほとんどのプロ選手が最高の水準で競技できるのは限られた年数だけだ。けがで突然選手生活が終わることもあり、ほかの資格をほとんど持たないまま30代で引退する人も多い。高い給料があれば、競技をやめた後も自分と家族の生活を支えられる。\n第二に、一流の選手はチームやリーグに莫大なお金をもたらす。何百万人ものファンが、その選手の活躍を見たいからこそ、チケットを買い、中継を見て、グッズを買う。選手の給料は、彼らが生み出すのに貢献した収入を反映しているにすぎない。\n結論として、選手生活が短く、そのプレーが大きな経済的価値をもたらすので、選手がもらいすぎているとは思わない。",
+   "outline": [
+    "立場：反対（もらいすぎではない）",
+    "観点：Career length / Entertainment",
+    "本論1：最高水準で戦える年数は短く、けがもある。引退後の生活を支えるのに高い給料が必要",
+    "本論2：ファンがチケット・中継・グッズにお金を使い、選手は大きな収入を生む。給料はそれを反映している",
+    "まとめ：短い選手生活と経済的価値から、もらいすぎではない"
+   ],
+   "phrases": [
+    {
+     "en": "at the highest level",
+     "ja": "最高の水準で"
+    },
+    {
+     "en": "support oneself",
+     "ja": "自活する"
+    },
+    {
+     "en": "generate money",
+     "ja": "お金を生み出す"
+    },
+    {
+     "en": "reflect ~",
+     "ja": "〜を反映する"
+    },
+    {
+     "en": "be overpaid",
+     "ja": "報酬をもらいすぎている"
+    }
+   ]
+  },
+  {
    "id": "p1-w-11",
    "type": "summary",
    "title": "Green Roofs",
@@ -889,6 +1124,216 @@
     {
      "en": "fail",
      "ja": "（企業が）行き詰まる（go out of business の言い換え）"
+    }
+   ]
+  },
+  {
+   "id": "p1-w-26",
+   "type": "summary",
+   "title": "Care Robots for Older People",
+   "text": [
+    "In many countries, the population is aging rapidly, and the number of older people who need daily care is increasing. At the same time, care facilities often struggle to find enough workers, because the job is physically demanding and wages are relatively low. To deal with this situation, some facilities have begun to use care robots. These include machines that help lift people out of bed and robots that can talk with residents.",
+    "Supporters say that such robots can reduce the burden on care workers. Lifting people is a major cause of back pain among staff, and machines that assist with this task can make the work safer. Robots that hold simple conversations or lead exercises can also keep residents active and less lonely, especially when staff are too busy to spend time with each person.",
+    "However, there are concerns. Care robots are expensive to buy and maintain, so small facilities may not be able to afford them. Staff also need training to use the machines safely, which takes time. Moreover, some people worry that relying on robots could reduce human contact, which many older people value most.",
+    "For these reasons, experts say that robots should be used to support care workers rather than replace them, and that governments could help facilities cover the costs."
+   ],
+   "keys": [
+    "高齢化で介護の必要な人が増える一方、介護施設は人手不足で、介護ロボットを使いはじめた施設がある",
+    "利点：抱き上げを助ける機械で職員の負担が減り安全になる、会話や体操を行うロボットで入居者が活動的になり孤独が和らぐ",
+    "欠点と対応：購入・維持に費用がかかる、職員の研修に時間がかかる、人との触れ合いが減るおそれ → 職員の代わりではなく支えとして使い、費用は政府が補助するとよい"
+   ],
+   "model": [
+    "Because of aging populations and staff shortages, some care facilities now use robots. They can make lifting residents safer for workers and keep residents active and ease their loneliness through conversation and exercise. However, the robots are costly, staff need training to operate them, and they might reduce human contact. Experts therefore suggest using robots to assist workers rather than replace them, with government help for the costs."
+   ],
+   "modelTr": "高齢化と人手不足のため、ロボットを使うようになった介護施設がある。ロボットは職員にとって入居者の抱き上げを安全にし、会話や体操を通じて入居者を活動的にし、孤独を和らげることができる。しかし、ロボットは費用がかかり、職員は操作の研修を受ける必要があり、人との触れ合いが減るおそれもある。そのため専門家は、ロボットを職員の代わりではなく手助けとして使い、費用は政府が援助することを勧めている。",
+   "phrases": [
+    {
+     "en": "staff shortages",
+     "ja": "人手不足（struggle to find enough workers の言い換え）"
+    },
+    {
+     "en": "ease one's loneliness",
+     "ja": "孤独を和らげる（keep ~ less lonely の言い換え）"
+    },
+    {
+     "en": "be costly",
+     "ja": "費用がかかる（expensive to buy and maintain の言い換え）"
+    },
+    {
+     "en": "assist A rather than replace A",
+     "ja": "Aの代わりになるのではなくAを手助けする（support ~ rather than replace の言い換え）"
+    },
+    {
+     "en": "with government help for ~",
+     "ja": "〜を政府が援助して（governments could help ~ cover the costs を句にまとめる）"
+    }
+   ]
+  },
+  {
+   "id": "p1-w-27",
+   "type": "summary",
+   "title": "The Right to Disconnect",
+   "text": [
+    "Smartphones and laptops have made it possible for employees to stay in contact with their workplaces at any time. As a result, many workers feel that they must answer emails and messages from their bosses late at night or on weekends. Some people even check their work email right before going to bed. To protect workers, some countries have introduced laws that give employees a \"right to disconnect,\" meaning that they are not required to respond to work messages outside their working hours.",
+    "Supporters argue that this right benefits both workers and companies. Employees who can fully relax after work are less likely to suffer from stress and burnout, and they can spend more time with their families. Well-rested workers also tend to be more productive, which may help companies in the long run.",
+    "On the other hand, some business leaders are concerned about such laws. Companies that work with partners in other time zones often need to contact staff outside normal hours. Some employees also prefer flexible schedules, such as leaving early to pick up their children and finishing tasks in the evening, and strict rules could make this more difficult. Small businesses with only a few employees may also find strict rules hard to follow.",
+    "For these reasons, many experts recommend that companies and workers agree on clear rules together, instead of relying on a single law for every workplace."
+   ],
+   "keys": [
+    "勤務時間外に仕事の連絡に応じなくてよい「つながらない権利」を法律で定めた国がある",
+    "利点：働く人のストレスや燃え尽きを防ぎ家族との時間が増える、休息で生産性が上がり会社にも利益がある",
+    "欠点と対応：時差のある相手と働く会社や人の少ない会社には負担が大きく、柔軟な働き方をしたい人の妨げにもなる → 一律の法律より労使で明確なルールを決めるのがよい"
+   ],
+   "model": [
+    "Some countries give workers a legal right to ignore work messages outside working hours. This reduces stress, gives workers more time with their families, and may raise productivity. However, strict rules may be difficult for companies working across time zones or with few employees, and they may also limit flexible schedules. Experts therefore suggest that employers and workers set clear rules together."
+   ],
+   "modelTr": "勤務時間外の仕事の連絡に応じなくてよいという法的な権利を働く人に認める国がある。これによりストレスが減り、家族と過ごす時間が増え、生産性も上がりうる。しかし、厳しい規則は、時差をまたいで仕事をする会社や社員の少ない会社には守りにくく、柔軟な働き方を妨げるおそれもある。そのため専門家は、雇う側と働く側が一緒に明確なルールを決めることを勧めている。",
+   "phrases": [
+    {
+     "en": "a legal right to do",
+     "ja": "〜する法的な権利（introduced laws that give の言い換え）"
+    },
+    {
+     "en": "ignore work messages",
+     "ja": "仕事の連絡に応じない（are not required to respond の言い換え）"
+    },
+    {
+     "en": "raise productivity",
+     "ja": "生産性を上げる（tend to be more productive の言い換え）"
+    },
+    {
+     "en": "work across time zones",
+     "ja": "時差をまたいで仕事をする（work with partners in other time zones の言い換え）"
+    },
+    {
+     "en": "employers and workers",
+     "ja": "雇う側と働く側（companies and workers の言い換え）"
+    }
+   ]
+  },
+  {
+   "id": "p1-w-28",
+   "type": "summary",
+   "title": "Visas for Digital Nomads",
+   "text": [
+    "Thanks to the internet, many people can now do their jobs from almost anywhere. Some of them, often called \"digital nomads,\" choose to live in another country for several months while continuing to work for an employer or clients back home. In the past, such people often entered countries as tourists, a status that usually did not allow them to stay for long. In response, a number of countries have created special visas that let remote workers live there for a longer period.",
+    "Supporters say these visas benefit host countries. Digital nomads usually earn their income from abroad, so they bring money into the local economy without competing with residents for jobs. They rent apartments, eat at restaurants, and travel within the country. Some governments also hope that these visitors will choose rural areas with shrinking populations, where their spending could help local businesses survive.",
+    "However, critics point out several problems. In popular cities, foreign remote workers who can afford high rents may push up housing costs, making life harder for local people. Tax rules can also be unclear, since a person may live in one country while earning money in another. In addition, some residents feel that digital nomads spend most of their time with other foreigners and contribute little to local communities.",
+    "Most of these programs also set conditions. Applicants usually have to show that they earn a certain minimum income and have health insurance, and they are allowed to stay only for a limited time."
+   ],
+   "keys": [
+    "ネットでどこでも働けるようになり、外国に住みながら母国の仕事を続ける「デジタルノマド」向けに、長く滞在できる特別なビザを設ける国が出てきた",
+    "利点：国外で得た収入を地元で使い、地元の人と仕事を奪い合わない。人口が減る地方の店を支える期待もある",
+    "欠点と条件：人気の都市で家賃を押し上げる、税の扱いがはっきりしない、地域との交流が少ない → 多くの制度が一定以上の収入や保険を条件にし、滞在期間も限っている"
+   ],
+   "model": [
+    "Because many people can work online from anywhere, some countries offer special visas that let foreign remote workers stay longer. Supporters say they spend money earned abroad without taking local jobs and may help rural areas. However, critics argue they can raise rents in popular cities and rarely mix with locals, and their tax status is often unclear. Most programs require a minimum income and insurance and limit stays."
+   ],
+   "modelTr": "ネットを使ってどこからでも働ける人が多いため、外国から来たリモートワーカーが長く滞在できる特別なビザを設ける国がある。支持する人は、こうした人々は地元の仕事を奪わずに国外で得たお金を使い、地方の助けにもなりうると言う。しかし批判する人は、こうした人々が人気の都市で家賃を押し上げかねず、地元の人とほとんど交わらず、税の扱いもはっきりしないことが多いと主張する。多くの制度は、一定以上の収入と保険を申請者に求め、滞在期間を限っている。",
+   "phrases": [
+    {
+     "en": "work online from anywhere",
+     "ja": "ネットでどこからでも働く（do their jobs from almost anywhere の言い換え）"
+    },
+    {
+     "en": "money earned abroad",
+     "ja": "国外で得たお金（earn their income from abroad を名詞句にまとめる）"
+    },
+    {
+     "en": "without taking local jobs",
+     "ja": "地元の仕事を奪わずに（without competing with residents for jobs の言い換え）"
+    },
+    {
+     "en": "rarely mix with locals",
+     "ja": "地元の人とほとんど交わらない（spend most of their time with other foreigners の言い換え）"
+    },
+    {
+     "en": "limit stays",
+     "ja": "滞在期間を限る（allowed to stay only for a limited time の言い換え）"
+    }
+   ]
+  },
+  {
+   "id": "p1-w-29",
+   "type": "summary",
+   "title": "Precision Agriculture",
+   "text": [
+    "Farmers around the world face growing pressure to produce more food while using fewer resources. In many countries, the number of farmers is also decreasing as older farmers retire. One approach to these challenges is precision agriculture, which uses technologies such as sensors, drones, and satellite data to manage fields in detail. With these tools, farmers can make decisions based on data rather than on experience alone.",
+    "This approach offers several advantages. Sensors in the soil can measure moisture and nutrient levels, allowing farmers to apply water and fertilizer only where they are needed. Drones can detect early signs of disease or pests, so chemicals can be sprayed on small areas instead of entire fields. As a result, farmers can lower costs, reduce environmental damage, and save labor. Some systems can even steer tractors automatically, allowing a single worker to manage larger fields.",
+    "However, precision agriculture also has drawbacks. The equipment is expensive, so small family farms may not be able to afford it. In addition, many farmers lack the skills to analyze the large amounts of data that the systems produce, and older farmers in particular may find the technology difficult to use. There are also concerns about who owns the data collected from farms, since it is often stored by the companies that sell the equipment.",
+    "To overcome these problems, some regions have started programs in which farmers share equipment and receive training from agricultural experts."
+   ],
+   "keys": [
+    "資源を節約しつつ増産が求められ、担い手も減る中、センサーやドローン、衛星データで畑をきめ細かく管理する精密農業が広がっている",
+    "利点：水や肥料・農薬を必要な場所だけに使え、費用・環境への負荷・労力を減らせる",
+    "欠点と対応：機器が高く小規模農家には負担、データを分析する技術が足りない、集めたデータが誰のものかという懸念 → 機器の共同利用や研修を進める地域がある"
+   ],
+   "model": [
+    "Precision agriculture uses sensors, drones, and satellite data to manage farms in detail. Farmers can use water, fertilizer, and chemicals only where needed, which cuts costs, environmental harm, and labor. However, the equipment is too expensive for many small farms, many farmers lack data skills, and it is unclear who owns farm data. Some regions therefore help farmers share equipment and receive training."
+   ],
+   "modelTr": "精密農業は、センサーやドローン、衛星データを使って農地をきめ細かく管理する。農家は水や肥料、農薬を必要な場所だけに使えるため、費用や環境への害、労力を減らせる。しかし、機器は多くの小規模農家には高すぎ、データを扱う技術が足りない農家も多く、農地のデータが誰のものかもはっきりしない。そのため、機器の共同利用や研修を支援する地域もある。",
+   "phrases": [
+    {
+     "en": "manage ~ in detail",
+     "ja": "〜をきめ細かく管理する"
+    },
+    {
+     "en": "only where needed",
+     "ja": "必要な場所だけに（only where they are needed の簡略化）"
+    },
+    {
+     "en": "cut costs, environmental harm, and labor",
+     "ja": "費用・環境への害・労力を減らす（3つの利点を1つの動詞でまとめる）"
+    },
+    {
+     "en": "be too expensive for ~",
+     "ja": "〜には高すぎる（may not be able to afford の言い換え）"
+    },
+    {
+     "en": "lack data skills",
+     "ja": "データを扱う技術が足りない（lack the skills to analyze ... の簡略化）"
+    }
+   ]
+  },
+  {
+   "id": "p1-w-30",
+   "type": "summary",
+   "title": "Carbon Labels on Food",
+   "text": [
+    "Food production is responsible for a large share of the greenhouse gases that cause climate change. Different foods, however, have very different impacts. For example, producing beef generally releases far more greenhouse gases than producing the same amount of beans or grains. To help shoppers understand these differences, some food companies and restaurants have started using carbon labels, which show the estimated emissions linked to a product.",
+    "Supporters argue that the labels allow consumers to make more informed choices. Many people say they want to reduce their impact on the environment but do not know which foods to choose. Clear labels can guide them toward options with lower emissions. In addition, companies may be encouraged to cut emissions in their production so that their products look better on the label.",
+    "However, carbon labels have limitations. Calculating the emissions of a product is complicated, because they depend on how and where the food was grown, processed, and transported. As a result, different companies may use different methods, which makes comparisons difficult. Some shoppers may also find the numbers confusing or simply ignore them.",
+    "For this reason, experts suggest creating a common standard for calculating emissions and designing labels that are easy to understand, for instance by using colors or simple grades."
+   ],
+   "keys": [
+    "食料生産は温室効果ガスの大きな割合を占め、食品によって影響が大きく違うため、推定排出量を示すカーボンラベルを使う企業や飲食店がある",
+    "利点：消費者が情報に基づいて排出の少ない食品を選べる、企業が生産時の排出を減らす動機になる",
+    "欠点と対応：排出量の計算が複雑で企業ごとに方法が違い比べにくい、数字がわかりにくく無視されることもある → 共通の計算基準をつくり、色や段階評価などわかりやすい表示にするべきだ"
+   ],
+   "model": [
+    "Because food production is a major source of greenhouse gases and foods vary greatly in their impact, some businesses show estimated emissions on carbon labels. These help shoppers choose lower-emission foods and may push companies to cut emissions. However, calculating emissions is complex, companies use different methods, and shoppers may misunderstand or disregard the figures. Experts therefore recommend a common calculation standard and simple designs such as colors."
+   ],
+   "modelTr": "食料生産は温室効果ガスの大きな発生源で、食品によってその影響が大きく異なるため、推定排出量をカーボンラベルで示す企業や店がある。ラベルは買い物客が排出の少ない食品を選ぶ助けとなり、企業に排出削減を促すかもしれない。しかし、排出量の計算は複雑で、企業ごとに方法が異なり、買い物客が数値を誤解したり無視したりするおそれもある。そのため専門家は、共通の計算基準と、色を使うなどの簡単な表示を勧めている。",
+   "phrases": [
+    {
+     "en": "a major source of ~",
+     "ja": "〜の大きな発生源（is responsible for a large share of ~ の言い換え）"
+    },
+    {
+     "en": "vary greatly in ~",
+     "ja": "〜の点で大きく異なる（have very different impacts の言い換え）"
+    },
+    {
+     "en": "businesses",
+     "ja": "企業・店（food companies and restaurants をまとめる）"
+    },
+    {
+     "en": "push ~ to do",
+     "ja": "〜に…するよう促す（companies may be encouraged to の言い換え）"
+    },
+    {
+     "en": "misunderstand or disregard ~",
+     "ja": "〜を誤解したり無視したりする（find ~ confusing or simply ignore の言い換え）"
     }
    ]
   }

@@ -1,7 +1,7 @@
 /* 英語ドリームマスター　オフラインで動かすための仕組み
    - アプリ本体と問題データ：電波があれば新しいものを取り、なければ保存してあるものを使う
    - フォントと音声ファイル：一度読み込んだものを保存して使う */
-const CACHE = 'eigo-keiko-v0.1.1';
+const CACHE = 'eigo-keiko-v0.2.0';
 const SUBJ = ['vocab', 'idiom', 'grammar', 'reading', 'writing', 'listening'];
 const CORE = ['./', 'index.html', 'style.css', 'app.js', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png', 'icons/favicon-32.png', 'icons/icon-maskable-512.png',
   ...['g2', 'p1'].flatMap(g => SUBJ.map(s => `data/${g}/${s}.json`))];

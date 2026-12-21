@@ -301,6 +301,4206 @@
    ],
    "tr": "社長が急に体調を崩したので、会社は会議を中止した。",
    "exp": "call off は「〜を中止する」。look over「〜にざっと目を通す」、hand out「〜を配る」、pick up「〜を拾い上げる、迎えに行く」。"
+  },
+  {
+   "id": "g2-i-021",
+   "w": "in public",
+   "tag": "熟語",
+   "ja": "人前で",
+   "q": "My little sister is very shy, so she doesn't like singing ___.",
+   "c": [
+    "in public",
+    "in vain",
+    "at random",
+    "on average"
+   ],
+   "tr": "妹はとても恥ずかしがり屋なので、人前で歌うのを好まない。",
+   "exp": "in public は「人前で、公然と」。shy と合う。in vain「むだに」、at random「でたらめに」、on average「平均して」。"
+  },
+  {
+   "id": "g2-i-022",
+   "w": "on purpose",
+   "tag": "熟語",
+   "ja": "わざと",
+   "q": "Sorry, I didn't break your cup ___. It slipped out of my hand.",
+   "c": [
+    "on purpose",
+    "on time",
+    "on foot",
+    "on sale"
+   ],
+   "tr": "ごめんね、わざとカップを割ったんじゃないんだ。手から滑り落ちたんだよ。",
+   "exp": "on purpose は「わざと、故意に」。手から滑ったので「わざとではない」。on time「時間どおりに」、on foot「徒歩で」、on sale「特売で」。"
+  },
+  {
+   "id": "g2-i-023",
+   "w": "by chance",
+   "tag": "熟語",
+   "ja": "偶然",
+   "q": "I met my old classmate ___ at the airport. We hadn't seen each other for ten years.",
+   "c": [
+    "by chance",
+    "by heart",
+    "by far",
+    "by hand"
+   ],
+   "tr": "空港で偶然昔のクラスメートに会った。10年ぶりだった。",
+   "exp": "by chance は「偶然に」。by heart「暗記して」、by far「はるかに」、by hand「手で、手作業で」。"
+  },
+  {
+   "id": "g2-i-024",
+   "w": "by mistake",
+   "tag": "熟語",
+   "ja": "誤って",
+   "q": "Ken took his sister's umbrella ___ because it looked just like his own.",
+   "c": [
+    "by mistake",
+    "by nature",
+    "by air",
+    "by all means"
+   ],
+   "tr": "ケンは自分の傘にそっくりだったので、誤って姉の傘を持って行った。",
+   "exp": "by mistake は「誤って、間違えて」。そっくりだったという理由と合う。by nature「生まれつき」、by air「飛行機で」、by all means「ぜひどうぞ」。"
+  },
+  {
+   "id": "g2-i-025",
+   "w": "in time",
+   "tag": "熟語",
+   "ja": "間に合って",
+   "q": "We hurried to the theater and got there just ___ for the start of the movie.",
+   "c": [
+    "in time",
+    "in turn",
+    "in short",
+    "in vain"
+   ],
+   "tr": "私たちは急いで映画館へ行き、上映開始にちょうど間に合った。",
+   "exp": "in time (for 〜) は「（〜に）間に合って」。in turn「順番に」、in short「要するに」、in vain「むだに」。"
+  },
+  {
+   "id": "g2-i-026",
+   "w": "on time",
+   "tag": "熟語",
+   "ja": "時間どおりに",
+   "q": "The trains in this city almost always arrive ___, so people rarely complain about delays.",
+   "c": [
+    "on time",
+    "on foot",
+    "on duty",
+    "on board"
+   ],
+   "tr": "この市の電車はほとんどいつも時間どおりに着くので、遅れに文句を言う人はめったにいない。",
+   "exp": "on time は「時間どおりに」。遅れの苦情がないことと合う。on foot「徒歩で」、on duty「勤務中で」、on board「（乗り物に）乗って」。"
+  },
+  {
+   "id": "g2-i-027",
+   "w": "at first",
+   "tag": "熟語",
+   "ja": "最初は",
+   "q": "___, I found living alone difficult, but now I really enjoy it.",
+   "c": [
+    "At first",
+    "At last",
+    "At once",
+    "At most"
+   ],
+   "tr": "最初は一人暮らしが大変だと思ったが、今はとても楽しんでいる。",
+   "exp": "at first は「最初は」。but now「でも今は」と対比になる。at last「ついに」、at once「すぐに」、at most「せいぜい」。"
+  },
+  {
+   "id": "g2-i-028",
+   "w": "for good",
+   "tag": "熟語",
+   "ja": "永久に",
+   "q": "After living abroad for twenty years, Mr. Hill returned to Japan ___. He says he will never move again.",
+   "c": [
+    "for good",
+    "for a change",
+    "for instance",
+    "for nothing"
+   ],
+   "tr": "20年間海外で暮らしたあと、ヒル氏は日本に永住するために帰ってきた。もう二度と引っ越さないと言っている。",
+   "exp": "for good は「永久に、これを最後に」。never move again と合う。for a change「気分転換に」、for instance「たとえば」、for nothing「無料で、むだに」。"
+  },
+  {
+   "id": "g2-i-029",
+   "w": "in fact",
+   "tag": "熟語",
+   "ja": "実は、実際は",
+   "q": "Many people think this plant needs a lot of water. ___, it grows best in dry soil.",
+   "c": [
+    "In fact",
+    "In addition",
+    "For example",
+    "As a result"
+   ],
+   "tr": "多くの人はこの植物には水がたくさん必要だと思っている。実際は、乾いた土で一番よく育つ。",
+   "exp": "in fact は「実は、実際は」。思い込みと反対の事実を示す。in addition「さらに」、for example「たとえば」、as a result「その結果」。"
+  },
+  {
+   "id": "g2-i-030",
+   "w": "after all",
+   "tag": "熟語",
+   "ja": "結局",
+   "q": "I was going to stay home, but ___ I decided to join my friends at the beach.",
+   "c": [
+    "after all",
+    "at all",
+    "above all",
+    "first of all"
+   ],
+   "tr": "家にいるつもりだったが、結局友人たちと海に行くことにした。",
+   "exp": "after all は「（予想・予定に反して）結局」。at all「（否定文で）まったく」、above all「何よりも」、first of all「まず第一に」。"
+  },
+  {
+   "id": "g2-i-031",
+   "w": "all of a sudden",
+   "tag": "熟語",
+   "ja": "突然",
+   "q": "We were having a picnic when, ___, it started to rain heavily.",
+   "c": [
+    "all of a sudden",
+    "all the same",
+    "all in all",
+    "at all costs"
+   ],
+   "tr": "ピクニックをしていると、突然激しい雨が降り出した。",
+   "exp": "all of a sudden は「突然」。all the same「それでもやはり」、all in all「全体として見れば」、at all costs「どんな犠牲を払っても」。"
+  },
+  {
+   "id": "g2-i-032",
+   "w": "as usual",
+   "tag": "熟語",
+   "ja": "いつものように",
+   "q": "This morning, ___, my father got up at six and went for a walk with our dog.",
+   "c": [
+    "as usual",
+    "as a whole",
+    "as follows",
+    "as yet"
+   ],
+   "tr": "今朝、父はいつものように6時に起きて犬と散歩に出かけた。",
+   "exp": "as usual は「いつものように」。as a whole「全体として」、as follows「次のとおり」、as yet「（否定文で）まだ」。"
+  },
+  {
+   "id": "g2-i-033",
+   "w": "by heart",
+   "tag": "熟語",
+   "ja": "暗記して",
+   "q": "The actor had to learn all his lines ___ before the first rehearsal.",
+   "c": [
+    "by heart",
+    "by far",
+    "by turns",
+    "by nature"
+   ],
+   "tr": "その俳優は最初のリハーサルまでにせりふを全部暗記しなければならなかった。",
+   "exp": "learn 〜 by heart で「〜を暗記する」。by far「はるかに」、by turns「代わる代わる」、by nature「生まれつき」。"
+  },
+  {
+   "id": "g2-i-034",
+   "w": "in vain",
+   "tag": "熟語",
+   "ja": "むだに",
+   "q": "The firefighters tried ___ to save the old house; it burned down completely.",
+   "c": [
+    "in vain",
+    "in return",
+    "in common",
+    "in charge"
+   ],
+   "tr": "消防士たちはその古い家を救おうとしたがむだだった。家は全焼した。",
+   "exp": "in vain は「むだに、むなしく」。全焼したことと合う。in return「お返しに」、in common「共通して」、in charge「担当して」。"
+  },
+  {
+   "id": "g2-i-035",
+   "w": "on duty",
+   "tag": "熟語",
+   "ja": "勤務中で",
+   "q": "Police officers are not allowed to drink alcohol while they are ___.",
+   "c": [
+    "on duty",
+    "on sale",
+    "on fire",
+    "on display"
+   ],
+   "tr": "警察官は勤務中に酒を飲むことを許されていない。",
+   "exp": "on duty は「勤務中で」。on sale「特売で」、on fire「燃えて」、on display「展示されて」。"
+  },
+  {
+   "id": "g2-i-036",
+   "w": "for free",
+   "tag": "熟語",
+   "ja": "無料で",
+   "q": "If you buy two shirts, you can get a third one ___.",
+   "c": [
+    "for free",
+    "for good",
+    "for sure",
+    "for long"
+   ],
+   "tr": "シャツを2枚買うと、3枚目は無料でもらえる。",
+   "exp": "for free は「無料で」。for good「永久に」、for sure「確かに」、for long「長い間」。"
+  },
+  {
+   "id": "g2-i-037",
+   "w": "in particular",
+   "tag": "熟語",
+   "ja": "特に",
+   "q": "I like all kinds of sports, but I enjoy tennis ___.",
+   "c": [
+    "in particular",
+    "in advance",
+    "in turn",
+    "in vain"
+   ],
+   "tr": "私はあらゆるスポーツが好きだが、特にテニスが好きだ。",
+   "exp": "in particular は「特に」。all kinds of sports の中から1つを取り上げる。in advance「前もって」、in turn「順番に」、in vain「むだに」。"
+  },
+  {
+   "id": "g2-i-038",
+   "w": "on average",
+   "tag": "熟語",
+   "ja": "平均して",
+   "q": "People in this town walk about 6,000 steps a day ___.",
+   "c": [
+    "on average",
+    "on purpose",
+    "on business",
+    "on schedule"
+   ],
+   "tr": "この町の人々は平均して1日に約6,000歩歩く。",
+   "exp": "on average は「平均して」。on purpose「わざと」、on business「仕事で」、on schedule「予定どおりに」。"
+  },
+  {
+   "id": "g2-i-039",
+   "w": "in general",
+   "tag": "熟語",
+   "ja": "一般に",
+   "q": "___, older people sleep fewer hours than young children do.",
+   "c": [
+    "In general",
+    "In vain",
+    "In return",
+    "In person"
+   ],
+   "tr": "一般に、年配の人は幼い子どもより睡眠時間が短い。",
+   "exp": "in general は「一般に、概して」。in vain「むだに」、in return「お返しに」、in person「本人が直接」。"
+  },
+  {
+   "id": "g2-i-040",
+   "w": "in charge of",
+   "tag": "熟語",
+   "ja": "〜を担当して",
+   "q": "Ms. Kato is ___ the sales team, so please ask her about the new prices.",
+   "c": [
+    "in charge of",
+    "in need of",
+    "in favor of",
+    "in place of"
+   ],
+   "tr": "加藤さんが営業チームの責任者なので、新しい価格については彼女に尋ねてください。",
+   "exp": "in charge of は「〜を担当して、〜の責任者で」。in need of「〜を必要として」、in favor of「〜に賛成して」、in place of「〜の代わりに」。"
+  },
+  {
+   "id": "g2-i-041",
+   "w": "in addition to",
+   "tag": "熟語",
+   "ja": "〜に加えて",
+   "q": "___ English, students at this school can study Chinese or Spanish.",
+   "c": [
+    "In addition to",
+    "In danger of",
+    "In terms of",
+    "In spite of"
+   ],
+   "tr": "この学校の生徒は英語に加えて、中国語かスペイン語を学ぶことができる。",
+   "exp": "in addition to は「〜に加えて」。in danger of「〜の危険があって」、in terms of「〜の点で」、in spite of「〜にもかかわらず」。"
+  },
+  {
+   "id": "g2-i-042",
+   "w": "instead of",
+   "tag": "熟語",
+   "ja": "〜の代わりに",
+   "q": "Let's take the stairs ___ the elevator. It's good exercise.",
+   "c": [
+    "instead of",
+    "because of",
+    "in spite of",
+    "regardless of"
+   ],
+   "tr": "エレベーターの代わりに階段を使おう。よい運動になるよ。",
+   "exp": "instead of は「〜の代わりに」。because of「〜のために（理由）」、in spite of「〜にもかかわらず」、regardless of「〜に関係なく」。"
+  },
+  {
+   "id": "g2-i-043",
+   "w": "in spite of",
+   "tag": "熟語",
+   "ja": "〜にもかかわらず",
+   "q": "The outdoor concert went on ___ the strong wind.",
+   "c": [
+    "in spite of",
+    "because of",
+    "thanks to",
+    "instead of"
+   ],
+   "tr": "強風にもかかわらず、野外コンサートは続けられた。",
+   "exp": "in spite of は「〜にもかかわらず」。強風でも続いたという逆接。because of「〜のために」、thanks to「〜のおかげで」、instead of「〜の代わりに」。"
+  },
+  {
+   "id": "g2-i-044",
+   "w": "thanks to",
+   "tag": "熟語",
+   "ja": "〜のおかげで",
+   "q": "___ the new highway, it now takes only an hour to drive to the city.",
+   "c": [
+    "Thanks to",
+    "Instead of",
+    "In spite of",
+    "Regardless of"
+   ],
+   "tr": "新しい高速道路のおかげで、今では車で都市まで1時間しかかからない。",
+   "exp": "thanks to は「〜のおかげで」。よい結果の原因を示す。instead of「〜の代わりに」、in spite of「〜にもかかわらず」、regardless of「〜に関係なく」。"
+  },
+  {
+   "id": "g2-i-045",
+   "w": "due to",
+   "tag": "熟語",
+   "ja": "〜が原因で",
+   "q": "The flight was canceled ___ a problem with the engine.",
+   "c": [
+    "due to",
+    "close to",
+    "next to",
+    "up to"
+   ],
+   "tr": "エンジンの不具合のため、その便は欠航となった。",
+   "exp": "due to は「〜が原因で、〜のために」。close to「〜の近くに」、next to「〜の隣に」、up to「〜まで」。"
+  },
+  {
+   "id": "g2-i-046",
+   "w": "according to",
+   "tag": "熟語",
+   "ja": "〜によれば",
+   "q": "___ the weather forecast, it will snow tomorrow morning.",
+   "c": [
+    "According to",
+    "Compared to",
+    "Next to",
+    "Thanks to"
+   ],
+   "tr": "天気予報によれば、明日の朝は雪が降るそうだ。",
+   "exp": "according to は「〜によれば」。情報の出どころを示す。compared to「〜と比べて」、next to「〜の隣に」、thanks to「〜のおかげで」。"
+  },
+  {
+   "id": "g2-i-047",
+   "w": "in terms of",
+   "tag": "熟語",
+   "ja": "〜の点で",
+   "q": "This car is not very fast, but it's excellent ___ safety.",
+   "c": [
+    "in terms of",
+    "in front of",
+    "in case of",
+    "in place of"
+   ],
+   "tr": "この車はあまり速くないが、安全性の点では非常に優れている。",
+   "exp": "in terms of は「〜の点で、〜に関して」。in front of「〜の前に」、in case of「〜の場合には」、in place of「〜の代わりに」。"
+  },
+  {
+   "id": "g2-i-048",
+   "w": "in case",
+   "tag": "熟語",
+   "ja": "〜するといけないから",
+   "q": "Take an umbrella with you ___ it rains this afternoon.",
+   "c": [
+    "in case",
+    "as if",
+    "so that",
+    "unless"
+   ],
+   "tr": "午後に雨が降るといけないから、傘を持って行きなさい。",
+   "exp": "in case は「〜するといけないから、〜する場合に備えて」。as if「まるで〜のように」、so that「〜するように」、unless「〜しない限り」。"
+  },
+  {
+   "id": "g2-i-049",
+   "w": "at the moment",
+   "tag": "熟語",
+   "ja": "今のところ、ただいま",
+   "q": "I'm sorry, but Mr. Lee is not at his desk ___. Can I take a message?",
+   "c": [
+    "at the moment",
+    "at the latest",
+    "at a loss",
+    "at first"
+   ],
+   "tr": "申し訳ありませんが、リーはただいま席を外しております。伝言を承りましょうか。",
+   "exp": "at the moment は「今のところ、ただいま」。at the latest「遅くとも」、at a loss「途方に暮れて」、at first「最初は」。"
+  },
+  {
+   "id": "g2-i-050",
+   "w": "for a while",
+   "tag": "熟語",
+   "ja": "しばらくの間",
+   "q": "The baby cried ___, but soon she fell asleep in her mother's arms.",
+   "c": [
+    "for a while",
+    "for good",
+    "for sure",
+    "for free"
+   ],
+   "tr": "赤ちゃんはしばらく泣いていたが、やがて母親の腕の中で眠った。",
+   "exp": "for a while は「しばらくの間」。but soon と合う。for good「永久に」、for sure「確かに」、for free「無料で」。"
+  },
+  {
+   "id": "g2-i-051",
+   "w": "so far",
+   "tag": "熟語",
+   "ja": "今までのところ",
+   "q": "We have sold 200 tickets ___, and we hope to sell 100 more by Friday.",
+   "c": [
+    "so far",
+    "as far",
+    "by far",
+    "how far"
+   ],
+   "tr": "今までのところチケットを200枚売り、金曜日までにあと100枚売りたいと思っている。",
+   "exp": "so far は「今までのところ」。現在完了と相性がよい。as far は as far as の形で「〜する限り」、by far「はるかに」、how far「どのくらい遠く」。"
+  },
+  {
+   "id": "g2-i-052",
+   "w": "from now on",
+   "tag": "熟語",
+   "ja": "今後は",
+   "q": "I was late three times this week. ___, I'll leave home ten minutes earlier.",
+   "c": [
+    "From now on",
+    "Up to now",
+    "So far",
+    "Until then"
+   ],
+   "tr": "今週は3回遅刻した。これからは10分早く家を出ることにする。",
+   "exp": "from now on は「今後は、これからは」。未来の決意 I'll と合う。up to now と so far は「今までのところ」、until then「その時まで」。"
+  },
+  {
+   "id": "g2-i-053",
+   "w": "once in a while",
+   "tag": "熟語",
+   "ja": "ときどき",
+   "q": "I usually cook at home, but ___ I eat out with my friends.",
+   "c": [
+    "once in a while",
+    "all at once",
+    "once and for all",
+    "at once"
+   ],
+   "tr": "私はふだん家で料理するが、ときどき友人と外食する。",
+   "exp": "once in a while は「ときどき、たまに」。usually との対比。all at once「突然、一度に」、once and for all「きっぱりと」、at once「すぐに」。"
+  },
+  {
+   "id": "g2-i-054",
+   "w": "out of order",
+   "tag": "熟語",
+   "ja": "故障して",
+   "q": "The vending machine is ___, so we can't buy anything to drink here.",
+   "c": [
+    "out of order",
+    "out of breath",
+    "out of fashion",
+    "out of place"
+   ],
+   "tr": "自動販売機が故障しているので、ここでは飲み物が買えない。",
+   "exp": "out of order は「故障して」。out of breath「息を切らして」、out of fashion「流行遅れで」、out of place「場違いで」。"
+  },
+  {
+   "id": "g2-i-055",
+   "w": "out of date",
+   "tag": "熟語",
+   "ja": "時代遅れの、古くなった",
+   "q": "This guidebook is ___. Many of the restaurants in it have already closed.",
+   "c": [
+    "out of date",
+    "out of control",
+    "out of work",
+    "out of breath"
+   ],
+   "tr": "このガイドブックは古くなっている。載っているレストランの多くはもう閉店した。",
+   "exp": "out of date は「時代遅れの、古くなった」。out of control「制御できない」、out of work「失業して」、out of breath「息を切らして」。"
+  },
+  {
+   "id": "g2-i-056",
+   "w": "under construction",
+   "tag": "熟語",
+   "ja": "工事中で",
+   "q": "The road to the station is ___, so you'll have to take a different way.",
+   "c": [
+    "under construction",
+    "under pressure",
+    "under age",
+    "under control"
+   ],
+   "tr": "駅へ行く道は工事中なので、別の道を通らなければならない。",
+   "exp": "under construction は「工事中で、建設中で」。under pressure「圧力を受けて」、under age「未成年で」、under control「制御されて」。"
+  },
+  {
+   "id": "g2-i-057",
+   "w": "on sale",
+   "tag": "熟語",
+   "ja": "特売で",
+   "q": "These winter coats are ___ this week, at 30 percent off the usual price.",
+   "c": [
+    "on sale",
+    "on time",
+    "on business",
+    "on duty"
+   ],
+   "tr": "これらの冬物コートは今週、通常価格の3割引きで特売中だ。",
+   "exp": "on sale は「特売で、販売されて」。30 percent off と合う。on time「時間どおりに」、on business「仕事で」、on duty「勤務中で」。"
+  },
+  {
+   "id": "g2-i-058",
+   "w": "in danger of",
+   "tag": "熟語",
+   "ja": "〜の危険があって",
+   "q": "Without more rain, many trees in this area are ___ dying.",
+   "c": [
+    "in danger of",
+    "in charge of",
+    "in favor of",
+    "in search of"
+   ],
+   "tr": "もっと雨が降らなければ、この地域の多くの木が枯れてしまうおそれがある。",
+   "exp": "in danger of は「〜の危険があって」。in charge of「〜を担当して」、in favor of「〜に賛成して」、in search of「〜を探して」。"
+  },
+  {
+   "id": "g2-i-059",
+   "w": "in contrast",
+   "tag": "熟語",
+   "ja": "それに対して",
+   "q": "My brother loves loud parties. ___, I prefer quiet evenings at home with a book.",
+   "c": [
+    "In contrast",
+    "In addition",
+    "As a result",
+    "For example"
+   ],
+   "tr": "兄はにぎやかなパーティーが大好きだ。それに対して、私は家で本を読む静かな夜のほうが好きだ。",
+   "exp": "in contrast は「それに対して、対照的に」。2人の好みが正反対。in addition「さらに」、as a result「その結果」、for example「たとえば」。"
+  },
+  {
+   "id": "g2-i-060",
+   "w": "in other words",
+   "tag": "熟語",
+   "ja": "言い換えれば、つまり",
+   "q": "The museum is open to everyone free of charge. ___, you don't have to pay to get in.",
+   "c": [
+    "In other words",
+    "On the other hand",
+    "In contrast",
+    "By the way"
+   ],
+   "tr": "その博物館は誰でも無料で入れる。つまり、入るのにお金を払う必要はない。",
+   "exp": "in other words は「言い換えれば、つまり」。前の文を別の言い方で述べている。on the other hand「一方で」、in contrast「対照的に」、by the way「ところで」。"
+  },
+  {
+   "id": "g2-i-061",
+   "w": "as well as",
+   "tag": "熟語",
+   "ja": "〜だけでなく",
+   "q": "The hotel has a large pool ___ a small gym for its guests.",
+   "c": [
+    "as well as",
+    "as long as",
+    "as soon as",
+    "as far as"
+   ],
+   "tr": "そのホテルには宿泊客用に、大きなプールだけでなく小さなジムもある。",
+   "exp": "A as well as B は「BだけでなくAも」。名詞と名詞をつなぐ。as long as「〜する限り」、as soon as「〜するとすぐに」、as far as「〜する範囲では」はどれも後ろに節が来る。"
+  },
+  {
+   "id": "g2-i-062",
+   "w": "no longer",
+   "tag": "熟語",
+   "ja": "もはや〜ない",
+   "q": "This old bridge is ___ safe, so the city will build a new one.",
+   "c": [
+    "no longer",
+    "no less",
+    "all the more",
+    "at least"
+   ],
+   "tr": "この古い橋はもう安全ではないので、市は新しい橋を造る予定だ。",
+   "exp": "no longer は「もはや〜ない」。新しい橋を造る理由になる。no less「それに劣らず」、all the more「それだけいっそう」、at least「少なくとも」。"
+  },
+  {
+   "id": "g2-i-063",
+   "w": "as soon as possible",
+   "tag": "熟語",
+   "ja": "できるだけ早く",
+   "q": "The doctor told me to come back to the hospital ___ if the pain gets worse.",
+   "c": [
+    "as soon as possible",
+    "as far as possible",
+    "as long as possible",
+    "as little as possible"
+   ],
+   "tr": "医者は、痛みがひどくなったらできるだけ早く病院に戻ってくるように言った。",
+   "exp": "as soon as possible は「できるだけ早く」。as far as possible「できる限り（遠く・広く）」、as long as possible「できるだけ長く」、as little as possible「できるだけ少なく」。"
+  },
+  {
+   "id": "g2-i-064",
+   "w": "by the way",
+   "tag": "熟語",
+   "ja": "ところで",
+   "q": "A: That was a great movie, wasn't it?\nB: Yes, I loved it. ___, are you hungry? Let's get something to eat.",
+   "c": [
+    "By the way",
+    "In the way",
+    "On the way",
+    "In a way"
+   ],
+   "tr": "A: いい映画だったね。\nB: うん、すごくよかった。ところで、おなかすいてない？何か食べに行こうよ。",
+   "exp": "by the way は「ところで」。話題を変えるときに使う。in the way「じゃまになって」、on the way「途中で」、in a way「ある意味では」。"
+  },
+  {
+   "id": "g2-i-065",
+   "w": "on one's own",
+   "tag": "熟語",
+   "ja": "一人で、自力で",
+   "q": "Emily is only six, but she can ride her bike ___ now.",
+   "c": [
+    "on her own",
+    "at her best",
+    "in her place",
+    "by her side"
+   ],
+   "tr": "エミリーはまだ6歳だが、もう一人で自転車に乗れる。",
+   "exp": "on one's own は「一人で、自力で」。at one's best「最高の状態で」、in one's place「〜の代わりに」、by one's side「〜のそばに」。"
+  },
+  {
+   "id": "g2-i-066",
+   "w": "in a hurry",
+   "tag": "熟語",
+   "ja": "急いで",
+   "q": "Sorry, I can't talk now. I'm ___ to catch the last bus.",
+   "c": [
+    "in a hurry",
+    "in a way",
+    "in a row",
+    "in a sense"
+   ],
+   "tr": "ごめん、今は話せないんだ。最終バスに乗るために急いでいるから。",
+   "exp": "in a hurry は「急いで」。in a way と in a sense「ある意味では」、in a row「連続して」。"
+  },
+  {
+   "id": "g2-i-067",
+   "w": "in person",
+   "tag": "熟語",
+   "ja": "直接、本人が",
+   "q": "You can't apply online. You have to bring the form to the city office ___.",
+   "c": [
+    "in person",
+    "in turn",
+    "in short",
+    "in vain"
+   ],
+   "tr": "オンラインでは申し込めない。本人が書類を市役所に持って行かなければならない。",
+   "exp": "in person は「（代理や通信でなく）本人が直接」。online との対比。in turn「順番に」、in short「要するに」、in vain「むだに」。"
+  },
+  {
+   "id": "g2-i-068",
+   "w": "in turn",
+   "tag": "熟語",
+   "ja": "順番に",
+   "q": "The students came to the front of the class ___ and gave short speeches.",
+   "c": [
+    "in turn",
+    "in vain",
+    "in short",
+    "in common"
+   ],
+   "tr": "生徒たちは順番に教室の前に出て、短いスピーチをした。",
+   "exp": "in turn は「順番に」。in vain「むだに」、in short「要するに」、in common「共通して」。"
+  },
+  {
+   "id": "g2-i-069",
+   "w": "regardless of",
+   "tag": "熟語",
+   "ja": "〜に関係なく",
+   "q": "Anyone can join the cooking class, ___ age or experience.",
+   "c": [
+    "regardless of",
+    "because of",
+    "instead of",
+    "in danger of"
+   ],
+   "tr": "年齢や経験に関係なく、誰でもその料理教室に参加できる。",
+   "exp": "regardless of は「〜に関係なく」。Anyone can join と合う。because of「〜のために」、instead of「〜の代わりに」、in danger of「〜の危険があって」。"
+  },
+  {
+   "id": "g2-i-070",
+   "w": "not to mention",
+   "tag": "熟語",
+   "ja": "〜は言うまでもなく",
+   "q": "The new phone is very expensive, ___ the cost of a new case and charger.",
+   "c": [
+    "not to mention",
+    "not only",
+    "no matter",
+    "not at all"
+   ],
+   "tr": "新しいスマートフォンはとても高い。新しいケースと充電器の費用は言うまでもない。",
+   "exp": "not to mention は「〜は言うまでもなく」。後ろに名詞が来る。not only は but also と組む、no matter は no matter how などの形で使う、not at all「まったく〜ない」。"
+  },
+  {
+   "id": "g2-i-071",
+   "w": "in short",
+   "tag": "熟語",
+   "ja": "要するに",
+   "q": "The hotel was dirty, the staff were rude, and the food was cold. ___, it was a terrible stay.",
+   "c": [
+    "In short",
+    "In time",
+    "In turn",
+    "In return"
+   ],
+   "tr": "ホテルは汚く、従業員は失礼で、料理は冷めていた。要するに、ひどい滞在だった。",
+   "exp": "in short は「要するに」。前に並べた内容をまとめる。in time「間に合って」、in turn「順番に」、in return「お返しに」。"
+  },
+  {
+   "id": "g2-i-072",
+   "w": "above all",
+   "tag": "熟語",
+   "ja": "何よりも",
+   "q": "A good teacher should be kind, patient, and, ___, fair to every student.",
+   "c": [
+    "above all",
+    "after all",
+    "at all",
+    "all in all"
+   ],
+   "tr": "よい教師は優しく、辛抱強く、そして何よりもすべての生徒に公平であるべきだ。",
+   "exp": "above all は「何よりも、とりわけ」。いくつか挙げた中で最も大事なものを示す。after all「結局」、at all「まったく」、all in all「全体として見れば」。"
+  },
+  {
+   "id": "g2-i-073",
+   "w": "at the latest",
+   "tag": "熟語",
+   "ja": "遅くとも",
+   "q": "Please send me your report by Friday ___.",
+   "c": [
+    "at the latest",
+    "at the least",
+    "at a time",
+    "at first"
+   ],
+   "tr": "遅くとも金曜日までに報告書を送ってください。",
+   "exp": "at the latest は「遅くとも」。期限の by Friday と合う。at the least「少なくとも」、at a time「一度に」、at first「最初は」。"
+  },
+  {
+   "id": "g2-i-074",
+   "w": "for the sake of",
+   "tag": "熟語",
+   "ja": "〜のために",
+   "q": "Mr. Jones quit smoking ___ his health.",
+   "c": [
+    "for the sake of",
+    "for fear of",
+    "in spite of",
+    "at the cost of"
+   ],
+   "tr": "ジョーンズ氏は健康のためにたばこをやめた。",
+   "exp": "for the sake of は「〜のために、〜の利益のために」。for fear of「〜を恐れて」、in spite of「〜にもかかわらず」、at the cost of「〜を犠牲にして」。"
+  },
+  {
+   "id": "g2-i-075",
+   "w": "in response to",
+   "tag": "熟語",
+   "ja": "〜に応えて",
+   "q": "___ customer requests, the café now offers vegetarian dishes.",
+   "c": [
+    "In response to",
+    "In addition to",
+    "In contrast to",
+    "Contrary to"
+   ],
+   "tr": "客の要望に応えて、そのカフェは今ではベジタリアン料理を出している。",
+   "exp": "in response to は「〜に応えて」。in addition to「〜に加えて」、in contrast to「〜と対照的に」、contrary to「〜に反して」。"
+  },
+  {
+   "id": "g2-i-076",
+   "w": "on board",
+   "tag": "熟語",
+   "ja": "（乗り物に）乗って",
+   "q": "There were about 300 passengers ___ the ship when it left the port.",
+   "c": [
+    "on board",
+    "on foot",
+    "on duty",
+    "on purpose"
+   ],
+   "tr": "その船が港を出たとき、約300人の乗客が乗っていた。",
+   "exp": "on board は「（船・飛行機などに）乗って」。on foot「徒歩で」、on duty「勤務中で」、on purpose「わざと」。"
+  },
+  {
+   "id": "g2-i-077",
+   "w": "in common",
+   "tag": "熟語",
+   "ja": "共通して",
+   "q": "Although Ken and Mark are brothers, they have very little ___.",
+   "c": [
+    "in common",
+    "in vain",
+    "in charge",
+    "in time"
+   ],
+   "tr": "ケンとマークは兄弟だが、共通点がほとんどない。",
+   "exp": "have 〜 in common で「〜を共通に持つ」。have little in common は「共通点がほとんどない」。in vain「むだに」、in charge「担当して」、in time「間に合って」。"
+  },
+  {
+   "id": "g2-i-078",
+   "w": "in favor of",
+   "tag": "熟語",
+   "ja": "〜に賛成して",
+   "q": "Most of the students were ___ the plan to have a longer lunch break.",
+   "c": [
+    "in favor of",
+    "in need of",
+    "in place of",
+    "in search of"
+   ],
+   "tr": "ほとんどの生徒は昼休みを長くする案に賛成だった。",
+   "exp": "in favor of は「〜に賛成して」。in need of「〜を必要として」、in place of「〜の代わりに」、in search of「〜を探して」。"
+  },
+  {
+   "id": "g2-i-079",
+   "w": "at random",
+   "tag": "熟語",
+   "ja": "無作為に",
+   "q": "The winners of the prize were chosen ___ from all the people who answered the survey.",
+   "c": [
+    "at random",
+    "at last",
+    "at least",
+    "at ease"
+   ],
+   "tr": "賞の当選者は、アンケートに答えた全員の中から無作為に選ばれた。",
+   "exp": "at random は「無作為に、でたらめに」。抽選の場面と合う。at last「ついに」、at least「少なくとも」、at ease「くつろいで」。"
+  },
+  {
+   "id": "g2-i-080",
+   "w": "sooner or later",
+   "tag": "熟語",
+   "ja": "遅かれ早かれ",
+   "q": "If you keep spending money like this, you will have none left ___.",
+   "c": [
+    "sooner or later",
+    "more or less",
+    "now and then",
+    "here and there"
+   ],
+   "tr": "こんなふうにお金を使い続けたら、遅かれ早かれ一文無しになるよ。",
+   "exp": "sooner or later は「遅かれ早かれ、いずれ」。more or less「だいたい」、now and then「ときどき」、here and there「あちこちに」。"
+  },
+  {
+   "id": "g2-i-081",
+   "w": "in a row",
+   "tag": "熟語",
+   "ja": "連続して",
+   "q": "Our team has won five games ___, so we are now at the top of the league.",
+   "c": [
+    "in a row",
+    "in a way",
+    "in a word",
+    "in a sense"
+   ],
+   "tr": "私たちのチームは5連勝し、今リーグの首位にいる。",
+   "exp": "in a row は「連続して」。in a way と in a sense「ある意味では」、in a word「一言で言えば」。"
+  },
+  {
+   "id": "g2-i-082",
+   "w": "out of breath",
+   "tag": "熟語",
+   "ja": "息を切らして",
+   "q": "Jim ran all the way to school and arrived completely ___.",
+   "c": [
+    "out of breath",
+    "out of order",
+    "out of date",
+    "out of sight"
+   ],
+   "tr": "ジムは学校までずっと走り、すっかり息を切らして着いた。",
+   "exp": "out of breath は「息を切らして」。走ったことと合う。out of order「故障して」、out of date「時代遅れの」、out of sight「見えない所に」。"
+  },
+  {
+   "id": "g2-i-083",
+   "w": "out of stock",
+   "tag": "熟語",
+   "ja": "在庫切れで",
+   "q": "I'm sorry, but that size is ___ right now. We'll get more next week.",
+   "c": [
+    "out of stock",
+    "out of mind",
+    "out of work",
+    "out of place"
+   ],
+   "tr": "申し訳ありませんが、そのサイズはただいま在庫切れです。来週入荷します。",
+   "exp": "out of stock は「在庫切れで」。来週入荷することと合う。out of mind「忘れられて」、out of work「失業して」、out of place「場違いで」。"
+  },
+  {
+   "id": "g2-i-084",
+   "w": "out of control",
+   "tag": "熟語",
+   "ja": "制御できない",
+   "q": "The fire spread quickly and was soon ___.",
+   "c": [
+    "out of control",
+    "out of print",
+    "out of work",
+    "out of stock"
+   ],
+   "tr": "火はすぐに広がり、まもなく手がつけられなくなった。",
+   "exp": "out of control は「制御できない、手に負えない」。out of print「絶版で」、out of work「失業して」、out of stock「在庫切れで」。"
+  },
+  {
+   "id": "g2-i-085",
+   "w": "for sure",
+   "tag": "熟語",
+   "ja": "確かに、はっきりと",
+   "q": "I can't say ___ whether I'll be able to come to the party. I'll let you know tomorrow.",
+   "c": [
+    "for sure",
+    "for free",
+    "for good",
+    "for long"
+   ],
+   "tr": "パーティーに行けるかどうか、はっきりとは言えない。明日知らせるね。",
+   "exp": "for sure は「確かに、はっきりと」。can't say for sure で「はっきりとは言えない」。for free「無料で」、for good「永久に」、for long「長い間」。"
+  },
+  {
+   "id": "g2-i-086",
+   "w": "little by little",
+   "tag": "熟語",
+   "ja": "少しずつ",
+   "q": "My grandmother's health is improving ___, and she can walk around the house again.",
+   "c": [
+    "little by little",
+    "side by side",
+    "face to face",
+    "back to back"
+   ],
+   "tr": "祖母の健康は少しずつよくなっていて、また家の中を歩き回れるようになった。",
+   "exp": "little by little は「少しずつ」。side by side「並んで」、face to face「向かい合って」、back to back「背中合わせに」。"
+  },
+  {
+   "id": "g2-i-087",
+   "w": "at most",
+   "tag": "熟語",
+   "ja": "せいぜい、多くても",
+   "q": "The walk to the station takes ten minutes ___, so you have plenty of time.",
+   "c": [
+    "at most",
+    "at last",
+    "at first",
+    "at once"
+   ],
+   "tr": "駅までは歩いてせいぜい10分なので、時間はたっぷりある。",
+   "exp": "at most は「せいぜい、多くても」。時間が十分あることと合う。at last「ついに」、at first「最初は」、at once「すぐに」。"
+  },
+  {
+   "id": "g2-i-088",
+   "w": "be aware of",
+   "tag": "形容詞を使う熟語",
+   "ja": "〜に気づいている",
+   "q": "Many young people are not ___ the dangers of sharing personal information online.",
+   "c": [
+    "aware of",
+    "proud of",
+    "fond of",
+    "absent from"
+   ],
+   "tr": "多くの若者は、ネットで個人情報を共有する危険に気づいていない。",
+   "exp": "be aware of は「〜に気づいている、〜を知っている」。proud of「〜を誇りに思って」、fond of「〜が好きで」、absent from「〜を欠席して」。"
+  },
+  {
+   "id": "g2-i-089",
+   "w": "be proud of",
+   "tag": "形容詞を使う熟語",
+   "ja": "〜を誇りに思う",
+   "q": "Mr. Sato is very ___ his daughter, who won first prize in the speech contest.",
+   "c": [
+    "proud of",
+    "absent from",
+    "short of",
+    "free from"
+   ],
+   "tr": "佐藤さんは、スピーチコンテストで1位になった娘をとても誇りに思っている。",
+   "exp": "be proud of は「〜を誇りに思う」。1位になった娘と合う。absent from「〜を欠席して」、short of「〜が不足して」、free from「〜がなくて」。"
+  },
+  {
+   "id": "g2-i-090",
+   "w": "be fond of",
+   "tag": "形容詞を使う熟語",
+   "ja": "〜が好きだ",
+   "q": "My grandfather is ___ gardening and spends hours in his garden every day.",
+   "c": [
+    "fond of",
+    "sure of",
+    "short of",
+    "free from"
+   ],
+   "tr": "祖父はガーデニングが好きで、毎日何時間も庭で過ごしている。",
+   "exp": "be fond of は「〜が好きだ」。sure of「〜を確信して」、short of「〜が不足して」、free from「〜がなくて」。"
+  },
+  {
+   "id": "g2-i-091",
+   "w": "be familiar with",
+   "tag": "形容詞を使う熟語",
+   "ja": "〜をよく知っている",
+   "q": "Since Tom grew up in this town, he is ___ all the streets around here.",
+   "c": [
+    "familiar with",
+    "similar to",
+    "different from",
+    "absent from"
+   ],
+   "tr": "トムはこの町で育ったので、この辺りの通りはすべてよく知っている。",
+   "exp": "be familiar with は「〜をよく知っている、〜に詳しい」。similar to「〜に似て」、different from「〜と違って」、absent from「〜を欠席して」。"
+  },
+  {
+   "id": "g2-i-092",
+   "w": "be responsible for",
+   "tag": "形容詞を使う熟語",
+   "ja": "〜に責任がある",
+   "q": "Each student is ___ cleaning his or her own desk.",
+   "c": [
+    "responsible for",
+    "ashamed of",
+    "absent from",
+    "famous for"
+   ],
+   "tr": "生徒は一人一人、自分の机をきれいにする責任がある。",
+   "exp": "be responsible for は「〜に責任がある、〜を担当している」。ashamed of「〜を恥じて」、absent from「〜を欠席して」、famous for「〜で有名で」。"
+  },
+  {
+   "id": "g2-i-093",
+   "w": "be capable of",
+   "tag": "形容詞を使う熟語",
+   "ja": "〜する能力がある",
+   "q": "This new robot is ___ carrying boxes that weigh up to 50 kilograms.",
+   "c": [
+    "capable of",
+    "willing to",
+    "likely to",
+    "about to"
+   ],
+   "tr": "この新しいロボットは最大50キロの箱を運ぶことができる。",
+   "exp": "be capable of -ing は「〜する能力がある」。空所の後ろが carrying（-ing形）なので前置詞 of が必要。willing to, likely to, about to はどれも後ろに動詞の原形が来る。"
+  },
+  {
+   "id": "g2-i-094",
+   "w": "be anxious about",
+   "tag": "形容詞を使う熟語",
+   "ja": "〜を心配している",
+   "q": "Many students feel ___ their future after graduation.",
+   "c": [
+    "anxious about",
+    "absent from",
+    "short of",
+    "similar to"
+   ],
+   "tr": "多くの学生は卒業後の将来に不安を感じている。",
+   "exp": "be [feel] anxious about は「〜を心配している、〜に不安を感じる」。absent from「〜を欠席して」、short of「〜が不足して」、similar to「〜に似て」。"
+  },
+  {
+   "id": "g2-i-095",
+   "w": "be satisfied with",
+   "tag": "形容詞を使う熟語",
+   "ja": "〜に満足している",
+   "q": "The customer was not ___ the service, so she asked to speak to the manager.",
+   "c": [
+    "satisfied with",
+    "covered with",
+    "filled with",
+    "known for"
+   ],
+   "tr": "その客はサービスに満足しなかったので、責任者と話したいと言った。",
+   "exp": "be satisfied with は「〜に満足している」。covered with「〜で覆われて」、filled with「〜でいっぱいで」、known for「〜で知られて」。"
+  },
+  {
+   "id": "g2-i-096",
+   "w": "be absent from",
+   "tag": "形容詞を使う熟語",
+   "ja": "〜を欠席している",
+   "q": "Kenta was ___ school for three days because he had the flu.",
+   "c": [
+    "absent from",
+    "different from",
+    "familiar with",
+    "short of"
+   ],
+   "tr": "健太はインフルエンザにかかって3日間学校を休んだ。",
+   "exp": "be absent from は「〜を欠席している」。different from「〜と違って」、familiar with「〜をよく知って」、short of「〜が不足して」。"
+  },
+  {
+   "id": "g2-i-097",
+   "w": "be similar to",
+   "tag": "形容詞を使う熟語",
+   "ja": "〜に似ている",
+   "q": "The language spoken on this island is ___ Spanish, so I could understand some of it.",
+   "c": [
+    "similar to",
+    "different from",
+    "free from",
+    "absent from"
+   ],
+   "tr": "この島で話されている言葉はスペイン語に似ているので、私は少し理解できた。",
+   "exp": "be similar to は「〜に似ている」。so I could understand と合う。different from「〜と違って」では「少し理解できた」とつながらない。free from「〜がなくて」、absent from「〜を欠席して」。"
+  },
+  {
+   "id": "g2-i-098",
+   "w": "be short of",
+   "tag": "形容詞を使う熟語",
+   "ja": "〜が不足している",
+   "q": "We are ___ time, so let's skip the coffee break and keep working.",
+   "c": [
+    "short of",
+    "full of",
+    "fond of",
+    "proud of"
+   ],
+   "tr": "時間が足りないので、コーヒー休憩はやめて作業を続けよう。",
+   "exp": "be short of は「〜が不足している」。休憩をやめる理由になる。full of「〜でいっぱいで」、fond of「〜が好きで」、proud of「〜を誇りに思って」。"
+  },
+  {
+   "id": "g2-i-099",
+   "w": "be famous for",
+   "tag": "形容詞を使う熟語",
+   "ja": "〜で有名だ",
+   "q": "Kyoto is ___ its old temples and beautiful gardens.",
+   "c": [
+    "famous for",
+    "similar to",
+    "afraid of",
+    "absent from"
+   ],
+   "tr": "京都は古い寺と美しい庭園で有名だ。",
+   "exp": "be famous for は「〜で有名だ」。similar to「〜に似て」、afraid of「〜を恐れて」、absent from「〜を欠席して」。"
+  },
+  {
+   "id": "g2-i-100",
+   "w": "be eager to",
+   "tag": "形容詞を使う熟語",
+   "ja": "しきりに〜したがる",
+   "q": "Since she loves animals, Maria is ___ join the volunteer program at the zoo this summer.",
+   "c": [
+    "eager to",
+    "reluctant to",
+    "unlikely to",
+    "ashamed to"
+   ],
+   "tr": "動物が大好きなので、マリアはこの夏、動物園のボランティア活動にとても参加したがっている。",
+   "exp": "be eager to do は「しきりに〜したがる」。動物が大好きなので、参加に前向きな eager to が合う。reluctant to「〜するのに気が進まない」、unlikely to「〜しそうにない」、ashamed to「〜するのが恥ずかしい」は、動物が好きだという前半と合わない。"
+  },
+  {
+   "id": "g2-i-101",
+   "w": "be willing to",
+   "tag": "形容詞を使う熟語",
+   "ja": "進んで〜する",
+   "q": "If you need help moving, I'm ___ lend you my car.",
+   "c": [
+    "willing to",
+    "capable of",
+    "tired of",
+    "worried about"
+   ],
+   "tr": "引っ越しに手伝いが必要なら、喜んで車を貸すよ。",
+   "exp": "be willing to do は「進んで〜する、〜してもかまわない」。後ろが動詞の原形 lend なので to が必要。capable of「〜できる」、tired of「〜にうんざりして」、worried about「〜を心配して」は後ろに名詞か -ing形が来る。"
+  },
+  {
+   "id": "g2-i-102",
+   "w": "be about to",
+   "tag": "形容詞を使う熟語",
+   "ja": "まさに〜しようとしている",
+   "q": "I was just ___ leave the house when the phone rang.",
+   "c": [
+    "about to",
+    "afraid of",
+    "fond of",
+    "tired of"
+   ],
+   "tr": "ちょうど家を出ようとしていたところに電話が鳴った。",
+   "exp": "be about to do は「まさに〜しようとしている」。後ろが動詞の原形 leave なので to が必要。afraid of, fond of, tired of は後ろに名詞か -ing形が来る。"
+  },
+  {
+   "id": "g2-i-103",
+   "w": "be supposed to",
+   "tag": "形容詞を使う熟語",
+   "ja": "〜することになっている",
+   "q": "We're ___ meet Jane at the station at three, but she hasn't arrived yet.",
+   "c": [
+    "supposed to",
+    "used to",
+    "fond of",
+    "aware of"
+   ],
+   "tr": "私たちは3時に駅でジェーンと会うことになっているが、彼女はまだ来ていない。",
+   "exp": "be supposed to do は「〜することになっている」。be used to の to は前置詞で、後ろは名詞か -ing形（meeting）になる。fond of「〜が好きで」、aware of「〜に気づいて」も後ろに動詞の原形は来ない。"
+  },
+  {
+   "id": "g2-i-104",
+   "w": "be used to",
+   "tag": "形容詞を使う熟語",
+   "ja": "〜に慣れている",
+   "q": "After living in Canada for five years, Yuki is ___ the cold winters.",
+   "c": [
+    "used to",
+    "supposed to",
+    "about to",
+    "likely to"
+   ],
+   "tr": "カナダに5年住んで、ユキは寒い冬に慣れている。",
+   "exp": "be used to は「〜に慣れている」。この to は前置詞なので後ろに名詞 the cold winters が来る。supposed to, about to, likely to の to は不定詞で、後ろに動詞の原形が必要。"
+  },
+  {
+   "id": "g2-i-105",
+   "w": "be particular about",
+   "tag": "形容詞を使う熟語",
+   "ja": "〜にこだわる",
+   "q": "My father is very ___ his coffee. He only drinks beans from one small shop.",
+   "c": [
+    "particular about",
+    "absent from",
+    "short of",
+    "similar to"
+   ],
+   "tr": "父はコーヒーにとてもこだわる。小さな店1軒の豆しか飲まない。",
+   "exp": "be particular about は「〜にこだわる、〜の好みがうるさい」。absent from「〜を欠席して」、short of「〜が不足して」、similar to「〜に似て」。"
+  },
+  {
+   "id": "g2-i-106",
+   "w": "be suitable for",
+   "tag": "形容詞を使う熟語",
+   "ja": "〜に適している",
+   "q": "This movie has some scary scenes, so it is not ___ small children.",
+   "c": [
+    "suitable for",
+    "aware of",
+    "afraid of",
+    "proud of"
+   ],
+   "tr": "この映画には怖い場面があるので、小さな子どもには向いていない。",
+   "exp": "be suitable for は「〜に適している」。aware of「〜に気づいて」、afraid of「〜を恐れて」、proud of「〜を誇りに思って」。"
+  },
+  {
+   "id": "g2-i-107",
+   "w": "be ashamed of",
+   "tag": "形容詞を使う熟語",
+   "ja": "〜を恥じている",
+   "q": "Kevin was ___ himself for lying to his best friend.",
+   "c": [
+    "ashamed of",
+    "short of",
+    "absent from",
+    "similar to"
+   ],
+   "tr": "ケビンは親友にうそをついたことで自分を恥じていた。",
+   "exp": "be ashamed of は「〜を恥じている」。be ashamed of oneself で「自分を恥ずかしく思う」。short of「〜が不足して」、absent from「〜を欠席して」、similar to「〜に似て」。"
+  },
+  {
+   "id": "g2-i-108",
+   "w": "be sure to",
+   "tag": "形容詞を使う熟語",
+   "ja": "必ず〜する",
+   "q": "Be ___ lock the door when you leave.",
+   "c": [
+    "sure to",
+    "aware of",
+    "fond of",
+    "tired of"
+   ],
+   "tr": "出かけるときは必ずドアに鍵をかけなさい。",
+   "exp": "Be sure to do は「必ず〜しなさい」。後ろが動詞の原形 lock なので to が必要。aware of, fond of, tired of は後ろに名詞か -ing形が来る。"
+  },
+  {
+   "id": "g2-i-109",
+   "w": "be based on",
+   "tag": "形容詞を使う熟語",
+   "ja": "〜に基づいている",
+   "q": "The movie is ___ a true story about a young doctor in Africa.",
+   "c": [
+    "based on",
+    "crowded with",
+    "absent from",
+    "short of"
+   ],
+   "tr": "その映画はアフリカの若い医師の実話に基づいている。",
+   "exp": "be based on は「〜に基づいている」。crowded with「〜で混雑して」、absent from「〜を欠席して」、short of「〜が不足して」。"
+  },
+  {
+   "id": "g2-i-110",
+   "w": "take advantage of",
+   "tag": "熟語",
+   "ja": "〜を利用する",
+   "q": "The community center offers free English lessons, so you should ___ them.",
+   "c": [
+    "take advantage of",
+    "make fun of",
+    "lose sight of",
+    "make room for"
+   ],
+   "tr": "公民館で無料の英語講座をやっているから、それを利用するといいよ。",
+   "exp": "take advantage of は「〜を（うまく）利用する」。make fun of「〜をからかう」、lose sight of「〜を見失う」、make room for「〜のために場所をあける」。"
+  },
+  {
+   "id": "g2-i-111",
+   "w": "pay attention to",
+   "tag": "熟語",
+   "ja": "〜に注意を払う",
+   "q": "Please ___ the safety instructions before the plane takes off.",
+   "c": [
+    "pay attention to",
+    "make room for",
+    "make fun of",
+    "lose touch with"
+   ],
+   "tr": "離陸前に安全のための説明をよく聞いてください。",
+   "exp": "pay attention to は「〜に注意を払う」。make room for「〜のために場所をあける」、make fun of「〜をからかう」、lose touch with「〜と連絡がとだえる」。"
+  },
+  {
+   "id": "g2-i-112",
+   "w": "make sense",
+   "tag": "熟語",
+   "ja": "意味が通じる",
+   "q": "I read the instructions three times, but they still don't ___ to me.",
+   "c": [
+    "make sense",
+    "take place",
+    "make friends",
+    "take turns"
+   ],
+   "tr": "説明書を3回読んだが、まだ意味がわからない。",
+   "exp": "make sense は「意味が通じる、理にかなう」。make sense to 〜 で「〜にとって意味がわかる」。take place「行われる」、make friends「友達になる」、take turns「交代でする」。"
+  },
+  {
+   "id": "g2-i-113",
+   "w": "make a difference",
+   "tag": "熟語",
+   "ja": "違いを生む、効果がある",
+   "q": "Even small actions, like turning off lights you aren't using, can ___ to your electricity bill.",
+   "c": [
+    "make a difference",
+    "take a break",
+    "make a living",
+    "take a seat"
+   ],
+   "tr": "使っていない電気を消すような小さな行動でも、電気代に違いが出る。",
+   "exp": "make a difference は「違いを生む、効果がある」。take a break「休憩する」、make a living「生計を立てる」、take a seat「座る」。"
+  },
+  {
+   "id": "g2-i-114",
+   "w": "take place",
+   "tag": "熟語",
+   "ja": "行われる",
+   "q": "The school festival will ___ on the first weekend of November.",
+   "c": [
+    "take place",
+    "make sense",
+    "take turns",
+    "make room"
+   ],
+   "tr": "文化祭は11月の最初の週末に行われる。",
+   "exp": "take place は「（行事などが）行われる、起こる」。make sense「意味が通じる」、take turns「交代でする」、make room「場所をあける」。"
+  },
+  {
+   "id": "g2-i-115",
+   "w": "keep in touch with",
+   "tag": "熟語",
+   "ja": "〜と連絡を取り合う",
+   "q": "After moving to Australia, Kate still ___ her friends in Japan through video chats.",
+   "c": [
+    "keeps in touch with",
+    "makes fun of",
+    "loses sight of",
+    "makes room for"
+   ],
+   "tr": "オーストラリアに引っ越したあとも、ケイトはビデオ通話で日本の友人と連絡を取り合っている。",
+   "exp": "keep in touch with は「〜と連絡を取り合う」。make fun of「〜をからかう」、lose sight of「〜を見失う」、make room for「〜のために場所をあける」。"
+  },
+  {
+   "id": "g2-i-116",
+   "w": "take turns",
+   "tag": "熟語",
+   "ja": "交代でする",
+   "q": "There's only one computer, so the children have to ___ using it.",
+   "c": [
+    "take turns",
+    "take place",
+    "make sense",
+    "make room"
+   ],
+   "tr": "コンピューターが1台しかないので、子どもたちは交代で使わなければならない。",
+   "exp": "take turns (-ing) は「交代で〜する」。take place「行われる」、make sense「意味が通じる」、make room「場所をあける」。"
+  },
+  {
+   "id": "g2-i-117",
+   "w": "make room for",
+   "tag": "熟語",
+   "ja": "〜のために場所をあける",
+   "q": "Could you move your bag? I need to ___ another chair.",
+   "c": [
+    "make room for",
+    "take care of",
+    "pay attention to",
+    "make fun of"
+   ],
+   "tr": "かばんをどけてもらえますか。もう1脚いすを置く場所が必要なんです。",
+   "exp": "make room for は「〜のために場所をあける」。take care of「〜の世話をする」、pay attention to「〜に注意を払う」、make fun of「〜をからかう」。"
+  },
+  {
+   "id": "g2-i-118",
+   "w": "take one's time",
+   "tag": "熟語",
+   "ja": "ゆっくりやる",
+   "q": "There's no need to rush. ___ and check your answers carefully.",
+   "c": [
+    "Take your time",
+    "Lose your temper",
+    "Keep your word",
+    "Hold your breath"
+   ],
+   "tr": "急ぐ必要はないよ。ゆっくりやって、答えを注意深く見直してね。",
+   "exp": "take one's time は「（急がず）ゆっくりやる」。no need to rush と合う。lose one's temper「かっとなる」、keep one's word「約束を守る」、hold one's breath「息を止める」。"
+  },
+  {
+   "id": "g2-i-119",
+   "w": "change one's mind",
+   "tag": "熟語",
+   "ja": "考えを変える",
+   "q": "I was going to order pizza, but I ___ and ordered pasta instead.",
+   "c": [
+    "changed my mind",
+    "kept my word",
+    "lost my temper",
+    "held my breath"
+   ],
+   "tr": "ピザを頼むつもりだったが、気が変わってパスタを頼んだ。",
+   "exp": "change one's mind は「考えを変える、気が変わる」。instead と合う。keep one's word「約束を守る」、lose one's temper「かっとなる」、hold one's breath「息を止める」。"
+  },
+  {
+   "id": "g2-i-120",
+   "w": "make fun of",
+   "tag": "熟語",
+   "ja": "〜をからかう",
+   "q": "It's not nice to ___ people who make mistakes when speaking English.",
+   "c": [
+    "make fun of",
+    "make room for",
+    "make sense of",
+    "take part in"
+   ],
+   "tr": "英語を話すときに間違える人をからかうのはよくない。",
+   "exp": "make fun of は「〜をからかう」。not nice と合う。make room for「〜のために場所をあける」、make sense of「〜を理解する」、take part in「〜に参加する」。"
+  },
+  {
+   "id": "g2-i-121",
+   "w": "take ~ for granted",
+   "tag": "熟語",
+   "ja": "〜を当然のことと思う",
+   "q": "We often take clean water ___, but many people around the world don't have it.",
+   "c": [
+    "for granted",
+    "by heart",
+    "in vain",
+    "at random"
+   ],
+   "tr": "私たちはきれいな水を当然のものと思いがちだが、世界にはそれがない人が大勢いる。",
+   "exp": "take 〜 for granted は「〜を当然のことと思う」。by heart「暗記して」、in vain「むだに」、at random「無作為に」。"
+  },
+  {
+   "id": "g2-i-122",
+   "w": "keep an eye on",
+   "tag": "熟語",
+   "ja": "〜から目を離さない",
+   "q": "Could you ___ my bag while I go to the restroom?",
+   "c": [
+    "keep an eye on",
+    "make fun of",
+    "take part in",
+    "lose sight of"
+   ],
+   "tr": "トイレに行く間、私のかばんを見ていてもらえますか。",
+   "exp": "keep an eye on は「〜から目を離さない、〜を見張る」。make fun of「〜をからかう」、take part in「〜に参加する」、lose sight of「〜を見失う」。"
+  },
+  {
+   "id": "g2-i-123",
+   "w": "make a living",
+   "tag": "熟語",
+   "ja": "生計を立てる",
+   "q": "Mr. Hayashi ___ as a photographer, taking pictures at weddings.",
+   "c": [
+    "makes a living",
+    "takes a break",
+    "makes a fuss",
+    "takes a seat"
+   ],
+   "tr": "林さんは結婚式で写真を撮って、写真家として生計を立てている。",
+   "exp": "make a living は「生計を立てる」。as a photographer と合う。take a break「休憩する」、make a fuss「大騒ぎする」、take a seat「座る」。"
+  },
+  {
+   "id": "g2-i-124",
+   "w": "play a role in",
+   "tag": "熟語",
+   "ja": "〜で役割を果たす",
+   "q": "Sleep plays an important ___ in helping us remember what we have learned.",
+   "c": [
+    "role",
+    "way",
+    "point",
+    "step"
+   ],
+   "tr": "睡眠は、学んだことを記憶するのに重要な役割を果たしている。",
+   "exp": "play a role in は「〜で役割を果たす」。play an important role で「重要な役割を果たす」。way「方法」、point「要点」、step「段階」は play と組まない。"
+  },
+  {
+   "id": "g2-i-125",
+   "w": "have no choice but to",
+   "tag": "熟語",
+   "ja": "〜するしかない",
+   "q": "The last train had already left, so we had no ___ but to take a taxi.",
+   "c": [
+    "choice",
+    "reason",
+    "matter",
+    "doubt"
+   ],
+   "tr": "終電はもう出てしまったので、タクシーに乗るしかなかった。",
+   "exp": "have no choice but to do は「〜するしかない」。reason「理由」、matter「問題」、doubt「疑い」は but to と組まない。"
+  },
+  {
+   "id": "g2-i-126",
+   "w": "cannot help -ing",
+   "tag": "熟語",
+   "ja": "〜せずにはいられない",
+   "q": "The movie was so funny that I couldn't ___ laughing.",
+   "c": [
+    "help",
+    "mind",
+    "give",
+    "spend"
+   ],
+   "tr": "その映画はとてもおかしくて、笑わずにはいられなかった。",
+   "exp": "cannot help -ing は「〜せずにはいられない」。mind「〜を気にする」、give「〜を与える」、spend「〜を過ごす」では意味が通らない。"
+  },
+  {
+   "id": "g2-i-127",
+   "w": "would rather",
+   "tag": "熟語",
+   "ja": "むしろ〜したい",
+   "q": "I'm tired, so I'd ___ stay home than go to the party tonight.",
+   "c": [
+    "rather",
+    "better",
+    "like",
+    "prefer"
+   ],
+   "tr": "疲れているので、今夜はパーティーに行くより家にいたい。",
+   "exp": "would rather A than B は「BするよりむしろAしたい」。than と組むのは rather。had better は than と組まず、would like と would prefer は後ろに to が必要。"
+  },
+  {
+   "id": "g2-i-128",
+   "w": "It is no use -ing",
+   "tag": "熟語",
+   "ja": "〜してもむだだ",
+   "q": "It's no ___ crying over the broken vase. Let's just clean it up.",
+   "c": [
+    "use",
+    "way",
+    "matter",
+    "time"
+   ],
+   "tr": "割れた花びんのことで泣いてもしかたがない。さっさと片付けよう。",
+   "exp": "It is no use -ing は「〜してもむだだ」。way「方法」、matter「問題」、time「時間」はこの形で使わない。"
+  },
+  {
+   "id": "g2-i-129",
+   "w": "Help yourself.",
+   "tag": "会話表現",
+   "ja": "自由に取って食べてください",
+   "q": "A: These cookies look delicious.\nB: Thanks, I baked them this morning. Please ___.",
+   "c": [
+    "help yourself",
+    "behave yourself",
+    "be yourself",
+    "hurt yourself"
+   ],
+   "tr": "A: このクッキー、おいしそうだね。\nB: ありがとう、今朝焼いたの。自由に食べてね。",
+   "exp": "Help yourself. は「（食べ物などを）ご自由にどうぞ」。behave yourself「行儀よくしなさい」、be yourself「自然体でいなさい」、hurt yourself「けがをする」。"
+  },
+  {
+   "id": "g2-i-130",
+   "w": "It's up to you.",
+   "tag": "会話表現",
+   "ja": "あなた次第だ",
+   "q": "A: Should we eat Chinese or Italian tonight?\nB: I don't mind. It's ___ you.",
+   "c": [
+    "up to",
+    "next to",
+    "due to",
+    "close to"
+   ],
+   "tr": "A: 今夜は中華とイタリアン、どっちにする？\nB: どっちでもいいよ。君に任せる。",
+   "exp": "It's up to you. は「あなた次第だ、あなたが決めて」。I don't mind と合う。next to「〜の隣に」、due to「〜が原因で」、close to「〜の近くに」。"
+  },
+  {
+   "id": "g2-i-131",
+   "w": "Never mind.",
+   "tag": "会話表現",
+   "ja": "気にしないで",
+   "q": "A: Sorry, what did you say?\nB: Oh, ___. It wasn't important.",
+   "c": [
+    "never mind",
+    "no wonder",
+    "not really",
+    "no way"
+   ],
+   "tr": "A: ごめん、何て言ったの？\nB: ああ、気にしないで。大したことじゃないから。",
+   "exp": "Never mind. は「気にしないで、何でもない」。It wasn't important と合う。no wonder「どうりで」、not really「そうでもない」、no way「とんでもない、まさか」。"
+  },
+  {
+   "id": "g2-i-132",
+   "w": "Go ahead.",
+   "tag": "会話表現",
+   "ja": "どうぞ",
+   "q": "A: May I use your pen for a moment?\nB: Sure, ___.",
+   "c": [
+    "go ahead",
+    "go away",
+    "come along",
+    "come over"
+   ],
+   "tr": "A: ちょっとペンを借りてもいい？\nB: もちろん、どうぞ。",
+   "exp": "Go ahead. は「（許可を与えて）どうぞ」。go away「あっちへ行って」、come along「一緒に来て」、come over「うちに来て」。"
+  },
+  {
+   "id": "g2-i-133",
+   "w": "I'm afraid not.",
+   "tag": "会話表現",
+   "ja": "残念ながらそうではない",
+   "q": "A: Is there a bank near here?\nB: ___. You'll have to go to the station to find one.",
+   "c": [
+    "I'm afraid not",
+    "I hope so",
+    "I think so",
+    "I'm afraid so"
+   ],
+   "tr": "A: この近くに銀行はありますか。\nB: あいにくありません。駅まで行かないとないですね。",
+   "exp": "I'm afraid not. は「残念ながら（〜では）ない」。駅まで行く必要があるので「近くにはない」。I hope so「そうだといいね」、I think so「そう思う」、I'm afraid so「残念ながらそうだ」はどれも「ある」の意味になる。"
+  },
+  {
+   "id": "g2-i-134",
+   "w": "Not at all.",
+   "tag": "会話表現",
+   "ja": "まったくかまいません",
+   "q": "A: Do you mind if I open the window?\nB: ___. It's really hot in here.",
+   "c": [
+    "Not at all",
+    "Yes, I do",
+    "I'm afraid so",
+    "Of course I do"
+   ],
+   "tr": "A: 窓を開けてもかまいませんか。\nB: ええ、どうぞ。ここはすごく暑いですね。",
+   "exp": "Do you mind if 〜? は「〜したら嫌ですか」と尋ねるので、許可するときは Not at all.「まったくかまいません」と否定で答える。ほかの3つは「嫌だ」という意味になり、暑いという後ろの文と合わない。"
+  },
+  {
+   "id": "g2-i-135",
+   "w": "Take it easy.",
+   "tag": "会話表現",
+   "ja": "気楽にね",
+   "q": "A: I've been so stressed about my exams.\nB: ___. You've studied hard, so you'll be fine.",
+   "c": [
+    "Take it easy",
+    "Make it quick",
+    "Keep it secret",
+    "Get it done"
+   ],
+   "tr": "A: 試験のことですごくストレスがたまってるんだ。\nB: 気楽にいこうよ。一生懸命勉強したんだから大丈夫だよ。",
+   "exp": "Take it easy. は「気楽にね、無理しないで」。make it quick「手短に済ませて」、keep it secret「秘密にしておいて」、get it done「片付けて」。"
+  },
+  {
+   "id": "g2-i-136",
+   "w": "do ~ a favor",
+   "tag": "会話表現",
+   "ja": "〜の頼みを聞く",
+   "q": "A: Can you do me a ___?\nB: Sure. What is it?",
+   "c": [
+    "favor",
+    "help",
+    "hand",
+    "kindness"
+   ],
+   "tr": "A: ちょっとお願いしてもいい？\nB: いいよ。何？",
+   "exp": "do 〜 a favor は「〜の頼みを聞く」。Can you do me a favor? で「お願いがあるんだけど」。help や kindness は do 〜 a の形にならず、hand は give 〜 a hand「〜に手を貸す」で使う。"
+  },
+  {
+   "id": "g2-i-137",
+   "w": "It's on me.",
+   "tag": "会話表現",
+   "ja": "私のおごりだ",
+   "q": "A: Let's split the bill.\nB: No, it's ___ me tonight. You paid last time.",
+   "c": [
+    "on",
+    "for",
+    "by",
+    "at"
+   ],
+   "tr": "A: 割り勘にしよう。\nB: いや、今夜は私のおごりだよ。前回は君が払ったから。",
+   "exp": "It's on me. は「私のおごりだ」。前置詞 on が「〜の負担で」を表す。for, by, at ではこの意味にならない。"
+  },
+  {
+   "id": "g2-i-138",
+   "w": "You can say that again.",
+   "tag": "会話表現",
+   "ja": "まったくそのとおり",
+   "q": "A: This summer is so hot!\nB: You can ___ that again. I can't sleep at night.",
+   "c": [
+    "say",
+    "tell",
+    "speak",
+    "talk"
+   ],
+   "tr": "A: 今年の夏は本当に暑いね！\nB: まったくだね。夜も眠れないよ。",
+   "exp": "You can say that again. は「まったくそのとおり」。強い同意を表す決まった言い方で、動詞は say。tell, speak, talk は that again を目的語にしてこの意味にならない。"
+  },
+  {
+   "id": "g2-i-139",
+   "w": "Make yourself at home.",
+   "tag": "会話表現",
+   "ja": "くつろいでください",
+   "q": "A: Thank you for inviting me.\nB: You're welcome. Come in and make yourself ___ home.",
+   "c": [
+    "at",
+    "in",
+    "to",
+    "on"
+   ],
+   "tr": "A: 招待してくれてありがとう。\nB: どういたしまして。入って、くつろいでね。",
+   "exp": "make oneself at home は「くつろぐ」。前置詞は at。in, to, on では決まった言い方にならない。"
+  },
+  {
+   "id": "g2-i-140",
+   "w": "No wonder ~.",
+   "tag": "会話表現",
+   "ja": "どうりで〜だ",
+   "q": "A: Tom didn't sleep at all last night.\nB: No ___ he looks so tired today.",
+   "c": [
+    "wonder",
+    "matter",
+    "way",
+    "problem"
+   ],
+   "tr": "A: トムは昨夜一睡もしなかったんだって。\nB: どうりで今日はとても疲れて見えるわけだ。",
+   "exp": "No wonder 〜 は「どうりで〜だ」。理由を聞いて納得したときに使う。No matter は no matter how などの形で「たとえ〜でも」、No way「とんでもない」、No problem「問題ない」。"
+  },
+  {
+   "id": "g2-i-141",
+   "w": "put up with",
+   "tag": "句動詞",
+   "ja": "〜を我慢する",
+   "q": "The hotel room was small and noisy, but we had to ___ it because every other hotel in town was full.",
+   "c": [
+    "put up with",
+    "make up for",
+    "catch up with",
+    "get along with"
+   ],
+   "tr": "ホテルの部屋は狭くてうるさかったが、町のほかのホテルはどこも満室だったので、私たちは我慢するしかなかった。",
+   "exp": "put up with は「〜を我慢する」。ほかに泊まる所がないので不満な部屋で「我慢する」。誤答の make up for「〜の埋め合わせをする」、catch up with「〜に追いつく」、get along with「〜とうまくやっていく」。"
+  },
+  {
+   "id": "g2-i-142",
+   "w": "look forward to",
+   "tag": "句動詞",
+   "ja": "〜を楽しみに待つ",
+   "q": "My grandmother is ___ seeing her grandchildren when they visit next month.",
+   "c": [
+    "looking forward to",
+    "looking up to",
+    "looking down on",
+    "looking back on"
+   ],
+   "tr": "祖母は、来月孫たちが訪ねてくるときに会えるのを楽しみにしている。",
+   "exp": "look forward to は「〜を楽しみに待つ」。来月のことなので「楽しみに待つ」。to の後は動名詞 seeing。look back on は過去を振り返るときに使う。誤答の look up to「〜を尊敬する」、look down on「〜を見下す」、look back on「〜を振り返る」。"
+  },
+  {
+   "id": "g2-i-143",
+   "w": "look up to",
+   "tag": "句動詞",
+   "ja": "〜を尊敬する",
+   "q": "Many young players ___ the team captain because he never gives up, even in difficult games.",
+   "c": [
+    "look up to",
+    "look down on",
+    "look into",
+    "look forward to"
+   ],
+   "tr": "多くの若い選手たちは、難しい試合でも決してあきらめないキャプテンを尊敬している。",
+   "exp": "look up to は「〜を尊敬する」。「決してあきらめない」が理由なので「尊敬する」。反対の意味の look down on と区別する。誤答の look down on「〜を見下す」、look into「〜を調査する」、look forward to「〜を楽しみに待つ」。"
+  },
+  {
+   "id": "g2-i-144",
+   "w": "look down on",
+   "tag": "句動詞",
+   "ja": "〜を見下す",
+   "q": "It is wrong to ___ people just because they have less money than you do.",
+   "c": [
+    "look down on",
+    "look up to",
+    "look back on",
+    "look out for"
+   ],
+   "tr": "自分よりお金を持っていないというだけで人を見下すのは間違っている。",
+   "exp": "look down on は「〜を見下す」。「お金が少ないというだけで〜するのは間違い」なので「見下す」。誤答の look up to「〜を尊敬する」、look back on「〜を振り返る」、look out for「〜に気をつける」。"
+  },
+  {
+   "id": "g2-i-145",
+   "w": "look up",
+   "tag": "句動詞",
+   "ja": "〜を調べる",
+   "q": "Mari ___ the meaning of the word in her dictionary because she had never seen it before.",
+   "c": [
+    "looked up",
+    "looked after",
+    "gave up",
+    "turned up"
+   ],
+   "tr": "マリはその単語を見たことがなかったので、辞書で意味を調べた。",
+   "exp": "look up は「〜を調べる」。in her dictionary とあるので「（辞書で）調べる」。誤答の look after「〜の世話をする」、give up「〜をやめる、あきらめる」、turn up「現れる、（音量）を上げる」。"
+  },
+  {
+   "id": "g2-i-146",
+   "w": "look over",
+   "tag": "句動詞",
+   "ja": "〜にざっと目を通す",
+   "q": "Could you ___ my report before I hand it in? I want to make sure there are no mistakes.",
+   "c": [
+    "look over",
+    "look up to",
+    "look forward to",
+    "look down on"
+   ],
+   "tr": "提出する前に私のレポートに目を通してもらえますか。間違いがないか確かめたいのです。",
+   "exp": "look over は「〜にざっと目を通す」。間違いがないか確かめたいので「目を通す」。誤答の look up to「〜を尊敬する」、look forward to「〜を楽しみに待つ」、look down on「〜を見下す」。"
+  },
+  {
+   "id": "g2-i-147",
+   "w": "look out for",
+   "tag": "句動詞",
+   "ja": "〜に気をつける",
+   "q": "When you cross this road, ___ cars coming around the corner.",
+   "c": [
+    "look out for",
+    "look up to",
+    "look down on",
+    "look back on"
+   ],
+   "tr": "この道路を渡るときは、角を曲がってくる車に気をつけて。",
+   "exp": "look out for は「〜に気をつける」。道路を渡るときの注意なので「気をつける」。誤答の look up to「〜を尊敬する」、look down on「〜を見下す」、look back on「〜を振り返る」。"
+  },
+  {
+   "id": "g2-i-148",
+   "w": "give up",
+   "tag": "句動詞",
+   "ja": "〜をやめる、あきらめる",
+   "q": "My father ___ smoking last year after his doctor warned him about his health.",
+   "c": [
+    "gave up",
+    "gave in",
+    "gave off",
+    "gave away"
+   ],
+   "tr": "医者に健康について注意されて、父は昨年たばこをやめた。",
+   "exp": "give up は「〜をやめる、あきらめる」。医者に注意されてたばこを「やめた」。give up + 動名詞の形。誤答の give in「屈する、折れる」、give off「（においや光など）を発する」、give away「〜を人にあげる、ただで配る」。"
+  },
+  {
+   "id": "g2-i-149",
+   "w": "give in",
+   "tag": "句動詞",
+   "ja": "屈する、折れる",
+   "q": "The children kept asking for a puppy, and finally their parents ___ and bought one.",
+   "c": [
+    "gave in",
+    "gave off",
+    "showed off",
+    "broke out"
+   ],
+   "tr": "子どもたちが子犬をずっとねだり続け、ついに両親は折れて1匹買った。",
+   "exp": "give in は「屈する、折れる」。ねだられ続けて最後に「折れた」。目的語をとらない用法。誤答の give off「（においや光など）を発する」、show off「〜を見せびらかす」、break out「（火事・戦争などが）起こる」。"
+  },
+  {
+   "id": "g2-i-150",
+   "w": "give away",
+   "tag": "句動詞",
+   "ja": "〜を人にあげる、ただで配る",
+   "q": "Before moving abroad, Emma ___ most of her books and clothes to her friends.",
+   "c": [
+    "gave away",
+    "gave in",
+    "gave off",
+    "put off"
+   ],
+   "tr": "海外に引っ越す前に、エマは本や服のほとんどを友人たちにあげた。",
+   "exp": "give away は「〜を人にあげる、ただで配る」。引っ越し前に持ち物を友人に「あげた」。誤答の give in「屈する、折れる」、give off「（においや光など）を発する」、put off「〜を延期する」。"
+  },
+  {
+   "id": "g2-i-151",
+   "w": "give off",
+   "tag": "句動詞",
+   "ja": "（においや光など）を発する",
+   "q": "These flowers ___ a sweet smell in the evening, so many people stop to enjoy them.",
+   "c": [
+    "give off",
+    "give in",
+    "give up",
+    "give away"
+   ],
+   "tr": "これらの花は夕方になると甘い香りを放つので、多くの人が立ち止まって楽しむ。",
+   "exp": "give off は「（においや光など）を発する」。a sweet smell を目的語にとるので「（香りを）放つ」。誤答の give in「屈する、折れる」、give up「〜をやめる、あきらめる」、give away「〜を人にあげる、ただで配る」。"
+  },
+  {
+   "id": "g2-i-152",
+   "w": "give out",
+   "tag": "句動詞",
+   "ja": "尽きる、力尽きる",
+   "q": "After running for two hours, his legs finally ___, and he had to stop.",
+   "c": [
+    "gave out",
+    "gave off",
+    "set up",
+    "turned down"
+   ],
+   "tr": "2時間走った後、ついに彼の脚は力尽き、止まらなければならなかった。",
+   "exp": "give out は「尽きる、力尽きる」。止まらなければならなかったので、脚が「力尽きた」。誤答の give off「（においや光など）を発する」、set up「〜を設立する」、turn down「〜を断る、（音量）を下げる」。"
+  },
+  {
+   "id": "g2-i-153",
+   "w": "hand in",
+   "tag": "句動詞",
+   "ja": "〜を提出する",
+   "q": "All students must ___ their essays by Friday afternoon.",
+   "c": [
+    "hand in",
+    "hand down",
+    "hand out",
+    "hold up"
+   ],
+   "tr": "生徒は全員、金曜日の午後までに作文を提出しなければならない。",
+   "exp": "hand in は「〜を提出する」。締め切りまでに作文を「提出する」。誤答の hand down「〜を後世に伝える」、hand out「〜を配る」、hold up「〜を遅らせる」。"
+  },
+  {
+   "id": "g2-i-154",
+   "w": "hand out",
+   "tag": "句動詞",
+   "ja": "〜を配る",
+   "q": "Volunteers were ___ free bottles of water to the runners along the course.",
+   "c": [
+    "handing out",
+    "handing in",
+    "handing down",
+    "falling behind"
+   ],
+   "tr": "ボランティアたちがコース沿いでランナーに無料の水のボトルを配っていた。",
+   "exp": "hand out は「〜を配る」。ランナーに水を「配る」。hand in は「提出する」なので合わない。誤答の hand in「〜を提出する」、hand down「〜を後世に伝える」、fall behind「〜に遅れをとる」。"
+  },
+  {
+   "id": "g2-i-155",
+   "w": "hand down",
+   "tag": "句動詞",
+   "ja": "〜を後世に伝える",
+   "q": "This recipe has been ___ from mother to daughter in our family for over a hundred years.",
+   "c": [
+    "handed down",
+    "handed in",
+    "handed out",
+    "put off"
+   ],
+   "tr": "このレシピは、私の家では100年以上、母から娘へと受け継がれてきた。",
+   "exp": "hand down は「〜を後世に伝える」。from mother to daughter と世代から世代へなので「伝える」。誤答の hand in「〜を提出する」、hand out「〜を配る」、put off「〜を延期する」。"
+  },
+  {
+   "id": "g2-i-156",
+   "w": "turn up",
+   "tag": "句動詞",
+   "ja": "現れる",
+   "q": "We waited for Mike for an hour, but he never ___.",
+   "c": [
+    "turned up",
+    "turned down",
+    "turned over",
+    "turned into"
+   ],
+   "tr": "私たちはマイクを1時間待ったが、彼はとうとう現れなかった。",
+   "exp": "turn up は「現れる」。待っていた相手が「現れなかった」。誤答の turn down「〜を断る、（音量）を下げる」、turn over「〜をひっくり返す」、turn into「〜に変わる」。"
+  },
+  {
+   "id": "g2-i-157",
+   "w": "turn out",
+   "tag": "句動詞",
+   "ja": "〜だとわかる",
+   "q": "The man I thought was a tourist ___ to be the new English teacher at our school.",
+   "c": [
+    "turned out",
+    "turned up",
+    "turned off",
+    "turned down"
+   ],
+   "tr": "観光客だと思っていた男性は、私たちの学校の新しい英語の先生だとわかった。",
+   "exp": "turn out は「〜だとわかる」。turn out to be ～で「～だとわかる」。後ろに to be が続くのは turn out だけ。誤答の turn up「現れる、（音量）を上げる」、turn off「〜を消す、止める」、turn down「〜を断る、（音量）を下げる」。"
+  },
+  {
+   "id": "g2-i-158",
+   "w": "turn into",
+   "tag": "句動詞",
+   "ja": "〜に変わる",
+   "q": "In just a few years, the empty factory was ___ a popular shopping center.",
+   "c": [
+    "turned into",
+    "turned out",
+    "turned up",
+    "turned off"
+   ],
+   "tr": "わずか数年で、使われていない工場は人気のショッピングセンターに生まれ変わった。",
+   "exp": "turn into は「〜に変わる」。工場がショッピングセンターに「変わった」。誤答の turn out「〜だとわかる」、turn up「現れる、（音量）を上げる」、turn off「〜を消す、止める」。"
+  },
+  {
+   "id": "g2-i-159",
+   "w": "turn to",
+   "tag": "句動詞",
+   "ja": "〜に頼る",
+   "q": "When I have a problem at school, I always ___ my older sister for advice.",
+   "c": [
+    "turn to",
+    "turn into",
+    "turn off",
+    "turn over"
+   ],
+   "tr": "学校で困ったことがあると、私はいつも姉に助言を求める。",
+   "exp": "turn to は「〜に頼る」。turn to ～ for advice で「助言を求めて～に頼る」。誤答の turn into「〜に変わる」、turn off「〜を消す、止める」、turn over「〜をひっくり返す」。"
+  },
+  {
+   "id": "g2-i-160",
+   "w": "break down",
+   "tag": "句動詞",
+   "ja": "故障する",
+   "q": "Our car ___ on the highway, so we had to call for help.",
+   "c": [
+    "broke down",
+    "broke out",
+    "broke in",
+    "dressed up"
+   ],
+   "tr": "私たちの車が高速道路で故障したので、助けを呼ばなければならなかった。",
+   "exp": "break down は「故障する」。助けを呼んだので車が「故障した」。誤答の break out「（火事・戦争などが）起こる」、break in「押し入る、口をはさむ」、dress up「着飾る」。"
+  },
+  {
+   "id": "g2-i-161",
+   "w": "break out",
+   "tag": "句動詞",
+   "ja": "（火事・戦争などが）起こる",
+   "q": "A fire ___ in the kitchen of the restaurant late last night, but no one was hurt.",
+   "c": [
+    "broke out",
+    "broke down",
+    "broke into",
+    "broke in"
+   ],
+   "tr": "昨夜遅くそのレストランの厨房で火事が起きたが、けが人はいなかった。",
+   "exp": "break out は「（火事・戦争などが）起こる」。主語が a fire なので「（火事が）起こる」。誤答の break down「故障する」、break into「〜に押し入る」、break in「押し入る、口をはさむ」。"
+  },
+  {
+   "id": "g2-i-162",
+   "w": "break into",
+   "tag": "句動詞",
+   "ja": "〜に押し入る",
+   "q": "Someone ___ the house while the family was on vacation and stole a computer.",
+   "c": [
+    "broke into",
+    "broke out",
+    "broke down",
+    "broke up"
+   ],
+   "tr": "一家が休暇で出かけている間に、誰かが家に押し入ってパソコンを盗んだ。",
+   "exp": "break into は「〜に押し入る」。パソコンを盗んだので家に「押し入った」。誤答の break out「（火事・戦争などが）起こる」、break down「故障する」、break up「別れる、解散する」。"
+  },
+  {
+   "id": "g2-i-163",
+   "w": "break up",
+   "tag": "句動詞",
+   "ja": "解散する、別れる",
+   "q": "The rock band ___ after ten years together, and each member started a solo career.",
+   "c": [
+    "broke up",
+    "broke out",
+    "broke into",
+    "broke down"
+   ],
+   "tr": "そのロックバンドは10年の活動の後に解散し、メンバーはそれぞれソロ活動を始めた。",
+   "exp": "break up は「解散する、別れる」。メンバーがソロ活動を始めたので「解散した」。誤答の break out「（火事・戦争などが）起こる」、break into「〜に押し入る」、break down「故障する」。"
+  },
+  {
+   "id": "g2-i-164",
+   "w": "bring up",
+   "tag": "句動詞",
+   "ja": "〜を育てる",
+   "q": "Ms. Ito was born in Tokyo but was ___ by her grandparents in a small village in Nagano.",
+   "c": [
+    "brought up",
+    "brought about",
+    "brought in",
+    "brought out"
+   ],
+   "tr": "イトウさんは東京で生まれたが、長野の小さな村で祖父母に育てられた。",
+   "exp": "bring up は「〜を育てる」。受け身で by her grandparents とあるので「育てられた」。誤答の bring about「〜を引き起こす」、bring in「〜を導入する」、bring out「〜を発売する」。"
+  },
+  {
+   "id": "g2-i-165",
+   "w": "bring out",
+   "tag": "句動詞",
+   "ja": "〜を発売する",
+   "q": "The company plans to ___ a new smartphone next spring.",
+   "c": [
+    "bring out",
+    "bring up",
+    "fall behind",
+    "put up with"
+   ],
+   "tr": "その会社は来春、新しいスマートフォンを発売する予定だ。",
+   "exp": "bring out は「〜を発売する」。会社が新製品を「発売する」。誤答の bring up「〜を育てる、（話題）を持ち出す」、fall behind「〜に遅れをとる」、put up with「〜を我慢する」。"
+  },
+  {
+   "id": "g2-i-166",
+   "w": "come across",
+   "tag": "句動詞",
+   "ja": "〜を偶然見つける",
+   "q": "While cleaning the attic, I ___ some old letters written by my grandfather.",
+   "c": [
+    "came across",
+    "came about",
+    "came up",
+    "came out"
+   ],
+   "tr": "屋根裏を掃除していて、祖父が書いた古い手紙を偶然見つけた。",
+   "exp": "come across は「〜を偶然見つける」。掃除中に手紙を「偶然見つけた」。目的語をとるのは come across だけ。誤答の come about「起こる」、come up「（話題などが）出る」、come out「出版される、世に出る」。"
+  },
+  {
+   "id": "g2-i-167",
+   "w": "come up",
+   "tag": "句動詞",
+   "ja": "（話題などが）出る",
+   "q": "The topic of school uniforms ___ several times during the student council meeting.",
+   "c": [
+    "came up",
+    "came across",
+    "came into",
+    "came over"
+   ],
+   "tr": "生徒会の会議中、制服の話題が何度か出た。",
+   "exp": "come up は「（話題などが）出る」。主語が話題（the topic）なので「（話題が）出る」。誤答の come across「〜に偶然出会う、〜を偶然見つける」、come into「〜に入ってくる」、come over「（家に）やって来る」。"
+  },
+  {
+   "id": "g2-i-168",
+   "w": "come out",
+   "tag": "句動詞",
+   "ja": "出版される、発売される",
+   "q": "The author's new novel will ___ next month, and her fans can't wait to read it.",
+   "c": [
+    "come out",
+    "come across",
+    "come over",
+    "come into"
+   ],
+   "tr": "その作家の新しい小説は来月出版される予定で、ファンは読むのが待ちきれない。",
+   "exp": "come out は「出版される、発売される」。小説が「出版される」。誤答の come across「〜に偶然出会う、〜を偶然見つける」、come over「（家に）やって来る」、come into「〜に入ってくる」。"
+  },
+  {
+   "id": "g2-i-169",
+   "w": "come about",
+   "tag": "句動詞",
+   "ja": "起こる",
+   "q": "A: How did the accident ___?\nB: Nobody seems to know yet.",
+   "c": [
+    "come about",
+    "come across",
+    "come up with",
+    "come into"
+   ],
+   "tr": "A: その事故はどうして起きたの? B: まだ誰も知らないみたい。",
+   "exp": "come about は「起こる」。主語が the accident なので「起こる」。誤答の come across「〜に偶然出会う、〜を偶然見つける」、come up with「〜を思いつく」、come into「〜に入ってくる」。"
+  },
+  {
+   "id": "g2-i-170",
+   "w": "catch up with",
+   "tag": "句動詞",
+   "ja": "〜に追いつく",
+   "q": "Ken ran as fast as he could and finally ___ the other runners.",
+   "c": [
+    "caught up with",
+    "came up with",
+    "put up with",
+    "made up for"
+   ],
+   "tr": "ケンは全速力で走り、ついにほかのランナーたちに追いついた。",
+   "exp": "catch up with は「〜に追いつく」。全速力で走ってほかの走者に「追いついた」。誤答の come up with「〜を思いつく」、put up with「〜を我慢する」、make up for「〜の埋め合わせをする」。"
+  },
+  {
+   "id": "g2-i-171",
+   "w": "catch on",
+   "tag": "句動詞",
+   "ja": "流行する、人気が出る",
+   "q": "The new dance quickly ___ among young people after it appeared in a music video.",
+   "c": [
+    "caught on",
+    "caught up",
+    "held up",
+    "set off"
+   ],
+   "tr": "その新しいダンスは、ミュージックビデオに登場した後、若者の間ですぐに流行した。",
+   "exp": "catch on は「流行する、人気が出る」。among young people とあるので「流行した」。誤答の catch up「追いつく」、hold up「〜を遅らせる」、set off「出発する」。"
+  },
+  {
+   "id": "g2-i-172",
+   "w": "cut down on",
+   "tag": "句動詞",
+   "ja": "〜（の量）を減らす",
+   "q": "My doctor told me to ___ sweets and eat more vegetables.",
+   "c": [
+    "cut down on",
+    "catch up on",
+    "put up with",
+    "look down on"
+   ],
+   "tr": "医者から、甘い物を減らして野菜をもっと食べるように言われた。",
+   "exp": "cut down on は「〜（の量）を減らす」。野菜を増やすのと対比して、甘い物を「減らす」。誤答の catch up on「（遅れ）を取り戻す」、put up with「〜を我慢する」、look down on「〜を見下す」。"
+  },
+  {
+   "id": "g2-i-173",
+   "w": "cut off",
+   "tag": "句動詞",
+   "ja": "〜を止める、遮断する",
+   "q": "The water was ___ for three hours while workers repaired the pipes.",
+   "c": [
+    "cut off",
+    "cut in",
+    "worn out",
+    "turned into"
+   ],
+   "tr": "作業員が水道管を修理する間、3時間断水した。",
+   "exp": "cut off は「〜を止める、遮断する」。水道管の修理中に水が「止められた」。誤答の cut in「割り込む、口をはさむ」、wear out「すり切れる、使い古される」、turn into「〜に変わる」。"
+  },
+  {
+   "id": "g2-i-174",
+   "w": "drop by",
+   "tag": "句動詞",
+   "ja": "立ち寄る",
+   "q": "If you're near my office tomorrow, please ___ and say hello.",
+   "c": [
+    "drop by",
+    "drop out",
+    "break up",
+    "turn into"
+   ],
+   "tr": "明日私の会社の近くに来ることがあったら、ちょっと寄って顔を見せてね。",
+   "exp": "drop by は「立ち寄る」。近くに来たら「立ち寄って」。誤答の drop out「（学校などを）やめる」、break up「別れる、解散する」、turn into「〜に変わる」。"
+  },
+  {
+   "id": "g2-i-175",
+   "w": "drop out",
+   "tag": "句動詞",
+   "ja": "（学校などを）やめる",
+   "q": "He ___ of college after his first year to start his own business.",
+   "c": [
+    "dropped out",
+    "dropped by",
+    "set in",
+    "turned up"
+   ],
+   "tr": "彼は自分の会社を始めるため、1年目で大学を中退した。",
+   "exp": "drop out は「（学校などを）やめる」。drop out of ～で「～を中退する」。後ろの of college とつながるのは drop out だけ。誤答の drop by「立ち寄る」、set in「（季節や悪天候が）始まる」、turn up「現れる、（音量）を上げる」。"
+  },
+  {
+   "id": "g2-i-176",
+   "w": "drop off",
+   "tag": "句動詞",
+   "ja": "〜を（車で）送り届ける",
+   "q": "My father ___ my sister at school every morning on his way to work.",
+   "c": [
+    "drops off",
+    "drops out",
+    "puts off",
+    "cuts in"
+   ],
+   "tr": "父は毎朝、仕事に行く途中で妹を学校に送り届けている。",
+   "exp": "drop off は「〜を（車で）送り届ける」。出勤途中に妹を学校で「降ろす」。誤答の drop out「（学校などを）やめる」、put off「〜を延期する」、cut in「割り込む、口をはさむ」。"
+  },
+  {
+   "id": "g2-i-177",
+   "w": "fill out",
+   "tag": "句動詞",
+   "ja": "〜に記入する",
+   "q": "Please ___ this form and give it to the receptionist.",
+   "c": [
+    "fill out",
+    "fill up",
+    "find out",
+    "hand down"
+   ],
+   "tr": "この用紙に記入して、受付の人に渡してください。",
+   "exp": "fill out は「〜に記入する」。用紙（form）に「記入する」。誤答の fill up「〜を満たす、満タンにする」、find out「〜を知る、調べてわかる」、hand down「〜を後世に伝える」。"
+  },
+  {
+   "id": "g2-i-178",
+   "w": "fill in for",
+   "tag": "句動詞",
+   "ja": "〜の代わりを務める",
+   "q": "Mr. Clark is sick today, so Ms. Hill will ___ him in the math class.",
+   "c": [
+    "fill in for",
+    "fill out",
+    "make up for",
+    "stand up for"
+   ],
+   "tr": "クラーク先生は今日病気なので、数学の授業ではヒル先生が代わりを務める。",
+   "exp": "fill in for は「〜の代わりを務める」。病気の先生の「代わりを務める」。誤答の fill out「〜に記入する」、make up for「〜の埋め合わせをする」、stand up for「〜を擁護する」。"
+  },
+  {
+   "id": "g2-i-179",
+   "w": "find out",
+   "tag": "句動詞",
+   "ja": "〜を知る、わかる",
+   "q": "I was surprised to ___ that my new classmate used to live in my neighborhood.",
+   "c": [
+    "find out",
+    "fill out",
+    "hand out",
+    "give out"
+   ],
+   "tr": "新しいクラスメートが以前私の近所に住んでいたと知って驚いた。",
+   "exp": "find out は「〜を知る、わかる」。that 節を続けて「～だと知る」。誤答の fill out「〜に記入する」、hand out「〜を配る」、give out「尽きる、〜を配る」。"
+  },
+  {
+   "id": "g2-i-180",
+   "w": "get along with",
+   "tag": "句動詞",
+   "ja": "〜とうまくやっていく",
+   "q": "Sarah is friendly and ___ everyone in her class.",
+   "c": [
+    "gets along with",
+    "makes up for",
+    "comes up with",
+    "runs out of"
+   ],
+   "tr": "サラは人なつっこく、クラスの誰とも仲よくしている。",
+   "exp": "get along with は「〜とうまくやっていく」。friendly とあるので誰とでも「仲よくする」。誤答の make up for「〜の埋め合わせをする」、come up with「〜を思いつく」、run out of「〜を使い果たす」。"
+  },
+  {
+   "id": "g2-i-181",
+   "w": "get over",
+   "tag": "句動詞",
+   "ja": "〜から立ち直る",
+   "q": "It took him several months to ___ the loss of his pet dog.",
+   "c": [
+    "get over",
+    "get by",
+    "get off",
+    "give in"
+   ],
+   "tr": "彼が飼い犬を亡くした悲しみから立ち直るのに数か月かかった。",
+   "exp": "get over は「〜から立ち直る」。ペットを失った悲しみから「立ち直る」。誤答の get by「なんとかやっていく」、get off「〜を降りる」、give in「屈する、折れる」。"
+  },
+  {
+   "id": "g2-i-182",
+   "w": "get through",
+   "tag": "句動詞",
+   "ja": "〜をやり終える",
+   "q": "I have so much homework tonight that I don't know how I'll ___ it all.",
+   "c": [
+    "get through",
+    "get by",
+    "get off",
+    "move in"
+   ],
+   "tr": "今夜は宿題が多すぎて、全部やり終えられるかわからない。",
+   "exp": "get through は「〜をやり終える」。大量の宿題を「やり終える」。誤答の get by「なんとかやっていく」、get off「〜を降りる」、move in「引っ越してくる」。"
+  },
+  {
+   "id": "g2-i-183",
+   "w": "get by",
+   "tag": "句動詞",
+   "ja": "なんとかやっていく",
+   "q": "Tom doesn't earn much money at his part-time job, but he can ___ because he lives with his parents.",
+   "c": [
+    "get by",
+    "get over",
+    "get off",
+    "break into"
+   ],
+   "tr": "トムはアルバイトであまり稼いでいないが、親と住んでいるのでなんとかやっていける。",
+   "exp": "get by は「なんとかやっていく」。収入が少なくても「なんとかやっていける」。目的語をとらない。誤答の get over「〜から立ち直る、〜を克服する」、get off「〜を降りる」、break into「〜に押し入る」。"
+  },
+  {
+   "id": "g2-i-184",
+   "w": "go over",
+   "tag": "句動詞",
+   "ja": "〜を見直す",
+   "q": "Let's ___ the plan for the school festival one more time before the meeting.",
+   "c": [
+    "go over",
+    "go off",
+    "go out",
+    "go without"
+   ],
+   "tr": "会議の前に、文化祭の計画をもう一度見直そう。",
+   "exp": "go over は「〜を見直す」。one more time とあるので計画を「見直す」。誤答の go off「（目覚ましなどが）鳴る」、go out「（明かりや火が）消える、外出する」、go without「〜なしで済ませる」。"
+  },
+  {
+   "id": "g2-i-185",
+   "w": "go through",
+   "tag": "句動詞",
+   "ja": "〜を経験する",
+   "q": "The town ___ many difficult years after the factory closed, but it is growing again now.",
+   "c": [
+    "went through",
+    "went off",
+    "went over",
+    "went out"
+   ],
+   "tr": "工場が閉鎖されてから町は苦しい年月を経験したが、今は再び発展しつつある。",
+   "exp": "go through は「〜を経験する」。苦しい時期を「経験した」。誤答の go off「（目覚ましなどが）鳴る」、go over「〜を見直す」、go out「（明かりや火が）消える、外出する」。"
+  },
+  {
+   "id": "g2-i-186",
+   "w": "go off",
+   "tag": "句動詞",
+   "ja": "（目覚ましなどが）鳴る",
+   "q": "My alarm clock didn't ___ this morning, so I was late for school.",
+   "c": [
+    "go off",
+    "go out",
+    "go without",
+    "go over"
+   ],
+   "tr": "今朝目覚まし時計が鳴らなかったので、学校に遅刻した。",
+   "exp": "go off は「（目覚ましなどが）鳴る」。主語が目覚まし時計なので「鳴る」。誤答の go out「（明かりや火が）消える、外出する」、go without「〜なしで済ませる」、go over「〜を見直す」。"
+  },
+  {
+   "id": "g2-i-187",
+   "w": "go on",
+   "tag": "句動詞",
+   "ja": "続く",
+   "q": "The meeting ___ for three hours, and everyone was tired at the end.",
+   "c": [
+    "went on",
+    "went with",
+    "went out",
+    "went without"
+   ],
+   "tr": "会議は3時間続き、終わるころには全員疲れていた。",
+   "exp": "go on は「続く」。for three hours と期間があるので「続いた」。誤答の go with「〜と合う」、go out「（明かりや火が）消える、外出する」、go without「〜なしで済ませる」。"
+  },
+  {
+   "id": "g2-i-188",
+   "w": "go out",
+   "tag": "句動詞",
+   "ja": "（明かりや火が）消える",
+   "q": "Suddenly all the lights in the building ___, and we couldn't see anything.",
+   "c": [
+    "went out",
+    "went over",
+    "went through",
+    "went with"
+   ],
+   "tr": "突然建物の明かりが全部消えて、何も見えなくなった。",
+   "exp": "go out は「（明かりや火が）消える」。何も見えなくなったので明かりが「消えた」。誤答の go over「〜を見直す」、go through「〜を経験する」、go with「〜と合う」。"
+  },
+  {
+   "id": "g2-i-189",
+   "w": "go with",
+   "tag": "句動詞",
+   "ja": "〜と合う",
+   "q": "This blue tie doesn't ___ your brown jacket. Why don't you try the gray one?",
+   "c": [
+    "go with",
+    "go over",
+    "go through",
+    "go off"
+   ],
+   "tr": "この青いネクタイは君の茶色のジャケットに合わないよ。灰色のを試してみたら。",
+   "exp": "go with は「〜と合う」。ネクタイとジャケットが「合う」かどうか。誤答の go over「〜を見直す」、go through「〜を経験する」、go off「（目覚ましなどが）鳴る」。"
+  },
+  {
+   "id": "g2-i-190",
+   "w": "go without",
+   "tag": "句動詞",
+   "ja": "〜なしで済ませる",
+   "q": "During the camping trip, we had to ___ hot showers for five days.",
+   "c": [
+    "go without",
+    "go with",
+    "go over",
+    "go off"
+   ],
+   "tr": "キャンプ旅行中、私たちは5日間温かいシャワーなしで過ごさなければならなかった。",
+   "exp": "go without は「〜なしで済ませる」。キャンプ中にシャワー「なしで済ませる」。誤答の go with「〜と合う」、go over「〜を見直す」、go off「（目覚ましなどが）鳴る」。"
+  },
+  {
+   "id": "g2-i-191",
+   "w": "hang up",
+   "tag": "句動詞",
+   "ja": "電話を切る",
+   "q": "I wanted to say something else on the phone, but she ___ before I could finish.",
+   "c": [
+    "hung up",
+    "hung out",
+    "held on",
+    "set in"
+   ],
+   "tr": "電話でまだ言いたいことがあったのに、言い終わる前に彼女は電話を切った。",
+   "exp": "hang up は「電話を切る」。言い終わる前に「電話を切った」。hold on は「切らずに待つ」で逆の意味。誤答の hang out「ぶらぶら過ごす」、hold on「（電話を切らずに）待つ」、set in「（季節や悪天候が）始まる」。"
+  },
+  {
+   "id": "g2-i-192",
+   "w": "hang out",
+   "tag": "句動詞",
+   "ja": "ぶらぶら過ごす、遊ぶ",
+   "q": "On weekends, I usually ___ with my friends at the shopping mall.",
+   "c": [
+    "hang out",
+    "hang up",
+    "hold on",
+    "give in"
+   ],
+   "tr": "週末はたいてい、友だちとショッピングモールで遊んで過ごす。",
+   "exp": "hang out は「ぶらぶら過ごす、遊ぶ」。友だちとモールで「過ごす」。誤答の hang up「電話を切る」、hold on「（電話を切らずに）待つ」、give in「屈する、折れる」。"
+  },
+  {
+   "id": "g2-i-193",
+   "w": "hold on",
+   "tag": "句動詞",
+   "ja": "（電話を切らずに）待つ",
+   "q": "A: Can I speak to Mr. Lee, please?\nB: Sure. ___ a moment, please. I'll get him.",
+   "c": [
+    "Hold on",
+    "Hang out",
+    "Give up",
+    "Turn up"
+   ],
+   "tr": "A: リーさんをお願いできますか。B: はい。少々お待ちください。呼んできます。",
+   "exp": "hold on は「（電話を切らずに）待つ」。電話で「少々お待ちください」は Hold on a moment.誤答の hang out「ぶらぶら過ごす」、give up「〜をやめる、あきらめる」、turn up「現れる、（音量）を上げる」。"
+  },
+  {
+   "id": "g2-i-194",
+   "w": "hold up",
+   "tag": "句動詞",
+   "ja": "〜を遅らせる",
+   "q": "Sorry I'm late. I was ___ in traffic for almost an hour.",
+   "c": [
+    "held up",
+    "held on",
+    "kept off",
+    "kept on"
+   ],
+   "tr": "遅れてごめん。1時間近く渋滞に巻き込まれていたんだ。",
+   "exp": "hold up は「〜を遅らせる」。be held up で「足止めされる、遅れる」。誤答の hold on「（電話を切らずに）待つ」、keep off「〜に立ち入らない」、keep on「〜し続ける」。"
+  },
+  {
+   "id": "g2-i-195",
+   "w": "hold back",
+   "tag": "句動詞",
+   "ja": "〜を抑える、こらえる",
+   "q": "When she heard the sad news, she couldn't ___ her tears.",
+   "c": [
+    "hold back",
+    "hold on",
+    "hold up",
+    "put on"
+   ],
+   "tr": "その悲しい知らせを聞いて、彼女は涙をこらえられなかった。",
+   "exp": "hold back は「〜を抑える、こらえる」。涙を「こらえる」。誤答の hold on「（電話を切らずに）待つ」、hold up「〜を遅らせる」、put on「〜を身につける」。"
+  },
+  {
+   "id": "g2-i-196",
+   "w": "keep on",
+   "tag": "句動詞",
+   "ja": "〜し続ける",
+   "q": "Even though he was tired, the boy ___ practicing the piano until he could play the song perfectly.",
+   "c": [
+    "kept on",
+    "kept off",
+    "held up",
+    "dropped out"
+   ],
+   "tr": "疲れていたが、その少年はその曲を完璧に弾けるまでピアノの練習を続けた。",
+   "exp": "keep on は「〜し続ける」。keep on + 動名詞で「～し続ける」。誤答の keep off「〜に立ち入らない」、hold up「〜を遅らせる」、drop out「（学校などを）やめる」。"
+  },
+  {
+   "id": "g2-i-197",
+   "w": "keep away from",
+   "tag": "句動詞",
+   "ja": "〜に近づかない",
+   "q": "Parents should tell young children to ___ the river after heavy rain.",
+   "c": [
+    "keep away from",
+    "keep up with",
+    "put up with",
+    "run out of"
+   ],
+   "tr": "大雨の後は川に近づかないよう、親は小さな子どもに言い聞かせるべきだ。",
+   "exp": "keep away from は「〜に近づかない」。大雨の後の川に「近づかない」。誤答の keep up with「〜に遅れずについていく」、put up with「〜を我慢する」、run out of「〜を使い果たす」。"
+  },
+  {
+   "id": "g2-i-198",
+   "w": "keep off",
+   "tag": "句動詞",
+   "ja": "〜に立ち入らない",
+   "q": "The sign in the park says, \"Please ___ the grass.\"",
+   "c": [
+    "keep off",
+    "put off",
+    "give off",
+    "turn off"
+   ],
+   "tr": "公園の看板には「芝生に入らないでください」と書いてある。",
+   "exp": "keep off は「〜に立ち入らない」。芝生に「立ち入らない」。誤答の put off「〜を延期する」、give off「（においや光など）を発する」、turn off「〜を消す、止める」。"
+  },
+  {
+   "id": "g2-i-199",
+   "w": "leave out",
+   "tag": "句動詞",
+   "ja": "〜を抜かす、省く",
+   "q": "When you write your address, don't ___ the zip code, or the letter might not arrive.",
+   "c": [
+    "leave out",
+    "look out",
+    "find out",
+    "hand out"
+   ],
+   "tr": "住所を書くときは郵便番号を抜かさないように。さもないと手紙が届かないかもしれない。",
+   "exp": "leave out は「〜を抜かす、省く」。郵便番号を「抜かす」と届かない。誤答の look out「気をつける」、find out「〜を知る、調べてわかる」、hand out「〜を配る」。"
+  },
+  {
+   "id": "g2-i-200",
+   "w": "let down",
+   "tag": "句動詞",
+   "ja": "〜をがっかりさせる",
+   "q": "Everyone is counting on you, so please don't ___ the team.",
+   "c": [
+    "let down",
+    "let in",
+    "fill out",
+    "turn into"
+   ],
+   "tr": "みんなが君を頼りにしているから、チームをがっかりさせないでね。",
+   "exp": "let down は「〜をがっかりさせる」。頼りにされているので「がっかりさせないで」。誤答の let in「〜を中に入れる」、fill out「〜に記入する」、turn into「〜に変わる」。"
+  },
+  {
+   "id": "g2-i-201",
+   "w": "make out",
+   "tag": "句動詞",
+   "ja": "〜を読み取る、判別する",
+   "q": "The handwriting on the old map was so faded that we couldn't ___ the names of the towns.",
+   "c": [
+    "make out",
+    "put off",
+    "run over",
+    "hand in"
+   ],
+   "tr": "古い地図の文字はひどく色あせていて、町の名前を読み取ることができなかった。",
+   "exp": "make out は「〜を読み取る、判別する」。色あせた文字を「読み取る」。誤答の put off「〜を延期する」、run over「（車が）〜をひく」、hand in「〜を提出する」。"
+  },
+  {
+   "id": "g2-i-202",
+   "w": "make up",
+   "tag": "句動詞",
+   "ja": "〜を構成する、占める",
+   "q": "Women ___ more than half of the workers at this company.",
+   "c": [
+    "make up",
+    "make out",
+    "put off",
+    "get over"
+   ],
+   "tr": "この会社では、女性が従業員の半分以上を占めている。",
+   "exp": "make up は「〜を構成する、占める」。割合を表して「〜を構成する、占める」。誤答の make out「〜を読み取る、理解する」、put off「〜を延期する」、get over「〜から立ち直る、〜を克服する」。"
+  },
+  {
+   "id": "g2-i-203",
+   "w": "make up for",
+   "tag": "句動詞",
+   "ja": "〜の埋め合わせをする",
+   "q": "To ___ the class he missed, Taro studied extra hard over the weekend.",
+   "c": [
+    "make up for",
+    "put up with",
+    "look forward to",
+    "run out of"
+   ],
+   "tr": "休んだ授業の分を取り戻すため、タロウは週末にいつも以上に勉強した。",
+   "exp": "make up for は「〜の埋め合わせをする」。休んだ授業の「埋め合わせをする」。誤答の put up with「〜を我慢する」、look forward to「〜を楽しみに待つ」、run out of「〜を使い果たす」。"
+  },
+  {
+   "id": "g2-i-204",
+   "w": "pass away",
+   "tag": "句動詞",
+   "ja": "亡くなる",
+   "q": "My grandfather ___ peacefully last winter at the age of 95.",
+   "c": [
+    "passed away",
+    "passed by",
+    "gave in",
+    "took off"
+   ],
+   "tr": "祖父は昨年の冬、95歳で安らかに亡くなった。",
+   "exp": "pass away は「亡くなる」。peacefully, at the age of 95 から「亡くなった」。die の遠回しな言い方。誤答の pass by「そばを通り過ぎる」、give in「屈する、折れる」、take off「離陸する、〜を脱ぐ」。"
+  },
+  {
+   "id": "g2-i-205",
+   "w": "pass on",
+   "tag": "句動詞",
+   "ja": "〜を伝える",
+   "q": "Could you ___ this message to Ms. Green when she comes back?",
+   "c": [
+    "pass on",
+    "pass away",
+    "put off",
+    "break into"
+   ],
+   "tr": "グリーンさんが戻ったら、この伝言を伝えてもらえますか。",
+   "exp": "pass on は「〜を伝える」。伝言を人に「伝える」。誤答の pass away「亡くなる」、put off「〜を延期する」、break into「〜に押し入る」。"
+  },
+  {
+   "id": "g2-i-206",
+   "w": "pay back",
+   "tag": "句動詞",
+   "ja": "〜を返済する",
+   "q": "I'll ___ the money I borrowed from you as soon as I get paid.",
+   "c": [
+    "pay back",
+    "fall behind",
+    "take after",
+    "set off"
+   ],
+   "tr": "給料をもらったらすぐに、君から借りたお金を返すよ。",
+   "exp": "pay back は「〜を返済する」。借りたお金を「返す」。誤答の fall behind「〜に遅れをとる」、take after「〜に似ている」、set off「出発する」。"
+  },
+  {
+   "id": "g2-i-207",
+   "w": "pay off",
+   "tag": "句動詞",
+   "ja": "報われる",
+   "q": "All her hard work ___ when she passed the entrance exam for her first-choice university.",
+   "c": [
+    "paid off",
+    "paid back",
+    "put off",
+    "dropped out"
+   ],
+   "tr": "第一志望の大学の入学試験に合格し、彼女の努力はすべて報われた。",
+   "exp": "pay off は「報われる」。主語が努力（hard work）で、目的語がないので「報われる」。誤答の pay back「〜を返済する」、put off「〜を延期する」、drop out「（学校などを）やめる」。"
+  },
+  {
+   "id": "g2-i-208",
+   "w": "pick up",
+   "tag": "句動詞",
+   "ja": "〜を（車で）迎えに行く",
+   "q": "Can you ___ Grandma at the station at five?",
+   "c": [
+    "pick up",
+    "look down on",
+    "set up",
+    "take after"
+   ],
+   "tr": "5時に駅までおばあちゃんを迎えに行ってくれる?",
+   "exp": "pick up は「〜を（車で）迎えに行く」。駅で人を「迎えに行く」。誤答の look down on「〜を見下す」、set up「〜を設立する」、take after「〜に似ている」。"
+  },
+  {
+   "id": "g2-i-209",
+   "w": "pick out",
+   "tag": "句動詞",
+   "ja": "〜を選び出す",
+   "q": "My sister helped me ___ a nice dress for the party.",
+   "c": [
+    "pick out",
+    "point out",
+    "give out",
+    "put off"
+   ],
+   "tr": "姉が、パーティー用のすてきなドレスを選ぶのを手伝ってくれた。",
+   "exp": "pick out は「〜を選び出す」。ドレスを「選ぶ」。誤答の point out「〜を指摘する」、give out「尽きる、〜を配る」、put off「〜を延期する」。"
+  },
+  {
+   "id": "g2-i-210",
+   "w": "point out",
+   "tag": "句動詞",
+   "ja": "〜を指摘する",
+   "q": "My teacher ___ several grammar mistakes in my essay.",
+   "c": [
+    "pointed out",
+    "put out",
+    "gave off",
+    "turned into"
+   ],
+   "tr": "先生は私の作文の文法の間違いをいくつか指摘した。",
+   "exp": "point out は「〜を指摘する」。間違いを「指摘した」。誤答の put out「（火）を消す」、give off「（においや光など）を発する」、turn into「〜に変わる」。"
+  },
+  {
+   "id": "g2-i-211",
+   "w": "put on",
+   "tag": "句動詞",
+   "ja": "〜を身につける",
+   "q": "It's cold outside, so ___ a warm coat before you go out.",
+   "c": [
+    "put on",
+    "put off",
+    "put up with",
+    "put away"
+   ],
+   "tr": "外は寒いから、出かける前に暖かいコートを着なさい。",
+   "exp": "put on は「〜を身につける」。寒いのでコートを「着る」。誤答の put off「〜を延期する」、put up with「〜を我慢する」、put away「〜を片付ける」。"
+  },
+  {
+   "id": "g2-i-212",
+   "w": "put away",
+   "tag": "句動詞",
+   "ja": "〜を片付ける",
+   "q": "After you finish playing, please ___ your toys in the box.",
+   "c": [
+    "put away",
+    "put on",
+    "put off",
+    "put out"
+   ],
+   "tr": "遊び終わったら、おもちゃを箱に片付けてね。",
+   "exp": "put away は「〜を片付ける」。おもちゃを箱に「片付ける」。誤答の put on「〜を身につける」、put off「〜を延期する」、put out「（火）を消す」。"
+  },
+  {
+   "id": "g2-i-213",
+   "w": "put out",
+   "tag": "句動詞",
+   "ja": "（火）を消す",
+   "q": "The firefighters worked all night to ___ the forest fire.",
+   "c": [
+    "put out",
+    "put away",
+    "put on",
+    "put off"
+   ],
+   "tr": "消防士たちは森林火災を消すため、夜通し活動した。",
+   "exp": "put out は「（火）を消す」。消防士が火を「消す」。誤答の put away「〜を片付ける」、put on「〜を身につける」、put off「〜を延期する」。"
+  },
+  {
+   "id": "g2-i-214",
+   "w": "put up",
+   "tag": "句動詞",
+   "ja": "〜を掲示する、貼る",
+   "q": "The students ___ posters around the school to advertise the charity concert.",
+   "c": [
+    "put up",
+    "put away",
+    "put off",
+    "put on"
+   ],
+   "tr": "生徒たちはチャリティーコンサートを宣伝するため、学校中にポスターを貼った。",
+   "exp": "put up は「〜を掲示する、貼る」。宣伝のためにポスターを「貼った」。誤答の put away「〜を片付ける」、put off「〜を延期する」、put on「〜を身につける」。"
+  },
+  {
+   "id": "g2-i-215",
+   "w": "put together",
+   "tag": "句動詞",
+   "ja": "〜を組み立てる",
+   "q": "It took my father two hours to ___ the new bookshelf.",
+   "c": [
+    "put together",
+    "hand down",
+    "fill out",
+    "give off"
+   ],
+   "tr": "父が新しい本棚を組み立てるのに2時間かかった。",
+   "exp": "put together は「〜を組み立てる」。新しい本棚を「組み立てる」。誤答の hand down「〜を後世に伝える」、fill out「〜に記入する」、give off「（においや光など）を発する」。"
+  },
+  {
+   "id": "g2-i-216",
+   "w": "put aside",
+   "tag": "句動詞",
+   "ja": "〜を取っておく",
+   "q": "Mika ___ some money every month so that she could travel to Europe.",
+   "c": [
+    "put aside",
+    "put up with",
+    "put on",
+    "put off"
+   ],
+   "tr": "ミカはヨーロッパ旅行に行けるよう、毎月いくらかのお金を取っておいた。",
+   "exp": "put aside は「〜を取っておく」。旅行のためにお金を「取っておく（蓄える）」。誤答の put up with「〜を我慢する」、put on「〜を身につける」、put off「〜を延期する」。"
+  },
+  {
+   "id": "g2-i-217",
+   "w": "run into",
+   "tag": "句動詞",
+   "ja": "〜に偶然会う",
+   "q": "I ___ my old classmate at the supermarket yesterday. We hadn't seen each other for years.",
+   "c": [
+    "ran into",
+    "ran over",
+    "ran out of",
+    "ran away"
+   ],
+   "tr": "昨日スーパーで昔のクラスメートに偶然会った。何年も会っていなかった。",
+   "exp": "run into は「〜に偶然会う」。久しぶりの知り合いに「偶然会った」。誤答の run over「（車が）〜をひく」、run out of「〜を使い果たす」、run away「逃げる」。"
+  },
+  {
+   "id": "g2-i-218",
+   "w": "run over",
+   "tag": "句動詞",
+   "ja": "（車が）〜をひく",
+   "q": "Be careful when you cross the street. A cat was ___ by a truck here last week.",
+   "c": [
+    "run over",
+    "run out",
+    "run away",
+    "worn out"
+   ],
+   "tr": "道を渡るときは気をつけて。先週ここで猫がトラックにひかれたんだ。",
+   "exp": "run over は「（車が）〜をひく」。by a truck とあるので「ひかれた」。誤答の run out「尽きる」、run away「逃げる」、wear out「すり切れる、使い古される」。"
+  },
+  {
+   "id": "g2-i-219",
+   "w": "run away",
+   "tag": "句動詞",
+   "ja": "逃げる",
+   "q": "When the dog started barking, the thief ___ without taking anything.",
+   "c": [
+    "ran away",
+    "ran into",
+    "ran over",
+    "gave in"
+   ],
+   "tr": "犬がほえ始めると、泥棒は何も取らずに逃げていった。",
+   "exp": "run away は「逃げる」。犬にほえられて泥棒が「逃げた」。誤答の run into「〜に偶然会う」、run over「（車が）〜をひく」、give in「屈する、折れる」。"
+  },
+  {
+   "id": "g2-i-220",
+   "w": "set up",
+   "tag": "句動詞",
+   "ja": "〜を設立する",
+   "q": "The two friends ___ a small company that sells handmade furniture online.",
+   "c": [
+    "set up",
+    "set off",
+    "set in",
+    "put off"
+   ],
+   "tr": "その2人の友人は、手作りの家具をネットで販売する小さな会社を立ち上げた。",
+   "exp": "set up は「〜を設立する」。会社を「設立した」。誤答の set off「出発する」、set in「（季節や悪天候が）始まる」、put off「〜を延期する」。"
+  },
+  {
+   "id": "g2-i-221",
+   "w": "set off",
+   "tag": "句動詞",
+   "ja": "出発する",
+   "q": "We ___ early in the morning to avoid the traffic.",
+   "c": [
+    "set off",
+    "set up",
+    "set in",
+    "gave in"
+   ],
+   "tr": "渋滞を避けるため、私たちは朝早く出発した。",
+   "exp": "set off は「出発する」。渋滞を避けて朝早く「出発した」。誤答の set up「〜を設立する」、set in「（季節や悪天候が）始まる」、give in「屈する、折れる」。"
+  },
+  {
+   "id": "g2-i-222",
+   "w": "show off",
+   "tag": "句動詞",
+   "ja": "〜を見せびらかす",
+   "q": "Jack loves to ___ his new sports car to his friends.",
+   "c": [
+    "show off",
+    "show up",
+    "set off",
+    "fall behind"
+   ],
+   "tr": "ジャックは新しいスポーツカーを友だちに見せびらかすのが大好きだ。",
+   "exp": "show off は「〜を見せびらかす」。新しい車を友だちに「見せびらかす」。誤答の show up「現れる」、set off「出発する」、fall behind「〜に遅れをとる」。"
+  },
+  {
+   "id": "g2-i-223",
+   "w": "shut down",
+   "tag": "句動詞",
+   "ja": "〜を閉鎖する",
+   "q": "The factory was ___ last year, and many workers lost their jobs.",
+   "c": [
+    "shut down",
+    "set off",
+    "given off",
+    "dropped out"
+   ],
+   "tr": "昨年その工場が閉鎖され、多くの労働者が職を失った。",
+   "exp": "shut down は「〜を閉鎖する」。労働者が職を失ったので工場が「閉鎖された」。誤答の set off「出発する」、give off「（においや光など）を発する」、drop out「（学校などを）やめる」。"
+  },
+  {
+   "id": "g2-i-224",
+   "w": "sign up for",
+   "tag": "句動詞",
+   "ja": "〜に申し込む",
+   "q": "I've ___ a cooking class that starts next month.",
+   "c": [
+    "signed up for",
+    "made up for",
+    "stood up for",
+    "looked up to"
+   ],
+   "tr": "来月始まる料理教室に申し込んだ。",
+   "exp": "sign up for は「〜に申し込む」。教室に「申し込んだ」。誤答の make up for「〜の埋め合わせをする」、stand up for「〜を擁護する」、look up to「〜を尊敬する」。"
+  },
+  {
+   "id": "g2-i-225",
+   "w": "stand out",
+   "tag": "句動詞",
+   "ja": "目立つ",
+   "q": "Her bright red coat made her ___ in the crowd.",
+   "c": [
+    "stand out",
+    "stand by",
+    "stand for",
+    "set off"
+   ],
+   "tr": "鮮やかな赤いコートのおかげで、彼女は人混みの中で目立っていた。",
+   "exp": "stand out は「目立つ」。鮮やかな赤いコートで人混みの中で「目立つ」。誤答の stand by「〜を支持する、待機する」、stand for「〜を表す」、set off「出発する」。"
+  },
+  {
+   "id": "g2-i-226",
+   "w": "stand up for",
+   "tag": "句動詞",
+   "ja": "〜を擁護する、かばう",
+   "q": "It takes courage to ___ a classmate who is being bullied.",
+   "c": [
+    "stand up for",
+    "put up with",
+    "look down on",
+    "come up with"
+   ],
+   "tr": "いじめられているクラスメートをかばうには勇気がいる。",
+   "exp": "stand up for は「〜を擁護する、かばう」。勇気がいるのは、いじめられている人を「かばう」こと。誤答の put up with「〜を我慢する」、look down on「〜を見下す」、come up with「〜を思いつく」。"
+  },
+  {
+   "id": "g2-i-227",
+   "w": "stay up",
+   "tag": "句動詞",
+   "ja": "寝ずに起きている",
+   "q": "I ___ until two o'clock last night to finish my report, so I'm very sleepy now.",
+   "c": [
+    "stayed up",
+    "stood out",
+    "set in",
+    "dressed up"
+   ],
+   "tr": "レポートを仕上げるために昨夜は2時まで起きていたので、今とても眠い。",
+   "exp": "stay up は「寝ずに起きている」。眠いのは2時まで「起きていた」から。誤答の stand out「目立つ」、set in「（季節や悪天候が）始まる」、dress up「着飾る」。"
+  },
+  {
+   "id": "g2-i-228",
+   "w": "take off",
+   "tag": "句動詞",
+   "ja": "離陸する",
+   "q": "Our plane ___ thirty minutes late because of the strong wind.",
+   "c": [
+    "took off",
+    "took over",
+    "took after",
+    "took up"
+   ],
+   "tr": "強風のため、私たちの飛行機は30分遅れて離陸した。",
+   "exp": "take off は「離陸する」。主語が飛行機で目的語がないので「離陸した」。誤答の take over「〜を引き継ぐ」、take after「〜に似ている」、take up「〜を始める」。"
+  },
+  {
+   "id": "g2-i-229",
+   "w": "take over",
+   "tag": "句動詞",
+   "ja": "〜を引き継ぐ",
+   "q": "When Mr. Tanaka retires next year, his son will ___ the family business.",
+   "c": [
+    "take over",
+    "take off",
+    "take after",
+    "take in"
+   ],
+   "tr": "来年タナカさんが引退したら、息子が家業を継ぐ予定だ。",
+   "exp": "take over は「〜を引き継ぐ」。引退した父の家業を「引き継ぐ」。take after は「（親など）に似ている」で、目的語は人。誤答の take off「離陸する、〜を脱ぐ」、take after「〜に似ている」、take in「〜を理解する、取り込む」。"
+  },
+  {
+   "id": "g2-i-230",
+   "w": "take up",
+   "tag": "句動詞",
+   "ja": "〜を（趣味として）始める",
+   "q": "After retiring, my grandmother ___ painting and now goes to art class twice a week.",
+   "c": [
+    "took up",
+    "took off",
+    "fell behind",
+    "turned down"
+   ],
+   "tr": "退職後、祖母は絵を始め、今は週に2回絵画教室に通っている。",
+   "exp": "take up は「〜を（趣味として）始める」。退職後に絵を「始めた」。誤答の take off「離陸する、〜を脱ぐ」、fall behind「〜に遅れをとる」、turn down「〜を断る、（音量）を下げる」。"
+  },
+  {
+   "id": "g2-i-231",
+   "w": "take back",
+   "tag": "句動詞",
+   "ja": "〜を返品する",
+   "q": "I'm going to ___ these shoes to the store because they're too small.",
+   "c": [
+    "take back",
+    "take after",
+    "take up",
+    "take off"
+   ],
+   "tr": "この靴は小さすぎるから、店に返品しに行くつもりだ。",
+   "exp": "take back は「〜を返品する」。小さすぎる靴を店に「返品する」。to the store とつながる。誤答の take after「〜に似ている」、take up「〜を始める」、take off「離陸する、〜を脱ぐ」。"
+  },
+  {
+   "id": "g2-i-232",
+   "w": "take in",
+   "tag": "句動詞",
+   "ja": "〜を理解する、取り入れる",
+   "q": "There was so much new information in the lecture that I couldn't ___ it all.",
+   "c": [
+    "take in",
+    "take after",
+    "take off",
+    "take over"
+   ],
+   "tr": "講義には新しい情報があまりに多く、全部は理解しきれなかった。",
+   "exp": "take in は「〜を理解する、取り入れる」。情報が多すぎて「理解しきれない」。誤答の take after「〜に似ている」、take off「離陸する、〜を脱ぐ」、take over「〜を引き継ぐ」。"
+  },
+  {
+   "id": "g2-i-233",
+   "w": "think over",
+   "tag": "句動詞",
+   "ja": "〜をよく考える",
+   "q": "This is a big decision, so I'd like some time to ___ your offer before I give you an answer.",
+   "c": [
+    "think over",
+    "turn into",
+    "break up",
+    "fill out"
+   ],
+   "tr": "これは大きな決断なので、返事をする前にあなたの申し出をじっくり考える時間がほしい。",
+   "exp": "think over は「〜をよく考える」。返事の前に申し出を「よく考える」。誤答の turn into「〜に変わる」、break up「別れる、解散する」、fill out「〜に記入する」。"
+  },
+  {
+   "id": "g2-i-234",
+   "w": "throw away",
+   "tag": "句動詞",
+   "ja": "〜を捨てる",
+   "q": "Don't ___ those old newspapers. We can use them for packing.",
+   "c": [
+    "throw away",
+    "show off",
+    "break into",
+    "hand in"
+   ],
+   "tr": "その古新聞は捨てないで。荷造りに使えるから。",
+   "exp": "throw away は「〜を捨てる」。まだ使えるので「捨てないで」。誤答の show off「〜を見せびらかす」、break into「〜に押し入る」、hand in「〜を提出する」。"
+  },
+  {
+   "id": "g2-i-235",
+   "w": "try on",
+   "tag": "句動詞",
+   "ja": "〜を試着する",
+   "q": "Can I ___ this jacket in a larger size?",
+   "c": [
+    "try on",
+    "turn into",
+    "break into",
+    "drop by"
+   ],
+   "tr": "このジャケットの大きいサイズを試着してもいいですか。",
+   "exp": "try on は「〜を試着する」。服を「試着する」。誤答の turn into「〜に変わる」、break into「〜に押し入る」、drop by「立ち寄る」。"
+  },
+  {
+   "id": "g2-i-236",
+   "w": "try out",
+   "tag": "句動詞",
+   "ja": "〜を試してみる",
+   "q": "The restaurant asked some customers to ___ new dishes before adding them to the menu.",
+   "c": [
+    "try out",
+    "try on",
+    "show up",
+    "break down"
+   ],
+   "tr": "そのレストランは、新しい料理をメニューに加える前に、何人かの客に試してもらった。",
+   "exp": "try out は「〜を試してみる」。新しい料理を「試す」。try on は服などを「試着する」なので合わない。誤答の try on「〜を試着する」、show up「現れる」、break down「故障する」。"
+  },
+  {
+   "id": "g2-i-237",
+   "w": "use up",
+   "tag": "句動詞",
+   "ja": "〜を使い切る",
+   "q": "We've ___ all the milk, so I need to buy some more.",
+   "c": [
+    "used up",
+    "put off",
+    "turned down",
+    "shown off"
+   ],
+   "tr": "牛乳を全部使い切ってしまったので、もっと買わなくちゃ。",
+   "exp": "use up は「〜を使い切る」。買い足す必要があるので「使い切った」。誤答の put off「〜を延期する」、turn down「〜を断る、（音量）を下げる」、show off「〜を見せびらかす」。"
+  },
+  {
+   "id": "g2-i-238",
+   "w": "work out",
+   "tag": "句動詞",
+   "ja": "運動する",
+   "q": "My brother ___ at the gym three times a week to stay healthy.",
+   "c": [
+    "works out",
+    "works on",
+    "moves in",
+    "gives in"
+   ],
+   "tr": "兄は健康を保つために週3回ジムで運動している。",
+   "exp": "work out は「運動する」。ジムで「運動する」。目的語をとらない。誤答の work on「〜に取り組む」、move in「引っ越してくる」、give in「屈する、折れる」。"
+  },
+  {
+   "id": "g2-i-239",
+   "w": "work on",
+   "tag": "句動詞",
+   "ja": "〜に取り組む",
+   "q": "The scientists are ___ a new medicine for the disease.",
+   "c": [
+    "working on",
+    "falling apart",
+    "breaking into",
+    "showing off"
+   ],
+   "tr": "その科学者たちは、その病気の新しい薬の開発に取り組んでいる。",
+   "exp": "work on は「〜に取り組む」。新薬の開発に「取り組む」。誤答の fall apart「ばらばらになる」、break into「〜に押し入る」、show off「〜を見せびらかす」。"
+  },
+  {
+   "id": "g2-i-240",
+   "w": "wipe out",
+   "tag": "句動詞",
+   "ja": "〜を全滅させる",
+   "q": "Scientists believe that a huge asteroid helped ___ the dinosaurs about 66 million years ago.",
+   "c": [
+    "wipe out",
+    "wear out",
+    "bring up",
+    "hand in"
+   ],
+   "tr": "科学者たちは、約6600万年前、巨大な小惑星が恐竜を絶滅させる一因になったと考えている。",
+   "exp": "wipe out は「〜を全滅させる」。恐竜を「全滅させる」。wear out は「すり減らす」。誤答の wear out「すり切れる、使い古される」、bring up「〜を育てる、（話題）を持ち出す」、hand in「〜を提出する」。"
+  },
+  {
+   "id": "g2-i-241",
+   "w": "count on",
+   "tag": "句動詞",
+   "ja": "〜を頼りにする",
+   "q": "You can always ___ Linda. She never breaks her promises.",
+   "c": [
+    "count on",
+    "carry on",
+    "show off",
+    "give in"
+   ],
+   "tr": "リンダはいつでも頼りになるよ。約束を決して破らないから。",
+   "exp": "count on は「〜を頼りにする」。約束を破らない人なので「頼りにできる」。誤答の carry on「〜を続ける」、show off「〜を見せびらかす」、give in「屈する、折れる」。"
+  },
+  {
+   "id": "g2-i-242",
+   "w": "depend on",
+   "tag": "句動詞",
+   "ja": "〜次第である",
+   "q": "Whether we have the picnic tomorrow will ___ the weather.",
+   "c": [
+    "depend on",
+    "consist of",
+    "result in",
+    "insist on"
+   ],
+   "tr": "明日ピクニックをするかどうかは天気次第だ。",
+   "exp": "depend on は「〜次第である」。ピクニックの実施は天気「次第」。誤答の consist of「〜から成る」、result in「〜という結果になる」、insist on「〜を強く主張する」。"
+  },
+  {
+   "id": "g2-i-243",
+   "w": "apply for",
+   "tag": "句動詞",
+   "ja": "〜に応募する",
+   "q": "Kate ___ a part-time job at the bookstore near her house.",
+   "c": [
+    "applied for",
+    "consisted of",
+    "resulted in",
+    "belonged to"
+   ],
+   "tr": "ケイトは家の近くの書店のアルバイトに応募した。",
+   "exp": "apply for は「〜に応募する」。仕事に「応募した」。誤答の consist of「〜から成る」、result in「〜という結果になる」、belong to「〜に所属する」。"
+  },
+  {
+   "id": "g2-i-244",
+   "w": "consist of",
+   "tag": "句動詞",
+   "ja": "〜から成る",
+   "q": "The committee ___ eight members, including two students.",
+   "c": [
+    "consists of",
+    "depends on",
+    "results in",
+    "applies for"
+   ],
+   "tr": "その委員会は、生徒2人を含む8人のメンバーで構成されている。",
+   "exp": "consist of は「〜から成る」。委員会が8人「から成る」。誤答の depend on「〜次第である、〜に頼る」、result in「〜という結果になる」、apply for「〜に応募する」。"
+  },
+  {
+   "id": "g2-i-245",
+   "w": "result in",
+   "tag": "句動詞",
+   "ja": "〜という結果になる",
+   "q": "Driving too fast can ___ serious accidents.",
+   "c": [
+    "result in",
+    "result from",
+    "consist of",
+    "belong to"
+   ],
+   "tr": "スピードの出しすぎは、重大な事故につながりかねない。",
+   "exp": "result in は「〜という結果になる」。原因（スピードの出しすぎ）が主語なので result in。result from は結果が主語で「～から生じる」。誤答の result from「〜から生じる」、consist of「〜から成る」、belong to「〜に所属する」。"
+  },
+  {
+   "id": "g2-i-246",
+   "w": "result from",
+   "tag": "句動詞",
+   "ja": "〜から生じる",
+   "q": "Many health problems ___ a lack of sleep and exercise.",
+   "c": [
+    "result from",
+    "consist of",
+    "belong to",
+    "insist on"
+   ],
+   "tr": "多くの健康問題は、睡眠不足や運動不足から生じる。",
+   "exp": "result from は「〜から生じる」。結果（健康問題）が主語で、原因が後ろに来るので result from。誤答の consist of「〜から成る」、belong to「〜に所属する」、insist on「〜を強く主張する」。"
+  },
+  {
+   "id": "g2-i-247",
+   "w": "major in",
+   "tag": "句動詞",
+   "ja": "〜を専攻する",
+   "q": "My cousin is ___ economics at a university in Kyoto.",
+   "c": [
+    "majoring in",
+    "belonging to",
+    "insisting on",
+    "consisting of"
+   ],
+   "tr": "いとこは京都の大学で経済学を専攻している。",
+   "exp": "major in は「〜を専攻する」。大学で経済学を「専攻している」。誤答の belong to「〜に所属する」、insist on「〜を強く主張する」、consist of「〜から成る」。"
+  },
+  {
+   "id": "g2-i-248",
+   "w": "insist on",
+   "tag": "句動詞",
+   "ja": "〜を強く主張する、言い張る",
+   "q": "Mr. Davis ___ paying for dinner, even though we offered to share the cost.",
+   "c": [
+    "insisted on",
+    "depended on",
+    "consisted of",
+    "applied for"
+   ],
+   "tr": "費用を分けようと申し出たのに、デイビスさんは夕食代を自分が払うと言い張った。",
+   "exp": "insist on は「〜を強く主張する、言い張る」。割り勘の申し出を断って払うと「言い張った」。誤答の depend on「〜次第である、〜に頼る」、consist of「〜から成る」、apply for「〜に応募する」。"
+  },
+  {
+   "id": "g2-i-249",
+   "w": "succeed in",
+   "tag": "句動詞",
+   "ja": "〜に成功する",
+   "q": "After many attempts, the team finally ___ climbing the mountain.",
+   "c": [
+    "succeeded in",
+    "consisted of",
+    "belonged to",
+    "resulted from"
+   ],
+   "tr": "何度も挑戦した末に、チームはついにその山の登頂に成功した。",
+   "exp": "succeed in は「〜に成功する」。何度も挑戦してついに「成功した」。succeed in + 動名詞。誤答の consist of「〜から成る」、belong to「〜に所属する」、result from「〜から生じる」。"
+  },
+  {
+   "id": "g2-i-250",
+   "w": "suffer from",
+   "tag": "句動詞",
+   "ja": "〜に苦しむ",
+   "q": "Many people ___ hay fever in spring.",
+   "c": [
+    "suffer from",
+    "result in",
+    "consist of",
+    "belong to"
+   ],
+   "tr": "春には多くの人が花粉症に苦しむ。",
+   "exp": "suffer from は「〜に苦しむ」。病気（花粉症）に「苦しむ」。誤答の result in「〜という結果になる」、consist of「〜から成る」、belong to「〜に所属する」。"
+  },
+  {
+   "id": "g2-i-251",
+   "w": "refer to",
+   "tag": "句動詞",
+   "ja": "〜を指す、〜に言及する",
+   "q": "When the speaker said \"our hero,\" she was ___ the firefighter who saved the child.",
+   "c": [
+    "referring to",
+    "resulting in",
+    "consisting of",
+    "applying for"
+   ],
+   "tr": "講演者が「私たちの英雄」と言ったとき、それは子どもを救った消防士のことを指していた。",
+   "exp": "refer to は「〜を指す、〜に言及する」。「英雄」という言葉が誰を「指す」か。誤答の result in「〜という結果になる」、consist of「〜から成る」、apply for「〜に応募する」。"
+  },
+  {
+   "id": "g2-i-252",
+   "w": "lead to",
+   "tag": "句動詞",
+   "ja": "〜につながる",
+   "q": "Hard work and good habits often ___ success.",
+   "c": [
+    "lead to",
+    "belong to",
+    "consist of",
+    "insist on"
+   ],
+   "tr": "努力と良い習慣は、しばしば成功につながる。",
+   "exp": "lead to は「〜につながる」。努力と習慣が成功に「つながる」。誤答の belong to「〜に所属する」、consist of「〜から成る」、insist on「〜を強く主張する」。"
+  },
+  {
+   "id": "g2-i-253",
+   "w": "contribute to",
+   "tag": "句動詞",
+   "ja": "〜に貢献する",
+   "q": "Volunteers ___ the success of the town festival every year.",
+   "c": [
+    "contribute to",
+    "consist of",
+    "result from",
+    "insist on"
+   ],
+   "tr": "毎年、ボランティアが町の祭りの成功に貢献している。",
+   "exp": "contribute to は「〜に貢献する」。祭りの成功に「貢献する」。誤答の consist of「〜から成る」、result from「〜から生じる」、insist on「〜を強く主張する」。"
+  },
+  {
+   "id": "g2-i-254",
+   "w": "object to",
+   "tag": "句動詞",
+   "ja": "〜に反対する",
+   "q": "Many residents ___ the plan to build a large parking lot in the park.",
+   "c": [
+    "objected to",
+    "consisted of",
+    "resulted from",
+    "majored in"
+   ],
+   "tr": "多くの住民が、公園に大きな駐車場を造る計画に反対した。",
+   "exp": "object to は「〜に反対する」。計画に「反対した」。誤答の consist of「〜から成る」、result from「〜から生じる」、major in「〜を専攻する」。"
+  },
+  {
+   "id": "g2-i-255",
+   "w": "fall behind",
+   "tag": "句動詞",
+   "ja": "〜に遅れをとる",
+   "q": "Ken was sick for two weeks, so he ___ the rest of the class in math.",
+   "c": [
+    "fell behind",
+    "fell apart",
+    "set off",
+    "broke out"
+   ],
+   "tr": "ケンは2週間病気だったので、数学でクラスのほかの生徒に遅れをとった。",
+   "exp": "fall behind は「〜に遅れをとる」。病気で休んだのでほかの生徒に「遅れをとった」。誤答の fall apart「ばらばらになる」、set off「出発する」、break out「（火事・戦争などが）起こる」。"
+  },
+  {
+   "id": "g2-i-256",
+   "w": "fall apart",
+   "tag": "句動詞",
+   "ja": "ばらばらになる",
+   "q": "My old backpack finally ___ after I had used it every day for six years.",
+   "c": [
+    "fell apart",
+    "fell behind",
+    "set up",
+    "took over"
+   ],
+   "tr": "6年間毎日使っていた古いリュックが、ついにばらばらに壊れた。",
+   "exp": "fall apart は「ばらばらになる」。使い古したリュックが「ばらばらになった」。誤答の fall behind「〜に遅れをとる」、set up「〜を設立する」、take over「〜を引き継ぐ」。"
+  },
+  {
+   "id": "g2-i-257",
+   "w": "hear from",
+   "tag": "句動詞",
+   "ja": "〜から連絡がある",
+   "q": "I haven't ___ my friend in Canada since she moved there last year.",
+   "c": [
+    "heard from",
+    "belonged to",
+    "resulted in",
+    "consisted of"
+   ],
+   "tr": "カナダにいる友人とは、彼女が昨年向こうへ引っ越して以来、連絡を取っていない。",
+   "exp": "hear from は「〜から連絡がある」。引っ越して以来「連絡がない」。誤答の belong to「〜に所属する」、result in「〜という結果になる」、consist of「〜から成る」。"
+  },
+  {
+   "id": "g2-i-258",
+   "w": "head for",
+   "tag": "句動詞",
+   "ja": "〜に向かう",
+   "q": "After the concert, the crowd ___ the station all at once.",
+   "c": [
+    "headed for",
+    "applied for",
+    "stood for",
+    "made up for"
+   ],
+   "tr": "コンサートの後、観客はいっせいに駅へと向かった。",
+   "exp": "head for は「〜に向かう」。観客が駅に「向かった」。誤答の apply for「〜に応募する」、stand for「〜を表す」、make up for「〜の埋め合わせをする」。"
+  },
+  {
+   "id": "g2-i-259",
+   "w": "let in",
+   "tag": "句動詞",
+   "ja": "〜を中に入れる",
+   "q": "Please open the window and ___ some fresh air.",
+   "c": [
+    "let in",
+    "let down",
+    "break into",
+    "fall behind"
+   ],
+   "tr": "窓を開けて、新鮮な空気を入れてください。",
+   "exp": "let in は「〜を中に入れる」。窓を開けて空気を「入れる」。誤答の let down「〜をがっかりさせる」、break into「〜に押し入る」、fall behind「〜に遅れをとる」。"
+  },
+  {
+   "id": "g2-i-260",
+   "w": "live on",
+   "tag": "句動詞",
+   "ja": "〜を常食とする",
+   "q": "Koalas ___ the leaves of eucalyptus trees.",
+   "c": [
+    "live on",
+    "belong to",
+    "insist on",
+    "result in"
+   ],
+   "tr": "コアラはユーカリの葉を主食にしている。",
+   "exp": "live on は「〜を常食とする」。動物が～を「常食とする」。誤答の belong to「〜に所属する」、insist on「〜を強く主張する」、result in「〜という結果になる」。"
+  },
+  {
+   "id": "g2-i-261",
+   "w": "mix up",
+   "tag": "句動詞",
+   "ja": "〜を取り違える",
+   "q": "The twins look so alike that even their teachers sometimes ___ their names.",
+   "c": [
+    "mix up",
+    "put off",
+    "show off",
+    "break into"
+   ],
+   "tr": "その双子はそっくりなので、先生たちでさえ時々2人の名前を取り違える。",
+   "exp": "mix up は「〜を取り違える」。そっくりなので名前を「取り違える」。誤答の put off「〜を延期する」、show off「〜を見せびらかす」、break into「〜に押し入る」。"
+  },
+  {
+   "id": "g2-i-262",
+   "w": "move on",
+   "tag": "句動詞",
+   "ja": "次に進む",
+   "q": "We've talked about this problem enough. Let's ___ to the next topic.",
+   "c": [
+    "move on",
+    "move in",
+    "break into",
+    "hand in"
+   ],
+   "tr": "この問題については十分話した。次の議題に移ろう。",
+   "exp": "move on は「次に進む」。move on to ～で「～に移る」。move in は「入居する」。誤答の move in「引っ越してくる」、break into「〜に押し入る」、hand in「〜を提出する」。"
+  },
+  {
+   "id": "g2-i-263",
+   "w": "narrow down",
+   "tag": "句動詞",
+   "ja": "〜を絞り込む",
+   "q": "I've ___ my choices to two universities, but I still can't decide which one to choose.",
+   "c": [
+    "narrowed down",
+    "turned down",
+    "broken into",
+    "shown off"
+   ],
+   "tr": "志望校を2つの大学に絞り込んだが、まだどちらにするか決められない。",
+   "exp": "narrow down は「〜を絞り込む」。選択肢を2つに「絞り込んだ」。turn down は「断る」。誤答の turn down「〜を断る、（音量）を下げる」、break into「〜に押し入る」、show off「〜を見せびらかす」。"
+  },
+  {
+   "id": "g2-i-264",
+   "w": "pull over",
+   "tag": "句動詞",
+   "ja": "車を道路わきに寄せる",
+   "q": "The police officer told the driver to ___ and show his license.",
+   "c": [
+    "pull over",
+    "dress up",
+    "put off",
+    "turn into"
+   ],
+   "tr": "警察官は運転手に、車を道路わきに止めて免許証を見せるよう言った。",
+   "exp": "pull over は「車を道路わきに寄せる」。警察官に止められて車を「わきに寄せる」。誤答の dress up「着飾る」、put off「〜を延期する」、turn into「〜に変わる」。"
+  },
+  {
+   "id": "g2-i-265",
+   "w": "put forward",
+   "tag": "句動詞",
+   "ja": "〜を提案する",
+   "q": "At the meeting, Lisa ___ a new idea for reducing waste in the office.",
+   "c": [
+    "put forward",
+    "put away",
+    "fell behind",
+    "broke into"
+   ],
+   "tr": "会議でリサは、職場のごみを減らすための新しい案を出した。",
+   "exp": "put forward は「〜を提案する」。会議で案を「出した、提案した」。誤答の put away「〜を片付ける」、fall behind「〜に遅れをとる」、break into「〜に押し入る」。"
+  },
+  {
+   "id": "g2-i-266",
+   "w": "put down",
+   "tag": "句動詞",
+   "ja": "〜を書き留める",
+   "q": "Let me ___ your phone number in my notebook so I won't forget it.",
+   "c": [
+    "put down",
+    "put off",
+    "put up with",
+    "put on"
+   ],
+   "tr": "忘れないように、あなたの電話番号をノートに書き留めておきますね。",
+   "exp": "put down は「〜を書き留める」。忘れないようノートに「書き留める」。誤答の put off「〜を延期する」、put up with「〜を我慢する」、put on「〜を身につける」。"
+  },
+  {
+   "id": "g2-i-267",
+   "w": "run for",
+   "tag": "句動詞",
+   "ja": "〜に立候補する",
+   "q": "Our homeroom teacher encouraged Aya to ___ student council president.",
+   "c": [
+    "run for",
+    "run into",
+    "run over",
+    "run out"
+   ],
+   "tr": "担任の先生はアヤに、生徒会長に立候補するよう勧めた。",
+   "exp": "run for は「〜に立候補する」。生徒会長に「立候補する」。誤答の run into「〜に偶然会う」、run over「（車が）〜をひく」、run out「尽きる」。"
+  },
+  {
+   "id": "g2-i-268",
+   "w": "see off",
+   "tag": "句動詞",
+   "ja": "〜を見送る",
+   "q": "The whole family went to the airport to ___ my brother, who was going to study in Australia.",
+   "c": [
+    "see off",
+    "set off",
+    "break up",
+    "hand in"
+   ],
+   "tr": "家族全員で空港へ行き、オーストラリアに留学する兄を見送った。",
+   "exp": "see off は「〜を見送る」。空港で留学する兄を「見送る」。set off は「出発する」で目的語に人をとらない。誤答の set off「出発する」、break up「別れる、解散する」、hand in「〜を提出する」。"
+  },
+  {
+   "id": "g2-i-269",
+   "w": "settle down",
+   "tag": "句動詞",
+   "ja": "落ち着く、定住する",
+   "q": "After traveling around the world for years, Paul decided to ___ in a small town and open a café.",
+   "c": [
+    "settle down",
+    "show off",
+    "break down",
+    "take over"
+   ],
+   "tr": "何年も世界中を旅した後、ポールは小さな町に落ち着いてカフェを開くことにした。",
+   "exp": "settle down は「落ち着く、定住する」。旅を終えて小さな町に「落ち着く」。誤答の show off「〜を見せびらかす」、break down「故障する」、take over「〜を引き継ぐ」。"
+  },
+  {
+   "id": "g2-i-270",
+   "w": "slow down",
+   "tag": "句動詞",
+   "ja": "速度を落とす",
+   "q": "You're driving too fast! Please ___.",
+   "c": [
+    "slow down",
+    "show off",
+    "break up",
+    "hand in"
+   ],
+   "tr": "スピードを出しすぎだよ!速度を落として。",
+   "exp": "slow down は「速度を落とす」。出しすぎなので「速度を落として」。誤答の show off「〜を見せびらかす」、break up「別れる、解散する」、hand in「〜を提出する」。"
+  },
+  {
+   "id": "g2-i-271",
+   "w": "sort out",
+   "tag": "句動詞",
+   "ja": "〜を解決する",
+   "q": "It took the staff a whole day to ___ the problem with the computer system.",
+   "c": [
+    "sort out",
+    "put on",
+    "show off",
+    "hand down"
+   ],
+   "tr": "職員たちがコンピューターシステムの問題を解決するのに丸一日かかった。",
+   "exp": "sort out は「〜を解決する」。問題を「解決する」。誤答の put on「〜を身につける」、show off「〜を見せびらかす」、hand down「〜を後世に伝える」。"
+  },
+  {
+   "id": "g2-i-272",
+   "w": "speak up",
+   "tag": "句動詞",
+   "ja": "もっと大きな声で話す",
+   "q": "A: I'm sorry, I can't hear you very well. Could you ___ a little?\nB: Oh, sorry. Is this better?",
+   "c": [
+    "speak up",
+    "show up",
+    "give in",
+    "take off"
+   ],
+   "tr": "A: すみません、よく聞こえません。もう少し大きな声で話してもらえますか。B: あ、ごめんなさい。これでどうですか。",
+   "exp": "speak up は「もっと大きな声で話す」。聞こえないので「大きな声で話す」。誤答の show up「現れる」、give in「屈する、折れる」、take off「離陸する、〜を脱ぐ」。"
+  },
+  {
+   "id": "g2-i-273",
+   "w": "stick to",
+   "tag": "句動詞",
+   "ja": "〜を守り通す",
+   "q": "If you want to lose weight, you have to ___ your diet plan.",
+   "c": [
+    "stick to",
+    "belong to",
+    "consist of",
+    "result from"
+   ],
+   "tr": "体重を減らしたいなら、食事の計画を守り通さないといけない。",
+   "exp": "stick to は「〜を守り通す」。計画を「守り通す」。誤答の belong to「〜に所属する」、consist of「〜から成る」、result from「〜から生じる」。"
+  },
+  {
+   "id": "g2-i-274",
+   "w": "sum up",
+   "tag": "句動詞",
+   "ja": "〜を要約する、まとめる",
+   "q": "At the end of the lesson, the teacher ___ the main points on the board.",
+   "c": [
+    "summed up",
+    "dropped out",
+    "broke into",
+    "turned down"
+   ],
+   "tr": "授業の終わりに、先生は要点を黒板にまとめた。",
+   "exp": "sum up は「〜を要約する、まとめる」。授業の終わりに要点を「まとめた」。誤答の drop out「（学校などを）やめる」、break into「〜に押し入る」、turn down「〜を断る、（音量）を下げる」。"
+  },
+  {
+   "id": "g2-i-275",
+   "w": "call back",
+   "tag": "句動詞",
+   "ja": "折り返し電話する",
+   "q": "A: Hello. May I speak to Ms. Brown?\nB: I'm sorry, but she's out right now.\nA: I see. Could you ask her to ___ when she gets back?",
+   "c": [
+    "call back",
+    "call off",
+    "move in",
+    "fall apart"
+   ],
+   "tr": "A: もしもし、ブラウンさんをお願いできますか。B: 申し訳ありませんが、ただいま外出しております。A: そうですか。戻られたら折り返し電話をくださるようお伝え願えますか。",
+   "exp": "call back は「折り返し電話する」。戻ったら「折り返し電話する」。call off は「中止する」。誤答の call off「〜を中止する」、move in「引っ越してくる」、fall apart「ばらばらになる」。"
+  },
+  {
+   "id": "g2-i-276",
+   "w": "cheer up",
+   "tag": "句動詞",
+   "ja": "〜を元気づける",
+   "q": "The members sang a funny song to ___ their captain after the team lost the final.",
+   "c": [
+    "cheer up",
+    "check in",
+    "break into",
+    "fill out"
+   ],
+   "tr": "決勝で負けた後、部員たちはキャプテンを元気づけようとおもしろい歌を歌った。",
+   "exp": "cheer up は「〜を元気づける」。負けたキャプテンを「元気づける」。誤答の check in「搭乗・宿泊の手続きをする」、break into「〜に押し入る」、fill out「〜に記入する」。"
+  },
+  {
+   "id": "g2-i-277",
+   "w": "die out",
+   "tag": "句動詞",
+   "ja": "途絶える、絶滅する",
+   "q": "Some traditional crafts may ___ if young people do not learn them.",
+   "c": [
+    "die out",
+    "show off",
+    "turn up",
+    "set off"
+   ],
+   "tr": "若い人たちが学ばなければ、伝統工芸の中には途絶えてしまうものもあるかもしれない。",
+   "exp": "die out は「途絶える、絶滅する」。受け継ぐ人がいないと伝統工芸が「途絶える」。誤答の show off「〜を見せびらかす」、turn up「現れる、（音量）を上げる」、set off「出発する」。"
+  },
+  {
+   "id": "g2-i-278",
+   "w": "do away with",
+   "tag": "句動詞",
+   "ja": "〜を廃止する、なくす",
+   "q": "Many companies are trying to ___ paper documents and use digital files instead.",
+   "c": [
+    "do away with",
+    "make up for",
+    "put up with",
+    "come up with"
+   ],
+   "tr": "多くの会社が紙の書類をなくして、代わりにデジタルファイルを使おうとしている。",
+   "exp": "do away with は「〜を廃止する、なくす」。instead とあるので紙の書類を「なくす」。誤答の make up for「〜の埋め合わせをする」、put up with「〜を我慢する」、come up with「〜を思いつく」。"
+  },
+  {
+   "id": "g2-i-279",
+   "w": "dress up",
+   "tag": "句動詞",
+   "ja": "着飾る",
+   "q": "Everyone ___ for the wedding party, so Tom felt uncomfortable in his jeans.",
+   "c": [
+    "dressed up",
+    "set in",
+    "broke down",
+    "gave in"
+   ],
+   "tr": "結婚パーティーにはみんな着飾ってきたので、トムはジーンズ姿で居心地が悪かった。",
+   "exp": "dress up は「着飾る」。ジーンズとの対比で、みんなが「着飾った」。誤答の set in「（季節や悪天候が）始まる」、break down「故障する」、give in「屈する、折れる」。"
+  },
+  {
+   "id": "g2-i-280",
+   "w": "end up",
+   "tag": "句動詞",
+   "ja": "結局〜することになる",
+   "q": "We planned to go hiking, but because of the rain we ___ watching movies at home all day.",
+   "c": [
+    "ended up",
+    "gave up",
+    "showed off",
+    "set off"
+   ],
+   "tr": "ハイキングに行く予定だったが、雨のため結局一日中家で映画を見ることになった。",
+   "exp": "end up は「結局〜することになる」。end up + 動名詞で「結局～することになる」。誤答の give up「〜をやめる、あきらめる」、show off「〜を見せびらかす」、set off「出発する」。"
+  },
+  {
+   "id": "g2-i-281",
+   "w": "fit in",
+   "tag": "句動詞",
+   "ja": "溶け込む、なじむ",
+   "q": "At first, it was hard for the new student to ___ at her new school, but now she has many friends.",
+   "c": [
+    "fit in",
+    "fill in",
+    "set in",
+    "break up"
+   ],
+   "tr": "最初、その転校生は新しい学校になじむのが大変だったが、今では友だちがたくさんいる。",
+   "exp": "fit in は「溶け込む、なじむ」。今は友だちが多いので、最初は「なじむ」のが大変だった。誤答の fill in「〜に記入する、代理を務める」、set in「（季節や悪天候が）始まる」、break up「別れる、解散する」。"
+  },
+  {
+   "id": "g2-i-282",
+   "w": "get back to",
+   "tag": "句動詞",
+   "ja": "〜に後で連絡する",
+   "q": "I don't know the answer right now, but I'll ___ you by tomorrow.",
+   "c": [
+    "get back to",
+    "get along with",
+    "look up to",
+    "run out of"
+   ],
+   "tr": "今は答えがわからないけど、明日までに折り返し連絡するね。",
+   "exp": "get back to は「〜に後で連絡する」。答えがわかったら「後で連絡する」。誤答の get along with「〜とうまくやっていく」、look up to「〜を尊敬する」、run out of「〜を使い果たす」。"
+  },
+  {
+   "id": "g2-i-283",
+   "w": "look back on",
+   "tag": "句動詞",
+   "ja": "〜を振り返る",
+   "q": "When I ___ my high school days, I remember how much fun I had with my friends.",
+   "c": [
+    "look back on",
+    "look forward to",
+    "look down on",
+    "look up to"
+   ],
+   "tr": "高校時代を振り返ると、友だちととても楽しく過ごしたことを思い出す。",
+   "exp": "look back on は「〜を振り返る」。過去を思い出しているので「振り返る」。誤答の look forward to「〜を楽しみに待つ」、look down on「〜を見下す」、look up to「〜を尊敬する」。"
+  },
+  {
+   "id": "g2-i-284",
+   "w": "reach out to",
+   "tag": "句動詞",
+   "ja": "〜に手を差し伸べる",
+   "q": "The city is trying to ___ elderly people who live alone and may need help.",
+   "c": [
+    "reach out to",
+    "look up to",
+    "put up with",
+    "run out of"
+   ],
+   "tr": "市は、一人暮らしで助けが必要かもしれない高齢者に支援の手を差し伸べようとしている。",
+   "exp": "reach out to は「〜に手を差し伸べる」。助けが必要な人に「手を差し伸べる」。誤答の look up to「〜を尊敬する」、put up with「〜を我慢する」、run out of「〜を使い果たす」。"
+  },
+  {
+   "id": "g2-i-285",
+   "w": "send out",
+   "tag": "句動詞",
+   "ja": "〜を発送する",
+   "q": "The company ___ invitations to all its customers for the anniversary sale.",
+   "c": [
+    "sent out",
+    "fell apart",
+    "gave in",
+    "broke down"
+   ],
+   "tr": "その会社は、創業記念セールの招待状を全顧客に発送した。",
+   "exp": "send out は「〜を発送する」。招待状を顧客に「発送した」。誤答の fall apart「ばらばらになる」、give in「屈する、折れる」、break down「故障する」。"
+  },
+  {
+   "id": "g2-i-286",
+   "w": "take apart",
+   "tag": "句動詞",
+   "ja": "〜を分解する",
+   "q": "My little brother ___ the old radio to see how it worked.",
+   "c": [
+    "took apart",
+    "took after",
+    "took over",
+    "fell behind"
+   ],
+   "tr": "弟は、どういう仕組みなのか見るために古いラジオを分解した。",
+   "exp": "take apart は「〜を分解する」。仕組みを見るために「分解した」。誤答の take after「〜に似ている」、take over「〜を引き継ぐ」、fall behind「〜に遅れをとる」。"
+  },
+  {
+   "id": "g2-i-287",
+   "w": "tear down",
+   "tag": "句動詞",
+   "ja": "〜を取り壊す",
+   "q": "The old stadium will be ___ next year, and a new one will be built in its place.",
+   "c": [
+    "torn down",
+    "turned down",
+    "set up",
+    "shown off"
+   ],
+   "tr": "古い競技場は来年取り壊され、その跡地に新しい競技場が建てられる予定だ。",
+   "exp": "tear down は「〜を取り壊す」。新しく建て直すので古い競技場は「取り壊される」。誤答の turn down「〜を断る、（音量）を下げる」、set up「〜を設立する」、show off「〜を見せびらかす」。"
+  },
+  {
+   "id": "g2-i-288",
+   "w": "wear out",
+   "tag": "句動詞",
+   "ja": "すり切れる",
+   "q": "I've worn these sneakers almost every day for two years, and they've finally ___.",
+   "c": [
+    "worn out",
+    "worn off",
+    "given in",
+    "broken into"
+   ],
+   "tr": "このスニーカーは2年間ほぼ毎日はいていたので、ついにすり切れてしまった。",
+   "exp": "wear out は「すり切れる」。長く使ったので「すり切れた」。誤答の wear off「（効果などが）薄れる」、give in「屈する、折れる」、break into「〜に押し入る」。"
+  },
+  {
+   "id": "g2-i-289",
+   "w": "carry on",
+   "tag": "句動詞",
+   "ja": "〜を続ける",
+   "q": "Even after the heavy rain started, the musicians ___ playing in the park.",
+   "c": [
+    "carried on",
+    "carried out",
+    "settled down",
+    "showed off"
+   ],
+   "tr": "激しい雨が降り出した後も、ミュージシャンたちは公園で演奏を続けた。",
+   "exp": "carry on は「〜を続ける」。carry on + 動名詞で「～し続ける」。carry out は「実行する」。誤答の carry out「〜を実行する」、settle down「落ち着く、定住する」、show off「〜を見せびらかす」。"
+  },
+  {
+   "id": "g2-i-290",
+   "w": "bring in",
+   "tag": "句動詞",
+   "ja": "〜を導入する",
+   "q": "The town plans to ___ a new bus service for elderly residents.",
+   "c": [
+    "bring in",
+    "drop out",
+    "hand down",
+    "put up with"
+   ],
+   "tr": "町は高齢の住民のために新しいバスサービスを導入する予定だ。",
+   "exp": "bring in は「〜を導入する」。新しいサービスを「導入する」。誤答の drop out「（学校などを）やめる」、hand down「〜を後世に伝える」、put up with「〜を我慢する」。"
+  },
+  {
+   "id": "g2-i-291",
+   "w": "calm down",
+   "tag": "句動詞",
+   "ja": "落ち着く",
+   "q": "The little boy was crying loudly, but he ___ when his mother picked him up.",
+   "c": [
+    "calmed down",
+    "set off",
+    "showed off",
+    "turned into"
+   ],
+   "tr": "その男の子は大声で泣いていたが、母親が抱き上げると落ち着いた。",
+   "exp": "calm down は「落ち着く」。泣いていた子が抱き上げられて「落ち着いた」。誤答の set off「出発する」、show off「〜を見せびらかす」、turn into「〜に変わる」。"
+  },
+  {
+   "id": "g2-i-292",
+   "w": "come over",
+   "tag": "句動詞",
+   "ja": "（家に）やって来る",
+   "q": "Would you like to ___ to my house for dinner on Saturday?",
+   "c": [
+    "come over",
+    "come up with",
+    "come about",
+    "come into"
+   ],
+   "tr": "土曜日に私の家に夕食を食べに来ませんか。",
+   "exp": "come over は「（家に）やって来る」。家に「遊びに来る」。誤答の come up with「〜を思いつく」、come about「起こる」、come into「〜に入ってくる」。"
+  },
+  {
+   "id": "g2-i-293",
+   "w": "account for",
+   "tag": "句動詞",
+   "ja": "〜を占める",
+   "q": "Students ___ about 30 percent of the people who use this library.",
+   "c": [
+    "account for",
+    "apply for",
+    "stand for",
+    "depend on"
+   ],
+   "tr": "この図書館の利用者のおよそ30パーセントを学生が占めている。",
+   "exp": "account for は「〜を占める」。割合を表して「～を占める」。stand for は「～を表す、～の略である」。誤答の apply for「〜に応募する」、stand for「〜を表す」、depend on「〜次第である、〜に頼る」。"
+  },
+  {
+   "id": "g2-i-294",
+   "w": "check out",
+   "tag": "句動詞",
+   "ja": "（本など）を借り出す",
+   "q": "You can ___ up to five books at a time from the school library.",
+   "c": [
+    "check out",
+    "cross out",
+    "break into",
+    "hand down"
+   ],
+   "tr": "学校の図書館からは一度に5冊まで本を借りることができる。",
+   "exp": "check out は「（本など）を借り出す」。図書館から本を「借り出す」。cross out は「線を引いて消す」。誤答の cross out「〜を線を引いて消す」、break into「〜に押し入る」、hand down「〜を後世に伝える」。"
+  },
+  {
+   "id": "g2-i-295",
+   "w": "pick on",
+   "tag": "句動詞",
+   "ja": "〜をいじめる",
+   "q": "The older boys used to ___ Tom because he was the smallest in the class.",
+   "c": [
+    "pick on",
+    "look up to",
+    "fill out",
+    "hand in"
+   ],
+   "tr": "年上の男の子たちは、クラスで一番小さいという理由でトムをよくいじめていた。",
+   "exp": "pick on は「〜をいじめる」。一番小さいという理由で「いじめる」。誤答の look up to「〜を尊敬する」、fill out「〜に記入する」、hand in「〜を提出する」。"
+  },
+  {
+   "id": "g2-i-296",
+   "w": "run after",
+   "tag": "句動詞",
+   "ja": "〜を追いかける",
+   "q": "The police officer ___ the man who had stolen the woman's bag.",
+   "c": [
+    "ran after",
+    "took after",
+    "looked after",
+    "cut in"
+   ],
+   "tr": "警察官は、女性のバッグを盗んだ男を追いかけた。",
+   "exp": "run after は「〜を追いかける」。泥棒を「追いかけた」。同じ after を使う take after「似ている」、look after「世話をする」と区別。誤答の take after「〜に似ている」、look after「〜の世話をする」、cut in「割り込む、口をはさむ」。"
+  },
+  {
+   "id": "g2-i-297",
+   "w": "get together",
+   "tag": "句動詞",
+   "ja": "集まる",
+   "q": "Our family ___ at my grandparents' house every New Year's Day.",
+   "c": [
+    "gets together",
+    "gets over",
+    "breaks into",
+    "falls apart"
+   ],
+   "tr": "私の家族は毎年元日に祖父母の家に集まる。",
+   "exp": "get together は「集まる」。元日に家族が「集まる」。誤答の get over「〜から立ち直る、〜を克服する」、break into「〜に押し入る」、fall apart「ばらばらになる」。"
+  },
+  {
+   "id": "g2-i-298",
+   "w": "bring back",
+   "tag": "句動詞",
+   "ja": "〜を思い出させる",
+   "q": "This song always ___ memories of my trip to Hawaii.",
+   "c": [
+    "brings back",
+    "hands in",
+    "gives in",
+    "puts off"
+   ],
+   "tr": "この歌を聞くと、いつもハワイ旅行の思い出がよみがえる。",
+   "exp": "bring back は「〜を思い出させる」。bring back memories で「思い出をよみがえらせる」。誤答の hand in「〜を提出する」、give in「屈する、折れる」、put off「〜を延期する」。"
+  },
+  {
+   "id": "g2-i-299",
+   "w": "step down",
+   "tag": "句動詞",
+   "ja": "辞任する、退く",
+   "q": "The company president announced that she would ___ at the end of the year.",
+   "c": [
+    "step down",
+    "stand out",
+    "set in",
+    "die out"
+   ],
+   "tr": "その会社の社長は、年末に退任すると発表した。",
+   "exp": "step down は「辞任する、退く」。社長が「退任する」。誤答の stand out「目立つ」、set in「（季節や悪天候が）始まる」、die out「絶滅する、途絶える」。"
+  },
+  {
+   "id": "g2-i-300",
+   "w": "go along with",
+   "tag": "句動詞",
+   "ja": "〜に賛成する、従う",
+   "q": "I didn't really like the plan, but I ___ it because everyone else agreed.",
+   "c": [
+    "went along with",
+    "came up with",
+    "ran out of",
+    "looked down on"
+   ],
+   "tr": "その計画はあまり好きではなかったが、ほかのみんなが賛成したので私も従った。",
+   "exp": "go along with は「〜に賛成する、従う」。みんなが賛成したので自分も「従った」。誤答の come up with「〜を思いつく」、run out of「〜を使い果たす」、look down on「〜を見下す」。"
   }
  ]
 }

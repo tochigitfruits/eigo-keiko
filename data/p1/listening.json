@@ -1,654 +1,1958 @@
 {
-  "subject": "listening",
-  "grade": "p1",
-  "items": [
+ "subject": "listening",
+ "grade": "p1",
+ "items": [
+  {
+   "id": "p1-l-001",
+   "part": 1,
+   "lines": [
+    [
+     "W",
+     "Daniel, are the slides for Thursday's client presentation ready?"
+    ],
+    [
+     "M",
+     "Mostly. I'm still missing the latest sales figures from the regional office. They promised to send them yesterday."
+    ],
+    [
+     "W",
+     "That's cutting it close. Have you followed up with them?"
+    ],
+    [
+     "M",
+     "I sent an e-mail this morning, but nobody's replied yet."
+    ],
+    [
+     "W",
+     "Their manager, Ms. Hollis, is usually quick to respond on the phone. E-mails tend to get buried over there."
+    ],
+    [
+     "M",
+     "Good point. I'll give her a call after lunch."
+    ],
+    [
+     "W",
+     "Actually, she's leaving early today for a dentist appointment. I'd try now if I were you."
+    ],
+    [
+     "M",
+     "Oh, thanks for the warning. I'll do that right away."
+    ]
+   ],
+   "qs": [
     {
-      "id": "p1-l-001",
-      "part": 1,
-      "lines": [
-        [
-          "W",
-          "Daniel, are the slides for Thursday's client presentation ready?"
-        ],
-        [
-          "M",
-          "Mostly. I'm still missing the latest sales figures from the regional office. They promised to send them yesterday."
-        ],
-        [
-          "W",
-          "That's cutting it close. Have you followed up with them?"
-        ],
-        [
-          "M",
-          "I sent an e-mail this morning, but nobody's replied yet."
-        ],
-        [
-          "W",
-          "Their manager, Ms. Hollis, is usually quick to respond on the phone. E-mails tend to get buried over there."
-        ],
-        [
-          "M",
-          "Good point. I'll give her a call after lunch."
-        ],
-        [
-          "W",
-          "Actually, she's leaving early today for a dentist appointment. I'd try now if I were you."
-        ],
-        [
-          "M",
-          "Oh, thanks for the warning. I'll do that right away."
-        ]
-      ],
-      "qs": [
-        {
-          "q": "What will the man probably do next?",
-          "qtr": "男性はおそらく次に何をするか。",
-          "c": [
-            "Phone the manager at the regional office.",
-            "Send another e-mail to the regional office.",
-            "Finish the slides without the sales figures.",
-            "Contact Ms. Hollis when lunch is over."
-          ],
-          "exp": "女性が「ホリスさんは電話だと返事が早い」「今日は早退するので今かけたほうがいい」と言い、男性は I'll do that right away（すぐそうする）と答えている。メールはすでに送ったが返事がないので、もう一度メールするは違う。昼食後に電話するつもりだったが、女性の助言で今かけることにしたので、昼食後に連絡するも誤り。"
-        }
-      ],
-      "tr": "女性：ダニエル、木曜日の顧客向けプレゼンのスライドはできている？\n男性：だいたいね。まだ地方支社から最新の売上の数字が届いていないんだ。昨日送るって約束してくれたんだけど。\n女性：ぎりぎりね。催促はした？\n男性：今朝メールを送ったけど、まだ誰からも返事がないんだ。\n女性：向こうの責任者のホリスさんは、電話だとたいてい返事が早いわよ。あそこではメールは埋もれがちなの。\n男性：なるほど。昼食のあとで電話してみるよ。\n女性：実は、彼女は今日、歯医者の予約で早く帰るの。私なら今かけるわ。\n男性：ああ、教えてくれてありがとう。すぐにそうするよ。"
-    },
-    {
-      "id": "p1-l-002",
-      "part": 1,
-      "lines": [
-        [
-          "M",
-          "Emma, did you see the letter from the swimming club? They're raising the monthly fee again."
-        ],
-        [
-          "W",
-          "I did. That's the second increase this year. Is Ryan even enjoying it anymore?"
-        ],
-        [
-          "M",
-          "He says he is, but he's always complaining about the early Saturday practices."
-        ],
-        [
-          "W",
-          "Well, the community center runs a swimming program too. It's cheaper, and the classes are on weekday evenings."
-        ],
-        [
-          "M",
-          "But all his friends are at the club. He might not want to switch."
-        ],
-        [
-          "W",
-          "Why don't we take him to watch a class at the community center? Then he can decide for himself."
-        ],
-        [
-          "M",
-          "That seems fair. I'll check their schedule tonight."
-        ]
-      ],
-      "qs": [
-        {
-          "q": "What does the woman suggest they do?",
-          "qtr": "女性は何をしようと提案しているか。",
-          "c": [
-            "Let their son observe a different swimming program.",
-            "Ask the swimming club to lower its monthly fee.",
-            "Find their son a different sport to try instead.",
-            "Tell their son that he has to stay at the club."
-          ],
-          "exp": "女性は Why don't we take him to watch a class at the community center?（公民館の教室を見学に連れて行こう）と提案し、本人に決めさせようと言っている。クラブに値下げを頼む話はない。水泳をやめて別のスポーツを、という話もない。クラブに残らせるとは言っておらず、本人に選ばせる考えなので最後の選択肢も誤り。"
-        }
-      ],
-      "tr": "男性：エマ、スイミングクラブからの手紙を見た？また月謝が上がるんだって。\n女性：見たわ。今年2回目の値上げね。ライアンはそもそも、まだ楽しんでいるの？\n男性：楽しいとは言っているけど、土曜の朝早い練習のことをいつも文句言っているよ。\n女性：そういえば、公民館でも水泳教室をやっているわ。そっちのほうが安いし、教室は平日の夕方よ。\n男性：でも友だちはみんなクラブにいるからね。移りたがらないかもしれない。\n女性：公民館の教室を見学に連れて行ってみない？そうすれば本人が自分で決められるわ。\n男性：それなら公平だね。今夜、そこの時間割を調べてみるよ。"
-    },
-    {
-      "id": "p1-l-003",
-      "part": 1,
-      "lines": [
-        [
-          "W",
-          "Good afternoon. How can I help you?"
-        ],
-        [
-          "M",
-          "Hi. I bought this coffee maker here three weeks ago, and it's already stopped heating properly. I'd like a refund."
-        ],
-        [
-          "W",
-          "I'm sorry to hear that. Do you have the receipt?"
-        ],
-        [
-          "M",
-          "Yes, here it is."
-        ],
-        [
-          "W",
-          "Thank you. Unfortunately, our refund period is only fourteen days. But it's still under the manufacturer's warranty, so we can send it away to be repaired free of charge."
-        ],
-        [
-          "M",
-          "How long would that take? I make coffee every morning."
-        ],
-        [
-          "W",
-          "Usually about ten days. Alternatively, you could exchange it for a different model and just pay the difference."
-        ],
-        [
-          "M",
-          "Hmm. I'll go with the exchange, then. The one on that shelf looks good."
-        ]
-      ],
-      "qs": [
-        {
-          "q": "What will the man probably do?",
-          "qtr": "男性はおそらくどうするか。",
-          "c": [
-            "Trade his coffee maker for another model.",
-            "Have his coffee maker repaired at no cost.",
-            "Get his money back for the coffee maker.",
-            "Contact the manufacturer about the warranty."
-          ],
-          "exp": "店員が無料修理（約10日）と、差額を払って別の機種に交換する方法を示し、男性は I'll go with the exchange（交換にする）と答えている。毎朝コーヒーを飲むので10日待つ修理は選んでいない。返金期間は14日で、買ってから3週間たっているので返金は受けられない。メーカーに連絡するという話はない。"
-        }
-      ],
-      "tr": "女性：こんにちは。ご用件をうかがいます。\n男性：こんにちは。3週間前にここでこのコーヒーメーカーを買ったんですが、もうちゃんと温まらなくなってしまって。返金してほしいんです。\n女性：それは申し訳ありません。レシートはお持ちですか。\n男性：はい、これです。\n女性：ありがとうございます。あいにく、返金の期間は14日間だけなんです。ですが、まだメーカーの保証期間内ですので、無料で修理に出すことができます。\n男性：どれくらいかかりますか。毎朝コーヒーをいれるんですが。\n女性：ふつうは10日ほどです。あるいは、差額をお支払いいただいて別の機種と交換することもできます。\n男性：うーん。では交換にします。あの棚のものがよさそうですね。"
-    },
-    {
-      "id": "p1-l-004",
-      "part": 1,
-      "lines": [
-        [
-          "M",
-          "Professor Lang, do you have a minute? It's about the research paper that's due on Friday."
-        ],
-        [
-          "W",
-          "Of course, Mark. What's the problem?"
-        ],
-        [
-          "M",
-          "I've been sick for most of the week, and I've only written about half of it. Would it be possible to get an extension?"
-        ],
-        [
-          "W",
-          "I can give you until next Wednesday, but I'll need a note from the health center confirming that you were ill."
-        ],
-        [
-          "M",
-          "I didn't actually see a doctor. I just stayed in bed."
-        ],
-        [
-          "W",
-          "Then I'm afraid I can't make an exception. What I can do is let you hand in what you have on Friday and add the rest by Monday, with a small deduction."
-        ],
-        [
-          "M",
-          "All right. That's better than nothing. Thank you."
-        ]
-      ],
-      "qs": [
-        {
-          "q": "What does the professor offer to do?",
-          "qtr": "教授は何をすると申し出ているか。",
-          "c": [
-            "Accept the rest of the paper later for a slightly lower score.",
-            "Let the student submit the paper next Wednesday with no conditions.",
-            "Excuse the student from writing the paper for the course.",
-            "Make an appointment for the student at the health center."
-          ],
-          "exp": "教授は、金曜日にできている分を出し、残りを月曜日までに足せば少しの減点で受け付けると言っている。水曜日までの延長には保健センターの証明が必要で、学生は医者にかかっていないので条件なしでは認められない。レポートを免除する話はなく、保健センターの予約を取る話もない。"
-        }
-      ],
-      "tr": "男性：ラング先生、少しよろしいですか。金曜日が締め切りの研究レポートのことなんです。\n女性：もちろんよ、マーク。どうしたの？\n男性：今週はほとんど具合が悪くて、半分くらいしか書けていないんです。締め切りを延ばしていただくことはできますか。\n女性：来週の水曜日までは延ばせるけれど、病気だったことを証明する保健センターの書類が必要よ。\n男性：実は医者にはかかっていないんです。ただ寝ていただけで。\n女性：それなら、残念だけど例外は認められないわ。できるのは、金曜日に今ある分を出して、残りを月曜日までに付け足すことね。少し減点はするけれど。\n男性：わかりました。何もないよりはいいです。ありがとうございます。"
-    },
-    {
-      "id": "p1-l-005",
-      "part": 1,
-      "lines": [
-        [
-          "W",
-          "Are you still planning to drive to the mountains this weekend?"
-        ],
-        [
-          "M",
-          "I was, but I've decided to take the train instead."
-        ],
-        [
-          "W",
-          "Really? I thought you said the train was too expensive."
-        ],
-        [
-          "M",
-          "It is a bit more, but I just found out that the main highway will be partly closed for repairs. The detour could add three hours."
-        ],
-        [
-          "W",
-          "Ouch. Does the train go all the way to the lodge?"
-        ],
-        [
-          "M",
-          "Not quite. But there's a shuttle bus from the station, and the lodge runs it for free."
-        ],
-        [
-          "W",
-          "Sounds like a better plan anyway. You can relax instead of concentrating on the road."
-        ],
-        [
-          "M",
-          "Exactly. I might even get some reading done."
-        ]
-      ],
-      "qs": [
-        {
-          "q": "Why did the man decide to take the train?",
-          "qtr": "男性はなぜ電車で行くことにしたのか。",
-          "c": [
-            "Road work would make the drive much longer.",
-            "The train fare has recently been reduced.",
-            "The lodge does not have parking for guests.",
-            "His car needs to be repaired before the trip."
-          ],
-          "exp": "男性は、幹線道路が工事で一部通行止めになり、迂回すると3時間余計にかかると知ったと言っている。電車は少し高いと認めているので、運賃が下がったは誤り。宿の駐車場の話はなく、宿は駅からの無料送迎バスを出しているだけ。修理が必要なのは道路で、男性の車ではない。"
-        }
-      ],
-      "tr": "女性：今週末、まだ山まで車で行くつもり？\n男性：そのつもりだったけど、代わりに電車で行くことにしたんだ。\n女性：本当？電車は高すぎるって言っていなかった？\n男性：少し高いけど、幹線道路が工事で一部通行止めになるってわかったんだ。迂回したら3時間余計にかかるかもしれない。\n女性：それはきついわね。電車でロッジまで行けるの？\n男性：そこまでは行かないんだ。でも駅からシャトルバスがあって、ロッジが無料で出しているんだよ。\n女性：どのみち、そっちのほうがいい計画みたいね。運転に集中しないで、くつろげるもの。\n男性：そのとおり。本も読めるかもしれないね。"
-    },
-    {
-      "id": "p1-l-006",
-      "part": 1,
-      "lines": [
-        [
-          "M",
-          "Hello, Riverside Apartments management office."
-        ],
-        [
-          "W",
-          "Hi, this is Sandra Moore in unit 402. I'm calling about the construction work on the floor above me."
-        ],
-        [
-          "M",
-          "Yes, the renovation of unit 502. Is there a problem?"
-        ],
-        [
-          "W",
-          "The notice said work would only happen between ten and four, but they started drilling at seven-thirty this morning."
-        ],
-        [
-          "M",
-          "I'm very sorry about that. The contractor must have misunderstood the schedule. I'll speak to them right away."
-        ],
-        [
-          "W",
-          "Thank you. I work night shifts, so I really need to sleep in the morning."
-        ],
-        [
-          "M",
-          "I understand. I'll also ask them to give you a list of the days when the noisiest work is planned."
-        ]
-      ],
-      "qs": [
-        {
-          "q": "What is the woman's problem?",
-          "qtr": "女性の困りごとは何か。",
-          "c": [
-            "Workers started making noise earlier than they were allowed to.",
-            "The renovation of her own apartment is behind schedule.",
-            "She was not informed about the construction in advance.",
-            "Her night shifts at work have been changed to mornings."
-          ],
-          "exp": "女性は、通知では工事は10時から4時までのはずなのに、今朝7時半にドリルを使い始めたと苦情を言っている。改装しているのは上の階の502号室で、女性の部屋ではない。通知は受け取っているので、事前に知らされなかったも誤り。女性は今も夜勤なので、朝の勤務に変わったも誤り。"
-        }
-      ],
-      "tr": "男性：はい、リバーサイド・アパート管理事務所です。\n女性：もしもし、402号室のサンドラ・ムーアです。上の階の工事のことでお電話しました。\n男性：はい、502号室の改装ですね。何か問題がありましたか。\n女性：通知には、工事は10時から4時のあいだだけだと書いてあったのに、今朝7時半にドリルを使い始めたんです。\n男性：それは大変申し訳ありません。業者が予定を勘違いしたのでしょう。すぐに話をします。\n女性：ありがとうございます。夜勤をしているので、朝はどうしても眠らないといけないんです。\n男性：わかりました。いちばん音の大きい作業を予定している日の一覧をお渡しするよう、業者に頼んでおきます。"
-    },
-    {
-      "id": "p1-l-007",
-      "part": 1,
-      "lines": [
-        [
-          "W",
-          "So, Mr. Hamlin, your blood test results have come back. Your cholesterol is a little higher than I'd like it to be."
-        ],
-        [
-          "M",
-          "Oh dear. Will I need to take medication?"
-        ],
-        [
-          "W",
-          "Not at this stage. I'd prefer to see whether changes to your diet and exercise make a difference first."
-        ],
-        [
-          "M",
-          "I already walk to the station every day. Isn't that enough?"
-        ],
-        [
-          "W",
-          "It's a good start, but I'd recommend at least thirty minutes of more vigorous exercise on most days. And try to cut down on fried food."
-        ],
-        [
-          "M",
-          "I can probably manage that. When should I come back?"
-        ],
-        [
-          "W",
-          "Let's do another test in three months and decide then."
-        ]
-      ],
-      "qs": [
-        {
-          "q": "What does the doctor recommend?",
-          "qtr": "医師は何を勧めているか。",
-          "c": [
-            "Making changes to his habits before trying medicine.",
-            "Starting medicine for his cholesterol immediately.",
-            "Walking to the station rather than taking the bus.",
-            "Having another blood test in the next few weeks."
-          ],
-          "exp": "医師は「今の段階では薬はいらない。まず食事と運動を変えて効果を見たい」と言い、激しめの運動と揚げ物を減らすことを勧めている。すぐに薬を始めるは逆。駅まではすでに歩いているので、それを勧めているわけではない。次の検査は3か月後なので、数週間以内は誤り。"
-        }
-      ],
-      "tr": "女性：さて、ハムリンさん、血液検査の結果が出ました。コレステロールが、望ましい値より少し高いですね。\n男性：困ったな。薬を飲まないといけませんか。\n女性：今の段階では必要ありません。まずは食事と運動を変えて、効果があるかどうか見てみたいと思います。\n男性：毎日、駅まで歩いていますよ。それでは足りませんか。\n女性：よいスタートですが、ほとんど毎日、少なくとも30分はもっと強めの運動をすることをお勧めします。それから、揚げ物を減らすようにしてください。\n男性：たぶんできると思います。次はいつ来ればいいですか。\n女性：3か月後にもう一度検査をして、そのときに決めましょう。"
-    },
-    {
-      "id": "p1-l-008",
-      "part": 1,
-      "lines": [
-        [
-          "M",
-          "Julia, the team-building day is next month. Have you booked a venue yet?"
-        ],
-        [
-          "W",
-          "I was going to reserve the conference hall at the Grand Hotel, but it's fully booked on the date we chose."
-        ],
-        [
-          "M",
-          "Can we change the date?"
-        ],
-        [
-          "W",
-          "Not easily. The managers from overseas are only here that week."
-        ],
-        [
-          "M",
-          "What about holding it outdoors? There's that park with the big picnic area by the river."
-        ],
-        [
-          "W",
-          "I thought about that, but the weather in early spring is so unpredictable."
-        ],
-        [
-          "M",
-          "True. How about the community hall near the office, then? It's plain, but it's big enough."
-        ],
-        [
-          "W",
-          "It's worth a try. I'll call them this afternoon."
-        ]
-      ],
-      "qs": [
-        {
-          "q": "What will the woman do this afternoon?",
-          "qtr": "女性は今日の午後、何をするか。",
-          "c": [
-            "Find out whether a hall close to the office is free.",
-            "Reserve the picnic area in the park by the river.",
-            "Ask the overseas managers to change their travel plans.",
-            "Put the team on a waiting list at the Grand Hotel."
-          ],
-          "exp": "男性が会社の近くの公民館を提案し、女性は「試してみる価値はある。今日の午後に電話する」と答えている。川沿いの公園は早春の天気が読めないので見送った。海外の管理職はその週しか来られないので日程は変えられない。ホテルのキャンセル待ちの話はない。"
-        }
-      ],
-      "tr": "男性：ジュリア、チームづくりの研修日は来月だよね。もう会場は予約した？\n女性：グランドホテルの会議場を予約するつもりだったんだけど、決めた日はもう満室なの。\n男性：日付は変えられる？\n女性：簡単にはいかないわ。海外の管理職の人たちがその週しかこちらにいないのよ。\n男性：屋外でやるのはどう？川沿いに大きなピクニック場のある公園があるよね。\n女性：それも考えたけど、早春の天気は本当に読めないから。\n男性：たしかに。じゃあ、会社の近くの公民館はどうかな。飾り気はないけど、広さは十分だよ。\n女性：試してみる価値はあるわね。今日の午後に電話してみるわ。"
-    },
-    {
-      "id": "p1-l-009",
-      "part": 2,
-      "title": "Songs That Won't Go Away",
-      "lines": [
-        [
-          "N",
-          "Most people have had the experience of a short piece of music repeating in their mind for hours. Psychologists call these involuntary musical memories \"earworms,\" and surveys suggest that the great majority of people experience them at least occasionally. Earworms tend to involve songs with simple, repetitive melodies, and they are often triggered by hearing the song recently, though a word or situation linked to it can also bring it back. Interestingly, the part that repeats is usually just a brief fragment rather than the whole song. Some researchers believe that the brain keeps replaying the fragment because it feels unfinished, much as people tend to remember interrupted tasks better than completed ones. As for getting rid of an earworm, deliberately trying not to think about the song often makes things worse. Instead, some experts suggest focusing on an activity that requires moderate concentration, such as solving a word puzzle. Tasks that are too easy leave room for the music, while very difficult ones may simply cause frustration."
-        ]
-      ],
-      "qs": [
-        {
-          "q": "What is one explanation some researchers give for earworms?",
-          "qtr": "一部の研究者が挙げている、イヤーワームの説明の一つは何か。",
-          "c": [
-            "The brain may treat the repeated part as something incomplete.",
-            "People remember whole songs better than short fragments of them.",
-            "Songs with complex melodies are harder for the brain to forget.",
-            "The brain repeats music in order to reduce feelings of frustration."
-          ],
-          "exp": "脳がその断片を「終わっていない」と感じるので再生し続けるのだと考える研究者がいる、と述べている。くり返されるのはふつう曲全体ではなく短い断片なので、2つめは逆。イヤーワームになりやすいのは単純でくり返しの多いメロディーなので、複雑なメロディーは誤り。いら立ちは難しすぎる作業の話で、音楽がくり返す理由ではない。"
-        },
-        {
-          "q": "What do some experts suggest for stopping an earworm?",
-          "qtr": "一部の専門家は、イヤーワームを止めるために何を勧めているか。",
-          "c": [
-            "Doing something that demands a reasonable amount of attention.",
-            "Making a strong effort to push the song out of one's mind.",
-            "Choosing an extremely difficult task to occupy the mind fully.",
-            "Avoiding any words or situations that are connected to the song."
-          ],
-          "exp": "ある程度の集中が必要な作業、たとえば言葉のパズルに取り組むことを勧めている。考えないようにすると逆に悪化することが多いので、2つめは誤り。とても難しい作業はいら立つだけだと述べているので、3つめも誤り。関連する言葉や状況を避ける、という助言はしていない。"
-        }
-      ],
-      "tr": "（題：頭から離れない歌）\nほとんどの人は、短い音楽の一節が何時間も頭の中でくり返される経験をしたことがある。心理学者は、こうした意図しない音楽の記憶を「イヤーワーム」と呼び、調査によると、大多数の人が少なくともときどきは経験しているという。イヤーワームは、単純でくり返しの多いメロディーの曲で起きやすく、最近その曲を聞いたことがきっかけになることが多いが、曲と結びついた言葉や状況がよみがえらせることもある。おもしろいことに、くり返されるのはふつう曲全体ではなく、短い断片だけだ。人は完了した作業より中断された作業をよく覚えている傾向があるが、それと同じように、脳はその断片を終わっていないと感じるので再生し続けるのだと考える研究者もいる。イヤーワームを追い払うには、その曲のことを考えないように努めると、かえって悪化することが多い。その代わりに、言葉のパズルを解くような、ほどほどの集中を要する作業に打ち込むことを勧める専門家もいる。簡単すぎる作業では音楽が入りこむ余地が残り、一方で難しすぎる作業はいら立ちを招くだけかもしれないからだ。"
-    },
-    {
-      "id": "p1-l-010",
-      "part": 2,
-      "title": "Tall Buildings Made of Wood",
-      "lines": [
-        [
-          "N",
-          "For more than a century, tall buildings have been constructed mainly from steel and concrete. Recently, however, architects in several countries have begun designing high-rise buildings using a material called cross-laminated timber. It is made by gluing together layers of wooden boards, with each layer placed at a right angle to the one below it, which makes the panels remarkably strong and stable. Supporters argue that such buildings could help reduce the environmental impact of construction, since producing steel and concrete releases large amounts of carbon dioxide, while trees absorb carbon as they grow. The most common concern about wooden buildings is fire. Engineers explain, however, that thick timber panels behave differently from thin pieces of wood. When exposed to flames, their outer layer turns to charcoal, which slows the spread of heat to the inside. Even so, building regulations in many places still limit the height of wooden structures, and designers often need to carry out extensive testing before their plans are approved."
-        ]
-      ],
-      "qs": [
-        {
-          "q": "What is one reason cross-laminated timber is strong?",
-          "qtr": "直交集成板が丈夫な理由の一つは何か。",
-          "c": [
-            "Its layers of boards are arranged in different directions.",
-            "Its wooden boards are covered with thin sheets of steel.",
-            "It is made only from trees that have grown very slowly.",
-            "Each panel is heated until its surface becomes charcoal."
-          ],
-          "exp": "板を重ねるとき、各層を下の層と直角に置くので、パネルがとても丈夫で安定すると述べている。鋼で覆う、成長の遅い木だけを使う、という話はない。表面が炭になるのは火にさらされたときのことで、作り方の説明ではない。"
-        },
-        {
-          "q": "What does the speaker say about wooden buildings and fire?",
-          "qtr": "話し手は、木造の建物と火事についてどう述べているか。",
-          "c": [
-            "Thick wooden panels can help protect their interior when they burn.",
-            "Wooden buildings no longer need to be tested before being approved.",
-            "Rules limiting the height of wooden buildings have been removed.",
-            "Wooden buildings are only allowed in areas where fires are rare."
-          ],
-          "exp": "厚い木のパネルは炎にさらされると外側が炭になり、内側に熱が伝わるのを遅らせると述べている。今も承認の前に大がかりな試験が必要なことが多いので、2つめは誤り。高さを制限する規則は多くの場所で残っているので、3つめも誤り。火事の少ない地域に限られるという話はない。"
-        }
-      ],
-      "tr": "（題：木でできた高層ビル）\n100年以上にわたり、高い建物は主に鋼とコンクリートで建てられてきた。しかし最近、いくつかの国の建築家が、直交集成板（CLT）と呼ばれる材料を使って高層建築を設計し始めている。これは木の板を何層も接着して作るもので、各層を下の層と直角になるように置くため、パネルは非常に丈夫で安定したものになる。支持者は、こうした建物は建設が環境に与える影響を減らすのに役立つと主張する。鋼やコンクリートの生産では大量の二酸化炭素が出る一方、樹木は育つあいだに炭素を吸収するからだ。木造の建物について最もよく聞かれる懸念は火事である。しかし技術者によれば、厚い木のパネルは薄い木材とは違うふるまいをする。炎にさらされると外側の層が炭になり、それが内部へ熱が広がるのを遅らせるのだ。それでも、多くの地域では建築規制によって木造建築の高さが今も制限されており、設計者は計画が承認される前に大がかりな試験を行う必要があることが多い。"
-    },
-    {
-      "id": "p1-l-011",
-      "part": 2,
-      "title": "The Disappearing Lighthouse Keeper",
-      "lines": [
-        [
-          "N",
-          "For centuries, lighthouses depended on keepers who lived on site, often in remote and isolated locations. Their duties went far beyond simply switching on a light. Before electricity, keepers had to trim wicks, refill fuel, and clean the large glass lenses so that the beam could be seen from far out at sea. In many lighthouses, they also had to wind the clockwork machinery that made the light rotate, sometimes several times each night. Keepers also kept careful records of the weather and of passing ships, and in some cases they helped rescue sailors whose boats had been wrecked nearby. During the twentieth century, however, electric lamps, automatic timers, and remote monitoring gradually made resident keepers unnecessary, and in many countries the profession had almost disappeared by the end of the century. Today, a number of former keepers' homes have been turned into museums or holiday accommodation, allowing visitors to experience something of the keepers' lonely way of life."
-        ]
-      ],
-      "qs": [
-        {
-          "q": "What is one thing lighthouse keepers used to do?",
-          "qtr": "灯台守がかつてしていたことの一つは何か。",
-          "c": [
-            "They kept written accounts of the weather and nearby vessels.",
-            "They built new lighthouses in remote and isolated places.",
-            "They designed the glass lenses used in lighthouse lamps.",
-            "They taught sailors how to steer their boats in bad weather."
-          ],
-          "exp": "灯台守は天候や通過する船を注意深く記録していたと述べている。灯台を建てる、レンズを設計する、という話はなく、レンズは掃除していただけ。船乗りについては、難破した人の救助を手伝ったとあるだけで、操船を教えたとは言っていない。"
-        },
-        {
-          "q": "What happened to many lighthouses in the twentieth century?",
-          "qtr": "20世紀に多くの灯台はどうなったか。",
-          "c": [
-            "New technology let them operate without anyone living there.",
-            "They were closed because ships no longer needed their lights.",
-            "Their keepers turned them into museums for local visitors.",
-            "Their keepers were trained to repair the electric equipment."
-          ],
-          "exp": "電灯、自動タイマー、遠隔監視によって住み込みの灯台守がしだいに不要になったと述べている。灯台が不要になって閉鎖されたとは言っていない。博物館になったのは元の灯台守の住まいで、しかも今日の話であり、灯台守が改装したとは言っていない。電気設備の修理の訓練の話もない。"
-        }
-      ],
-      "tr": "（題：消えゆく灯台守）\n何世紀ものあいだ、灯台は、多くの場合は遠く離れた孤立した場所に住み込む灯台守に頼っていた。その仕事は、単に明かりをつけることをはるかに超えていた。電気が来る前、灯台守は芯を切りそろえ、燃料を補給し、光が沖合遠くからも見えるように大きなガラスのレンズを掃除しなければならなかった。多くの灯台では、明かりを回転させるぜんまい仕掛けを巻く必要もあり、それが一晩に何度にもなることがあった。灯台守はまた、天候や通過する船を注意深く記録し、近くで船が難破した船乗りの救助を手伝うこともあった。しかし20世紀のあいだに、電灯、自動タイマー、遠隔監視によって住み込みの灯台守はしだいに不要になり、多くの国では世紀の終わりまでにこの職業はほとんど姿を消した。今日では、灯台守のかつての住まいのいくつかが博物館や休暇用の宿泊施設に改装され、訪れる人々は灯台守の孤独な暮らしの一端を体験できる。"
-    },
-    {
-      "id": "p1-l-012",
-      "part": 2,
-      "title": "The Power of an Unwanted Option",
-      "lines": [
-        [
-          "N",
-          "Imagine a café that sells a small coffee for three dollars and a large one for five. Many customers would choose the small size. Now suppose the café adds a medium size priced at four dollars and eighty cents. Few people will buy the medium coffee, but its presence may cause more customers to choose the large one, which now seems like a much better deal. Psychologists call this the decoy effect. It occurs because people often judge value not in absolute terms but by comparing the options in front of them. An option that is clearly worse than another in almost every way makes the better option look especially attractive. Businesses use the effect in many areas, from magazine subscriptions to restaurant menus. Researchers note, however, that the decoy effect is not equally strong in every situation. When people have clear preferences, or a great deal of knowledge about a product, they are less likely to be influenced by the way the options are presented."
-        ]
-      ],
-      "qs": [
-        {
-          "q": "Why might adding a medium coffee increase sales of large coffees?",
-          "qtr": "Mサイズのコーヒーを加えると、なぜLサイズの売り上げが増える可能性があるのか。",
-          "c": [
-            "It makes the large size seem like better value by comparison.",
-            "Customers generally prefer to choose the option in the middle.",
-            "The new medium size costs more than the large size does.",
-            "Customers who try the medium size later buy larger ones."
-          ],
-          "exp": "人は価値を絶対的にではなく、目の前の選択肢を比べて判断するので、Mサイズ（4ドル80セント）があるとLサイズ（5ドル）がずっとお得に見える、と述べている。Mサイズを買う人は少ないと言っているので、真ん中を選びたがるは誤り。Mサイズは4ドル80セントでLサイズより安い。あとで大きいサイズを買うという話はない。"
-        },
-        {
-          "q": "What do researchers say about the decoy effect?",
-          "qtr": "研究者は、おとり効果についてどう述べているか。",
-          "c": [
-            "It has less influence on people who know a lot about a product.",
-            "It works for food and drink but not for magazine subscriptions.",
-            "It is strongest when customers already have firm preferences.",
-            "Most businesses have stopped using it because it rarely works."
-          ],
-          "exp": "好みがはっきりしている人や、商品についてよく知っている人は、選択肢の示し方に左右されにくいと述べている。雑誌の定期購読でも使われていると言っているので2つめは誤り。好みがはっきりしていると影響を受けにくいので3つめは逆。企業がやめたという話はない。"
-        }
-      ],
-      "tr": "（題：誰も欲しがらない選択肢の力）\nSサイズのコーヒーを3ドル、Lサイズを5ドルで売っているカフェを想像してほしい。多くの客はSサイズを選ぶだろう。では、このカフェが4ドル80セントのMサイズを加えたとしよう。Mサイズを買う人はほとんどいないだろうが、それがあることで、より多くの客がLサイズを選ぶかもしれない。Lサイズが今やずっとお得に見えるからだ。心理学者はこれを「おとり効果」と呼ぶ。これが起きるのは、人が価値を絶対的な基準ではなく、目の前の選択肢を比べることで判断することが多いからだ。ほとんどあらゆる点で別の選択肢より明らかに劣る選択肢があると、優れたほうがとりわけ魅力的に見える。企業はこの効果を、雑誌の定期購読からレストランのメニューまで、さまざまな分野で利用している。しかし研究者によれば、おとり効果はどんな状況でも同じように強いわけではない。好みがはっきりしている人や、商品について多くの知識を持っている人は、選択肢の示し方に左右されにくいのである。"
-    },
-    {
-      "id": "p1-l-013",
-      "part": 3,
-      "situation": "You were booked on Flight 382, and you checked a suitcase. You need somewhere to stay tonight.",
-      "situationTr": "あなたは382便を予約しており、スーツケースを預けた。今夜泊まる場所が必要だ。",
-      "lines": [
-        [
-          "N",
-          "Attention, passengers on Flight 382 to Milford. We regret to inform you that this flight has been canceled due to a mechanical problem. All passengers will be rebooked on the first available flight tomorrow morning, departing at seven fifteen. You do not need to visit the service desk to confirm your new booking. Updated boarding passes will be sent to the e-mail address on your reservation. Passengers who checked bags will not be able to collect them tonight, as your luggage will be transferred automatically to tomorrow's flight. If you require hotel accommodation, please bring your original boarding pass to the airline counter near Gate 12, where staff will issue a voucher for a nearby hotel. Meal vouchers are also available at the same counter. We apologize for the inconvenience."
-        ]
-      ],
-      "qs": [
-        {
-          "q": "What should you do?",
-          "qtr": "あなたはどうすべきか。",
-          "c": [
-            "Take your boarding pass to the counter near Gate 12.",
-            "Go to the service desk to confirm your new booking.",
-            "Pick up your suitcase from the baggage claim area.",
-            "Check your e-mail inbox for a hotel voucher."
-          ],
-          "exp": "ホテルが必要な人は、元の搭乗券を12番ゲート近くの航空会社カウンターに持って行けば、近くのホテルの宿泊券がもらえる。新しい予約の確認にサービスデスクへ行く必要はないと言っている。預けた荷物は今夜受け取れず、翌日の便に自動で移される。メールで届くのは新しい搭乗券で、宿泊券ではない。"
-        }
-      ],
-      "tr": "ミルフォード行き382便にご搭乗のお客様にお知らせします。残念ながら、この便は機材の不具合のため欠航となりました。お客様は全員、明朝7時15分発の、空席のある最も早い便に振り替えとなります。新しい予約の確認のためにサービスデスクへお越しいただく必要はありません。新しい搭乗券は、ご予約時のメールアドレスにお送りします。お荷物を預けられたお客様は、今夜お荷物を受け取ることはできません。お荷物は明日の便に自動的に移されます。ホテルが必要なお客様は、元の搭乗券を12番ゲート近くの航空会社カウンターにお持ちください。係員が近くのホテルの宿泊券をお渡しします。同じカウンターで食事券もお受け取りいただけます。ご迷惑をおかけして申し訳ございません。"
-    },
-    {
-      "id": "p1-l-014",
-      "part": 3,
-      "situation": "You ordered a sofa from a furniture store. You will be away on business from Monday to Wednesday next week, and you do not have a large vehicle.",
-      "situationTr": "あなたは家具店にソファーを注文した。来週の月曜日から水曜日まで出張で留守にし、大きな車は持っていない。",
-      "lines": [
-        [
-          "N",
-          "Hello, this is Grant from Westbrook Furniture calling about your sofa order. I'm happy to say it has arrived at our warehouse earlier than expected. We can deliver it next Tuesday or Thursday, between nine and noon. If neither of those days works for you, we can keep it in storage free of charge for up to two weeks, after which a daily fee applies. You can also pick it up yourself from the warehouse on any weekday, but please note that you'll need a vehicle large enough to carry it, and our staff can only help with loading. To book a delivery, please reply through the link in the text message we've sent you rather than calling the store, as our phone lines are busy this week. Thank you."
-        ]
-      ],
-      "qs": [
-        {
-          "q": "What should you do?",
-          "qtr": "あなたはどうすべきか。",
-          "c": [
-            "Use the link in the text message to choose Thursday.",
-            "Call the store to arrange a delivery for Tuesday.",
-            "Collect the sofa from the warehouse on Monday.",
-            "Reply to the text message to request Saturday."
-          ],
-          "exp": "配達は来週の火曜か木曜。火曜は出張中なので木曜を選ぶ。予約は電話ではなく、送られたメッセージのリンクから行うよう言っている。電話で火曜を頼むのは日も方法も誤り。倉庫へ取りに行くには大きな車が必要で、月曜は出張中でもある。土曜の配達は選択肢にない。"
-        }
-      ],
-      "tr": "もしもし、ウェストブルック家具のグラントです。ソファーのご注文の件でお電話しました。うれしいことに、予定より早く当社の倉庫に届きました。来週の火曜日か木曜日の9時から12時のあいだにお届けできます。どちらの日もご都合が悪い場合は、2週間まで無料で保管いたします。それ以降は1日ごとに料金がかかります。平日ならいつでも倉庫でご自身で受け取ることもできますが、運べるだけの大きさの車が必要で、当社の係員がお手伝いできるのは積み込みだけですのでご注意ください。配達のご予約は、今週は電話が混み合っておりますので、店にお電話いただくのではなく、先ほどお送りしたメッセージのリンクからご返信ください。よろしくお願いいたします。"
-    },
-    {
-      "id": "p1-l-015",
-      "part": 3,
-      "situation": "You are a university student who wants to join the exchange program and receive a scholarship. You have not taken an English test yet. Today is January 20.",
-      "situationTr": "あなたは交換留学プログラムに参加し、奨学金も受けたいと考えている大学生だ。英語の試験はまだ受けていない。今日は1月20日だ。",
-      "lines": [
-        [
-          "N",
-          "Welcome to this information session on our exchange program. Before I go into the details, let me explain the application process. Applications for next year open on March first and close on April fifteenth. All applicants must submit an English test score. If you haven't taken a test yet, please note that results usually take about four weeks to arrive, so we strongly recommend registering for a test date before the end of February. You'll also need a letter of recommendation from your academic adviser. Advisers are very busy in spring, so please request your letter at least a month in advance. Finally, students hoping to receive a scholarship must attend an interview in May, but you'll sign up for that after submitting your application. Any questions so far?"
-        ]
-      ],
-      "qs": [
-        {
-          "q": "What should you do first?",
-          "qtr": "あなたはまず何をすべきか。",
-          "c": [
-            "Sign up to take an English test by the end of February.",
-            "Book an interview for the scholarship in May.",
-            "Submit your application form on January 20.",
-            "Ask your adviser for a letter after April fifteenth."
-          ],
-          "exp": "英語の試験の結果は届くまで約4週間かかるので、2月末までに受験日を申し込むよう強く勧めている。まだ受けていないあなたがまずすべきことはこれ。奨学金の面接は出願したあとに申し込む。出願の受付は3月1日からなので、1月20日には出せない。推薦状は締め切り（4月15日）の少なくとも1か月前に頼む必要があり、4月15日より後では遅い。"
-        }
-      ],
-      "tr": "交換留学プログラムの説明会へようこそ。詳しいお話に入る前に、出願の手続きについて説明します。来年度の出願受付は3月1日に始まり、4月15日に締め切ります。出願者は全員、英語の試験の成績を提出しなければなりません。まだ試験を受けていない人は、結果が届くまでふつう4週間ほどかかることに注意してください。ですから、2月末までに受験日を申し込むことを強くお勧めします。また、指導教員からの推薦状も必要です。指導教員は春はとても忙しいので、少なくとも1か月前には推薦状を依頼してください。最後に、奨学金を希望する学生は5月の面接に出席しなければなりませんが、面接の申し込みは出願したあとに行います。ここまでで何か質問はありますか。"
-    },
-    {
-      "id": "p1-l-016",
-      "part": 3,
-      "situation": "You are at Lakeview Mall with your baby in a stroller. You are a member of the mall's rewards program and want the biggest discount on running shoes on the second floor.",
-      "situationTr": "あなたは赤ちゃんをベビーカーに乗せてレイクビュー・モールに来ている。モールのポイント会員で、2階のランニングシューズをいちばん安く買いたい。",
-      "lines": [
-        [
-          "N",
-          "Good afternoon, shoppers, and thank you for visiting Lakeview Mall. Today is the last day of our winter sale. All sportswear and footwear on the second floor is thirty percent off, and members of our rewards program can receive an additional ten percent off footwear by showing their membership app at the checkout. Please note that the discount coupons printed in last month's newsletter can no longer be used. Also, due to maintenance work, the elevator in the east wing is out of service this afternoon. Shoppers with strollers or wheelchairs are asked to use the elevator next to the food court instead. Free parking is available for up to three hours for customers who spend more than fifty dollars. Simply have your parking ticket stamped at any information desk."
-        ]
-      ],
-      "qs": [
-        {
-          "q": "What should you do?",
-          "qtr": "あなたはどうすべきか。",
-          "c": [
-            "Use the food court elevator and show your app when paying.",
-            "Use the east wing elevator and show your app when paying.",
-            "Use the food court elevator and hand over a newsletter coupon.",
-            "Go to an information desk to get your membership card stamped."
-          ],
-          "exp": "ベビーカーの人はフードコート横のエレベーターを使うよう案内している。2階の靴は30％引きで、会員はレジで会員アプリを見せるとさらに10％引きになる。東棟のエレベーターは今日の午後は止まっている。先月の会報のクーポンはもう使えない。インフォメーションでスタンプを押すのは駐車券で、割引とは関係ない。"
-        }
-      ],
-      "tr": "ご来店の皆さま、こんにちは。レイクビュー・モールにお越しいただきありがとうございます。本日は冬のセールの最終日です。2階のスポーツウェアと靴はすべて30％引き、さらにポイント会員の方は、レジで会員アプリをご提示いただくと、靴がさらに10％引きになります。なお、先月の会報に印刷された割引クーポンはもうご利用いただけませんのでご注意ください。また、点検作業のため、本日午後は東棟のエレベーターが停止しております。ベビーカーや車いすをご利用の方は、代わりにフードコート横のエレベーターをご利用ください。50ドルを超えてお買い物いただいたお客様は、3時間まで駐車料金が無料になります。お近くのインフォメーションデスクで駐車券にスタンプを押してもらってください。"
+     "q": "What will the man probably do next?",
+     "qtr": "男性はおそらく次に何をするか。",
+     "c": [
+      "Phone the manager at the regional office.",
+      "Send another e-mail to the regional office.",
+      "Finish the slides without the sales figures.",
+      "Contact Ms. Hollis when lunch is over."
+     ],
+     "exp": "女性が「ホリスさんは電話だと返事が早い」「今日は早退するので今かけたほうがいい」と言い、男性は I'll do that right away（すぐそうする）と答えている。メールはすでに送ったが返事がないので、もう一度メールするは違う。昼食後に電話するつもりだったが、女性の助言で今かけることにしたので、昼食後に連絡するも誤り。"
     }
-  ]
+   ],
+   "tr": "女性：ダニエル、木曜日の顧客向けプレゼンのスライドはできている？\n男性：だいたいね。まだ地方支社から最新の売上の数字が届いていないんだ。昨日送るって約束してくれたんだけど。\n女性：ぎりぎりね。催促はした？\n男性：今朝メールを送ったけど、まだ誰からも返事がないんだ。\n女性：向こうの責任者のホリスさんは、電話だとたいてい返事が早いわよ。あそこではメールは埋もれがちなの。\n男性：なるほど。昼食のあとで電話してみるよ。\n女性：実は、彼女は今日、歯医者の予約で早く帰るの。私なら今かけるわ。\n男性：ああ、教えてくれてありがとう。すぐにそうするよ。"
+  },
+  {
+   "id": "p1-l-002",
+   "part": 1,
+   "lines": [
+    [
+     "M",
+     "Emma, did you see the letter from the swimming club? They're raising the monthly fee again."
+    ],
+    [
+     "W",
+     "I did. That's the second increase this year. Is Ryan even enjoying it anymore?"
+    ],
+    [
+     "M",
+     "He says he is, but he's always complaining about the early Saturday practices."
+    ],
+    [
+     "W",
+     "Well, the community center runs a swimming program too. It's cheaper, and the classes are on weekday evenings."
+    ],
+    [
+     "M",
+     "But all his friends are at the club. He might not want to switch."
+    ],
+    [
+     "W",
+     "Why don't we take him to watch a class at the community center? Then he can decide for himself."
+    ],
+    [
+     "M",
+     "That seems fair. I'll check their schedule tonight."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What does the woman suggest they do?",
+     "qtr": "女性は何をしようと提案しているか。",
+     "c": [
+      "Let their son observe a different swimming program.",
+      "Ask the swimming club to lower its monthly fee.",
+      "Find their son a different sport to try instead.",
+      "Tell their son that he has to stay at the club."
+     ],
+     "exp": "女性は Why don't we take him to watch a class at the community center?（公民館の教室を見学に連れて行こう）と提案し、本人に決めさせようと言っている。クラブに値下げを頼む話はない。水泳をやめて別のスポーツを、という話もない。クラブに残らせるとは言っておらず、本人に選ばせる考えなので最後の選択肢も誤り。"
+    }
+   ],
+   "tr": "男性：エマ、スイミングクラブからの手紙を見た？また月謝が上がるんだって。\n女性：見たわ。今年2回目の値上げね。ライアンはそもそも、まだ楽しんでいるの？\n男性：楽しいとは言っているけど、土曜の朝早い練習のことをいつも文句言っているよ。\n女性：そういえば、公民館でも水泳教室をやっているわ。そっちのほうが安いし、教室は平日の夕方よ。\n男性：でも友だちはみんなクラブにいるからね。移りたがらないかもしれない。\n女性：公民館の教室を見学に連れて行ってみない？そうすれば本人が自分で決められるわ。\n男性：それなら公平だね。今夜、そこの時間割を調べてみるよ。"
+  },
+  {
+   "id": "p1-l-003",
+   "part": 1,
+   "lines": [
+    [
+     "W",
+     "Good afternoon. How can I help you?"
+    ],
+    [
+     "M",
+     "Hi. I bought this coffee maker here three weeks ago, and it's already stopped heating properly. I'd like a refund."
+    ],
+    [
+     "W",
+     "I'm sorry to hear that. Do you have the receipt?"
+    ],
+    [
+     "M",
+     "Yes, here it is."
+    ],
+    [
+     "W",
+     "Thank you. Unfortunately, our refund period is only fourteen days. But it's still under the manufacturer's warranty, so we can send it away to be repaired free of charge."
+    ],
+    [
+     "M",
+     "How long would that take? I make coffee every morning."
+    ],
+    [
+     "W",
+     "Usually about ten days. Alternatively, you could exchange it for a different model and just pay the difference."
+    ],
+    [
+     "M",
+     "Hmm. I'll go with the exchange, then. The one on that shelf looks good."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What will the man probably do?",
+     "qtr": "男性はおそらくどうするか。",
+     "c": [
+      "Trade his coffee maker for another model.",
+      "Have his coffee maker repaired at no cost.",
+      "Get his money back for the coffee maker.",
+      "Contact the manufacturer about the warranty."
+     ],
+     "exp": "店員が無料修理（約10日）と、差額を払って別の機種に交換する方法を示し、男性は I'll go with the exchange（交換にする）と答えている。毎朝コーヒーを飲むので10日待つ修理は選んでいない。返金期間は14日で、買ってから3週間たっているので返金は受けられない。メーカーに連絡するという話はない。"
+    }
+   ],
+   "tr": "女性：こんにちは。ご用件をうかがいます。\n男性：こんにちは。3週間前にここでこのコーヒーメーカーを買ったんですが、もうちゃんと温まらなくなってしまって。返金してほしいんです。\n女性：それは申し訳ありません。レシートはお持ちですか。\n男性：はい、これです。\n女性：ありがとうございます。あいにく、返金の期間は14日間だけなんです。ですが、まだメーカーの保証期間内ですので、無料で修理に出すことができます。\n男性：どれくらいかかりますか。毎朝コーヒーをいれるんですが。\n女性：ふつうは10日ほどです。あるいは、差額をお支払いいただいて別の機種と交換することもできます。\n男性：うーん。では交換にします。あの棚のものがよさそうですね。"
+  },
+  {
+   "id": "p1-l-004",
+   "part": 1,
+   "lines": [
+    [
+     "M",
+     "Professor Lang, do you have a minute? It's about the research paper that's due on Friday."
+    ],
+    [
+     "W",
+     "Of course, Mark. What's the problem?"
+    ],
+    [
+     "M",
+     "I've been sick for most of the week, and I've only written about half of it. Would it be possible to get an extension?"
+    ],
+    [
+     "W",
+     "I can give you until next Wednesday, but I'll need a note from the health center confirming that you were ill."
+    ],
+    [
+     "M",
+     "I didn't actually see a doctor. I just stayed in bed."
+    ],
+    [
+     "W",
+     "Then I'm afraid I can't make an exception. What I can do is let you hand in what you have on Friday and add the rest by Monday, with a small deduction."
+    ],
+    [
+     "M",
+     "All right. That's better than nothing. Thank you."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What does the professor offer to do?",
+     "qtr": "教授は何をすると申し出ているか。",
+     "c": [
+      "Accept the rest of the paper later for a slightly lower score.",
+      "Let the student submit the paper next Wednesday with no conditions.",
+      "Excuse the student from writing the paper for the course.",
+      "Make an appointment for the student at the health center."
+     ],
+     "exp": "教授は、金曜日にできている分を出し、残りを月曜日までに足せば少しの減点で受け付けると言っている。水曜日までの延長には保健センターの証明が必要で、学生は医者にかかっていないので条件なしでは認められない。レポートを免除する話はなく、保健センターの予約を取る話もない。"
+    }
+   ],
+   "tr": "男性：ラング先生、少しよろしいですか。金曜日が締め切りの研究レポートのことなんです。\n女性：もちろんよ、マーク。どうしたの？\n男性：今週はほとんど具合が悪くて、半分くらいしか書けていないんです。締め切りを延ばしていただくことはできますか。\n女性：来週の水曜日までは延ばせるけれど、病気だったことを証明する保健センターの書類が必要よ。\n男性：実は医者にはかかっていないんです。ただ寝ていただけで。\n女性：それなら、残念だけど例外は認められないわ。できるのは、金曜日に今ある分を出して、残りを月曜日までに付け足すことね。少し減点はするけれど。\n男性：わかりました。何もないよりはいいです。ありがとうございます。"
+  },
+  {
+   "id": "p1-l-005",
+   "part": 1,
+   "lines": [
+    [
+     "W",
+     "Are you still planning to drive to the mountains this weekend?"
+    ],
+    [
+     "M",
+     "I was, but I've decided to take the train instead."
+    ],
+    [
+     "W",
+     "Really? I thought you said the train was too expensive."
+    ],
+    [
+     "M",
+     "It is a bit more, but I just found out that the main highway will be partly closed for repairs. The detour could add three hours."
+    ],
+    [
+     "W",
+     "Ouch. Does the train go all the way to the lodge?"
+    ],
+    [
+     "M",
+     "Not quite. But there's a shuttle bus from the station, and the lodge runs it for free."
+    ],
+    [
+     "W",
+     "Sounds like a better plan anyway. You can relax instead of concentrating on the road."
+    ],
+    [
+     "M",
+     "Exactly. I might even get some reading done."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "Why did the man decide to take the train?",
+     "qtr": "男性はなぜ電車で行くことにしたのか。",
+     "c": [
+      "Road work would make the drive much longer.",
+      "The train fare has recently been reduced.",
+      "The lodge does not have parking for guests.",
+      "His car needs to be repaired before the trip."
+     ],
+     "exp": "男性は、幹線道路が工事で一部通行止めになり、迂回すると3時間余計にかかると知ったと言っている。電車は少し高いと認めているので、運賃が下がったは誤り。宿の駐車場の話はなく、宿は駅からの無料送迎バスを出しているだけ。修理が必要なのは道路で、男性の車ではない。"
+    }
+   ],
+   "tr": "女性：今週末、まだ山まで車で行くつもり？\n男性：そのつもりだったけど、代わりに電車で行くことにしたんだ。\n女性：本当？電車は高すぎるって言っていなかった？\n男性：少し高いけど、幹線道路が工事で一部通行止めになるってわかったんだ。迂回したら3時間余計にかかるかもしれない。\n女性：それはきついわね。電車でロッジまで行けるの？\n男性：そこまでは行かないんだ。でも駅からシャトルバスがあって、ロッジが無料で出しているんだよ。\n女性：どのみち、そっちのほうがいい計画みたいね。運転に集中しないで、くつろげるもの。\n男性：そのとおり。本も読めるかもしれないね。"
+  },
+  {
+   "id": "p1-l-006",
+   "part": 1,
+   "lines": [
+    [
+     "M",
+     "Hello, Riverside Apartments management office."
+    ],
+    [
+     "W",
+     "Hi, this is Sandra Moore in unit 402. I'm calling about the construction work on the floor above me."
+    ],
+    [
+     "M",
+     "Yes, the renovation of unit 502. Is there a problem?"
+    ],
+    [
+     "W",
+     "The notice said work would only happen between ten and four, but they started drilling at seven-thirty this morning."
+    ],
+    [
+     "M",
+     "I'm very sorry about that. The contractor must have misunderstood the schedule. I'll speak to them right away."
+    ],
+    [
+     "W",
+     "Thank you. I work night shifts, so I really need to sleep in the morning."
+    ],
+    [
+     "M",
+     "I understand. I'll also ask them to give you a list of the days when the noisiest work is planned."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What is the woman's problem?",
+     "qtr": "女性の困りごとは何か。",
+     "c": [
+      "Workers started making noise earlier than they were allowed to.",
+      "The renovation of her own apartment is behind schedule.",
+      "She was not informed about the construction in advance.",
+      "Her night shifts at work have been changed to mornings."
+     ],
+     "exp": "女性は、通知では工事は10時から4時までのはずなのに、今朝7時半にドリルを使い始めたと苦情を言っている。改装しているのは上の階の502号室で、女性の部屋ではない。通知は受け取っているので、事前に知らされなかったも誤り。女性は今も夜勤なので、朝の勤務に変わったも誤り。"
+    }
+   ],
+   "tr": "男性：はい、リバーサイド・アパート管理事務所です。\n女性：もしもし、402号室のサンドラ・ムーアです。上の階の工事のことでお電話しました。\n男性：はい、502号室の改装ですね。何か問題がありましたか。\n女性：通知には、工事は10時から4時のあいだだけだと書いてあったのに、今朝7時半にドリルを使い始めたんです。\n男性：それは大変申し訳ありません。業者が予定を勘違いしたのでしょう。すぐに話をします。\n女性：ありがとうございます。夜勤をしているので、朝はどうしても眠らないといけないんです。\n男性：わかりました。いちばん音の大きい作業を予定している日の一覧をお渡しするよう、業者に頼んでおきます。"
+  },
+  {
+   "id": "p1-l-007",
+   "part": 1,
+   "lines": [
+    [
+     "W",
+     "So, Mr. Hamlin, your blood test results have come back. Your cholesterol is a little higher than I'd like it to be."
+    ],
+    [
+     "M",
+     "Oh dear. Will I need to take medication?"
+    ],
+    [
+     "W",
+     "Not at this stage. I'd prefer to see whether changes to your diet and exercise make a difference first."
+    ],
+    [
+     "M",
+     "I already walk to the station every day. Isn't that enough?"
+    ],
+    [
+     "W",
+     "It's a good start, but I'd recommend at least thirty minutes of more vigorous exercise on most days. And try to cut down on fried food."
+    ],
+    [
+     "M",
+     "I can probably manage that. When should I come back?"
+    ],
+    [
+     "W",
+     "Let's do another test in three months and decide then."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What does the doctor recommend?",
+     "qtr": "医師は何を勧めているか。",
+     "c": [
+      "Making changes to his habits before trying medicine.",
+      "Starting medicine for his cholesterol immediately.",
+      "Walking to the station rather than taking the bus.",
+      "Having another blood test in the next few weeks."
+     ],
+     "exp": "医師は「今の段階では薬はいらない。まず食事と運動を変えて効果を見たい」と言い、激しめの運動と揚げ物を減らすことを勧めている。すぐに薬を始めるは逆。駅まではすでに歩いているので、それを勧めているわけではない。次の検査は3か月後なので、数週間以内は誤り。"
+    }
+   ],
+   "tr": "女性：さて、ハムリンさん、血液検査の結果が出ました。コレステロールが、望ましい値より少し高いですね。\n男性：困ったな。薬を飲まないといけませんか。\n女性：今の段階では必要ありません。まずは食事と運動を変えて、効果があるかどうか見てみたいと思います。\n男性：毎日、駅まで歩いていますよ。それでは足りませんか。\n女性：よいスタートですが、ほとんど毎日、少なくとも30分はもっと強めの運動をすることをお勧めします。それから、揚げ物を減らすようにしてください。\n男性：たぶんできると思います。次はいつ来ればいいですか。\n女性：3か月後にもう一度検査をして、そのときに決めましょう。"
+  },
+  {
+   "id": "p1-l-008",
+   "part": 1,
+   "lines": [
+    [
+     "M",
+     "Julia, the team-building day is next month. Have you booked a venue yet?"
+    ],
+    [
+     "W",
+     "I was going to reserve the conference hall at the Grand Hotel, but it's fully booked on the date we chose."
+    ],
+    [
+     "M",
+     "Can we change the date?"
+    ],
+    [
+     "W",
+     "Not easily. The managers from overseas are only here that week."
+    ],
+    [
+     "M",
+     "What about holding it outdoors? There's that park with the big picnic area by the river."
+    ],
+    [
+     "W",
+     "I thought about that, but the weather in early spring is so unpredictable."
+    ],
+    [
+     "M",
+     "True. How about the community hall near the office, then? It's plain, but it's big enough."
+    ],
+    [
+     "W",
+     "It's worth a try. I'll call them this afternoon."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What will the woman do this afternoon?",
+     "qtr": "女性は今日の午後、何をするか。",
+     "c": [
+      "Find out whether a hall close to the office is free.",
+      "Reserve the picnic area in the park by the river.",
+      "Ask the overseas managers to change their travel plans.",
+      "Put the team on a waiting list at the Grand Hotel."
+     ],
+     "exp": "男性が会社の近くの公民館を提案し、女性は「試してみる価値はある。今日の午後に電話する」と答えている。川沿いの公園は早春の天気が読めないので見送った。海外の管理職はその週しか来られないので日程は変えられない。ホテルのキャンセル待ちの話はない。"
+    }
+   ],
+   "tr": "男性：ジュリア、チームづくりの研修日は来月だよね。もう会場は予約した？\n女性：グランドホテルの会議場を予約するつもりだったんだけど、決めた日はもう満室なの。\n男性：日付は変えられる？\n女性：簡単にはいかないわ。海外の管理職の人たちがその週しかこちらにいないのよ。\n男性：屋外でやるのはどう？川沿いに大きなピクニック場のある公園があるよね。\n女性：それも考えたけど、早春の天気は本当に読めないから。\n男性：たしかに。じゃあ、会社の近くの公民館はどうかな。飾り気はないけど、広さは十分だよ。\n女性：試してみる価値はあるわね。今日の午後に電話してみるわ。"
+  },
+  {
+   "id": "p1-l-009",
+   "part": 2,
+   "title": "Songs That Won't Go Away",
+   "lines": [
+    [
+     "N",
+     "Most people have had the experience of a short piece of music repeating in their mind for hours. Psychologists call these involuntary musical memories \"earworms,\" and surveys suggest that the great majority of people experience them at least occasionally. Earworms tend to involve songs with simple, repetitive melodies, and they are often triggered by hearing the song recently, though a word or situation linked to it can also bring it back. Interestingly, the part that repeats is usually just a brief fragment rather than the whole song. Some researchers believe that the brain keeps replaying the fragment because it feels unfinished, much as people tend to remember interrupted tasks better than completed ones. As for getting rid of an earworm, deliberately trying not to think about the song often makes things worse. Instead, some experts suggest focusing on an activity that requires moderate concentration, such as solving a word puzzle. Tasks that are too easy leave room for the music, while very difficult ones may simply cause frustration."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What is one explanation some researchers give for earworms?",
+     "qtr": "一部の研究者が挙げている、イヤーワームの説明の一つは何か。",
+     "c": [
+      "The brain may treat the repeated part as something incomplete.",
+      "People remember whole songs better than short fragments of them.",
+      "Songs with complex melodies are harder for the brain to forget.",
+      "The brain repeats music in order to reduce feelings of frustration."
+     ],
+     "exp": "脳がその断片を「終わっていない」と感じるので再生し続けるのだと考える研究者がいる、と述べている。くり返されるのはふつう曲全体ではなく短い断片なので、2つめは逆。イヤーワームになりやすいのは単純でくり返しの多いメロディーなので、複雑なメロディーは誤り。いら立ちは難しすぎる作業の話で、音楽がくり返す理由ではない。"
+    },
+    {
+     "q": "What do some experts suggest for stopping an earworm?",
+     "qtr": "一部の専門家は、イヤーワームを止めるために何を勧めているか。",
+     "c": [
+      "Doing something that demands a reasonable amount of attention.",
+      "Making a strong effort to push the song out of one's mind.",
+      "Choosing an extremely difficult task to occupy the mind fully.",
+      "Avoiding any words or situations that are connected to the song."
+     ],
+     "exp": "ある程度の集中が必要な作業、たとえば言葉のパズルに取り組むことを勧めている。考えないようにすると逆に悪化することが多いので、2つめは誤り。とても難しい作業はいら立つだけだと述べているので、3つめも誤り。関連する言葉や状況を避ける、という助言はしていない。"
+    }
+   ],
+   "tr": "（題：頭から離れない歌）\nほとんどの人は、短い音楽の一節が何時間も頭の中でくり返される経験をしたことがある。心理学者は、こうした意図しない音楽の記憶を「イヤーワーム」と呼び、調査によると、大多数の人が少なくともときどきは経験しているという。イヤーワームは、単純でくり返しの多いメロディーの曲で起きやすく、最近その曲を聞いたことがきっかけになることが多いが、曲と結びついた言葉や状況がよみがえらせることもある。おもしろいことに、くり返されるのはふつう曲全体ではなく、短い断片だけだ。人は完了した作業より中断された作業をよく覚えている傾向があるが、それと同じように、脳はその断片を終わっていないと感じるので再生し続けるのだと考える研究者もいる。イヤーワームを追い払うには、その曲のことを考えないように努めると、かえって悪化することが多い。その代わりに、言葉のパズルを解くような、ほどほどの集中を要する作業に打ち込むことを勧める専門家もいる。簡単すぎる作業では音楽が入りこむ余地が残り、一方で難しすぎる作業はいら立ちを招くだけかもしれないからだ。"
+  },
+  {
+   "id": "p1-l-010",
+   "part": 2,
+   "title": "Tall Buildings Made of Wood",
+   "lines": [
+    [
+     "N",
+     "For more than a century, tall buildings have been constructed mainly from steel and concrete. Recently, however, architects in several countries have begun designing high-rise buildings using a material called cross-laminated timber. It is made by gluing together layers of wooden boards, with each layer placed at a right angle to the one below it, which makes the panels remarkably strong and stable. Supporters argue that such buildings could help reduce the environmental impact of construction, since producing steel and concrete releases large amounts of carbon dioxide, while trees absorb carbon as they grow. The most common concern about wooden buildings is fire. Engineers explain, however, that thick timber panels behave differently from thin pieces of wood. When exposed to flames, their outer layer turns to charcoal, which slows the spread of heat to the inside. Even so, building regulations in many places still limit the height of wooden structures, and designers often need to carry out extensive testing before their plans are approved."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What is one reason cross-laminated timber is strong?",
+     "qtr": "直交集成板が丈夫な理由の一つは何か。",
+     "c": [
+      "Its layers of boards are arranged in different directions.",
+      "Its wooden boards are covered with thin sheets of steel.",
+      "It is made only from trees that have grown very slowly.",
+      "Each panel is heated until its surface becomes charcoal."
+     ],
+     "exp": "板を重ねるとき、各層を下の層と直角に置くので、パネルがとても丈夫で安定すると述べている。鋼で覆う、成長の遅い木だけを使う、という話はない。表面が炭になるのは火にさらされたときのことで、作り方の説明ではない。"
+    },
+    {
+     "q": "What does the speaker say about wooden buildings and fire?",
+     "qtr": "話し手は、木造の建物と火事についてどう述べているか。",
+     "c": [
+      "Thick wooden panels can help protect their interior when they burn.",
+      "Wooden buildings no longer need to be tested before being approved.",
+      "Rules limiting the height of wooden buildings have been removed.",
+      "Wooden buildings are only allowed in areas where fires are rare."
+     ],
+     "exp": "厚い木のパネルは炎にさらされると外側が炭になり、内側に熱が伝わるのを遅らせると述べている。今も承認の前に大がかりな試験が必要なことが多いので、2つめは誤り。高さを制限する規則は多くの場所で残っているので、3つめも誤り。火事の少ない地域に限られるという話はない。"
+    }
+   ],
+   "tr": "（題：木でできた高層ビル）\n100年以上にわたり、高い建物は主に鋼とコンクリートで建てられてきた。しかし最近、いくつかの国の建築家が、直交集成板（CLT）と呼ばれる材料を使って高層建築を設計し始めている。これは木の板を何層も接着して作るもので、各層を下の層と直角になるように置くため、パネルは非常に丈夫で安定したものになる。支持者は、こうした建物は建設が環境に与える影響を減らすのに役立つと主張する。鋼やコンクリートの生産では大量の二酸化炭素が出る一方、樹木は育つあいだに炭素を吸収するからだ。木造の建物について最もよく聞かれる懸念は火事である。しかし技術者によれば、厚い木のパネルは薄い木材とは違うふるまいをする。炎にさらされると外側の層が炭になり、それが内部へ熱が広がるのを遅らせるのだ。それでも、多くの地域では建築規制によって木造建築の高さが今も制限されており、設計者は計画が承認される前に大がかりな試験を行う必要があることが多い。"
+  },
+  {
+   "id": "p1-l-011",
+   "part": 2,
+   "title": "The Disappearing Lighthouse Keeper",
+   "lines": [
+    [
+     "N",
+     "For centuries, lighthouses depended on keepers who lived on site, often in remote and isolated locations. Their duties went far beyond simply switching on a light. Before electricity, keepers had to trim wicks, refill fuel, and clean the large glass lenses so that the beam could be seen from far out at sea. In many lighthouses, they also had to wind the clockwork machinery that made the light rotate, sometimes several times each night. Keepers also kept careful records of the weather and of passing ships, and in some cases they helped rescue sailors whose boats had been wrecked nearby. During the twentieth century, however, electric lamps, automatic timers, and remote monitoring gradually made resident keepers unnecessary, and in many countries the profession had almost disappeared by the end of the century. Today, a number of former keepers' homes have been turned into museums or holiday accommodation, allowing visitors to experience something of the keepers' lonely way of life."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What is one thing lighthouse keepers used to do?",
+     "qtr": "灯台守がかつてしていたことの一つは何か。",
+     "c": [
+      "They kept written accounts of the weather and nearby vessels.",
+      "They built new lighthouses in remote and isolated places.",
+      "They designed the glass lenses used in lighthouse lamps.",
+      "They taught sailors how to steer their boats in bad weather."
+     ],
+     "exp": "灯台守は天候や通過する船を注意深く記録していたと述べている。灯台を建てる、レンズを設計する、という話はなく、レンズは掃除していただけ。船乗りについては、難破した人の救助を手伝ったとあるだけで、操船を教えたとは言っていない。"
+    },
+    {
+     "q": "What happened to many lighthouses in the twentieth century?",
+     "qtr": "20世紀に多くの灯台はどうなったか。",
+     "c": [
+      "New technology let them operate without anyone living there.",
+      "They were closed because ships no longer needed their lights.",
+      "Their keepers turned them into museums for local visitors.",
+      "Their keepers were trained to repair the electric equipment."
+     ],
+     "exp": "電灯、自動タイマー、遠隔監視によって住み込みの灯台守がしだいに不要になったと述べている。灯台が不要になって閉鎖されたとは言っていない。博物館になったのは元の灯台守の住まいで、しかも今日の話であり、灯台守が改装したとは言っていない。電気設備の修理の訓練の話もない。"
+    }
+   ],
+   "tr": "（題：消えゆく灯台守）\n何世紀ものあいだ、灯台は、多くの場合は遠く離れた孤立した場所に住み込む灯台守に頼っていた。その仕事は、単に明かりをつけることをはるかに超えていた。電気が来る前、灯台守は芯を切りそろえ、燃料を補給し、光が沖合遠くからも見えるように大きなガラスのレンズを掃除しなければならなかった。多くの灯台では、明かりを回転させるぜんまい仕掛けを巻く必要もあり、それが一晩に何度にもなることがあった。灯台守はまた、天候や通過する船を注意深く記録し、近くで船が難破した船乗りの救助を手伝うこともあった。しかし20世紀のあいだに、電灯、自動タイマー、遠隔監視によって住み込みの灯台守はしだいに不要になり、多くの国では世紀の終わりまでにこの職業はほとんど姿を消した。今日では、灯台守のかつての住まいのいくつかが博物館や休暇用の宿泊施設に改装され、訪れる人々は灯台守の孤独な暮らしの一端を体験できる。"
+  },
+  {
+   "id": "p1-l-012",
+   "part": 2,
+   "title": "The Power of an Unwanted Option",
+   "lines": [
+    [
+     "N",
+     "Imagine a café that sells a small coffee for three dollars and a large one for five. Many customers would choose the small size. Now suppose the café adds a medium size priced at four dollars and eighty cents. Few people will buy the medium coffee, but its presence may cause more customers to choose the large one, which now seems like a much better deal. Psychologists call this the decoy effect. It occurs because people often judge value not in absolute terms but by comparing the options in front of them. An option that is clearly worse than another in almost every way makes the better option look especially attractive. Businesses use the effect in many areas, from magazine subscriptions to restaurant menus. Researchers note, however, that the decoy effect is not equally strong in every situation. When people have clear preferences, or a great deal of knowledge about a product, they are less likely to be influenced by the way the options are presented."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "Why might adding a medium coffee increase sales of large coffees?",
+     "qtr": "Mサイズのコーヒーを加えると、なぜLサイズの売り上げが増える可能性があるのか。",
+     "c": [
+      "It makes the large size seem like better value by comparison.",
+      "Customers generally prefer to choose the option in the middle.",
+      "The new medium size costs more than the large size does.",
+      "Customers who try the medium size later buy larger ones."
+     ],
+     "exp": "人は価値を絶対的にではなく、目の前の選択肢を比べて判断するので、Mサイズ（4ドル80セント）があるとLサイズ（5ドル）がずっとお得に見える、と述べている。Mサイズを買う人は少ないと言っているので、真ん中を選びたがるは誤り。Mサイズは4ドル80セントでLサイズより安い。あとで大きいサイズを買うという話はない。"
+    },
+    {
+     "q": "What do researchers say about the decoy effect?",
+     "qtr": "研究者は、おとり効果についてどう述べているか。",
+     "c": [
+      "It has less influence on people who know a lot about a product.",
+      "It works for food and drink but not for magazine subscriptions.",
+      "It is strongest when customers already have firm preferences.",
+      "Most businesses have stopped using it because it rarely works."
+     ],
+     "exp": "好みがはっきりしている人や、商品についてよく知っている人は、選択肢の示し方に左右されにくいと述べている。雑誌の定期購読でも使われていると言っているので2つめは誤り。好みがはっきりしていると影響を受けにくいので3つめは逆。企業がやめたという話はない。"
+    }
+   ],
+   "tr": "（題：誰も欲しがらない選択肢の力）\nSサイズのコーヒーを3ドル、Lサイズを5ドルで売っているカフェを想像してほしい。多くの客はSサイズを選ぶだろう。では、このカフェが4ドル80セントのMサイズを加えたとしよう。Mサイズを買う人はほとんどいないだろうが、それがあることで、より多くの客がLサイズを選ぶかもしれない。Lサイズが今やずっとお得に見えるからだ。心理学者はこれを「おとり効果」と呼ぶ。これが起きるのは、人が価値を絶対的な基準ではなく、目の前の選択肢を比べることで判断することが多いからだ。ほとんどあらゆる点で別の選択肢より明らかに劣る選択肢があると、優れたほうがとりわけ魅力的に見える。企業はこの効果を、雑誌の定期購読からレストランのメニューまで、さまざまな分野で利用している。しかし研究者によれば、おとり効果はどんな状況でも同じように強いわけではない。好みがはっきりしている人や、商品について多くの知識を持っている人は、選択肢の示し方に左右されにくいのである。"
+  },
+  {
+   "id": "p1-l-013",
+   "part": 3,
+   "situation": "You were booked on Flight 382, and you checked a suitcase. You need somewhere to stay tonight.",
+   "situationTr": "あなたは382便を予約しており、スーツケースを預けた。今夜泊まる場所が必要だ。",
+   "lines": [
+    [
+     "N",
+     "Attention, passengers on Flight 382 to Milford. We regret to inform you that this flight has been canceled due to a mechanical problem. All passengers will be rebooked on the first available flight tomorrow morning, departing at seven fifteen. You do not need to visit the service desk to confirm your new booking. Updated boarding passes will be sent to the e-mail address on your reservation. Passengers who checked bags will not be able to collect them tonight, as your luggage will be transferred automatically to tomorrow's flight. If you require hotel accommodation, please bring your original boarding pass to the airline counter near Gate 12, where staff will issue a voucher for a nearby hotel. Meal vouchers are also available at the same counter. We apologize for the inconvenience."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What should you do?",
+     "qtr": "あなたはどうすべきか。",
+     "c": [
+      "Take your boarding pass to the counter near Gate 12.",
+      "Go to the service desk to confirm your new booking.",
+      "Pick up your suitcase from the baggage claim area.",
+      "Check your e-mail inbox for a hotel voucher."
+     ],
+     "exp": "ホテルが必要な人は、元の搭乗券を12番ゲート近くの航空会社カウンターに持って行けば、近くのホテルの宿泊券がもらえる。新しい予約の確認にサービスデスクへ行く必要はないと言っている。預けた荷物は今夜受け取れず、翌日の便に自動で移される。メールで届くのは新しい搭乗券で、宿泊券ではない。"
+    }
+   ],
+   "tr": "ミルフォード行き382便にご搭乗のお客様にお知らせします。残念ながら、この便は機材の不具合のため欠航となりました。お客様は全員、明朝7時15分発の、空席のある最も早い便に振り替えとなります。新しい予約の確認のためにサービスデスクへお越しいただく必要はありません。新しい搭乗券は、ご予約時のメールアドレスにお送りします。お荷物を預けられたお客様は、今夜お荷物を受け取ることはできません。お荷物は明日の便に自動的に移されます。ホテルが必要なお客様は、元の搭乗券を12番ゲート近くの航空会社カウンターにお持ちください。係員が近くのホテルの宿泊券をお渡しします。同じカウンターで食事券もお受け取りいただけます。ご迷惑をおかけして申し訳ございません。"
+  },
+  {
+   "id": "p1-l-014",
+   "part": 3,
+   "situation": "You ordered a sofa from a furniture store. You will be away on business from Monday to Wednesday next week, and you do not have a large vehicle.",
+   "situationTr": "あなたは家具店にソファーを注文した。来週の月曜日から水曜日まで出張で留守にし、大きな車は持っていない。",
+   "lines": [
+    [
+     "N",
+     "Hello, this is Grant from Westbrook Furniture calling about your sofa order. I'm happy to say it has arrived at our warehouse earlier than expected. We can deliver it next Tuesday or Thursday, between nine and noon. If neither of those days works for you, we can keep it in storage free of charge for up to two weeks, after which a daily fee applies. You can also pick it up yourself from the warehouse on any weekday, but please note that you'll need a vehicle large enough to carry it, and our staff can only help with loading. To book a delivery, please reply through the link in the text message we've sent you rather than calling the store, as our phone lines are busy this week. Thank you."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What should you do?",
+     "qtr": "あなたはどうすべきか。",
+     "c": [
+      "Use the link in the text message to choose Thursday.",
+      "Call the store to arrange a delivery for Tuesday.",
+      "Collect the sofa from the warehouse on Monday.",
+      "Reply to the text message to request Saturday."
+     ],
+     "exp": "配達は来週の火曜か木曜。火曜は出張中なので木曜を選ぶ。予約は電話ではなく、送られたメッセージのリンクから行うよう言っている。電話で火曜を頼むのは日も方法も誤り。倉庫へ取りに行くには大きな車が必要で、月曜は出張中でもある。土曜の配達は選択肢にない。"
+    }
+   ],
+   "tr": "もしもし、ウェストブルック家具のグラントです。ソファーのご注文の件でお電話しました。うれしいことに、予定より早く当社の倉庫に届きました。来週の火曜日か木曜日の9時から12時のあいだにお届けできます。どちらの日もご都合が悪い場合は、2週間まで無料で保管いたします。それ以降は1日ごとに料金がかかります。平日ならいつでも倉庫でご自身で受け取ることもできますが、運べるだけの大きさの車が必要で、当社の係員がお手伝いできるのは積み込みだけですのでご注意ください。配達のご予約は、今週は電話が混み合っておりますので、店にお電話いただくのではなく、先ほどお送りしたメッセージのリンクからご返信ください。よろしくお願いいたします。"
+  },
+  {
+   "id": "p1-l-015",
+   "part": 3,
+   "situation": "You are a university student who wants to join the exchange program and receive a scholarship. You have not taken an English test yet. Today is January 20.",
+   "situationTr": "あなたは交換留学プログラムに参加し、奨学金も受けたいと考えている大学生だ。英語の試験はまだ受けていない。今日は1月20日だ。",
+   "lines": [
+    [
+     "N",
+     "Welcome to this information session on our exchange program. Before I go into the details, let me explain the application process. Applications for next year open on March first and close on April fifteenth. All applicants must submit an English test score. If you haven't taken a test yet, please note that results usually take about four weeks to arrive, so we strongly recommend registering for a test date before the end of February. You'll also need a letter of recommendation from your academic adviser. Advisers are very busy in spring, so please request your letter at least a month in advance. Finally, students hoping to receive a scholarship must attend an interview in May, but you'll sign up for that after submitting your application. Any questions so far?"
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What should you do first?",
+     "qtr": "あなたはまず何をすべきか。",
+     "c": [
+      "Sign up to take an English test by the end of February.",
+      "Book an interview for the scholarship in May.",
+      "Submit your application form on January 20.",
+      "Ask your adviser for a letter after April fifteenth."
+     ],
+     "exp": "英語の試験の結果は届くまで約4週間かかるので、2月末までに受験日を申し込むよう強く勧めている。まだ受けていないあなたがまずすべきことはこれ。奨学金の面接は出願したあとに申し込む。出願の受付は3月1日からなので、1月20日には出せない。推薦状は締め切り（4月15日）の少なくとも1か月前に頼む必要があり、4月15日より後では遅い。"
+    }
+   ],
+   "tr": "交換留学プログラムの説明会へようこそ。詳しいお話に入る前に、出願の手続きについて説明します。来年度の出願受付は3月1日に始まり、4月15日に締め切ります。出願者は全員、英語の試験の成績を提出しなければなりません。まだ試験を受けていない人は、結果が届くまでふつう4週間ほどかかることに注意してください。ですから、2月末までに受験日を申し込むことを強くお勧めします。また、指導教員からの推薦状も必要です。指導教員は春はとても忙しいので、少なくとも1か月前には推薦状を依頼してください。最後に、奨学金を希望する学生は5月の面接に出席しなければなりませんが、面接の申し込みは出願したあとに行います。ここまでで何か質問はありますか。"
+  },
+  {
+   "id": "p1-l-016",
+   "part": 3,
+   "situation": "You are at Lakeview Mall with your baby in a stroller. You are a member of the mall's rewards program and want the biggest discount on running shoes on the second floor.",
+   "situationTr": "あなたは赤ちゃんをベビーカーに乗せてレイクビュー・モールに来ている。モールのポイント会員で、2階のランニングシューズをいちばん安く買いたい。",
+   "lines": [
+    [
+     "N",
+     "Good afternoon, shoppers, and thank you for visiting Lakeview Mall. Today is the last day of our winter sale. All sportswear and footwear on the second floor is thirty percent off, and members of our rewards program can receive an additional ten percent off footwear by showing their membership app at the checkout. Please note that the discount coupons printed in last month's newsletter can no longer be used. Also, due to maintenance work, the elevator in the east wing is out of service this afternoon. Shoppers with strollers or wheelchairs are asked to use the elevator next to the food court instead. Free parking is available for up to three hours for customers who spend more than fifty dollars. Simply have your parking ticket stamped at any information desk."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What should you do?",
+     "qtr": "あなたはどうすべきか。",
+     "c": [
+      "Use the food court elevator and show your app when paying.",
+      "Use the east wing elevator and show your app when paying.",
+      "Use the food court elevator and hand over a newsletter coupon.",
+      "Go to an information desk to get your membership card stamped."
+     ],
+     "exp": "ベビーカーの人はフードコート横のエレベーターを使うよう案内している。2階の靴は30％引きで、会員はレジで会員アプリを見せるとさらに10％引きになる。東棟のエレベーターは今日の午後は止まっている。先月の会報のクーポンはもう使えない。インフォメーションでスタンプを押すのは駐車券で、割引とは関係ない。"
+    }
+   ],
+   "tr": "ご来店の皆さま、こんにちは。レイクビュー・モールにお越しいただきありがとうございます。本日は冬のセールの最終日です。2階のスポーツウェアと靴はすべて30％引き、さらにポイント会員の方は、レジで会員アプリをご提示いただくと、靴がさらに10％引きになります。なお、先月の会報に印刷された割引クーポンはもうご利用いただけませんのでご注意ください。また、点検作業のため、本日午後は東棟のエレベーターが停止しております。ベビーカーや車いすをご利用の方は、代わりにフードコート横のエレベーターをご利用ください。50ドルを超えてお買い物いただいたお客様は、3時間まで駐車料金が無料になります。お近くのインフォメーションデスクで駐車券にスタンプを押してもらってください。"
+  },
+  {
+   "id": "p1-l-017",
+   "part": 1,
+   "lines": [
+    [
+     "W",
+     "Hi, this is the library circulation desk. Is this Alan Brooks? The book you ordered from another library has arrived."
+    ],
+    [
+     "M",
+     "Great, thanks. Can I pick it up this afternoon?"
+    ],
+    [
+     "W",
+     "Of course. Just so you know, books borrowed from other libraries can't be renewed, so you'll only have it for two weeks."
+    ],
+    [
+     "M",
+     "Two weeks? I need it for a paper that's due at the end of next month."
+    ],
+    [
+     "W",
+     "In that case, you could scan the chapters you need. Our scanners are free for students."
+    ],
+    [
+     "M",
+     "That would work. I really only need two chapters."
+    ],
+    [
+     "W",
+     "Just remember that copyright rules limit how much of a book you can copy."
+    ],
+    [
+     "M",
+     "Understood. I'll ask about the rules at the desk when I come in."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What will the man probably do?",
+     "qtr": "男性はおそらくどうするか。",
+     "c": [
+      "Make copies of part of the book.",
+      "Ask to keep the book for longer.",
+      "Buy his own copy of the book.",
+      "Change the deadline of his paper."
+     ],
+     "exp": "他館から借りた本は延長できず2週間しか借りられないが、レポートの締め切りは来月末。職員が必要な章をスキャンすればよいと勧め、男性は That would work（それでいける）と答え、必要なのは2章だけだと言っている。延長はできないと言われているので2つめは誤り。本を買う話や、締め切りを変える話は出ていない。"
+    }
+   ],
+   "tr": "女：こんにちは、図書館の貸出カウンターです。アラン・ブルックスさんですか。ほかの図書館から取り寄せた本が届きました。\n男：よかった、ありがとうございます。今日の午後に受け取りに行ってもいいですか。\n女：もちろんです。念のため、ほかの図書館から借りた本は延長できないので、お手元に置けるのは2週間だけです。\n男：2週間ですか。来月末が締め切りのレポートに必要なんです。\n女：それなら、必要な章をスキャンしてはどうでしょう。学生はスキャナーを無料で使えます。\n男：それならいけますね。本当に必要なのは2章だけなので。\n女：ただ、著作権の決まりで、1冊のうちコピーできる量には限りがあることを覚えておいてください。\n男：わかりました。行ったときにカウンターで決まりについて聞いてみます。"
+  },
+  {
+   "id": "p1-l-018",
+   "part": 1,
+   "lines": [
+    [
+     "M",
+     "Ms. Duarte? We've finished inspecting your car. The good news is the engine's fine, but your front brakes are badly worn."
+    ],
+    [
+     "W",
+     "Oh no. How much will it cost to replace them?"
+    ],
+    [
+     "M",
+     "About three hundred dollars, including labor. We could do it today if you leave the car with us."
+    ],
+    [
+     "W",
+     "I really need the car to pick up my kids from school this afternoon. Is it safe to drive for a few more days?"
+    ],
+    [
+     "M",
+     "I wouldn't recommend it. Honestly, the sooner the better."
+    ],
+    [
+     "W",
+     "Hmm. My sister could probably collect the kids for me. Let me call her first."
+    ],
+    [
+     "M",
+     "Sure. Just let us know within the hour so we can order the parts."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What will the woman probably do next?",
+     "qtr": "女性はおそらく次に何をするか。",
+     "c": [
+      "Ask a relative to help with her children.",
+      "Drive her car for a few more days.",
+      "Look for a cheaper place to have it fixed.",
+      "Order the parts for the brakes herself."
+     ],
+     "exp": "ブレーキの交換は今日できるが、女性は午後に子どもを迎えに行くのに車が要る。そこで「姉妹（sister）が子どもを迎えに行ってくれるかもしれない。まず電話してみる」と言っている。数日乗っても大丈夫かと聞いたが、整備士は勧めないと答えたので2つめは誤り。安い店を探す話はない。部品を注文するのは整備工場の側。"
+    }
+   ],
+   "tr": "男：ドゥアルテさん？お車の点検が終わりました。よい知らせはエンジンに問題がないことですが、前のブレーキがかなりすり減っています。\n女：まあ。交換するといくらかかりますか。\n男：工賃込みで300ドルほどです。お車を預けていただければ、今日できますよ。\n女：今日の午後、子どもを学校に迎えに行くのにどうしても車が要るんです。あと数日乗っても安全ですか。\n男：おすすめしません。正直、早いほうがいいですね。\n女：うーん。姉か妹が子どもたちを迎えに行ってくれるかもしれません。まず電話させてください。\n男：どうぞ。部品を注文するので、1時間以内にお知らせください。"
+  },
+  {
+   "id": "p1-l-019",
+   "part": 1,
+   "lines": [
+    [
+     "W",
+     "Kevin, have you signed up for the training on the new accounting software?"
+    ],
+    [
+     "M",
+     "Not yet. Is it compulsory? I'm swamped with the quarterly report."
+    ],
+    [
+     "W",
+     "It is for our department. The old system is being shut down at the end of the month."
+    ],
+    [
+     "M",
+     "Oh, no. When are the sessions?"
+    ],
+    [
+     "W",
+     "There's one on Tuesday morning and another on Thursday afternoon. Each takes about three hours."
+    ],
+    [
+     "M",
+     "Thursday's impossible for me, so I'll go on Tuesday."
+    ],
+    [
+     "W",
+     "You'd better hurry. When I checked, there were only two places left. Actually, I was planning to go then too, so I'll register us both right now."
+    ],
+    [
+     "M",
+     "You're a lifesaver. Thanks."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What will the woman do?",
+     "qtr": "女性は何をするか。",
+     "c": [
+      "Sign up herself and the man for a session.",
+      "Attend the Thursday training by herself.",
+      "Help the man finish his quarterly report.",
+      "Ask to keep using the old system longer."
+     ],
+     "exp": "火曜の研修は残り2席で、女性も火曜に行くつもりだったので I'll register us both right now（今すぐ2人分申し込む）と言っている。木曜は男性の都合が悪く、女性も火曜に行く。報告書を手伝う話はない。古いシステムは月末で止まるので、使い続けたいと頼む話もない。"
+    }
+   ],
+   "tr": "女：ケビン、新しい会計ソフトの研修に申し込んだ？\n男：まだだよ。必修なの？四半期報告書で手いっぱいなんだ。\n女：うちの部署は必修よ。古いシステムは月末で使えなくなるの。\n男：まいったな。研修はいつ？\n女：火曜の午前と木曜の午後に1回ずつ。どちらも3時間くらいよ。\n男：木曜は無理だから、火曜に行くよ。\n女：急いだほうがいいわ。さっき見たら残り2席だったの。実は私もその回に行くつもりだったから、今すぐ2人分申し込んでおくわ。\n男：助かるよ。ありがとう。"
+  },
+  {
+   "id": "p1-l-020",
+   "part": 1,
+   "lines": [
+    [
+     "M",
+     "Hi, I'd like to cancel my membership. I'm moving to another city next month."
+    ],
+    [
+     "W",
+     "I'm sorry to hear you're leaving. Our contract requires thirty days' notice, so you'd still need to pay next month's fee."
+    ],
+    [
+     "M",
+     "That's fine. Is there a form I need to fill out?"
+    ],
+    [
+     "W",
+     "Yes, but since you're relocating, you might consider transferring instead. We have branches in most major cities."
+    ],
+    [
+     "M",
+     "Oh, I'm moving to Hartford. Is there one there?"
+    ],
+    [
+     "W",
+     "Yes, two, actually. If you transfer, there's no notice period, and you keep your current monthly rate."
+    ],
+    [
+     "M",
+     "Then that makes more sense. Let's do that instead."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What does the man decide to do?",
+     "qtr": "男性はどうすることにしたか。",
+     "c": [
+      "Move his membership to another branch.",
+      "Pay one more month and then cancel.",
+      "Join a different gym in his new city.",
+      "Fill out a form to end his contract."
+     ],
+     "exp": "男性は退会しに来たが、移転先のハートフォードにも支店があり、移籍なら予告期間がなく今の月額のままだと聞いて Let's do that instead（代わりにそうしよう）と答えた。つまり移籍を選んだ。1か月分払って退会する、書類を書いて契約を終えるは、最初の予定で、やめている。別のジムに入る話はない。"
+    }
+   ],
+   "tr": "男：こんにちは、会員をやめたいんです。来月ほかの市に引っ越すので。\n女：お辞めになるのは残念です。契約では30日前のお知らせが必要なので、来月分の会費はお支払いいただくことになります。\n男：かまいません。書く書類はありますか。\n女：はい。ですが、お引っ越しなら、退会ではなく移籍もご検討ください。主な都市にはたいてい支店があります。\n男：ああ、ハートフォードに引っ越すんです。そこにありますか。\n女：はい、実は2つあります。移籍なら予告期間はなく、今の月額のままです。\n男：それならそのほうがいいですね。そちらにします。"
+  },
+  {
+   "id": "p1-l-021",
+   "part": 1,
+   "lines": [
+    [
+     "W",
+     "Here's your prescription, Mr. Okafor. Take one tablet twice a day with food."
+    ],
+    [
+     "M",
+     "Thanks. By the way, I sometimes take a painkiller from the drugstore for my back. Is that OK with this?"
+    ],
+    [
+     "W",
+     "Which one do you usually take?"
+    ],
+    [
+     "M",
+     "I'm not sure of the name. It comes in a blue box."
+    ],
+    [
+     "W",
+     "Some painkillers shouldn't be combined with this medicine, so I need to know exactly what it is."
+    ],
+    [
+     "M",
+     "I see. Well, I live just around the corner."
+    ],
+    [
+     "W",
+     "Then could you bring the box in? I'll check it for you. Until then, please don't take them together."
+    ],
+    [
+     "M",
+     "Sure. I'll come back later today."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What will the man probably do later today?",
+     "qtr": "男性はおそらく今日このあと何をするか。",
+     "c": [
+      "Bring the painkiller's box to the pharmacist.",
+      "Stop taking the medicine he was given.",
+      "Buy a different kind of painkiller.",
+      "See his doctor about his back pain."
+     ],
+     "exp": "男性は腰のためにときどき飲む痛み止めの名前がわからない。薬剤師が箱を持ってきてほしいと頼み、男性は I'll come back later today（今日あとで戻る）と答えている。新しい薬をやめるのではなく、確認できるまで2つを一緒に飲まないよう言われただけ。別の痛み止めを買う話や、医師にかかる話はない。"
+    }
+   ],
+   "tr": "女：オカフォーさん、お薬です。1日2回、食事と一緒に1錠ずつ飲んでください。\n男：どうも。ところで、腰のためにときどき薬局の痛み止めを飲むんですが、これと一緒で大丈夫ですか。\n女：いつもどれを飲んでいますか。\n男：名前はよくわからないんです。青い箱に入っています。\n女：この薬と一緒に飲んではいけない痛み止めもあるので、正確に何なのか知りたいんです。\n男：なるほど。うちはすぐそこなんです。\n女：では、箱を持ってきていただけますか。確認します。それまでは一緒に飲まないでください。\n男：わかりました。今日あとでまた来ます。"
+  },
+  {
+   "id": "p1-l-022",
+   "part": 1,
+   "lines": [
+    [
+     "M",
+     "So, Hana, you said you couldn't decide between the internship and the semester abroad."
+    ],
+    [
+     "W",
+     "Right. The internship at the design firm is paid, but studying abroad has been my dream since high school."
+    ],
+    [
+     "M",
+     "Do they overlap completely?"
+    ],
+    [
+     "W",
+     "Actually, no. The internship runs from June to August, and the semester abroad starts in September."
+    ],
+    [
+     "M",
+     "Then why not do both? You'd just need to get your visa sorted out before June."
+    ],
+    [
+     "W",
+     "I hadn't thought of that. I assumed I'd need the summer to prepare. But the visa office says applications take about six weeks."
+    ],
+    [
+     "M",
+     "Then if you start now, you'll be fine."
+    ],
+    [
+     "W",
+     "You're right. I'll download the forms today."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What does the woman decide to do today?",
+     "qtr": "女性は今日何をすることにしたか。",
+     "c": [
+      "Begin the process of getting a visa.",
+      "Turn down the offer of an internship.",
+      "Put off her semester abroad for a year.",
+      "Ask the design firm to change the dates."
+     ],
+     "exp": "インターンは6〜8月、留学は9月からで重ならないので、相談員は両方やればよい、6月までにビザを準備すればよいと言う。女性は I'll download the forms today（今日書類をダウンロードする）と答えている。両方やるつもりなので、インターンを断る、留学を延ばすは誤り。会社に日程変更を頼む話はない。"
+    }
+   ],
+   "tr": "男：さて、ハナさん、インターンシップと1学期の留学のどちらにするか決められないと言っていたね。\n女：はい。デザイン事務所のインターンは給料が出るんですが、留学は高校のころからの夢なんです。\n男：時期は完全に重なっているの？\n女：実は重なっていません。インターンは6月から8月で、留学の学期は9月からです。\n男：それなら両方やればいいじゃないか。6月までにビザの準備をしておくだけでいい。\n女：それは考えていませんでした。夏は準備に使うものだと思っていたので。でもビザの窓口によると、申請には6週間ほどかかるそうです。\n男：なら、今始めれば大丈夫だよ。\n女：そうですね。今日書類をダウンロードします。"
+  },
+  {
+   "id": "p1-l-023",
+   "part": 1,
+   "lines": [
+    [
+     "W",
+     "Look, I found a house in Greenfield. It's much bigger than our apartment, and the rent's about the same."
+    ],
+    [
+     "M",
+     "Greenfield? That's over an hour from my office by train."
+    ],
+    [
+     "W",
+     "True, but you said your company lets people work from home three days a week."
+    ],
+    [
+     "M",
+     "Only my team, and only until the end of the year. After that, nobody knows."
+    ],
+    [
+     "W",
+     "Well, the lease would be for two years."
+    ],
+    [
+     "M",
+     "Then I'd rather not risk it. Could we look for something closer, even if it's a bit smaller?"
+    ],
+    [
+     "W",
+     "OK. I'll limit the search to places within thirty minutes of downtown."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "Why is the man unsure about the house?",
+     "qtr": "男性はなぜその家に乗り気でないのか。",
+     "c": [
+      "His chance to work from home may end soon.",
+      "Its rent is higher than they can afford.",
+      "It is too small for the two of them.",
+      "Its lease would be too short for them."
+     ],
+     "exp": "グリーンフィールドから職場までは電車で1時間以上。在宅勤務ができるのは男性のチームだけで、年末までで、その後はわからない。契約は2年なので、リスクは取りたくないと言っている。家賃は今とほぼ同じなので2つめは誤り。家は今より広いので3つめも誤り。契約が2年と長いことが問題で、短すぎるのではない。"
+    }
+   ],
+   "tr": "女：ねえ、グリーンフィールドに家を見つけたの。今のアパートよりずっと広くて、家賃はほとんど同じよ。\n男：グリーンフィールド？会社まで電車で1時間以上かかるよ。\n女：そうね。でも、あなたの会社は週3日在宅勤務できるって言っていたじゃない。\n男：うちのチームだけで、それも年末までなんだ。そのあとはどうなるかわからない。\n女：うーん、契約は2年なのよね。\n男：それなら危ない橋は渡りたくないな。少し狭くてもいいから、もっと近いところを探せないかな。\n女：わかった。都心から30分以内のところに絞って探すわ。"
+  },
+  {
+   "id": "p1-l-024",
+   "part": 1,
+   "lines": [
+    [
+     "M",
+     "Front desk. How may I help you?"
+    ],
+    [
+     "W",
+     "Hi, I'm in Room 512. The air conditioner is making a loud rattling noise, and I have an early meeting tomorrow."
+    ],
+    [
+     "M",
+     "I'm very sorry. I can send someone from maintenance, but they won't be available for about an hour."
+    ],
+    [
+     "W",
+     "An hour? I was hoping to get to sleep soon."
+    ],
+    [
+     "M",
+     "Alternatively, we have a room available on the eighth floor. It's the same type, and it's quieter up there."
+    ],
+    [
+     "W",
+     "That sounds better. Do I need to come down to the desk?"
+    ],
+    [
+     "M",
+     "No, I'll send someone up with a new key card to help you with your bags."
+    ],
+    [
+     "W",
+     "Perfect. I'll start packing up my things."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What will the woman probably do?",
+     "qtr": "女性はおそらくどうするか。",
+     "c": [
+      "Change to another room in the hotel.",
+      "Wait for the air conditioner to be fixed.",
+      "Go down to the front desk for a key.",
+      "Move her meeting to later the next day."
+     ],
+     "exp": "修理の係が来られるのは1時間後で、女性は早く寝たい。8階の同じタイプの部屋を勧められ、That sounds better（そのほうがいい）と答え、荷造りを始めると言っている。修理を待つのはやめた。新しいカードキーは係が部屋まで持ってくるので、フロントに行く必要はない。会議の時間を変える話はない。"
+    }
+   ],
+   "tr": "男：フロントでございます。ご用件をどうぞ。\n女：もしもし、512号室です。エアコンがガタガタと大きな音を立てていて、明日は朝早くから会議があるんです。\n男：大変申し訳ございません。修理の者を行かせることはできますが、1時間ほど手が空きません。\n女：1時間？すぐ寝たかったんですが。\n男：あるいは、8階にお部屋が空いております。同じタイプで、上の階のほうが静かです。\n女：そのほうがいいですね。フロントまで下りたほうがいいですか。\n男：いいえ、係の者に新しいカードキーを持たせて伺わせ、お荷物もお運びします。\n女：助かります。荷物をまとめ始めますね。"
+  },
+  {
+   "id": "p1-l-025",
+   "part": 1,
+   "lines": [
+    [
+     "W",
+     "Excuse me, are you the new owner of number 14? I'm Linda from next door."
+    ],
+    [
+     "M",
+     "Oh, hi. Yes, I'm Marco. Sorry about all the noise. We're redoing the kitchen."
+    ],
+    [
+     "W",
+     "That's actually what I wanted to talk about. I work night shifts at the hospital, so I sleep until about two in the afternoon."
+    ],
+    [
+     "M",
+     "I had no idea. The builders usually start at eight."
+    ],
+    [
+     "W",
+     "I don't expect the work to stop, but could the loudest jobs, like drilling, be done later in the day?"
+    ],
+    [
+     "M",
+     "That's reasonable. I'll talk to them tonight. And here's my number in case there's a problem."
+    ],
+    [
+     "W",
+     "Thank you. That's very kind of you."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What does the woman ask the man to do?",
+     "qtr": "女性は男性に何を頼んでいるか。",
+     "c": [
+      "Have the noisiest work done in the afternoon.",
+      "Stop the work on his kitchen completely.",
+      "Ask the builders to start work at eight.",
+      "Call her at the hospital during the night."
+     ],
+     "exp": "女性は夜勤で午後2時ごろまで寝ているので、工事を止めてほしいとは思わないが、ドリルなど特にうるさい作業は遅い時間にしてほしいと頼んでいる。work to stop は期待していないと言っているので2つめは誤り。8時開始は今の状態で、それが困るという話。電話番号は男性が渡したもので、病院に電話してほしいとは言っていない。"
+    }
+   ],
+   "tr": "女：すみません、14番地に新しく越してこられた方ですか。隣のリンダです。\n男：ああ、こんにちは。はい、マルコです。うるさくてすみません。台所を改装しているんです。\n女：実はそのことでお話ししたくて。病院で夜勤をしているので、午後2時ごろまで寝ているんです。\n男：知りませんでした。業者はたいてい8時に始めるんです。\n女：工事をやめてほしいとは思っていません。でも、ドリルのような特にうるさい作業は、遅い時間にしてもらえないでしょうか。\n男：もっともです。今夜、業者に話します。それと、何かあったときのために私の番号を渡しておきます。\n女：ありがとうございます。ご親切に。"
+  },
+  {
+   "id": "p1-l-026",
+   "part": 1,
+   "lines": [
+    [
+     "M",
+     "Hi, Ruth. It's Sam from the food bank. Are you still OK to help sort donations on Saturday?"
+    ],
+    [
+     "W",
+     "Yes, I'm planning to come in at nine."
+    ],
+    [
+     "M",
+     "Actually, that's why I'm calling. So many volunteers have signed up for Saturday that there won't be enough work for everyone."
+    ],
+    [
+     "W",
+     "Oh. Should I stay home, then?"
+    ],
+    [
+     "M",
+     "Well, we're really short of drivers on Sunday to deliver food to elderly residents. You mentioned you have a car."
+    ],
+    [
+     "W",
+     "I do, and I'm free on Sunday morning."
+    ],
+    [
+     "M",
+     "Great. I'll put you down for that. Could you come in at eight to help load the boxes?"
+    ],
+    [
+     "W",
+     "Sure. See you then."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "Why is the man calling the woman?",
+     "qtr": "男性はなぜ女性に電話しているのか。",
+     "c": [
+      "To ask her to volunteer on a different day.",
+      "To tell her Saturday's event is canceled.",
+      "To ask if the food bank can borrow her car.",
+      "To find more people to sort the donations."
+     ],
+     "exp": "土曜は希望者が多すぎて仕事が足りないので、配達の運転手が足りない日曜に来てもらえないかと頼んでいる。土曜の作業が中止になったのではなく、人が多すぎるだけ。車を借りたいのではなく、女性に運転して配達してほしい。仕分けの人はむしろ余っている。"
+    }
+   ],
+   "tr": "男：もしもし、ルース。フードバンクのサムです。土曜日の寄付の仕分けは、まだ手伝ってもらえそうかな。\n女：ええ、9時に行くつもりよ。\n男：実はそのことで電話したんだ。土曜はボランティアの申し込みがとても多くて、全員分の仕事がないんだよ。\n女：あら。じゃあ家にいたほうがいいかしら。\n男：それが、日曜に高齢の住民に食料を届ける運転手が本当に足りないんだ。車を持っているって言っていたよね。\n女：持っているわ。日曜の午前なら空いているわよ。\n男：よかった。そこに入れておくよ。箱の積み込みを手伝ってもらうので、8時に来てもらえるかな。\n女：いいわよ。じゃあそのときに。"
+  },
+  {
+   "id": "p1-l-027",
+   "part": 1,
+   "lines": [
+    [
+     "W",
+     "And this is the living room. As you can see, it gets plenty of natural light."
+    ],
+    [
+     "M",
+     "It's lovely. But the listing said the building has parking. I didn't see any."
+    ],
+    [
+     "W",
+     "There's an underground garage, but spaces are rented separately, and right now there's a waiting list."
+    ],
+    [
+     "M",
+     "How long is the wait?"
+    ],
+    [
+     "W",
+     "The manager said about four months. In the meantime, there's a public lot two blocks away that sells monthly permits."
+    ],
+    [
+     "M",
+     "I suppose I could manage with that for a while. I take the bus to work most days anyway."
+    ],
+    [
+     "W",
+     "Shall I put your name on the garage waiting list, then?"
+    ],
+    [
+     "M",
+     "Yes, please."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What will the man probably do about parking?",
+     "qtr": "男性は駐車についておそらくどうするか。",
+     "c": [
+      "Use a nearby lot until a space is free.",
+      "Rent a space in the garage right away.",
+      "Sell his car and start taking the bus.",
+      "Find an apartment with free parking."
+     ],
+     "exp": "地下駐車場は空き待ちで約4か月かかる。それまでは2ブロック先の公共駐車場の月極めが使える。男性はそれでしばらくやっていけると言い、空き待ちの名簿に名前を入れてもらうことにした。駐車場はすぐには借りられない。バスで通勤することが多いとは言ったが、車を売るとは言っていない。別の物件を探す話はない。"
+    }
+   ],
+   "tr": "女：こちらがリビングです。ご覧のとおり、自然光がたっぷり入ります。\n男：すてきですね。でも物件情報には駐車場付きとありました。見当たりませんでしたが。\n女：地下駐車場があるのですが、区画は別に借りることになっていて、今は空き待ちなんです。\n男：どれくらい待ちますか。\n女：管理人の話では4か月ほどです。それまでは、2ブロック先に月極めの利用券を売っている公共駐車場があります。\n男：しばらくはそれでやっていけそうです。どのみち、通勤はたいていバスなので。\n女：では、駐車場の空き待ちの名簿にお名前を入れておきましょうか。\n男：はい、お願いします。"
+  },
+  {
+   "id": "p1-l-028",
+   "part": 1,
+   "lines": [
+    [
+     "M",
+     "Thank you for calling Linkway Internet. How can I help you today?"
+    ],
+    [
+     "W",
+     "My internet has been down since this morning, and I work from home."
+    ],
+    [
+     "M",
+     "I'm sorry about that. There's an outage in your area. Our engineers are working on it, but it may not be fixed until tomorrow."
+    ],
+    [
+     "W",
+     "Tomorrow? I have a video conference at three this afternoon."
+    ],
+    [
+     "M",
+     "As a temporary measure, we can send you a mobile Wi-Fi router. It would arrive within two hours at no charge."
+    ],
+    [
+     "W",
+     "That would be great. But what if it doesn't arrive in time?"
+    ],
+    [
+     "M",
+     "You could also use your phone as a hotspot. We'll cover any extra data charges for today."
+    ],
+    [
+     "W",
+     "OK. I'll wait for the router first, then."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What is the woman's main concern?",
+     "qtr": "女性がいちばん心配していることは何か。",
+     "c": [
+      "Being able to take part in a meeting today.",
+      "Paying extra charges for using her phone.",
+      "The cost of buying a new Wi-Fi router.",
+      "Getting an engineer to come to her home."
+     ],
+     "exp": "在宅勤務の女性は、今日の午後3時にビデオ会議があるので、ネットが明日まで直らないことを心配している。ルーターが間に合わなかったらと聞いたのも会議のため。スマホのデータ料金は会社が負担すると言われた。ルーターは無料で送られてくる。技術者は地域の障害を直していて、家に来てほしいとは言っていない。"
+    }
+   ],
+   "tr": "男：リンクウェイ・インターネットにお電話ありがとうございます。ご用件をどうぞ。\n女：今朝からネットがつながらないんです。家で仕事をしているのに。\n男：申し訳ございません。お住まいの地域で障害が起きております。技術者が対応中ですが、直るのは明日になるかもしれません。\n女：明日ですか？今日の午後3時にビデオ会議があるんです。\n男：一時的な対策として、モバイルWi-Fiルーターをお送りできます。2時間以内に無料でお届けします。\n女：それは助かります。でも、もし間に合わなかったら？\n男：お手持ちの携帯電話をテザリングに使うこともできます。今日の追加のデータ料金は当社が負担します。\n女：わかりました。ではまずルーターを待ちます。"
+  },
+  {
+   "id": "p1-l-029",
+   "part": 1,
+   "lines": [
+    [
+     "W",
+     "Hey, Josh. Mia's birthday is coming up. Any ideas for a present?"
+    ],
+    [
+     "M",
+     "She's been saying she wants to learn to make sushi. What about a cooking class?"
+    ],
+    [
+     "W",
+     "Great idea. I found one downtown, but it's sixty dollars per person."
+    ],
+    [
+     "M",
+     "That's a bit much for one of us alone. Why don't we split the cost?"
+    ],
+    [
+     "W",
+     "Even better, what if we buy three tickets and go with her? It'd be fun to do together."
+    ],
+    [
+     "M",
+     "Then it'd be ninety dollars each. I'm a bit short of money this month."
+    ],
+    [
+     "W",
+     "OK, let's just get her one ticket from both of us. I'll book it tonight."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What will the woman do tonight?",
+     "qtr": "女性は今夜何をするか。",
+     "c": [
+      "Book one place in the cooking class.",
+      "Buy three tickets for the cooking class.",
+      "Look for a cheaper class in the city.",
+      "Teach their friend how to make sushi."
+     ],
+     "exp": "女性は3人分買って一緒に行こうと言ったが、男性は1人90ドルになるので今月は苦しいと答えた。そこで女性は2人から1枚贈ろうと言い、今夜予約すると言っている。3枚買う案はやめた。もっと安い教室を探す話はない。すしの作り方を教わるのはミアで、2人が教えるのではない。"
+    }
+   ],
+   "tr": "女：ねえ、ジョシュ。もうすぐミアの誕生日ね。プレゼント、何かいい考えある？\n男：すしの作り方を習いたいってずっと言っているよ。料理教室はどう？\n女：いい考えね。街の中心部に1つ見つけたけど、1人60ドルなの。\n男：1人で出すにはちょっと高いな。2人で割り勘にしない？\n女：もっといいのは、3人分買って一緒に行くの。みんなでやったら楽しいわよ。\n男：そうすると1人90ドルだね。今月はちょっとお金が足りないんだ。\n女：わかった。じゃあ、2人から1枚贈りましょう。今夜予約するわ。"
+  },
+  {
+   "id": "p1-l-030",
+   "part": 1,
+   "lines": [
+    [
+     "M",
+     "Ms. Carver, thanks for meeting with me. My daughter says she's having a hard time in your class."
+    ],
+    [
+     "W",
+     "Well, Lily's a hard worker, but she finds the reading assignments difficult. She often doesn't finish them."
+    ],
+    [
+     "M",
+     "She reads a lot at home, though. Mostly comics."
+    ],
+    [
+     "W",
+     "That's actually a good start. The problem is that the texts we use are longer and more complex."
+    ],
+    [
+     "M",
+     "Is there anything I can do to help?"
+    ],
+    [
+     "W",
+     "The school library has graded readers. They're novels written at different levels. She could start with an easy one and gradually work up."
+    ],
+    [
+     "M",
+     "That sounds ideal. I'll take her there on Monday after school."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What will the man probably do on Monday?",
+     "qtr": "男性はおそらく月曜日に何をするか。",
+     "c": [
+      "Help his daughter find books at the library.",
+      "Tell his daughter to stop reading comics.",
+      "Ask the teacher to give shorter assignments.",
+      "Buy some long novels for his daughter."
+     ],
+     "exp": "先生は、学校の図書館にあるレベル別の読み物（graded readers）を易しいものから読むよう勧め、男性は月曜の放課後に娘を連れて行くと答えている。漫画は「よい出発点」と言われており、やめさせる話ではない。課題を短くしてほしいとは頼んでいない。長い小説は今つまずいているもので、易しいものから始める話なので誤り。"
+    }
+   ],
+   "tr": "男：カーヴァー先生、お時間をいただきありがとうございます。娘が先生の授業で苦労していると言っているんです。\n女：そうですね、リリーはよく頑張っていますが、読む課題を難しく感じているようです。最後まで読み終えないことがよくあります。\n男：でも、家ではたくさん読んでいるんです。ほとんど漫画ですが。\n女：それは実はよい出発点です。問題は、授業で使う文章がもっと長くて複雑なことなんです。\n男：何か私にできることはありますか。\n女：学校の図書館に、レベル別の読み物があります。いろいろなレベルで書かれた小説です。易しいものから始めて、少しずつ上げていけばいいでしょう。\n男：それはぴったりですね。月曜の放課後に連れて行きます。"
+  },
+  {
+   "id": "p1-l-031",
+   "part": 1,
+   "lines": [
+    [
+     "W",
+     "Did you cycle to work again today? It's pouring outside."
+    ],
+    [
+     "M",
+     "Yeah, I got soaked. My rain jacket's useless."
+    ],
+    [
+     "W",
+     "Why don't you take the bus on rainy days?"
+    ],
+    [
+     "M",
+     "The bus takes twice as long because of all the stops. Besides, I like the exercise."
+    ],
+    [
+     "W",
+     "Then maybe you need better gear. The sports shop on Elm Street is having a sale on waterproof clothing this week."
+    ],
+    [
+     "M",
+     "Really? I've been meaning to replace my jacket anyway. I'll stop by on my way home."
+    ],
+    [
+     "W",
+     "Get some waterproof pants, too. Your jeans are dripping all over the floor."
+    ],
+    [
+     "M",
+     "Ha. Good idea."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What will the man probably do on his way home?",
+     "qtr": "男性はおそらく帰りに何をするか。",
+     "c": [
+      "Buy some clothes to keep off the rain.",
+      "Take the bus instead of riding his bike.",
+      "Get his bicycle repaired at a shop.",
+      "Return his rain jacket to the store."
+     ],
+     "exp": "女性がエルム通りのスポーツ店で防水の服のセールをしていると教え、男性は上着を買い替えるつもりだったので帰りに寄ると言っている。女性は防水のズボンも勧めた。バスは停留所が多くて倍かかるうえ、運動が好きなので乗らない。自転車の修理や、上着を返品する話はない。"
+    }
+   ],
+   "tr": "女：今日も自転車で来たの？外はどしゃ降りよ。\n男：うん、びしょぬれだよ。このレインジャケットは役に立たないんだ。\n女：雨の日はバスにしたら？\n男：バスは停留所が多くて倍の時間がかかるんだ。それに、運動になるのが好きなんだよ。\n女：じゃあ、もっといい装備が必要ね。エルム通りのスポーツ店が今週、防水の服のセールをしているわよ。\n男：本当？どのみちジャケットは買い替えようと思っていたんだ。帰りに寄ってみるよ。\n女：防水のズボンも買ったら？ジーンズから床にしずくが垂れているわよ。\n男：はは。いい考えだね。"
+  },
+  {
+   "id": "p1-l-032",
+   "part": 1,
+   "lines": [
+    [
+     "M",
+     "Hello, this is Greg Wallace from Norton Engineering. We'd like to invite you to a second interview next Wednesday at ten."
+    ],
+    [
+     "W",
+     "Thank you so much. Unfortunately, I have an exam that morning. Would any other time be possible?"
+    ],
+    [
+     "M",
+     "Let me see. The department head is only free on Wednesday and Friday next week."
+    ],
+    [
+     "W",
+     "Friday would be perfect. Any time is fine."
+    ],
+    [
+     "M",
+     "Then how about Friday at eleven? The interview will include a short technical test, so please bring a calculator."
+    ],
+    [
+     "W",
+     "Of course. Should I bring anything else?"
+    ],
+    [
+     "M",
+     "Just a copy of your university transcript."
+    ],
+    [
+     "W",
+     "Great. I'll see you on Friday, then."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What is the woman asked to bring?",
+     "qtr": "女性は何を持ってくるように言われているか。",
+     "c": [
+      "A calculator and a record of her grades.",
+      "The results of her exam on Wednesday.",
+      "A letter from the department head.",
+      "A copy of the technical test she took."
+     ],
+     "exp": "面接には短い技術テストがあるので電卓を、ほかには大学の成績証明書（transcript）の写しを持ってくるよう言われている。水曜の試験は面接と重なるという話で、その結果を持ってくるのではない。部長は面接する側。技術テストは面接の場で受けるもので、まだ受けていない。"
+    }
+   ],
+   "tr": "男：もしもし、ノートン・エンジニアリングのグレッグ・ウォレスです。来週水曜の10時に二次面接にお越しいただきたいのですが。\n女：ありがとうございます。あいにく、その日の午前は試験があるんです。ほかの時間は可能でしょうか。\n男：そうですね。部長が空いているのは来週の水曜と金曜だけなんです。\n女：金曜ならちょうどいいです。何時でも大丈夫です。\n男：では金曜の11時はいかがですか。面接では短い技術テストもあるので、電卓を持ってきてください。\n女：わかりました。ほかに持っていくものはありますか。\n男：大学の成績証明書の写しだけです。\n女：承知しました。では金曜日に伺います。"
+  },
+  {
+   "id": "p1-l-033",
+   "part": 2,
+   "title": "Paths Made by Feet",
+   "lines": [
+    [
+     "N",
+     "In parks and on college campuses, it is common to see narrow strips of bare earth cutting across the grass where people have walked again and again. These are known as desire paths, and they usually appear when the official walkways do not match the routes people actually want to take. For example, a sidewalk might go around a lawn at a right angle, while pedestrians simply take the shortest diagonal line. Some managers see these paths as a nuisance and put up fences or signs to protect the grass. Others, however, treat them as useful information. Instead of guessing where paths should go, some designers recommend waiting for a while after a new building opens, observing where people naturally walk, and then paving those routes. Desire paths can also reveal more serious problems, such as a missing crossing on a busy road, which may lead people to take risks. In this sense, they show where a design has failed the people who use it."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "Why do desire paths usually form?",
+     "qtr": "デザイアパス（けもの道のような近道）はふつうなぜできるのか。",
+     "c": [
+      "Official paths do not follow the routes people prefer.",
+      "Fences and signs make people walk across the grass.",
+      "Grass grows poorly in areas near new buildings.",
+      "People enjoy walking on grass more than on pavement."
+     ],
+     "exp": "公式の歩道が、人が実際に通りたい道筋と合っていないときにできる、と述べている。柵や看板は芝を守るために立てるもので、原因ではない。新しい建物の近くで芝が育ちにくいという話はない。芝の上を歩くのが好きだから、という説明はない。"
+    },
+    {
+     "q": "What do some designers recommend?",
+     "qtr": "一部の設計者は何を勧めているか。",
+     "c": [
+      "Paving the routes that people are seen to use.",
+      "Building fences to keep people off the lawn.",
+      "Putting up signs to show the correct paths.",
+      "Making all new walkways go around lawns."
+     ],
+     "exp": "新しい建物ができてしばらく待ち、人が自然に歩くところを観察してから、その道筋を舗装することを勧めている。柵や看板は、デザイアパスを厄介ものと見る管理者のやり方。芝生を直角に回る歩道は、デザイアパスができる原因の例として出てきたもの。"
+    }
+   ],
+   "tr": "（題：足がつくる道）\n公園や大学の構内では、人が何度も歩いたところに、芝生を横切る細い土の筋ができているのをよく見かける。これはデザイアパスと呼ばれ、ふつう、公式の歩道が人の実際に通りたい道筋と合っていないときにできる。たとえば歩道が芝生を直角に回っていても、歩く人はいちばん短い斜めの線を通ってしまう。こうした道を厄介ものと見て、芝を守るために柵や看板を立てる管理者もいる。しかし、役に立つ情報として扱う人もいる。道をどこに通すべきかを推測する代わりに、新しい建物ができてからしばらく待ち、人が自然に歩くところを観察し、それからその道筋を舗装することを勧める設計者もいる。デザイアパスは、交通量の多い道路に横断歩道がないといった、もっと深刻な問題を明らかにすることもあり、そうした場所では人が危険を冒すことになりかねない。この意味で、デザイアパスは、設計が使う人の役に立っていない場所を示しているのだ。"
+  },
+  {
+   "id": "p1-l-034",
+   "part": 2,
+   "title": "What Tree Rings Remember",
+   "lines": [
+    [
+     "N",
+     "In many parts of the world, trees grow quickly in spring and more slowly toward the end of summer, and this pattern produces one ring in the wood each year. By counting the rings in a stump, it is possible to tell how old a tree was when it was cut down. The rings also hold information about the past. In years with plenty of rain and mild temperatures, a tree usually forms a wide ring, while in dry or cold years the ring tends to be narrow. Because trees in the same region respond to the same weather, they share similar patterns of wide and narrow rings. Scientists can match these patterns between living trees and old pieces of wood, such as the beams of historic buildings. By linking samples of different ages, they have built records that stretch back thousands of years. These records are used to find out when buildings were constructed and to study droughts that happened long before weather was measured with instruments."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What does a wide ring usually show?",
+     "qtr": "幅の広い年輪はふつう何を示すか。",
+     "c": [
+      "The tree grew in a year with good weather.",
+      "The tree was cut down in the spring.",
+      "The tree was older than others nearby.",
+      "The tree grew in a dry and cold region."
+     ],
+     "exp": "雨が多く気温も穏やかな年には、ふつう幅の広い年輪ができると述べている。春に切られたかどうかは年輪の幅とは関係がない。木の年齢は年輪の数でわかるもので、幅ではない。乾燥した年や寒い年は年輪が狭くなるので、4つめは逆。"
+    },
+    {
+     "q": "What is one way the records are used?",
+     "qtr": "その記録の使い道の一つは何か。",
+     "c": [
+      "To learn when old buildings were built.",
+      "To predict how much rain will fall next year.",
+      "To decide which trees should be cut down.",
+      "To show which forests grow the fastest today."
+     ],
+     "exp": "年輪の記録は、建物が建てられた時期を調べたり、観測機器で気象が測られるよりずっと前の干ばつを調べたりするのに使われる、と述べている。来年の雨量を予測する話や、切る木を決める話はない。どの森がいちばん速く育つかを示す話もない。"
+    }
+   ],
+   "tr": "（題：年輪が覚えていること）\n世界の多くの地域では、木は春に速く育ち、夏の終わりに向けて成長が遅くなる。この繰り返しによって、木材には毎年1本の輪ができる。切り株の輪を数えれば、その木が切られたときに何歳だったかがわかる。年輪には過去の情報も含まれている。雨が十分に降り気温も穏やかな年には、木はふつう幅の広い輪をつくり、乾燥した年や寒い年には輪が狭くなりやすい。同じ地域の木は同じ天候に反応するので、広い輪と狭い輪の並び方が似ている。科学者は、生きている木と、歴史的な建物の梁のような古い木材とのあいだで、この並び方を照らし合わせることができる。年代の異なる試料をつなぎ合わせることで、何千年も前までさかのぼる記録がつくられてきた。こうした記録は、建物がいつ建てられたかを調べたり、観測機器で気象が測られるよりずっと前に起きた干ばつを研究したりするのに使われている。"
+  },
+  {
+   "id": "p1-l-035",
+   "part": 2,
+   "title": "The Bridge That Swayed",
+   "lines": [
+    [
+     "N",
+     "In June 2000, a new footbridge opened across the River Thames in central London. It was the first new bridge to cross the river in the city center for many years, and thousands of people came to walk across it on the first day. Almost immediately, however, the bridge began to sway from side to side. The movement was small at first, but as more people crossed, it grew strong enough that many walkers had to hold on to the railings. Just two days after it opened, the bridge was closed. Engineers discovered that the problem was caused by the walkers themselves. When the bridge moved slightly to one side, people naturally adjusted their steps to keep their balance. Without realizing it, large numbers of them began walking in time with the movement, which pushed the bridge even further. To solve the problem, engineers added devices called dampers, which absorb movement. The bridge reopened in 2002, but Londoners still sometimes call it the \"Wobbly Bridge.\""
+    ]
+   ],
+   "qs": [
+    {
+     "q": "Why did the bridge's movement become stronger?",
+     "qtr": "橋の揺れはなぜ強くなったのか。",
+     "c": [
+      "Many people's steps matched the bridge's movement.",
+      "Strong winds blew along the river that day.",
+      "The railings had not been fixed in place properly.",
+      "Too many people stopped walking in the middle."
+     ],
+     "exp": "橋がわずかに横へ動くと、人々はバランスを取ろうと歩き方を合わせ、気づかないうちに大勢が揺れに合わせて歩くようになって、さらに橋を押した、と述べている。風が原因だという話はない。手すりは揺れたときに歩行者がつかまったもので、固定が悪かったとは言っていない。人が立ち止まったのではなく、歩き方が揺れにそろったのが原因。"
+    },
+    {
+     "q": "What did engineers do to solve the problem?",
+     "qtr": "技術者は問題を解決するために何をしたか。",
+     "c": [
+      "They added devices that absorb movement.",
+      "They limited the number of people on it.",
+      "They rebuilt the bridge in a new place.",
+      "They asked people to walk more slowly."
+     ],
+     "exp": "揺れを吸収するダンパーという装置を取り付け、2002年に再開した、と述べている。渡る人数を制限した、別の場所に建て直した、ゆっくり歩くよう頼んだ、という話はない。"
+    }
+   ],
+   "tr": "（題：揺れた橋）\n2000年6月、ロンドン中心部のテムズ川に新しい歩行者専用の橋が開通した。市の中心部で川を渡る新しい橋ができたのは長年ぶりのことで、初日には何千人もの人が歩いて渡りに来た。しかし、ほとんどすぐに、橋は左右に揺れはじめた。初めは小さな揺れだったが、渡る人が増えるにつれて強くなり、多くの歩行者が手すりにつかまらなければならないほどになった。開通からわずか2日後、橋は閉鎖された。技術者たちは、問題の原因が歩行者自身にあることを突き止めた。橋がわずかに片側へ動くと、人々はバランスを保とうとして自然に歩き方を調整する。気づかないうちに大勢の人がその動きに合わせて歩くようになり、それが橋をさらに大きく揺らしたのだ。問題を解決するため、技術者たちは揺れを吸収するダンパーという装置を取り付けた。橋は2002年に再開したが、ロンドンの人々は今でもときどきこの橋を「ぐらぐら橋」と呼ぶ。"
+  },
+  {
+   "id": "p1-l-036",
+   "part": 2,
+   "title": "The Long Journey of the Monarch",
+   "lines": [
+    [
+     "N",
+     "Every autumn, millions of monarch butterflies in eastern North America begin a remarkable journey. They fly south, some of them traveling thousands of kilometers, to spend the winter in mountain forests in central Mexico, where they gather in huge numbers on the branches of trees. What makes this migration especially surprising is that no single butterfly completes the whole round trip. In spring, the butterflies that spent the winter in Mexico fly north and lay eggs, and it takes several generations to reach the northern part of their range. Most monarchs live for only a few weeks as adults, but the generation born in late summer can live for several months, long enough to make the trip south. Scientists have found that monarchs use the position of the sun, together with an internal clock, to find their direction. However, their numbers have fallen in recent decades, partly because milkweed, the only plant their caterpillars eat, has disappeared from many areas, and partly because of changes to the forests where they spend the winter."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What is surprising about the monarchs' migration?",
+     "qtr": "オオカバマダラの渡りについて驚くべき点は何か。",
+     "c": [
+      "The round trip takes more than one generation.",
+      "The butterflies travel south only at night.",
+      "Each butterfly returns to the place it was born.",
+      "The journey to Mexico takes several years."
+     ],
+     "exp": "1匹のチョウが往復のすべてを終えることはなく、北へ戻るのに何世代もかかる、と述べている。夜だけ飛ぶという話はない。1匹が往復しないのだから、生まれた場所に戻るという3つめは逆。成虫の寿命は長くても数か月で、何年もかかる旅ではない。"
+    },
+    {
+     "q": "What is one reason monarch numbers have fallen?",
+     "qtr": "オオカバマダラの数が減った理由の一つは何か。",
+     "c": [
+      "A plant their young depend on has become rarer.",
+      "They have started spending winter farther north.",
+      "Birds in Mexico have begun to hunt them more.",
+      "Their internal clocks no longer work properly."
+     ],
+     "exp": "幼虫が食べる唯一の植物であるトウワタが多くの地域から消えたことと、冬を越す森の変化を理由に挙げている。越冬地が北へ移った、鳥に多く食べられるようになった、という話はない。体内時計は太陽の位置とともに方角を知るのに使うと述べているだけで、働かなくなったとは言っていない。"
+    }
+   ],
+   "tr": "（題：オオカバマダラの長い旅）\n毎年秋になると、北アメリカ東部にいる何百万匹ものオオカバマダラが、驚くべき旅に出る。チョウたちは南へ飛び、なかには何千キロも移動するものもいて、メキシコ中部の山地の森で冬を越す。そこでは木の枝に膨大な数が集まる。この渡りが特に驚きなのは、1匹のチョウが往復の旅のすべてを終えることはないという点だ。春になると、メキシコで冬を越したチョウは北へ飛んで卵を産み、生息域の北部にたどり着くまでには何世代もかかる。オオカバマダラの多くは成虫として数週間しか生きないが、夏の終わりに生まれる世代は数か月生きることができ、南への旅をするのに十分な長さになる。科学者たちは、オオカバマダラが太陽の位置を体内時計と組み合わせて使い、方角を知っていることを明らかにした。しかし、その数はここ数十年で減ってきている。その理由の一つは、幼虫が食べる唯一の植物であるトウワタが多くの地域から消えたことで、もう一つは冬を越す森が変化したことだ。"
+  },
+  {
+   "id": "p1-l-037",
+   "part": 2,
+   "title": "Catching Water from Fog",
+   "lines": [
+    [
+     "N",
+     "In some coastal deserts, rain almost never falls, yet thick fog rolls in from the ocean on many mornings. In places such as parts of Chile and Morocco, communities have begun to collect this moisture using simple devices called fog collectors. A typical collector is a large panel of fine mesh netting stretched between two poles and set up to face the wind. As fog passes through the mesh, tiny water droplets stick to the fibers, join together, and run down into a gutter, which carries the water to a storage tank. The system needs no electricity and has few moving parts, so it can be looked after by local people. However, fog collectors work well only in particular conditions. They need frequent fog, steady winds, and usually a high location such as a hillside. The amount of water collected can also vary greatly from season to season. For this reason, experts tend to see fog collection as a useful addition to other water sources rather than a complete solution."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What is one advantage of fog collectors?",
+     "qtr": "霧集水装置の利点の一つは何か。",
+     "c": [
+      "They can work without any power supply.",
+      "They collect the same amount all year.",
+      "They can be used in almost any location.",
+      "They also help rain to fall more often."
+     ],
+     "exp": "電気がいらず、動く部品も少ないので地元の人が手入れできる、と述べている。集まる水の量は季節によって大きく変わるので2つめは誤り。霧が多い、風が安定している、高い場所といった条件が要るので、どこでも使えるわけではない。雨を降らせる働きの話はない。"
+    },
+    {
+     "q": "How do experts generally view fog collection?",
+     "qtr": "専門家は霧の集水を一般にどう見ているか。",
+     "c": [
+      "As something to use alongside other water sources.",
+      "As a complete answer to shortages of water.",
+      "As a method that is too expensive for most towns.",
+      "As a system that local people cannot maintain."
+     ],
+     "exp": "専門家は、完全な解決策ではなく、ほかの水源に加える有用な手段と見ている、と述べている。complete solution ではないと言っているので2つめは逆。費用が高すぎるという話はない。地元の人が手入れできるのが利点なので4つめも逆。"
+    }
+   ],
+   "tr": "（題：霧から水をとる）\n沿岸の砂漠には、雨がほとんど降らないのに、朝になると海から濃い霧が流れこんでくる日が多い所がある。チリやモロッコの一部などでは、地域の人々が霧集水装置という簡単な装置でこの水分を集めるようになった。典型的な装置は、細かい網を張った大きなパネルを2本の柱の間に渡し、風に向けて立てたものだ。霧が網を通り抜けると、小さな水滴が繊維について合わさり、下の雨どいに流れ落ちて、そこから貯水タンクへ運ばれる。この仕組みは電気がいらず、動く部品も少ないので、地元の人が手入れできる。しかし、霧集水装置がうまく働くのは特定の条件のもとだけだ。霧がたびたび出ること、風が安定していること、そしてふつうは丘の斜面のような高い場所が必要になる。集まる水の量も季節によって大きく変わりうる。そのため専門家は、霧の集水を完全な解決策というより、ほかの水源に加える有用な手段と見る傾向がある。"
+  },
+  {
+   "id": "p1-l-038",
+   "part": 2,
+   "title": "Why Cramming Does Not Last",
+   "lines": [
+    [
+     "N",
+     "Many students prepare for tests by studying for hours the night before. Although this approach, known as cramming, may help on the next day's exam, research in psychology suggests that the information is often forgotten soon afterward. A more effective method for long-term learning is spaced practice, which means reviewing material several times with gaps in between. In the late nineteenth century, the German psychologist Hermann Ebbinghaus tested his own memory using lists of meaningless syllables, and he found that he forgot much of what he had learned within a short time unless he reviewed it. Since then, many studies have shown that spreading out study sessions leads to better long-term memory than putting them all together in one block. One possible reason is that recalling something after time has passed takes more effort, and this effort strengthens the memory. Interestingly, many learners believe cramming works better, perhaps because material studied all at once feels familiar right away, even though that feeling soon fades."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What did Hermann Ebbinghaus find?",
+     "qtr": "ヘルマン・エビングハウスは何を発見したか。",
+     "c": [
+      "Much of what he learned was forgotten without review.",
+      "Meaningless syllables were easier to remember than words.",
+      "Studying the night before a test improved his memory.",
+      "Long study sessions helped him remember more in total."
+     ],
+     "exp": "自分の記憶を無意味な音節の一覧で試し、復習しないと学んだことの多くを短い間に忘れてしまうことを見つけた、と述べている。無意味な音節と単語を比べた話はない。前夜の詰めこみや、長くまとめた学習がよいという話は、述べられている内容と逆。"
+    },
+    {
+     "q": "Why might many learners think cramming works better?",
+     "qtr": "多くの学習者が詰めこみ学習のほうが効くと思うのはなぜかもしれないか。",
+     "c": [
+      "Material studied in one go feels familiar right away.",
+      "Recalling something after a gap requires less effort.",
+      "Information learned at once is remembered for longer.",
+      "Spaced practice leaves too little time for other work."
+     ],
+     "exp": "一度にまとめて学んだものはすぐに見覚えがあるように感じられるからかもしれない、ただしその感覚はすぐ薄れる、と述べている。時間をおいて思い出すにはより多くの努力が要るので、2つめは逆。まとめて学んだ情報はすぐ忘れられがちなので3つめも誤り。ほかの作業の時間がなくなるという話はない。"
+    }
+   ],
+   "tr": "（題：詰めこみ学習が長続きしないわけ）\n多くの生徒は、テストの前夜に何時間も勉強して準備する。詰めこみ学習として知られるこのやり方は、翌日の試験には役立つかもしれないが、心理学の研究によれば、覚えたことはその後すぐに忘れられてしまうことが多い。長く覚えておくためにより効果的な方法は分散学習で、間をあけて何度か復習することを言う。19世紀後半、ドイツの心理学者ヘルマン・エビングハウスは、意味のない音節の一覧を使って自分の記憶を試し、復習しなければ、覚えたことの多くを短い間に忘れてしまうことを見つけた。それ以来、多くの研究が、学習の時間を分けて行うほうが、一度にまとめるよりも長期の記憶がよくなることを示してきた。考えられる理由の一つは、時間がたってから何かを思い出すにはより多くの努力が要り、その努力が記憶を強めるということだ。おもしろいことに、多くの学習者は詰めこみのほうが効くと信じている。それはおそらく、一度にまとめて学んだことはすぐに見覚えがあるように感じられるからだが、その感覚はすぐに薄れてしまう。"
+  },
+  {
+   "id": "p1-l-039",
+   "part": 2,
+   "title": "Why We Value What We Own",
+   "lines": [
+    [
+     "N",
+     "Imagine that you are given a coffee mug and then asked how much money you would accept to sell it. Now imagine that, instead, you are offered the chance to buy the same mug. Economists long assumed that people should put roughly the same value on an object in both situations. However, experiments have shown that this is often not the case. In one well-known study, students who had been given mugs asked for far more money to give them up than other students were willing to pay for them. This tendency to value something more simply because we own it is called the \"endowment effect.\" One explanation is that people feel the pain of losing something more strongly than the pleasure of gaining something of equal value. The effect has practical consequences. For example, some sellers offer free trials, knowing that once customers start to think of a product as their own, they may be reluctant to give it back. Being aware of the effect may help consumers make more rational decisions."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What did the study with mugs show?",
+     "qtr": "マグカップを使った研究で何がわかったか。",
+     "c": [
+      "Owners wanted more money than buyers would pay.",
+      "Buyers offered more money than owners asked for.",
+      "Students valued the mugs and money equally.",
+      "Students paid more for mugs they chose themselves."
+     ],
+     "exp": "マグカップをもらった学生は、手放すのに、ほかの学生が払ってもよいと考える額よりはるかに多くのお金を求めた、と述べている。買い手のほうが多く出したという2つめは逆。どちらの立場でも同じ価値をつけるはずだというのは経済学者の以前の想定で、研究はそれを否定した。自分で選んだかどうかの話は出てこない。"
+    },
+    {
+     "q": "Why do some sellers offer free trials?",
+     "qtr": "一部の売り手はなぜ無料お試しを提供するのか。",
+     "c": [
+      "Customers may not want to return what feels like theirs.",
+      "It costs much less than other kinds of advertising.",
+      "It helps customers make more rational decisions.",
+      "The law requires them to let customers test products."
+     ],
+     "exp": "客がいったん商品を自分の物だと思いはじめると、返したがらなくなることがあると売り手は知っている、と述べている。広告費が安いという話や、法律で義務づけられているという話はない。合理的な判断に役立つのは、この効果を知っておくことで、無料お試しではない。"
+    }
+   ],
+   "tr": "（題：自分の物を高く見る理由）\nあなたがコーヒーのマグカップをもらい、それをいくらなら売ってもよいかと聞かれたとしよう。次に、そうではなく、同じマグカップを買う機会を与えられたとしよう。経済学者は長いあいだ、人はどちらの場合も物にほぼ同じ価値をつけるはずだと考えてきた。しかし実験によって、そうならないことが多いとわかった。よく知られたある研究では、マグカップをもらった学生は、ほかの学生が払ってもよいと考える額よりはるかに多くのお金を、手放す見返りに求めた。単に自分が持っているというだけで物を高く評価するこの傾向は、「保有効果」と呼ばれる。一つの説明は、人は何かを失う苦痛を、同じ価値の物を得る喜びよりも強く感じるというものだ。この効果は実際の場面にも影響する。たとえば、無料お試しを提供する売り手がいるのは、客がいったん商品を自分の物だと思いはじめると、返したがらなくなることがあると知っているからだ。この効果を知っておくことは、消費者がより合理的な判断をする助けになるかもしれない。"
+  },
+  {
+   "id": "p1-l-040",
+   "part": 2,
+   "title": "How New Languages Are Born",
+   "lines": [
+    [
+     "N",
+     "When people who speak different languages need to communicate regularly, for example in trade, they sometimes develop a simplified form of speech known as a pidgin. A pidgin usually takes most of its words from one language, has a small vocabulary and simple grammar, and is nobody's first language. Something remarkable can happen, however, when children grow up in a community where a pidgin is widely used. These children may turn it into a full language with a larger vocabulary and more regular grammar. Such a language is called a creole. Many creoles developed in the past on plantations, where people from many different language backgrounds were brought together, often by force. Today, some creoles have millions of speakers. Haitian Creole, for instance, is one of the official languages of Haiti. Linguists study creoles closely because they offer a rare chance to observe how a new language takes shape, and some researchers believe creoles may reveal grammatical abilities that all humans share."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What is one feature of a pidgin?",
+     "qtr": "ピジン語の特徴の一つは何か。",
+     "c": [
+      "No one learns it as their first language.",
+      "Its grammar is more regular than a creole's.",
+      "It takes its words equally from many languages.",
+      "It is mainly used by children in a community."
+     ],
+     "exp": "ピジン語は語彙が少なく文法が単純で、だれの第一言語でもない、と述べている。より規則的な文法を持つのはクレオール語のほう。語の多くは一つの言語からとるので、多くの言語から均等にとるのではない。子どもが育つとクレオール語になるという話で、ピジン語がおもに子どもに使われるのではない。"
+    },
+    {
+     "q": "Why are linguists interested in creoles?",
+     "qtr": "言語学者はなぜクレオール語に関心を持つのか。",
+     "c": [
+      "They show how a new language comes into being.",
+      "They are the oldest languages still in use today.",
+      "They have more speakers than any other language.",
+      "They help people from different countries to trade."
+     ],
+     "exp": "新しい言語ができあがる様子を観察するまれな機会になるから、と述べている。最も古い言語という話はない。話者が数百万人いるものもあるとは言ったが、どの言語より多いとは言っていない。交易のために使われるのはピジン語の話。"
+    }
+   ],
+   "tr": "（題：新しい言語はどのように生まれるか）\n異なる言語を話す人々が、たとえば交易のためにいつも意思を通じ合わせる必要があるとき、ピジン語と呼ばれる単純化された話し方を生み出すことがある。ピジン語はふつう、語の大部分を一つの言語からとり、語彙が少なく文法が単純で、だれの第一言語でもない。しかし、ピジン語が広く使われている社会で子どもたちが育つと、驚くべきことが起こりうる。その子どもたちが、それをより多くの語彙とより規則的な文法を持つ完全な言語に変えることがあるのだ。そうした言語はクレオール語と呼ばれる。多くのクレオール語は、かつてさまざまな言語を背景に持つ人々が、多くは強制的に集められたプランテーションで生まれた。今日では、数百万人の話者を持つクレオール語もある。たとえばハイチ・クレオール語は、ハイチの公用語の一つだ。言語学者がクレオール語をくわしく研究するのは、新しい言語が形づくられる様子を観察するまれな機会になるからであり、クレオール語は人間がみな持っている文法の能力を明らかにするかもしれないと考える研究者もいる。"
+  },
+  {
+   "id": "p1-l-041",
+   "part": 3,
+   "situation": "You have a dental checkup next Tuesday morning, but you will be away on business that day. You can only visit the clinic after 5 p.m. on weekdays.",
+   "situationTr": "あなたは来週火曜日の午前に歯科検診の予約があるが、その日は出張で留守にする。歯医者に行けるのは平日の午後5時以降だけだ。",
+   "lines": [
+    [
+     "N",
+     "Hello, this is Dana from Brightsmile Dental with a reminder about your checkup next Tuesday at ten a.m. If you need to change your appointment, please note that our online booking system only shows daytime slots on weekdays. Evening appointments, which are available until seven on Mondays and Thursdays, can only be made by phone, so please call our reception desk directly. Saturday morning appointments are also available, and these can be booked online. If there have been any changes to your insurance, please bring your new card to your next visit. Finally, if we don't hear from you, we'll assume you're coming as planned. Thank you, and have a great day."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What should you do?",
+     "qtr": "あなたはどうすべきか。",
+     "c": [
+      "Call the clinic's reception desk.",
+      "Book a new time on the website.",
+      "Reserve a Saturday morning slot.",
+      "Keep your appointment as it is."
+     ],
+     "exp": "火曜は出張なので予約の変更が必要。行けるのは平日の午後5時以降なので、月曜・木曜の夜の枠を選ぶことになるが、夜の予約は電話でしかできないので受付に電話する。ウェブで予約できるのは平日の昼間と土曜の午前で、どちらも都合に合わない。連絡しないと予定どおり来ると見なされるので、そのままにするのも誤り。"
+    }
+   ],
+   "tr": "もしもし、ブライトスマイル歯科のダナです。来週火曜日午前10時の検診のお知らせです。予約を変更される場合、ネット予約システムには平日の昼間の枠しか表示されませんのでご注意ください。夜の予約は月曜と木曜の7時まで空いていますが、お電話でしか承れませんので、受付に直接お電話ください。土曜の午前の予約もあり、こちらはネットで予約できます。保険に変更があった方は、次回の来院時に新しい保険証をお持ちください。最後に、ご連絡がない場合は予定どおりお越しになるものとさせていただきます。ありがとうございました。よい一日を。"
+  },
+  {
+   "id": "p1-l-042",
+   "part": 3,
+   "situation": "You are at a museum with your five-year-old son. You want to join a guided tour with him today.",
+   "situationTr": "あなたは5歳の息子と博物館に来ている。今日、息子と一緒にガイドツアーに参加したい。",
+   "lines": [
+    [
+     "N",
+     "Welcome to the Hadley Museum of Natural History. Here is some information about today's guided tours. The dinosaur gallery tour starts at eleven and at two from the main entrance. Please note that this tour lasts ninety minutes and is open only to visitors aged eight and over. For younger visitors, our family tour of the ocean gallery begins at one thirty. It lasts forty-five minutes and includes a hands-on activity. All tours are free, but places are limited, so tickets must be collected from the information desk on the second floor at least fifteen minutes before the tour begins. Please note that each child on the family tour must be accompanied by an adult. We hope you enjoy your visit."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What should you do?",
+     "qtr": "あなたはどうすべきか。",
+     "c": [
+      "Get tickets on the second floor for the 1:30 tour.",
+      "Go to the main entrance at eleven o'clock.",
+      "Collect tickets for the two o'clock dinosaur tour.",
+      "Buy tickets at the entrance to the ocean gallery."
+     ],
+     "exp": "恐竜の展示室のツアーは8歳以上だけなので、5歳の息子は参加できない。年下の子ども向けには1時半からの海の展示室の家族ツアーがある。券は2階の案内所で、開始の15分前までに受け取る必要がある。11時と2時は恐竜ツアーの時刻。ツアーは無料で、券は海の展示室の入口ではなく案内所でもらう。"
+    }
+   ],
+   "tr": "ハドリー自然史博物館へようこそ。本日のガイドツアーについてご案内します。恐竜展示室のツアーは、11時と2時に正面入口から出発します。このツアーは90分で、8歳以上の方だけがご参加いただけますのでご注意ください。もっと小さいお客様には、1時半から海の展示室の家族ツアーがあります。45分で、実際に手を動かす体験も含まれます。ツアーはすべて無料ですが、人数に限りがありますので、開始の15分前までに2階の案内所で券をお受け取りください。家族ツアーでは、お子様1人につき大人1人の付き添いが必要です。どうぞごゆっくりお楽しみください。"
+  },
+  {
+   "id": "p1-l-043",
+   "part": 3,
+   "situation": "You are at Central Station and need to get to Northgate. It is now 9:20, and you must be there by 10:00.",
+   "situationTr": "あなたはセントラル駅にいて、ノースゲートへ行く必要がある。今は9時20分で、10時までに着かなければならない。",
+   "lines": [
+    [
+     "N",
+     "Attention, passengers. Due to a signal problem, Blue Line trains between Central and Northgate are suspended until further notice. We expect service to resume at around ten thirty. Passengers traveling to Northgate have two options. Replacement buses are leaving from Exit B every fifteen minutes, but because of heavy traffic, the journey is currently taking about an hour. Alternatively, you can take the Green Line to Parkside and transfer there to the number 9 tram, which will get you to Northgate in about thirty minutes in total. Your Blue Line ticket is valid on both the Green Line and the tram, so there is no need to buy a new ticket. We apologize for the inconvenience."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "How should you get to Northgate?",
+     "qtr": "あなたはどうやってノースゲートへ行くべきか。",
+     "c": [
+      "Take the Green Line and then a tram.",
+      "Wait for the Blue Line to start again.",
+      "Catch a replacement bus from Exit B.",
+      "Buy a ticket and take a taxi there."
+     ],
+     "exp": "10時までに着く必要がある。ブルーラインの再開は10時半ごろで間に合わない。振替バスは今約1時間かかるので、9時20分に出ても10時を過ぎる。グリーンラインでパークサイドへ行き、9番の路面電車に乗りかえれば合計約30分で着く。切符はそのまま使える。タクシーの案内はない。"
+    }
+   ],
+   "tr": "乗客の皆様にお知らせします。信号の故障のため、ブルーラインのセントラル－ノースゲート間は、運転を見合わせております。運転再開は10時半ごろの見込みです。ノースゲートへ行かれる方には2つの方法があります。振替バスがB出口から15分おきに出ていますが、道路が大変混んでいるため、現在は約1時間かかっています。あるいは、グリーンラインでパークサイドまで行き、そこで9番の路面電車に乗りかえれば、合計約30分でノースゲートに着きます。ブルーラインの切符はグリーンラインでも路面電車でもお使いいただけますので、新しく切符を買う必要はありません。ご迷惑をおかけして申し訳ございません。"
+  },
+  {
+   "id": "p1-l-044",
+   "part": 3,
+   "situation": "You ordered a jacket online, and you have just received an e-mail saying that it has been shipped. You want it delivered to your office instead of your home.",
+   "situationTr": "あなたはネットで上着を注文し、発送したというメールを受け取ったところだ。自宅ではなく職場に届けてほしい。",
+   "lines": [
+    [
+     "N",
+     "Thank you for calling Ridgeway Online Shopping. Please listen carefully, as our menu options have changed. To check the status of an order, press 1. If you would like to change the delivery address for an order that has not yet been shipped, you can do this yourself on our website under My Orders. For orders that have already left our warehouse, address changes are handled by our delivery partner, Swift Courier, so please press 2 to be transferred to them. To return or exchange an item, press 3. For all other inquiries, press 4 to speak with a customer service representative. Please have your order number ready."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What should you do?",
+     "qtr": "あなたはどうすべきか。",
+     "c": [
+      "Press 2 to be connected to the courier.",
+      "Change the address under My Orders.",
+      "Press 1 to check where your order is.",
+      "Press 4 to speak to a staff member."
+     ],
+     "exp": "上着はすでに発送されている。発送済みの注文の届け先変更は配送会社のスウィフト・クーリエが扱うので、2を押してつないでもらう。ウェブの My Orders で変更できるのは、まだ発送していない注文。1は注文状況の確認で、届け先は変えられない。4は「その他の問い合わせ」で、届け先の変更には2が案内されている。"
+    }
+   ],
+   "tr": "リッジウェイ・オンラインショッピングにお電話ありがとうございます。メニューが変わりましたので、よくお聞きください。注文の状況を確認するには1を押してください。まだ発送していない注文の届け先を変更したい場合は、当社ウェブサイトの「マイオーダー」からご自身で変更できます。すでに倉庫を出た注文の届け先変更は、提携配送会社のスウィフト・クーリエが扱っておりますので、2を押して転送をお受けください。商品の返品・交換は3を押してください。そのほかのお問い合わせは、4を押してカスタマーサービスの担当者とお話しください。注文番号をご用意ください。"
+  },
+  {
+   "id": "p1-l-045",
+   "part": 3,
+   "situation": "You are a new student who will arrive on campus in late August. You want a single room in a dormitory, and you have no special medical needs.",
+   "situationTr": "あなたは8月下旬に大学に来る新入生だ。寮の一人部屋に入りたく、特に医療上の配慮は必要ない。",
+   "lines": [
+    [
+     "N",
+     "Welcome, new students. Here is some information about campus housing. All first-year students are guaranteed a place in a dormitory, but most rooms are shared. A small number of single rooms are available. These are offered first to students with medical needs, and the rest are given out by lottery. To enter the lottery, you must submit the online housing form by June 30th and check the box marked \"single room.\" If you will arrive before August 20th for the international orientation, you can also request early check-in on the same form. Students who miss the deadline will be placed in shared rooms. Room assignments will be announced in late July."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What should you do?",
+     "qtr": "あなたはどうすべきか。",
+     "c": [
+      "Enter the single-room lottery by June 30.",
+      "Ask for early check-in on the online form.",
+      "Wait until rooms are assigned in July.",
+      "Send proof of a medical need to the office."
+     ],
+     "exp": "一人部屋は、医療上の配慮が必要な学生に先に割り当てられ、残りは抽選になる。配慮の必要がないあなたは、6月30日までにオンラインの申込書を出して「一人部屋」に印をつけ、抽選に申し込む。早めの入寮は8月20日より前に来る人のためで、8月下旬に来るあなたには関係ない。7月の発表を待つと締め切りを過ぎ、相部屋になる。医療上の配慮は必要ないので4つめも誤り。"
+    }
+   ],
+   "tr": "新入生の皆さん、ようこそ。学内の住まいについてお知らせします。1年生は全員、寮に入ることが保証されていますが、ほとんどの部屋は相部屋です。一人部屋も少しあります。一人部屋は、まず医療上の配慮が必要な学生に割り当てられ、残りは抽選で決まります。抽選に申し込むには、6月30日までにオンラインの住まいの申込書を提出し、「一人部屋」と書かれた欄に印をつけてください。留学生オリエンテーションのために8月20日より前に来る人は、同じ申込書で早めの入寮も希望できます。締め切りに間に合わなかった学生は相部屋になります。部屋の割り当ては7月下旬に発表します。"
+  },
+  {
+   "id": "p1-l-046",
+   "part": 3,
+   "situation": "You are a member of Lakeside Sports Center. During May, you want to swim before work, which starts at 9 a.m. on weekdays.",
+   "situationTr": "あなたはレイクサイド・スポーツセンターの会員だ。5月の間、平日午前9時に始まる仕事の前に泳ぎたい。",
+   "lines": [
+    [
+     "N",
+     "Attention, members of Lakeside Sports Center. Our main pool will be closed for repairs from May 1st to May 31st. During this period, members may use the pool at our East Branch free of charge. Please note that the East Branch pool opens at ten a.m. on weekdays and at seven a.m. on weekends. Alternatively, the pool at our Central Branch is open from six a.m. every day, but members will need to buy a guest pass for five dollars per visit. Members who would prefer to suspend their membership during the closure can do so at the reception desk by April 25th, and they will not be charged for May. Thank you for your understanding."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What should you do?",
+     "qtr": "あなたはどうすべきか。",
+     "c": [
+      "Buy guest passes to use the Central Branch.",
+      "Use the East Branch pool at no extra cost.",
+      "Suspend your membership at the reception desk.",
+      "Swim at the East Branch on weekend mornings."
+     ],
+     "exp": "平日9時始業の前に泳ぎたいので、平日は10時に開くイースト支店では間に合わない。毎日朝6時から開いているセントラル支店を使うには、1回5ドルのゲストパスを買う必要がある。休会すると泳げない。イースト支店の週末の朝は7時から使えるが、あなたが泳ぎたいのは平日の仕事前。"
+    }
+   ],
+   "tr": "レイクサイド・スポーツセンターの会員の皆様にお知らせします。メインプールは、修理のため5月1日から31日まで閉鎖します。この期間、会員の方はイースト支店のプールを無料でご利用いただけます。イースト支店のプールは、平日は午前10時、週末は午前7時に開きますのでご注意ください。あるいは、セントラル支店のプールは毎日午前6時から開いていますが、1回5ドルのゲストパスをお買い求めいただく必要があります。閉鎖期間中の休会をご希望の会員の方は、4月25日までに受付でお手続きいただければ、5月分の会費はかかりません。ご理解のほどよろしくお願いいたします。"
+  },
+  {
+   "id": "p1-l-047",
+   "part": 3,
+   "situation": "You bought two tickets for a concert on June 12th at the hall's box office. You cannot go on the new date, and you want your money back.",
+   "situationTr": "あなたは6月12日のコンサートの券を、ホールの窓口で2枚買った。新しい日には行けないので、払い戻しを受けたい。",
+   "lines": [
+    [
+     "N",
+     "Hello, this is a message from Harbor Hall about your tickets for the Silverline concert on June 12th. Unfortunately, because the lead singer is ill, the concert has been postponed to September 3rd. Your current tickets will be valid for the new date, so if you plan to attend, there's nothing you need to do. If you can't make the new date, you may request a full refund. Tickets bought online can be refunded through our website until July 15th. However, if you bought your tickets at our box office, you'll need to bring them back to the box office in person to receive a refund. Alternatively, you can exchange your tickets for credit toward a future event."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What should you do?",
+     "qtr": "あなたはどうすべきか。",
+     "c": [
+      "Take your tickets back to the box office.",
+      "Ask for a refund on the hall's website.",
+      "Keep your tickets for the September show.",
+      "Exchange your tickets for credit instead."
+     ],
+     "exp": "新しい日には行けず、払い戻しを受けたい。券は窓口で買ったので、窓口に直接持って行く必要がある。ウェブサイトで払い戻せるのはネットで買った券だけ。券をとっておくのは9月の公演に行く人の場合。次の催しに使えるクレジットとの交換もできるが、あなたが望むのはお金を返してもらうこと。"
+    }
+   ],
+   "tr": "もしもし、ハーバー・ホールから、6月12日のシルバーラインのコンサートの券についてのお知らせです。あいにく、リードボーカルの病気のため、コンサートは9月3日に延期となりました。お持ちの券は新しい日にそのままお使いいただけますので、ご来場の予定でしたら何もしていただく必要はありません。新しい日にご都合がつかない場合は、全額の払い戻しを請求できます。ネットでお買い求めの券は、7月15日まで当ホールのウェブサイトで払い戻しができます。ただし、窓口で券をお買い求めの場合は、払い戻しを受けるには、券を窓口まで直接お持ちいただく必要があります。あるいは、券を今後の公演に使えるクレジットと交換することもできます。"
+  },
+  {
+   "id": "p1-l-048",
+   "part": 3,
+   "situation": "You will be on vacation from Monday to Thursday next week. You do not use a company laptop.",
+   "situationTr": "あなたは来週の月曜日から木曜日まで休暇をとる。会社のノートパソコンは使っていない。",
+   "lines": [
+    [
+     "N",
+     "Hello, everyone. This is Paul from the IT department. Next Tuesday, we'll be switching to a new e-mail system. Your old messages will be moved over automatically, but you'll need to sign in to the new system by Thursday to activate your account. You can do this from any company computer or laptop. If you're going to be away for the whole period from Tuesday to Thursday, please contact the IT help desk by this Friday so that we can activate your account for you in advance. Also, anyone who uses a company laptop at home should bring it into the office at least once next week, as it needs a security update that can only be installed on the office network."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What should you do?",
+     "qtr": "あなたはどうすべきか。",
+     "c": [
+      "Contact the IT help desk by this Friday.",
+      "Sign in to the new system by Thursday.",
+      "Bring your laptop to the office next week.",
+      "Move your old messages to the new system."
+     ],
+     "exp": "新しいシステムには木曜までにサインインする必要があるが、あなたは月曜から木曜まで休暇なのでできない。火曜から木曜の間ずっといない人は、今週金曜までにITヘルプデスクに連絡すれば、前もってアカウントを有効にしてもらえる。会社のノートパソコンは使っていないので、持って行く必要はない。古いメッセージは自動で移されるので、自分で移す必要はない。"
+    }
+   ],
+   "tr": "皆さん、こんにちは。IT部門のポールです。来週の火曜日に、新しいメールシステムに切り替えます。古いメッセージは自動的に移されますが、アカウントを有効にするため、木曜日までに新しいシステムにサインインする必要があります。サインインは、会社のどのパソコンやノートパソコンからでもできます。火曜から木曜の間ずっと不在になる方は、前もってこちらでアカウントを有効にしますので、今週の金曜日までにITヘルプデスクに連絡してください。また、会社のノートパソコンを自宅で使っている方は、社内のネットワークでしか入れられないセキュリティ更新が必要なので、来週中に少なくとも一度はオフィスに持ってきてください。"
+  }
+ ]
 }

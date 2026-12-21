@@ -284,6 +284,3943 @@
    ],
    "tr": "彼女はスペイン語を話すだけでなく、フランス語も話す。",
    "exp": "Not only を文頭に置くと、続く部分は does + 主語 + 動詞の原形 の倒置になる。"
+  },
+  {
+   "id": "p1-g-021",
+   "type": "blank",
+   "tag": "時制",
+   "q": "When I got to the platform, the train ___, so I had to wait thirty minutes for the next one.",
+   "c": [
+    "had already left",
+    "has already left",
+    "already leaves",
+    "would already leave"
+   ],
+   "tr": "ホームに着いたとき電車はもう出てしまっていたので、次の電車まで30分待たなければならなかった。",
+   "exp": "「着いた」という過去の時点より前に完了していたことは過去完了 had + 過去分詞。has already left は現在完了で、過去の話の中では使えない。"
+  },
+  {
+   "id": "p1-g-022",
+   "type": "blank",
+   "tag": "時制",
+   "q": "Kate ___ for the company for only six months when she was promoted to team leader.",
+   "c": [
+    "had been working",
+    "has been working",
+    "is working",
+    "will have worked"
+   ],
+   "tr": "ケイトはその会社で働き始めてまだ6か月のときに、チームリーダーに昇進した。",
+   "exp": "昇進した過去の時点までの継続は過去完了進行形 had been ～ing。has been working は現在まで続く場合で、when 節の過去と合わない。"
+  },
+  {
+   "id": "p1-g-023",
+   "type": "blank",
+   "tag": "時制",
+   "q": "By next March, my grandparents ___ married for fifty years.",
+   "c": [
+    "will have been",
+    "have been",
+    "had been",
+    "are"
+   ],
+   "tr": "来年の3月で、祖父母は結婚して50年になる。",
+   "exp": "By next March（来年3月までに）という未来の時点までの継続は未来完了 will have + 過去分詞。have been は現在まで、had been は過去のある時点までの継続。"
+  },
+  {
+   "id": "p1-g-024",
+   "type": "blank",
+   "tag": "時制",
+   "q": "I'm not sure if Ken ___ to the party next Saturday, but I'll invite him anyway.",
+   "c": [
+    "will come",
+    "comes",
+    "came",
+    "has come"
+   ],
+   "tr": "ケンが来週の土曜日のパーティーに来るかどうか分からないが、とにかく誘ってみる。",
+   "exp": "この if は「〜かどうか」の名詞節で、未来のことは will で表す。「もし〜なら」の副詞節なら現在形で未来を表すが、名詞節はそうならない。"
+  },
+  {
+   "id": "p1-g-025",
+   "type": "blank",
+   "tag": "時制",
+   "q": "We ___ dinner when the power suddenly went out last night.",
+   "c": [
+    "were having",
+    "have been having",
+    "have had",
+    "are having"
+   ],
+   "tr": "昨夜、夕食をとっている最中に突然停電した。",
+   "exp": "停電した過去の瞬間に進行中だった動作は過去進行形。have been having・have had は現在完了の形で、last night と一緒に使えない。"
+  },
+  {
+   "id": "p1-g-026",
+   "type": "blank",
+   "tag": "時制",
+   "q": "It ___ for three days straight, and the river is now close to overflowing.",
+   "c": [
+    "has been raining",
+    "had been raining",
+    "was raining",
+    "rains"
+   ],
+   "tr": "3日続けて雨が降っていて、今では川があふれそうになっている。",
+   "exp": "3日前から今まで続いている動作なので現在完了進行形。is now とあるので、過去完了の had been raining は合わない。"
+  },
+  {
+   "id": "p1-g-027",
+   "type": "blank",
+   "tag": "時制",
+   "q": "This is the third time this month that the elevator ___ down.",
+   "c": [
+    "has broken",
+    "broke",
+    "had broken",
+    "breaks"
+   ],
+   "tr": "エレベーターが故障したのは、今月これで3回目だ。",
+   "exp": "This is the ～ time (that) … の that 節では、今までの経験を表す現在完了を使う。"
+  },
+  {
+   "id": "p1-g-028",
+   "type": "blank",
+   "tag": "時制",
+   "q": "Ten years ___ since the factory closed, but the building still stands empty.",
+   "c": [
+    "have passed",
+    "passed",
+    "had passed",
+    "are passing"
+   ],
+   "tr": "工場が閉鎖されてから10年がたつが、建物は今も空き家のままだ。",
+   "exp": "「（過去の時点）以来〜年たった」は 時間 + have passed since ～。今の状態を述べているので現在完了。"
+  },
+  {
+   "id": "p1-g-029",
+   "type": "blank",
+   "tag": "時制",
+   "q": "The meeting ___ at 9:00 a.m. tomorrow, according to the schedule we received.",
+   "c": [
+    "starts",
+    "started",
+    "has started",
+    "had started"
+   ],
+   "tr": "受け取った予定表によると、会議は明日の午前9時に始まる。",
+   "exp": "時刻表や予定表で決まっている未来の予定は現在形で表せる。tomorrow があるので過去形や完了形は使えない。"
+  },
+  {
+   "id": "p1-g-030",
+   "type": "blank",
+   "tag": "時制",
+   "q": "When I last saw Tom, he ___ his job and was looking for a new one.",
+   "c": [
+    "had just quit",
+    "has just quit",
+    "just quits",
+    "would just quit"
+   ],
+   "tr": "最後に会ったとき、トムは仕事を辞めたばかりで、新しい仕事を探していた。",
+   "exp": "最後に会った過去の時点より前に起きたことなので過去完了 had just + 過去分詞。has just quit は現在から見た完了で、過去の場面と合わない。"
+  },
+  {
+   "id": "p1-g-031",
+   "type": "blank",
+   "tag": "時制",
+   "q": "Mia ___ in Paris for a year before she moved to Berlin, so she speaks some French.",
+   "c": [
+    "had lived",
+    "has lived",
+    "lives",
+    "will have lived"
+   ],
+   "tr": "ミアはベルリンに引っ越す前に1年間パリに住んでいたので、フランス語を少し話す。",
+   "exp": "ベルリンへ移った過去の時点より前の継続は過去完了。has lived だと今もパリに住んでいることになり、before she moved と合わない。"
+  },
+  {
+   "id": "p1-g-032",
+   "type": "blank",
+   "tag": "時制",
+   "q": "Don't call me between seven and eight tonight; I ___ my online lesson then.",
+   "c": [
+    "will be taking",
+    "have taken",
+    "had taken",
+    "took"
+   ],
+   "tr": "今夜7時から8時の間は電話しないで。その時間はオンラインのレッスンを受けているから。",
+   "exp": "未来のある時点に進行中の動作は未来進行形 will be ～ing。tonight と then から、完了形や過去形は合わない。"
+  },
+  {
+   "id": "p1-g-033",
+   "type": "blank",
+   "tag": "助動詞",
+   "q": "You ___ have told me the party was canceled. I waited at the restaurant for an hour!",
+   "c": [
+    "might",
+    "must",
+    "ought",
+    "need"
+   ],
+   "tr": "パーティーが中止になったって教えてくれてもよかったのに。レストランで1時間も待ったんだから！",
+   "exp": "might have + 過去分詞 は「〜してくれてもよかったのに」という軽い非難。must have「〜したに違いない」は待っていた事実と合わない。ought は ought to have の形が必要で、need は肯定文で助動詞として使わない。"
+  },
+  {
+   "id": "p1-g-034",
+   "type": "blank",
+   "tag": "助動詞",
+   "q": "We ___ have hurried to the station, as it turned out the train was twenty minutes late.",
+   "c": [
+    "needn't",
+    "mustn't",
+    "oughtn't",
+    "may not"
+   ],
+   "tr": "結局電車は20分遅れていたので、駅まで急ぐ必要はなかった。",
+   "exp": "needn't have + 過去分詞 は「〜する必要はなかったのに（実際はした）」。may not have は「〜しなかったかもしれない」で文脈と合わない。mustn't have という形は過去の意味で使わず、oughtn't は to が必要。"
+  },
+  {
+   "id": "p1-g-035",
+   "type": "blank",
+   "tag": "助動詞",
+   "q": "When I was a child, I ___ spend hours drawing pictures in my grandfather's garden.",
+   "c": [
+    "would",
+    "should",
+    "must",
+    "shall"
+   ],
+   "tr": "子どものころ、私はよく祖父の庭で何時間も絵を描いて過ごしたものだ。",
+   "exp": "would は過去の習慣「よく〜したものだ」を表す。should・must・shall にこの意味はない。"
+  },
+  {
+   "id": "p1-g-036",
+   "type": "blank",
+   "tag": "助動詞",
+   "q": "There ___ be a post office on this corner, but it was replaced by a convenience store.",
+   "c": [
+    "used to",
+    "would",
+    "was used to",
+    "should"
+   ],
+   "tr": "以前はこの角に郵便局があったが、コンビニに変わった。",
+   "exp": "過去の状態「以前は〜だった」は used to。would は過去の動作の習慣に使い、be のような状態には使わない。was used to は「〜に慣れていた」で後ろに名詞・動名詞が来る。"
+  },
+  {
+   "id": "p1-g-037",
+   "type": "blank",
+   "tag": "助動詞",
+   "q": "You may ___ go home now; there's nothing more we can do today.",
+   "c": [
+    "as well",
+    "so well",
+    "as good",
+    "so much"
+   ],
+   "tr": "もう帰ってもいいよ。今日はこれ以上できることはないから。",
+   "exp": "may as well do で「〜してもよい、〜したほうがよい」。so well・as good・so much ではこの意味にならない。"
+  },
+  {
+   "id": "p1-g-038",
+   "type": "blank",
+   "tag": "助動詞",
+   "q": "Given how carefully she prepared, she ___ well pass the exam on her first try.",
+   "c": [
+    "may",
+    "must",
+    "should",
+    "need"
+   ],
+   "tr": "あれだけ念入りに準備したのだから、彼女が一度で試験に合格するのも十分ありうる。",
+   "exp": "may well do で「たぶん〜するだろう、〜するのももっともだ」。must well・should well・need well という言い方はない。"
+  },
+  {
+   "id": "p1-g-039",
+   "type": "blank",
+   "tag": "助動詞",
+   "q": "It is natural that you ___ feel nervous before your first job interview.",
+   "c": [
+    "should",
+    "shall",
+    "must",
+    "can"
+   ],
+   "tr": "初めての就職面接の前に緊張するのは当然だ。",
+   "exp": "natural・strange など判断・感情を表す形容詞に続く that 節では should を使う（「〜するとは」）。must・can では「当然だ」とうまくつながらない。"
+  },
+  {
+   "id": "p1-g-040",
+   "type": "blank",
+   "tag": "助動詞",
+   "q": "The ground is wet all over. It ___ have rained while we were asleep.",
+   "c": [
+    "must",
+    "ought",
+    "can't",
+    "needn't"
+   ],
+   "tr": "地面が一面ぬれている。寝ている間に雨が降ったに違いない。",
+   "exp": "must have + 過去分詞 は「〜したに違いない」という過去の推量。can't have は「〜したはずがない」で、地面がぬれていることと矛盾する。ought は to が必要。"
+  },
+  {
+   "id": "p1-g-041",
+   "type": "blank",
+   "tag": "助動詞",
+   "q": "Children ___ not to play near the river after heavy rain.",
+   "c": [
+    "ought",
+    "should",
+    "must",
+    "had better"
+   ],
+   "tr": "大雨のあと、子どもは川の近くで遊ぶべきではない。",
+   "exp": "ought to の否定は ought not to。should・must・had better は後ろに動詞の原形が来るので not to の形にならない。"
+  },
+  {
+   "id": "p1-g-042",
+   "type": "blank",
+   "tag": "助動詞",
+   "q": "Try as she ___, she couldn't remember the man's name.",
+   "c": [
+    "might",
+    "should",
+    "shall",
+    "must"
+   ],
+   "tr": "どんなに頑張っても、彼女はその男性の名前を思い出せなかった。",
+   "exp": "Try as S might[may] で「どんなに〜しようとしても」という譲歩の決まった言い方（Try as she would も使われる）。should・shall・must ではこの譲歩の形にならない。"
+  },
+  {
+   "id": "p1-g-043",
+   "type": "blank",
+   "tag": "助動詞",
+   "q": "He ___ have been at the party last night; I saw him at the gym at that very time.",
+   "c": [
+    "couldn't",
+    "mustn't",
+    "needn't",
+    "oughtn't"
+   ],
+   "tr": "彼が昨夜パーティーにいたはずがない。ちょうどその時間にジムで彼を見たのだから。",
+   "exp": "couldn't have + 過去分詞 は「〜したはずがない」という過去の推量。needn't have は「〜する必要はなかった」。mustn't have は過去の推量に使わず、oughtn't は to が必要。"
+  },
+  {
+   "id": "p1-g-044",
+   "type": "blank",
+   "tag": "助動詞",
+   "q": "I ___ as well stay at home as go to a party where I don't know anyone.",
+   "c": [
+    "might",
+    "should",
+    "must",
+    "would"
+   ],
+   "tr": "知り合いが一人もいないパーティーに行くくらいなら、家にいたほうがましだ。",
+   "exp": "might as well A as B で「B するくらいなら A したほうがましだ」。should・must・would ではこの形にならない。"
+  },
+  {
+   "id": "p1-g-045",
+   "type": "blank",
+   "tag": "仮定法",
+   "q": "If he ___ my advice back then, he wouldn't be in debt now.",
+   "c": [
+    "had taken",
+    "took",
+    "has taken",
+    "would take"
+   ],
+   "tr": "もしあのとき私の助言に従っていたら、彼は今ごろ借金を抱えていないだろう。",
+   "exp": "if 節は back then（あのとき）の過去の事実に反する仮定なので仮定法過去完了、主節は now の現在の仮定なので would + 原形。混合型の仮定法。"
+  },
+  {
+   "id": "p1-g-046",
+   "type": "blank",
+   "tag": "仮定法",
+   "q": "___ it not for the scholarship, Ana could not afford to study abroad.",
+   "c": [
+    "Were",
+    "Had",
+    "Should",
+    "Did"
+   ],
+   "tr": "奨学金がなければ、アナは留学する余裕がないだろう。",
+   "exp": "If it were not for ～（〜がなければ）の If を省くと Were it not for ～ の倒置になる。Had を使うなら Had it not been for の形が必要。"
+  },
+  {
+   "id": "p1-g-047",
+   "type": "blank",
+   "tag": "仮定法",
+   "q": "___ it not been for the volunteers, the festival would have been canceled.",
+   "c": [
+    "Had",
+    "Were",
+    "Should",
+    "If"
+   ],
+   "tr": "ボランティアの人たちがいなかったら、祭りは中止になっていただろう。",
+   "exp": "If it had not been for ～（〜がなかったら）の If を省いた倒置 Had it not been for ～。If を使うなら If it had not been for となる。"
+  },
+  {
+   "id": "p1-g-048",
+   "type": "blank",
+   "tag": "仮定法",
+   "q": "___ you need any further information, please do not hesitate to contact us.",
+   "c": [
+    "Should",
+    "Would",
+    "Were",
+    "Had"
+   ],
+   "tr": "さらに情報が必要でしたら、遠慮なくご連絡ください。",
+   "exp": "If you should need ～（万一〜なら）の If を省くと Should you need ～ の倒置になる。Were・Had は後ろに動詞の原形 need を置けない。"
+  },
+  {
+   "id": "p1-g-049",
+   "type": "blank",
+   "tag": "仮定法",
+   "q": "It is essential that every passenger ___ a seat belt during takeoff.",
+   "c": [
+    "wear",
+    "wears",
+    "wore",
+    "will wear"
+   ],
+   "tr": "離陸の間は、乗客全員がシートベルトを締めることが不可欠だ。",
+   "exp": "essential・necessary など必要を表す形容詞に続く that 節では、主語に関係なく動詞の原形（仮定法現在）を使う。"
+  },
+  {
+   "id": "p1-g-050",
+   "type": "blank",
+   "tag": "仮定法",
+   "q": "The committee demanded that the vote ___ until all members were present.",
+   "c": [
+    "be postponed",
+    "was postponed",
+    "postpone",
+    "had postponed"
+   ],
+   "tr": "委員会は、委員全員がそろうまで採決を延期するよう求めた。",
+   "exp": "demand that のあとは動詞の原形（仮定法現在）。採決は「延期される」側なので受け身の原形 be postponed。"
+  },
+  {
+   "id": "p1-g-051",
+   "type": "blank",
+   "tag": "仮定法",
+   "q": "It's high time we ___ seriously about how to reduce plastic waste.",
+   "c": [
+    "thought",
+    "think",
+    "will think",
+    "have thought"
+   ],
+   "tr": "プラスチックごみを減らす方法を真剣に考えてもいいころだ。",
+   "exp": "It is high time S + 過去形 で「もう〜してもいいころだ（まだしていない）」。現在のことでも仮定法過去を使う。"
+  },
+  {
+   "id": "p1-g-052",
+   "type": "blank",
+   "tag": "仮定法",
+   "q": "If I ___ to win the lottery, I would travel around the world.",
+   "c": [
+    "were",
+    "am",
+    "would be",
+    "will be"
+   ],
+   "tr": "もし宝くじに当たるようなことがあれば、世界一周旅行をするだろう。",
+   "exp": "If S were to do で「仮に〜するようなことがあれば」と、実現の見込みが低い未来の仮定を表す。主節が would なので am・will be は合わず、if 節に would は使わない。"
+  },
+  {
+   "id": "p1-g-053",
+   "type": "blank",
+   "tag": "仮定法",
+   "q": "She talks as if she ___ the famous actor personally, but in fact she has never met him.",
+   "c": [
+    "knew",
+    "knows",
+    "has known",
+    "will know"
+   ],
+   "tr": "彼女はその有名俳優と個人的な知り合いであるかのように話すが、実は一度も会ったことがない。",
+   "exp": "as if のあとで現在の事実に反することを言うときは仮定法過去。実際には会ったことがないので knows や has known は合わない。"
+  },
+  {
+   "id": "p1-g-054",
+   "type": "blank",
+   "tag": "仮定法",
+   "q": "But for the GPS on my phone, I ___ lost in the forest yesterday.",
+   "c": [
+    "would have gotten",
+    "would get",
+    "will get",
+    "had gotten"
+   ],
+   "tr": "スマホのGPSがなかったら、昨日私は森で迷っていただろう。",
+   "exp": "But for ～ は「〜がなかったら」。yesterday の過去の事実に反する仮定なので would have + 過去分詞。"
+  },
+  {
+   "id": "p1-g-055",
+   "type": "blank",
+   "tag": "仮定法",
+   "q": "I would rather you ___ anyone about the surprise until Friday.",
+   "c": [
+    "didn't tell",
+    "don't tell",
+    "won't tell",
+    "haven't told"
+   ],
+   "tr": "金曜日まで、サプライズのことはだれにも言わないでほしい。",
+   "exp": "would rather S + 過去形 で「S に〜してほしい」。現在・未来のことでも仮定法過去を使うので didn't tell。"
+  },
+  {
+   "id": "p1-g-056",
+   "type": "blank",
+   "tag": "仮定法",
+   "q": "If only I ___ more attention in class last year! The exam would have been much easier.",
+   "c": [
+    "had paid",
+    "paid",
+    "have paid",
+    "would pay"
+   ],
+   "tr": "去年、授業をもっとよく聞いていたらなあ！試験がずっと楽だったろうに。",
+   "exp": "If only ～! は「〜でありさえすれば」という強い願望。last year の過去の事実に反するので仮定法過去完了 had paid。"
+  },
+  {
+   "id": "p1-g-057",
+   "type": "blank",
+   "tag": "仮定法",
+   "q": "If it were not for the bridge, the villagers ___ to take a boat to reach the town every day.",
+   "c": [
+    "would have",
+    "will have",
+    "had had",
+    "are having"
+   ],
+   "tr": "もしその橋がなければ、村人たちは町へ行くのに毎日船に乗らなければならないだろう。",
+   "exp": "If it were not for ～ は現在の事実に反する仮定なので、主節は would + 原形（would have to do「〜しなければならないだろう」）。"
+  },
+  {
+   "id": "p1-g-058",
+   "type": "blank",
+   "tag": "仮定法",
+   "q": "___ the government to raise taxes again, many small businesses would close.",
+   "c": [
+    "Were",
+    "Should",
+    "Had",
+    "Did"
+   ],
+   "tr": "仮に政府がまた増税するようなことになれば、多くの小さな会社が廃業するだろう。",
+   "exp": "If the government were to raise ～ の If を省いた倒置。Should なら後ろは原形（Should the government raise）で、to が入らない。"
+  },
+  {
+   "id": "p1-g-059",
+   "type": "blank",
+   "tag": "仮定法",
+   "q": "Had she not missed the flight, she ___ in Sydney right now.",
+   "c": [
+    "would be",
+    "would have been",
+    "will be",
+    "had been"
+   ],
+   "tr": "彼女がその便に乗り遅れていなかったら、今ごろシドニーにいるだろう。",
+   "exp": "Had she not missed は If she had not missed の倒置で過去の仮定。主節は right now の現在の仮定なので would + 原形。混合型の仮定法。"
+  },
+  {
+   "id": "p1-g-060",
+   "type": "blank",
+   "tag": "受動態",
+   "q": "The old temple is ___ to have been built in the eighth century.",
+   "c": [
+    "believed",
+    "believing",
+    "to believe",
+    "believes"
+   ],
+   "tr": "その古い寺は8世紀に建てられたと考えられている。",
+   "exp": "S is believed to have + 過去分詞 で「S は〜したと信じられている」。It is believed that ～ を主語を変えて言い換えた形。"
+  },
+  {
+   "id": "p1-g-061",
+   "type": "blank",
+   "tag": "受動態",
+   "q": "The patient ___ by a team of specialists at the moment.",
+   "c": [
+    "is being treated",
+    "is treating",
+    "has treated",
+    "was treated"
+   ],
+   "tr": "その患者は今、専門医のチームによる治療を受けている。",
+   "exp": "at the moment に進行中で、患者は「治療される」側なので進行形の受け身 is being + 過去分詞。was treated は過去で at the moment と合わない。"
+  },
+  {
+   "id": "p1-g-062",
+   "type": "blank",
+   "tag": "受動態",
+   "q": "By the time the firefighters arrived, most of the building ___ by the flames.",
+   "c": [
+    "had been destroyed",
+    "had destroyed",
+    "was destroying",
+    "has been destroyed"
+   ],
+   "tr": "消防士が到着したときには、建物の大部分が炎で焼け落ちていた。",
+   "exp": "到着（過去）より前に完了していた受け身なので過去完了の受け身 had been + 過去分詞。建物は「壊される」側なので能動の had destroyed は誤り。"
+  },
+  {
+   "id": "p1-g-063",
+   "type": "blank",
+   "tag": "受動態",
+   "q": "All the applications ___ by the end of this month.",
+   "c": [
+    "will have been reviewed",
+    "will have reviewed",
+    "have been reviewed",
+    "are reviewing"
+   ],
+   "tr": "今月末までに、すべての申込書の審査が終わっているだろう。",
+   "exp": "by the end of this month（今月末までに）の完了なので未来完了、申込書は「審査される」側なので受け身 will have been + 過去分詞。"
+  },
+  {
+   "id": "p1-g-064",
+   "type": "blank",
+   "tag": "受動態",
+   "q": "The singer was seen ___ the stage through a side door.",
+   "c": [
+    "to leave",
+    "leave",
+    "left",
+    "to be left"
+   ],
+   "tr": "その歌手は横の扉からステージを去るところを目撃された。",
+   "exp": "see + O + 原形 を受け身にすると be seen to do と to が付く。to be left だと歌手が「残される」ことになる。"
+  },
+  {
+   "id": "p1-g-065",
+   "type": "blank",
+   "tag": "受動態",
+   "q": "I was made ___ outside the room until my name was called.",
+   "c": [
+    "to wait",
+    "wait",
+    "waiting",
+    "waited"
+   ],
+   "tr": "名前を呼ばれるまで、私は部屋の外で待たされた。",
+   "exp": "make + O + 原形（〜させる）を受け身にすると be made to do と to が必要になる。"
+  },
+  {
+   "id": "p1-g-066",
+   "type": "blank",
+   "tag": "受動態",
+   "q": "Her new novel is well spoken ___ by critics.",
+   "c": [
+    "of",
+    "about",
+    "to",
+    "for"
+   ],
+   "tr": "彼女の新しい小説は批評家の間で評判がよい。",
+   "exp": "speak well of ～（〜をよく言う）の受け身は be well spoken of。句動詞の受け身では前置詞 of を残す。"
+  },
+  {
+   "id": "p1-g-067",
+   "type": "blank",
+   "tag": "受動態",
+   "q": "The stray dog was taken good care ___ by the neighbors.",
+   "c": [
+    "of",
+    "for",
+    "with",
+    "about"
+   ],
+   "tr": "その野良犬は近所の人たちに大切に世話された。",
+   "exp": "take good care of ～ の受け身で、care のあとに of が残る。care for も「世話をする」だが take care の形では of を使う。"
+  },
+  {
+   "id": "p1-g-068",
+   "type": "blank",
+   "tag": "受動態",
+   "q": "It ___ that the merger will be announced next week.",
+   "c": [
+    "is expected",
+    "expects",
+    "is expecting",
+    "has expected"
+   ],
+   "tr": "その合併は来週発表されると見込まれている。",
+   "exp": "It is expected that ～ で「〜と予想されている」。It が形式主語なので、能動の expects・is expecting では意味が通らない。"
+  },
+  {
+   "id": "p1-g-069",
+   "type": "blank",
+   "tag": "受動態",
+   "q": "The festival has ___ every summer since 1952.",
+   "c": [
+    "been held",
+    "held",
+    "being held",
+    "been holding"
+   ],
+   "tr": "その祭りは1952年から毎年夏に開かれている。",
+   "exp": "祭りは「開かれる」側で、since 1952 から現在完了の受け身 has been + 過去分詞。has held・has been holding は能動で、祭りが何かを開くことになる。"
+  },
+  {
+   "id": "p1-g-070",
+   "type": "blank",
+   "tag": "受動態",
+   "q": "I don't like ___ what to do by people I hardly know.",
+   "c": [
+    "being told",
+    "telling",
+    "to tell",
+    "told"
+   ],
+   "tr": "ほとんど知らない人に何をすべきか指図されるのは好きではない。",
+   "exp": "by people から「言われる」側なので、動名詞の受け身 being + 過去分詞。telling・to tell は能動で、by と合わない。"
+  },
+  {
+   "id": "p1-g-071",
+   "type": "blank",
+   "tag": "受動態",
+   "q": "The results of the survey ___ public until next month.",
+   "c": [
+    "will not be made",
+    "will not make",
+    "have not made",
+    "are not making"
+   ],
+   "tr": "調査の結果は来月まで公表されない。",
+   "exp": "make ～ public（〜を公表する）の受け身 ～ be made public。結果は「公表される」側なので能動の形は誤り。"
+  },
+  {
+   "id": "p1-g-072",
+   "type": "blank",
+   "tag": "不定詞",
+   "q": "The company seems ___ a lot of customers since it changed its pricing.",
+   "c": [
+    "to have lost",
+    "to lose",
+    "losing",
+    "to be lost"
+   ],
+   "tr": "その会社は料金体系を変えてから、多くの客を失ったようだ。",
+   "exp": "「〜したようだ」と、seems（現在）より前のことを表すので完了不定詞 to have + 過去分詞。to be lost は受け身で、会社が客に「失われる」ことになる。"
+  },
+  {
+   "id": "p1-g-073",
+   "type": "blank",
+   "tag": "不定詞",
+   "q": "She was the first woman in her family ___ from university.",
+   "c": [
+    "to graduate",
+    "graduating",
+    "graduated",
+    "to be graduated"
+   ],
+   "tr": "彼女は家族の中で初めて大学を卒業した女性だった。",
+   "exp": "the first + 名詞 + to do で「最初に〜した…」。graduate from は自動詞なので受け身にはならない。"
+  },
+  {
+   "id": "p1-g-074",
+   "type": "blank",
+   "tag": "不定詞",
+   "q": "Her handwriting is almost impossible ___.",
+   "c": [
+    "to read",
+    "to read it",
+    "reading it",
+    "for reading it"
+   ],
+   "tr": "彼女の字はほとんど読めない。",
+   "exp": "S is impossible to do では、主語 her handwriting が read の目的語にあたるので、後ろに it を置かない。"
+  },
+  {
+   "id": "p1-g-075",
+   "type": "blank",
+   "tag": "不定詞",
+   "q": "I got up early so ___ miss the first train.",
+   "c": [
+    "as not to",
+    "not as to",
+    "as to not",
+    "that not to"
+   ],
+   "tr": "始発電車に乗り遅れないよう、早く起きた。",
+   "exp": "so as to do の否定「〜しないように」は so as not to do。not は to の直前に置く。"
+  },
+  {
+   "id": "p1-g-076",
+   "type": "blank",
+   "tag": "不定詞",
+   "q": "To ___ the truth, I didn't enjoy the movie very much.",
+   "c": [
+    "tell",
+    "say",
+    "speak",
+    "talk"
+   ],
+   "tr": "実を言うと、その映画はあまり楽しめなかった。",
+   "exp": "to tell the truth は「実を言うと」という決まった言い方。truth と結びつく動詞は tell。"
+  },
+  {
+   "id": "p1-g-077",
+   "type": "blank",
+   "tag": "不定詞",
+   "q": "He is said ___ a famous pianist when he was young.",
+   "c": [
+    "to have been",
+    "to be",
+    "being",
+    "having been"
+   ],
+   "tr": "彼は若いころ有名なピアニストだったと言われている。",
+   "exp": "「言われている」のは現在、「ピアニストだった」のは過去なので完了不定詞 to have been。to be だと今もピアニストであることになる。"
+  },
+  {
+   "id": "p1-g-078",
+   "type": "blank",
+   "tag": "不定詞",
+   "q": "There is no need for you ___ about the cost; it's all covered.",
+   "c": [
+    "to worry",
+    "worrying",
+    "worry",
+    "to worrying"
+   ],
+   "tr": "あなたが費用の心配をする必要はない。全部まかなわれているから。",
+   "exp": "no need for + 人 + to do で「人が〜する必要はない」。need のあとは不定詞で、to worrying の形はない。"
+  },
+  {
+   "id": "p1-g-079",
+   "type": "blank",
+   "tag": "不定詞",
+   "q": "I would like ___ the concert, but I was too busy.",
+   "c": [
+    "to have attended",
+    "to attend",
+    "attending",
+    "having attended"
+   ],
+   "tr": "そのコンサートに行きたかったのだが、忙しすぎた。",
+   "exp": "would like to have + 過去分詞 で「〜したかったのに（できなかった）」。but I was too busy と過去の話なので、to attend では時が合わない。"
+  },
+  {
+   "id": "p1-g-080",
+   "type": "blank",
+   "tag": "不定詞",
+   "q": "She was kind enough ___ me to the station.",
+   "c": [
+    "to drive",
+    "driving",
+    "drive",
+    "for driving"
+   ],
+   "tr": "彼女は親切にも駅まで車で送ってくれた。",
+   "exp": "形容詞 + enough to do で「〜するほど…だ、…にも〜する」。enough のあとは不定詞。"
+  },
+  {
+   "id": "p1-g-081",
+   "type": "blank",
+   "tag": "不定詞",
+   "q": "I was about ___ the house when the phone rang.",
+   "c": [
+    "to leave",
+    "leaving",
+    "leave",
+    "left"
+   ],
+   "tr": "家を出ようとしていたちょうどそのとき、電話が鳴った。",
+   "exp": "be about to do で「まさに〜しようとしている」。about のあとに動名詞を置く形はこの意味にならない。"
+  },
+  {
+   "id": "p1-g-082",
+   "type": "blank",
+   "tag": "不定詞",
+   "q": "Needless ___, the new employee was nervous on his first day.",
+   "c": [
+    "to say",
+    "saying",
+    "said",
+    "to be said"
+   ],
+   "tr": "言うまでもなく、その新入社員は初日に緊張していた。",
+   "exp": "needless to say は「言うまでもなく」という決まった言い方。"
+  },
+  {
+   "id": "p1-g-083",
+   "type": "blank",
+   "tag": "不定詞",
+   "q": "He woke up ___ himself alone in a strange room.",
+   "c": [
+    "to find",
+    "to be finding",
+    "found",
+    "find"
+   ],
+   "tr": "目が覚めると、彼は見知らぬ部屋に一人でいた。",
+   "exp": "結果を表す不定詞「〜して（その結果）…」。wake up to find ～ で「目が覚めると〜だと分かる」。"
+  },
+  {
+   "id": "p1-g-084",
+   "type": "blank",
+   "tag": "不定詞",
+   "q": "We regret ___ you that tonight's concert has been canceled.",
+   "c": [
+    "to inform",
+    "informing",
+    "to have informed",
+    "inform"
+   ],
+   "tr": "残念ながら、今夜のコンサートは中止になったことをお知らせします。",
+   "exp": "regret to do は「残念ながら〜する」で、お知らせの決まった言い方。regret doing は「（過去に）〜したことを後悔する」で、ここでは意味が合わない。"
+  },
+  {
+   "id": "p1-g-085",
+   "type": "blank",
+   "tag": "動名詞",
+   "q": "This sweater needs ___ before you wear it again.",
+   "c": [
+    "washing",
+    "to wash",
+    "washed",
+    "wash"
+   ],
+   "tr": "このセーターは、また着る前に洗う必要がある。",
+   "exp": "need doing で「〜される必要がある」と受け身の意味になる（= need to be washed）。to wash だとセーターが何かを洗うことになる。"
+  },
+  {
+   "id": "p1-g-086",
+   "type": "blank",
+   "tag": "動名詞",
+   "q": "When it comes to ___ presentations, nobody in our team is better than Lisa.",
+   "c": [
+    "giving",
+    "give",
+    "given",
+    "be giving"
+   ],
+   "tr": "プレゼンをすることにかけては、チームでリサにかなう人はいない。",
+   "exp": "when it comes to ～ の to は前置詞なので、後ろは名詞か動名詞。"
+  },
+  {
+   "id": "p1-g-087",
+   "type": "blank",
+   "tag": "動名詞",
+   "q": "There is no ___ what will happen in the stock market next year.",
+   "c": [
+    "telling",
+    "to tell",
+    "tell",
+    "told"
+   ],
+   "tr": "来年の株式市場で何が起きるかは、だれにも分からない。",
+   "exp": "There is no doing で「〜することはできない」。no のあとに不定詞は置けない。"
+  },
+  {
+   "id": "p1-g-088",
+   "type": "blank",
+   "tag": "動名詞",
+   "q": "I object to ___ like a child by my older brother.",
+   "c": [
+    "being treated",
+    "be treated",
+    "treating",
+    "treat"
+   ],
+   "tr": "兄に子ども扱いされるのは嫌だ。",
+   "exp": "object to ～ の to は前置詞なので後ろは動名詞。by my older brother から受け身の being treated。"
+  },
+  {
+   "id": "p1-g-089",
+   "type": "blank",
+   "tag": "動名詞",
+   "q": "She denied ___ the email, but her name was on it.",
+   "c": [
+    "having sent",
+    "to have sent",
+    "to send",
+    "sent"
+   ],
+   "tr": "彼女はそのメールを送ったことを否定したが、そこには彼女の名前があった。",
+   "exp": "deny は目的語に動名詞をとり、不定詞はとらない。否定した時点より前のことなので完了形の having sent。"
+  },
+  {
+   "id": "p1-g-090",
+   "type": "blank",
+   "tag": "動名詞",
+   "q": "It's no use ___ about the past; let's focus on what we can do now.",
+   "c": [
+    "worrying",
+    "to worry",
+    "worry",
+    "worried"
+   ],
+   "tr": "過去のことをくよくよしても仕方がない。今できることに集中しよう。",
+   "exp": "It is no use doing で「〜しても無駄だ」。"
+  },
+  {
+   "id": "p1-g-091",
+   "type": "blank",
+   "tag": "動名詞",
+   "q": "Would you mind my ___ the window? It's a bit hot in here.",
+   "c": [
+    "opening",
+    "open",
+    "to open",
+    "opened"
+   ],
+   "tr": "窓を開けてもかまいませんか。ここは少し暑いので。",
+   "exp": "mind は目的語に動名詞をとる。my は動名詞の意味上の主語で「私が開けること」。"
+  },
+  {
+   "id": "p1-g-092",
+   "type": "blank",
+   "tag": "動名詞",
+   "q": "I regret ___ so rude to my sister yesterday.",
+   "c": [
+    "having been",
+    "to be",
+    "to being",
+    "be"
+   ],
+   "tr": "昨日、妹にあんなに失礼な態度をとったことを後悔している。",
+   "exp": "regret doing で「（過去に）〜したことを後悔する」。yesterday の出来事なので完了形の動名詞 having been。regret to do は「残念ながら〜する」。"
+  },
+  {
+   "id": "p1-g-093",
+   "type": "blank",
+   "tag": "動名詞",
+   "q": "I clearly remember ___ the door before I left, so someone else must have opened it.",
+   "c": [
+    "locking",
+    "to lock",
+    "lock",
+    "locked"
+   ],
+   "tr": "出かける前にドアにかぎをかけたことははっきり覚えているので、だれか別の人が開けたに違いない。",
+   "exp": "remember doing は「（過去に）〜したことを覚えている」。remember to do は「忘れずに〜する」で、before I left の過去の動作と合わない。"
+  },
+  {
+   "id": "p1-g-094",
+   "type": "blank",
+   "tag": "動名詞",
+   "q": "On ___ the news, she immediately called her parents.",
+   "c": [
+    "hearing",
+    "heard",
+    "to hear",
+    "hear"
+   ],
+   "tr": "その知らせを聞くとすぐに、彼女は両親に電話した。",
+   "exp": "on doing で「〜するとすぐに」。on は前置詞なので後ろは動名詞。"
+  },
+  {
+   "id": "p1-g-095",
+   "type": "blank",
+   "tag": "動名詞",
+   "q": "This museum is worth ___ at least once.",
+   "c": [
+    "visiting",
+    "to visit",
+    "visited",
+    "being visited"
+   ],
+   "tr": "この博物館は少なくとも一度は訪れる価値がある。",
+   "exp": "be worth doing で「〜する価値がある」。主語が visit の目的語にあたるが、being visited のような受け身にはしない。"
+  },
+  {
+   "id": "p1-g-096",
+   "type": "blank",
+   "tag": "動名詞",
+   "q": "There's no point in ___ the meeting if the manager can't attend.",
+   "c": [
+    "holding",
+    "to hold",
+    "held",
+    "hold"
+   ],
+   "tr": "部長が出席できないなら、会議を開く意味がない。",
+   "exp": "There is no point in doing で「〜しても意味がない」。in は前置詞なので後ろは動名詞。"
+  },
+  {
+   "id": "p1-g-097",
+   "type": "blank",
+   "tag": "動名詞",
+   "q": "She is used to ___ up early because she has worked at a bakery for years.",
+   "c": [
+    "getting",
+    "get",
+    "got",
+    "have got"
+   ],
+   "tr": "彼女は何年もパン屋で働いてきたので、早起きには慣れている。",
+   "exp": "be used to doing で「〜することに慣れている」。この to は前置詞なので原形 get は置けない（used to do「以前は〜した」とは別）。"
+  },
+  {
+   "id": "p1-g-098",
+   "type": "blank",
+   "tag": "分詞",
+   "q": "___ in plain English, the manual is easy even for beginners to follow.",
+   "c": [
+    "Written",
+    "Writing",
+    "Having written",
+    "To write"
+   ],
+   "tr": "平易な英語で書かれているので、その説明書は初心者にも分かりやすい。",
+   "exp": "主語 the manual は「書かれる」側なので、受け身の分詞構文 Written。Writing・Having written だと説明書が何かを書くことになる。"
+  },
+  {
+   "id": "p1-g-099",
+   "type": "blank",
+   "tag": "分詞",
+   "q": "All things ___, the event was a great success.",
+   "c": [
+    "considered",
+    "considering",
+    "to consider",
+    "consider"
+   ],
+   "tr": "いろいろ考え合わせると、そのイベントは大成功だった。",
+   "exp": "all things considered は「すべてを考慮すると」という独立分詞構文の決まった言い方。things は「考慮される」側なので過去分詞。"
+  },
+  {
+   "id": "p1-g-100",
+   "type": "blank",
+   "tag": "分詞",
+   "q": "The weather ___ fine, we decided to have lunch outside.",
+   "c": [
+    "being",
+    "been",
+    "was",
+    "to be"
+   ],
+   "tr": "天気がよかったので、外で昼食をとることにした。",
+   "exp": "分詞構文の主語（the weather）が主節の主語（we）と違うときは、分詞の前に主語を残す（独立分詞構文）。was では接続詞がなく、文が二つ並んでしまう。"
+  },
+  {
+   "id": "p1-g-101",
+   "type": "blank",
+   "tag": "分詞",
+   "q": "___ what to say, she remained silent.",
+   "c": [
+    "Not knowing",
+    "Knowing not",
+    "Not known",
+    "Not to know"
+   ],
+   "tr": "何と言えばよいか分からず、彼女は黙ったままだった。",
+   "exp": "分詞構文の否定は、分詞の直前に not を置く。彼女が「知らない」側なので能動の Not knowing。"
+  },
+  {
+   "id": "p1-g-102",
+   "type": "blank",
+   "tag": "分詞",
+   "q": "He sat on the bench with his arms ___.",
+   "c": [
+    "folded",
+    "folding",
+    "to fold",
+    "fold"
+   ],
+   "tr": "彼は腕を組んでベンチに座っていた。",
+   "exp": "with + O + 分詞 で付帯状況「〜を…した状態で」。腕は「組まれる」側なので過去分詞 folded。"
+  },
+  {
+   "id": "p1-g-103",
+   "type": "blank",
+   "tag": "分詞",
+   "q": "I had my wallet ___ on a crowded train yesterday.",
+   "c": [
+    "stolen",
+    "steal",
+    "stealing",
+    "to steal"
+   ],
+   "tr": "昨日、混んだ電車で財布を盗まれた。",
+   "exp": "have + O + 過去分詞 で「O を〜される」（被害）。財布は「盗まれる」側なので過去分詞。"
+  },
+  {
+   "id": "p1-g-104",
+   "type": "blank",
+   "tag": "分詞",
+   "q": "Frankly ___, I don't think the plan will work.",
+   "c": [
+    "speaking",
+    "spoken",
+    "to speak",
+    "speak"
+   ],
+   "tr": "率直に言って、その計画はうまくいかないと思う。",
+   "exp": "frankly speaking は「率直に言えば」という慣用的な分詞構文。不定詞なら to speak frankly の語順になる。"
+  },
+  {
+   "id": "p1-g-105",
+   "type": "blank",
+   "tag": "分詞",
+   "q": "___ the last train, we had to take a taxi home.",
+   "c": [
+    "Having missed",
+    "Missed",
+    "Being missed",
+    "To miss"
+   ],
+   "tr": "終電に乗り遅れてしまったので、タクシーで帰らなければならなかった。",
+   "exp": "主節より前に起きたことを表す完了形の分詞構文 Having + 過去分詞。私たちが「乗り遅れる」側なので能動。"
+  },
+  {
+   "id": "p1-g-106",
+   "type": "blank",
+   "tag": "分詞",
+   "q": "She kept me ___ for more than an hour at the station.",
+   "c": [
+    "waiting",
+    "waited",
+    "to wait",
+    "wait"
+   ],
+   "tr": "彼女は駅で私を1時間以上待たせた。",
+   "exp": "keep + O + 現在分詞 で「O を〜させたままにする」。私が「待つ」側なので現在分詞 waiting。"
+  },
+  {
+   "id": "p1-g-107",
+   "type": "blank",
+   "tag": "分詞",
+   "q": "A man ___ to be a police officer called my grandmother and asked for her bank details.",
+   "c": [
+    "claiming",
+    "claimed",
+    "to claim",
+    "claims"
+   ],
+   "tr": "警察官を名乗る男が祖母に電話をかけ、銀行口座の情報を聞き出そうとした。",
+   "exp": "claiming to be ～ が後ろから a man を修飾する。男が「名乗る」側なので現在分詞。claims だと動詞が二つになり文が成り立たない。"
+  },
+  {
+   "id": "p1-g-108",
+   "type": "blank",
+   "tag": "分詞",
+   "q": "___ by the news, he couldn't say a word for a while.",
+   "c": [
+    "Shocked",
+    "Shocking",
+    "Having shocked",
+    "To shock"
+   ],
+   "tr": "その知らせに衝撃を受けて、彼はしばらく一言も話せなかった。",
+   "exp": "彼は知らせに「衝撃を与えられる」側なので、受け身の分詞構文 Shocked。Shocking だと彼が人に衝撃を与えることになる。"
+  },
+  {
+   "id": "p1-g-109",
+   "type": "blank",
+   "tag": "分詞",
+   "q": "With winter ___, we should check the heating system.",
+   "c": [
+    "approaching",
+    "approached",
+    "to approach",
+    "approach"
+   ],
+   "tr": "冬が近づいているので、暖房設備を点検したほうがよい。",
+   "exp": "with + O + 分詞 の付帯状況。冬が「近づく」側なので現在分詞 approaching。"
+  },
+  {
+   "id": "p1-g-110",
+   "type": "blank",
+   "tag": "分詞",
+   "q": "The number of students ___ abroad has been increasing.",
+   "c": [
+    "studying",
+    "studied",
+    "to study",
+    "studies"
+   ],
+   "tr": "留学する学生の数が増え続けている。",
+   "exp": "studying abroad が後ろから students を修飾する。学生が「留学する」側なので現在分詞。studies だと動詞が二つになる。"
+  },
+  {
+   "id": "p1-g-111",
+   "type": "blank",
+   "tag": "動詞の語法",
+   "q": "The heavy rain ___ us from going hiking.",
+   "c": [
+    "prevented",
+    "avoided",
+    "refused",
+    "denied"
+   ],
+   "tr": "大雨のせいで、私たちはハイキングに行けなかった。",
+   "exp": "prevent + O + from doing で「O が〜するのを妨げる」。avoid・refuse・deny はこの形をとらない。"
+  },
+  {
+   "id": "p1-g-112",
+   "type": "blank",
+   "tag": "動詞の語法",
+   "q": "Could you ___ to me how this machine works?",
+   "c": [
+    "explain",
+    "tell",
+    "teach",
+    "show"
+   ],
+   "tr": "この機械がどう動くのか説明してもらえますか。",
+   "exp": "explain は「人に」を to + 人 で表す（explain to me how ～）。tell・teach・show は tell me のように人を直接目的語にとり、to を付けない。"
+  },
+  {
+   "id": "p1-g-113",
+   "type": "blank",
+   "tag": "動詞の語法",
+   "q": "The new shoes don't ___ me; they're too small.",
+   "c": [
+    "fit",
+    "suit",
+    "match",
+    "go"
+   ],
+   "tr": "新しい靴は私には合わない。小さすぎるのだ。",
+   "exp": "fit は大きさ・サイズが合うこと。suit は服などが人に似合うこと、match は色や柄が物どうしで調和すること。"
+  },
+  {
+   "id": "p1-g-114",
+   "type": "blank",
+   "tag": "動詞の語法",
+   "q": "The mistake ___ the company millions of yen.",
+   "c": [
+    "cost",
+    "took",
+    "spent",
+    "paid"
+   ],
+   "tr": "その失敗で、会社は何百万円も失った。",
+   "exp": "cost + 人 + 金額 で「人に（金額）を負担させる」。spend は人が主語で spend money on ～、take は時間に使う。"
+  },
+  {
+   "id": "p1-g-115",
+   "type": "blank",
+   "tag": "動詞の語法",
+   "q": "She ___ her son to study abroad, believing it would broaden his horizons.",
+   "c": [
+    "encouraged",
+    "suggested",
+    "insisted",
+    "proposed"
+   ],
+   "tr": "視野が広がると考えて、彼女は息子に留学を勧めた。",
+   "exp": "encourage + 人 + to do で「人に〜するよう勧める」。suggest・propose は人 + to do の形をとらず、insist は on をとる。"
+  },
+  {
+   "id": "p1-g-116",
+   "type": "blank",
+   "tag": "動詞の語法",
+   "q": "The teacher ___ that we read at least one novel a month.",
+   "c": [
+    "suggested",
+    "encouraged",
+    "wanted",
+    "persuaded"
+   ],
+   "tr": "先生は、少なくとも月に1冊は小説を読むようにと私たちに勧めた。",
+   "exp": "suggest は that 節をとり、that 節の動詞は原形（read）になる。encourage・persuade は人を目的語にとり、want は that 節をとらない。"
+  },
+  {
+   "id": "p1-g-117",
+   "type": "blank",
+   "tag": "動詞の語法",
+   "q": "Two men ___ the old man of his wallet.",
+   "c": [
+    "robbed",
+    "stole",
+    "took",
+    "snatched"
+   ],
+   "tr": "二人の男がその老人から財布を奪った。",
+   "exp": "rob + 人 + of + 物 で「人から物を奪う」。steal・take・snatch は物を目的語にとるので、人 + of の形にならない。"
+  },
+  {
+   "id": "p1-g-118",
+   "type": "blank",
+   "tag": "動詞の語法",
+   "q": "The school ___ every student with a tablet.",
+   "c": [
+    "provides",
+    "gives",
+    "offers",
+    "hands"
+   ],
+   "tr": "その学校は生徒全員にタブレットを支給している。",
+   "exp": "provide + 人 + with + 物 で「人に物を与える」。give・offer・hand は give 人 物 の形で、with をとらない。"
+  },
+  {
+   "id": "p1-g-119",
+   "type": "blank",
+   "tag": "動詞の語法",
+   "q": "I ___ him to fix my bike, but he hasn't done it yet.",
+   "c": [
+    "got",
+    "had",
+    "made",
+    "let"
+   ],
+   "tr": "彼に自転車を直してもらうことにしたが、まだやってくれていない。",
+   "exp": "get + 人 + to do で「人に〜してもらう」。have・make・let は人のあとに動詞の原形を置き、to を付けない。"
+  },
+  {
+   "id": "p1-g-120",
+   "type": "blank",
+   "tag": "動詞の語法",
+   "q": "She ___ on the sofa and fell asleep.",
+   "c": [
+    "lay",
+    "laid",
+    "lied",
+    "lain"
+   ],
+   "tr": "彼女はソファーに横になり、眠ってしまった。",
+   "exp": "自動詞 lie（横になる）の過去形は lay。laid は他動詞 lay（〜を置く）の過去形、lied は lie（うそをつく）の過去形、lain は lie の過去分詞。"
+  },
+  {
+   "id": "p1-g-121",
+   "type": "blank",
+   "tag": "動詞の語法",
+   "q": "The price of vegetables has ___ sharply because of the bad weather.",
+   "c": [
+    "risen",
+    "raised",
+    "arisen",
+    "rose"
+   ],
+   "tr": "天候不順のため、野菜の価格が急に上がった。",
+   "exp": "自動詞 rise（上がる）の過去分詞 risen。raise は他動詞（〜を上げる）で目的語が要る。arise は「（問題などが）生じる」、rose は過去形。"
+  },
+  {
+   "id": "p1-g-122",
+   "type": "blank",
+   "tag": "動詞の語法",
+   "q": "It ___ me that I had left my passport at home.",
+   "c": [
+    "occurred to",
+    "happened to",
+    "seemed",
+    "thought"
+   ],
+   "tr": "パスポートを家に置いてきたことにふと気づいた。",
+   "exp": "It occurs to + 人 + that ～ で「人の心に〜という考えが浮かぶ」。happen to にこの使い方はなく、seem・think は人を直接目的語にとらない。"
+  },
+  {
+   "id": "p1-g-123",
+   "type": "blank",
+   "tag": "動詞の語法",
+   "q": "Her parents would not ___ her to go to the concert alone.",
+   "c": [
+    "allow",
+    "let",
+    "make",
+    "have"
+   ],
+   "tr": "両親は、彼女が一人でコンサートに行くのを許さなかった。",
+   "exp": "allow + 人 + to do で「人が〜するのを許す」。let・make・have は人のあとに動詞の原形を置き、to を付けない。"
+  },
+  {
+   "id": "p1-g-124",
+   "type": "blank",
+   "tag": "動詞の語法",
+   "q": "The prize money ___ her to continue her research for another year.",
+   "c": [
+    "enabled",
+    "made",
+    "let",
+    "had"
+   ],
+   "tr": "賞金のおかげで、彼女はもう1年研究を続けることができた。",
+   "exp": "enable + 人 + to do で「（物事が）人が〜するのを可能にする」。make・let・have は人のあとに動詞の原形を置く。"
+  },
+  {
+   "id": "p1-g-125",
+   "type": "blank",
+   "tag": "動詞の語法",
+   "q": "I'll ___ to it that the work is finished on time.",
+   "c": [
+    "see",
+    "look",
+    "make",
+    "take"
+   ],
+   "tr": "作業が期限どおりに終わるよう、私が責任をもって取り計らう。",
+   "exp": "see to it that ～ で「〜するように取り計らう、気をつける」。look・make・take はこの形をとらない。"
+  },
+  {
+   "id": "p1-g-126",
+   "type": "order",
+   "tag": "時制",
+   "q": "By the time the rescue team arrived, the climbers [ ] for nearly two days.",
+   "parts": [
+    "had",
+    "been",
+    "stuck",
+    "on the mountain"
+   ],
+   "tr": "救助隊が到着したときには、登山者たちは2日近く山で動けなくなっていた。",
+   "exp": "救助隊の到着（過去）までの状態の継続は過去完了 had been + 過去分詞（stuck「動けない」）。"
+  },
+  {
+   "id": "p1-g-127",
+   "type": "order",
+   "tag": "時制",
+   "q": "How long [ ] Japanese before you came to Japan?",
+   "parts": [
+    "had",
+    "you",
+    "been",
+    "studying"
+   ],
+   "tr": "日本に来る前、どれくらいの間日本語を勉強していたのですか。",
+   "exp": "来日（過去）までの継続を尋ねる過去完了進行形の疑問文。had + 主語 + been + ～ing の語順。"
+  },
+  {
+   "id": "p1-g-128",
+   "type": "order",
+   "tag": "時制",
+   "q": "This time next week, we [ ] in Okinawa.",
+   "parts": [
+    "will",
+    "be",
+    "relaxing",
+    "on a beach"
+   ],
+   "tr": "来週の今ごろ、私たちは沖縄の浜辺でのんびりしているだろう。",
+   "exp": "This time next week（来週の今ごろ）に進行中の動作は未来進行形 will be ～ing。"
+  },
+  {
+   "id": "p1-g-129",
+   "type": "order",
+   "tag": "時制",
+   "q": "It [ ] since I last saw my cousins in Canada.",
+   "parts": [
+    "has",
+    "been",
+    "five",
+    "years"
+   ],
+   "tr": "カナダのいとこたちに最後に会ってから5年になる。",
+   "exp": "It has been + 期間 + since S + 過去形 で「〜してから…になる」。"
+  },
+  {
+   "id": "p1-g-130",
+   "type": "order",
+   "tag": "助動詞",
+   "q": "You [ ] on clothes last month.",
+   "parts": [
+    "shouldn't",
+    "have",
+    "spent",
+    "so much money"
+   ],
+   "tr": "先月、服にあんなにお金を使うべきではなかったね。",
+   "exp": "shouldn't have + 過去分詞 で「〜すべきではなかった（のにしてしまった）」。spend money on ～ で「〜にお金を使う」。"
+  },
+  {
+   "id": "p1-g-131",
+   "type": "order",
+   "tag": "助動詞",
+   "q": "She [ ] on the train; she had them when she got on.",
+   "parts": [
+    "must",
+    "have",
+    "left",
+    "her keys"
+   ],
+   "tr": "彼女は電車にかぎを置き忘れたに違いない。乗るときには持っていたのだから。",
+   "exp": "must have + 過去分詞 で「〜したに違いない」。leave ～ on the train で「電車に〜を置き忘れる」。"
+  },
+  {
+   "id": "p1-g-132",
+   "type": "order",
+   "tag": "助動詞",
+   "q": "We [ ]; the station was only a five-minute walk away.",
+   "parts": [
+    "needn't",
+    "have",
+    "taken",
+    "a taxi"
+   ],
+   "tr": "タクシーに乗る必要はなかった。駅は歩いてたった5分だったのだから。",
+   "exp": "needn't have + 過去分詞 で「〜する必要はなかったのに（実際はした）」。"
+  },
+  {
+   "id": "p1-g-133",
+   "type": "order",
+   "tag": "助動詞",
+   "q": "You [ ] your umbrella, as it looks like rain.",
+   "parts": [
+    "may",
+    "as",
+    "well",
+    "take"
+   ],
+   "tr": "雨が降りそうだから、傘を持っていったほうがいいよ。",
+   "exp": "may as well + 動詞の原形 で「〜したほうがよい」。as well は may と動詞の間に置く。"
+  },
+  {
+   "id": "p1-g-134",
+   "type": "order",
+   "tag": "仮定法",
+   "q": "If I [ ] earlier, I wouldn't be so sleepy now.",
+   "parts": [
+    "had",
+    "gone",
+    "to",
+    "bed"
+   ],
+   "tr": "もっと早く寝ていたら、今こんなに眠くないだろうに。",
+   "exp": "if 節は昨夜の事実に反する仮定（had + 過去分詞）、主節は now の現在の仮定（wouldn't be）。混合型の仮定法。"
+  },
+  {
+   "id": "p1-g-135",
+   "type": "order",
+   "tag": "仮定法",
+   "q": "[ ], please call this number.",
+   "parts": [
+    "Should",
+    "you",
+    "experience",
+    "any problems"
+   ],
+   "tr": "万一問題が起きたら、この番号にお電話ください。",
+   "exp": "If you should experience ～ の If を省くと Should + 主語 + 動詞の原形 の倒置になる。"
+  },
+  {
+   "id": "p1-g-136",
+   "type": "order",
+   "tag": "仮定法",
+   "q": "I [ ] harder when I was in high school.",
+   "parts": [
+    "wish",
+    "I",
+    "had",
+    "studied"
+   ],
+   "tr": "高校生のときにもっと勉強していればよかった。",
+   "exp": "I wish のあとで過去の事実に反する願望を言うときは仮定法過去完了 had + 過去分詞。"
+  },
+  {
+   "id": "p1-g-137",
+   "type": "order",
+   "tag": "仮定法",
+   "q": "The teacher suggested [ ] again before submitting it.",
+   "parts": [
+    "that",
+    "she",
+    "check",
+    "the report"
+   ],
+   "tr": "先生は、提出する前にもう一度レポートを見直すよう彼女に勧めた。",
+   "exp": "suggest that のあとは、主語が3人称単数でも動詞の原形（仮定法現在）を使うので she check となる。"
+  },
+  {
+   "id": "p1-g-138",
+   "type": "order",
+   "tag": "仮定法",
+   "q": "He looked at me [ ] a ghost.",
+   "parts": [
+    "as",
+    "if",
+    "he",
+    "had",
+    "seen"
+   ],
+   "tr": "彼はまるで幽霊でも見たかのように私を見た。",
+   "exp": "as if + 仮定法過去完了 で、主節の時点より前の事実に反することを表す「まるで〜したかのように」。"
+  },
+  {
+   "id": "p1-g-139",
+   "type": "order",
+   "tag": "受動態",
+   "q": "The problem [ ] at the next meeting.",
+   "parts": [
+    "will",
+    "be",
+    "dealt",
+    "with"
+   ],
+   "tr": "その問題は次の会議で取り上げられる。",
+   "exp": "deal with ～（〜に対処する）の受け身は be dealt with。句動詞の受け身では with を動詞のあとに残す。"
+  },
+  {
+   "id": "p1-g-140",
+   "type": "order",
+   "tag": "受動態",
+   "q": "This room [ ] since last spring.",
+   "parts": [
+    "has",
+    "not",
+    "been",
+    "cleaned"
+   ],
+   "tr": "この部屋は去年の春から掃除されていない。",
+   "exp": "since last spring からの継続なので現在完了の受け身 has been + 過去分詞。not は has のあとに置く。"
+  },
+  {
+   "id": "p1-g-141",
+   "type": "order",
+   "tag": "受動態",
+   "q": "I [ ] on my way home.",
+   "parts": [
+    "was",
+    "caught",
+    "in",
+    "a shower"
+   ],
+   "tr": "帰る途中でにわか雨にあった。",
+   "exp": "be caught in a shower で「にわか雨にあう」。受け身の決まった言い方で、前置詞は in。"
+  },
+  {
+   "id": "p1-g-142",
+   "type": "order",
+   "tag": "受動態",
+   "q": "The old house [ ] down next month.",
+   "parts": [
+    "is",
+    "going",
+    "to",
+    "be",
+    "pulled"
+   ],
+   "tr": "その古い家は来月取り壊される予定だ。",
+   "exp": "pull down ～（〜を取り壊す）の受け身を be going to と組み合わせた形 is going to be pulled down。"
+  },
+  {
+   "id": "p1-g-143",
+   "type": "order",
+   "tag": "不定詞",
+   "q": "He opened the box, [ ] it was empty.",
+   "parts": [
+    "only",
+    "to",
+    "find",
+    "that"
+   ],
+   "tr": "彼は箱を開けたが、結局中は空だった。",
+   "exp": "only to do は「（〜したが）結局…しただけだった」と、期待はずれの結果を表す。"
+  },
+  {
+   "id": "p1-g-144",
+   "type": "order",
+   "tag": "不定詞",
+   "q": "The question was [ ].",
+   "parts": [
+    "easy",
+    "enough",
+    "for",
+    "anyone",
+    "to answer"
+   ],
+   "tr": "その問題はだれでも答えられるほど易しかった。",
+   "exp": "形容詞 + enough + for + 人 + to do で「人が〜できるほど…」。enough は形容詞のあとに置く。"
+  },
+  {
+   "id": "p1-g-145",
+   "type": "order",
+   "tag": "不定詞",
+   "q": "I had no idea [ ] at the formal dinner.",
+   "parts": [
+    "which",
+    "fork",
+    "to",
+    "use"
+   ],
+   "tr": "正式な夕食会で、どのフォークを使えばよいのか全く分からなかった。",
+   "exp": "which + 名詞 + to do で「どの〜を…すべきか」。"
+  },
+  {
+   "id": "p1-g-146",
+   "type": "order",
+   "tag": "不定詞",
+   "q": "The teacher seems [ ] the exam results.",
+   "parts": [
+    "to",
+    "be",
+    "satisfied",
+    "with"
+   ],
+   "tr": "先生は試験の結果に満足しているようだ。",
+   "exp": "seem to do で「〜のようだ」。be satisfied with ～ で「〜に満足している」。"
+  },
+  {
+   "id": "p1-g-147",
+   "type": "order",
+   "tag": "不定詞",
+   "q": "It was careless [ ] the door unlocked.",
+   "parts": [
+    "of",
+    "you",
+    "to",
+    "leave"
+   ],
+   "tr": "ドアにかぎをかけずにおくなんて、不注意だったね。",
+   "exp": "careless のように人の性質を表す形容詞では It is ～ of + 人 + to do。leave the door unlocked で「ドアにかぎをかけないままにする」。"
+  },
+  {
+   "id": "p1-g-148",
+   "type": "order",
+   "tag": "動名詞",
+   "q": "I can't [ ] about the exam results.",
+   "parts": [
+    "help",
+    "feeling",
+    "a little",
+    "nervous"
+   ],
+   "tr": "試験の結果が少し不安にならずにはいられない。",
+   "exp": "can't help doing で「〜せずにはいられない」。"
+  },
+  {
+   "id": "p1-g-149",
+   "type": "order",
+   "tag": "動名詞",
+   "q": "My father insisted [ ] the bill.",
+   "parts": [
+    "on",
+    "my",
+    "not",
+    "paying"
+   ],
+   "tr": "父は、私には勘定を払わせないと言い張った。",
+   "exp": "insist on doing で「〜することを強く主張する」。動名詞の意味上の主語 my を前に置き、否定の not は動名詞の直前に置く。"
+  },
+  {
+   "id": "p1-g-150",
+   "type": "order",
+   "tag": "動名詞",
+   "q": "I am ashamed [ ] to you.",
+   "parts": [
+    "of",
+    "having",
+    "broken",
+    "my promise"
+   ],
+   "tr": "あなたとの約束を破ってしまったことを恥ずかしく思う。",
+   "exp": "be ashamed of ～ の of は前置詞なので後ろは動名詞。約束を破ったのは過去なので完了形の having broken。"
+  },
+  {
+   "id": "p1-g-151",
+   "type": "order",
+   "tag": "動名詞",
+   "q": "[ ] to the beach this weekend?",
+   "parts": [
+    "What",
+    "do",
+    "you",
+    "say",
+    "to",
+    "going"
+   ],
+   "tr": "今週末、海に行くのはどう？",
+   "exp": "What do you say to doing? で「〜するのはどうですか」。to は前置詞なので後ろは動名詞。"
+  },
+  {
+   "id": "p1-g-152",
+   "type": "order",
+   "tag": "分詞",
+   "q": "Last night I heard [ ] from across the street.",
+   "parts": [
+    "my",
+    "name",
+    "called"
+   ],
+   "tr": "昨夜、通りの向こうから自分の名前が呼ばれるのが聞こえた。",
+   "exp": "hear + O + 過去分詞 で「O が〜されるのが聞こえる」。名前は「呼ばれる」側なので過去分詞 called。"
+  },
+  {
+   "id": "p1-g-153",
+   "type": "order",
+   "tag": "分詞",
+   "q": "[ ] in a small village, he knows little about city life.",
+   "parts": [
+    "Having",
+    "been",
+    "born",
+    "and raised"
+   ],
+   "tr": "小さな村で生まれ育ったので、彼は都会の生活をほとんど知らない。",
+   "exp": "主節より前のことを表す完了形の受け身の分詞構文 Having been + 過去分詞。"
+  },
+  {
+   "id": "p1-g-154",
+   "type": "order",
+   "tag": "分詞",
+   "q": "She waited [ ] the door.",
+   "parts": [
+    "with",
+    "her",
+    "eyes",
+    "fixed",
+    "on"
+   ],
+   "tr": "彼女はドアをじっと見つめたまま待っていた。",
+   "exp": "with + O + 過去分詞 で付帯状況。fix one's eyes on ～「〜をじっと見る」で、目は「向けられる」側なので過去分詞 fixed。"
+  },
+  {
+   "id": "p1-g-155",
+   "type": "order",
+   "tag": "分詞",
+   "q": "I need to get [ ] before the trip.",
+   "parts": [
+    "my",
+    "passport",
+    "renewed"
+   ],
+   "tr": "旅行の前にパスポートを更新してもらわなければならない。",
+   "exp": "get + O + 過去分詞 で「O を〜してもらう」。パスポートは「更新される」側なので過去分詞。"
+  },
+  {
+   "id": "p1-g-156",
+   "type": "order",
+   "tag": "分詞",
+   "q": "Most of the guests [ ] were from overseas.",
+   "parts": [
+    "invited",
+    "to",
+    "the",
+    "party"
+   ],
+   "tr": "パーティーに招かれた客の大半は海外から来ていた。",
+   "exp": "invited to the party が後ろから the guests を修飾する。客は「招かれる」側なので過去分詞。"
+  },
+  {
+   "id": "p1-g-157",
+   "type": "order",
+   "tag": "動詞の語法",
+   "q": "This song always [ ] in Canada.",
+   "parts": [
+    "reminds",
+    "me",
+    "of",
+    "my days"
+   ],
+   "tr": "この歌を聞くと、いつもカナダで過ごした日々を思い出す。",
+   "exp": "remind + 人 + of ～ で「人に〜を思い出させる」。"
+  },
+  {
+   "id": "p1-g-158",
+   "type": "order",
+   "tag": "動詞の語法",
+   "q": "The bad weather [ ] the game.",
+   "parts": [
+    "forced",
+    "us",
+    "to",
+    "cancel"
+   ],
+   "tr": "悪天候のため、私たちは試合を中止せざるを得なかった。",
+   "exp": "force + 人 + to do で「人に無理に〜させる」。"
+  },
+  {
+   "id": "p1-g-159",
+   "type": "order",
+   "tag": "動詞の語法",
+   "q": "I tried to [ ] the trip alone.",
+   "parts": [
+    "talk",
+    "him",
+    "out of",
+    "going on"
+   ],
+   "tr": "一人で旅行に行くのをやめるよう、彼を説得しようとした。",
+   "exp": "talk + 人 + out of doing で「人を説得して〜をやめさせる」。go on a trip で「旅行に出かける」。"
+  },
+  {
+   "id": "p1-g-160",
+   "type": "order",
+   "tag": "動詞の語法",
+   "q": "Her doctor [ ] too much salt.",
+   "parts": [
+    "warned",
+    "her",
+    "against",
+    "eating"
+   ],
+   "tr": "医師は彼女に、塩分をとりすぎないよう注意した。",
+   "exp": "warn + 人 + against doing で「人に〜しないよう警告する」。against は前置詞なので後ろは動名詞。"
+  },
+  {
+   "id": "p1-g-161",
+   "type": "blank",
+   "tag": "関係詞",
+   "q": "The committee finally approved the plan, ___ surprised everyone in the office.",
+   "c": [
+    "which",
+    "that",
+    "what",
+    "who"
+   ],
+   "tr": "委員会はついにその計画を承認したが、そのことは事務所の全員を驚かせた。",
+   "exp": "コンマのあとで前の節全体を受ける非制限用法の which。that は非制限用法に使えない。what は先行詞を含むので前に名詞・節を置けない。who は人を受ける。"
+  },
+  {
+   "id": "p1-g-162",
+   "type": "blank",
+   "tag": "関係詞",
+   "q": "She has three brothers, all of ___ work in the medical field.",
+   "c": [
+    "whom",
+    "them",
+    "who",
+    "which"
+   ],
+   "tr": "彼女には兄弟が3人いて、全員が医療の分野で働いている。",
+   "exp": "all of whom で「その全員が」。前置詞 of の後なので目的格 whom。them では2つの文をつなぐ語がなくなる。who は前置詞の後に置けず、which は人に使わない。"
+  },
+  {
+   "id": "p1-g-163",
+   "type": "blank",
+   "tag": "関係詞",
+   "q": "___ wants to join the trip must sign up by Friday.",
+   "c": [
+    "Whoever",
+    "Whomever",
+    "Anyone",
+    "Those"
+   ],
+   "tr": "旅行に参加したい人はだれでも金曜日までに申し込まなければならない。",
+   "exp": "Whoever は「〜する人はだれでも」で、名詞節を作り文の主語になる。wants の主語なので主格。Whomever は目的格。Anyone・Those は後に who がないと wants につながらない。"
+  },
+  {
+   "id": "p1-g-164",
+   "type": "blank",
+   "tag": "関係詞",
+   "q": "I will give this ticket to ___ needs it most.",
+   "c": [
+    "whoever",
+    "whomever",
+    "anyone",
+    "who"
+   ],
+   "tr": "このチケットは、いちばん必要としている人にあげよう。",
+   "exp": "前置詞 to の後でも、節の中で needs の主語なので主格の whoever を使う。whomever は目的格。anyone は関係詞がないと needs につながらない。who は先行詞なしで「〜する人」の意味には使わない。"
+  },
+  {
+   "id": "p1-g-165",
+   "type": "blank",
+   "tag": "関係詞",
+   "q": "This is the village in ___ the famous painter spent his last years.",
+   "c": [
+    "which",
+    "where",
+    "that",
+    "whom"
+   ],
+   "tr": "これは、その有名な画家が晩年を過ごした村だ。",
+   "exp": "spend ～ in the village の in が前に出た形。前置詞の後に置ける関係代名詞で、物を受けるのは which。where は関係副詞なので前置詞と並べない。that は前置詞の直後に置けない。whom は人。"
+  },
+  {
+   "id": "p1-g-166",
+   "type": "blank",
+   "tag": "関係詞",
+   "q": "The reason ___ he gave for his absence did not convince the teacher.",
+   "c": [
+    "that",
+    "why",
+    "for which",
+    "how"
+   ],
+   "tr": "彼が欠席について述べた理由は、先生を納得させなかった。",
+   "exp": "gave の目的語が欠けているので関係代名詞 that。why・for which は「理由を表す副詞」の役割で、目的語の欠けた節には使えない。how は先行詞をとらない。"
+  },
+  {
+   "id": "p1-g-167",
+   "type": "blank",
+   "tag": "関係詞",
+   "q": "Ms. Ito is no longer the shy girl ___ she was ten years ago.",
+   "c": [
+    "that",
+    "whom",
+    "whose",
+    "what"
+   ],
+   "tr": "伊藤さんは、もう10年前のような内気な少女ではない。",
+   "exp": "節の中で was の補語になる関係代名詞は that（省略も可）。whom は目的格で補語にならない。whose は後に名詞が要る。what は先行詞を含むので the shy girl の後に置けない。"
+  },
+  {
+   "id": "p1-g-168",
+   "type": "blank",
+   "tag": "関係詞",
+   "q": "___ of the two courses you choose, you will learn a lot.",
+   "c": [
+    "Whichever",
+    "Whatever",
+    "However",
+    "Wherever"
+   ],
+   "tr": "2つの講座のどちらを選んでも、多くを学べるだろう。",
+   "exp": "限られた選択肢の「どちらを〜しても」は Whichever。of the two と結びつくのは whichever だけで、whatever of は使わない。However は形容詞・副詞と、Wherever は場所を表す。"
+  },
+  {
+   "id": "p1-g-169",
+   "type": "blank",
+   "tag": "関係詞",
+   "q": "We are looking for a person ___ experience includes working abroad.",
+   "c": [
+    "whose",
+    "who",
+    "whom",
+    "which"
+   ],
+   "tr": "私たちは、海外で働いた経験のある人を探している。",
+   "exp": "後ろの名詞 experience と結びついて「その人の経験」を表すのは所有格 whose。who・whom・which は後ろにそのまま名詞を続けられない。"
+  },
+  {
+   "id": "p1-g-170",
+   "type": "blank",
+   "tag": "関係詞",
+   "q": "He tried to explain the situation, but I didn't understand ___ he meant.",
+   "c": [
+    "what",
+    "that",
+    "which",
+    "whose"
+   ],
+   "tr": "彼は状況を説明しようとしたが、私には彼の言いたいことがわからなかった。",
+   "exp": "understand の目的語で、先行詞がなく meant の目的語も欠けているので先行詞を含む what（〜すること）。that・which は先行詞が要る。whose は後に名詞が要る。"
+  },
+  {
+   "id": "p1-g-171",
+   "type": "blank",
+   "tag": "関係詞",
+   "q": "The hotel, ___ windows overlook the harbor, was built in the 1920s.",
+   "c": [
+    "whose",
+    "of which",
+    "which",
+    "where"
+   ],
+   "tr": "そのホテルは、窓から港が見渡せ、1920年代に建てられた。",
+   "exp": "windows の前に置いて「そのホテルの窓」を表すのは whose。of which を使うなら the windows of which の語順になる。which・where は後に主語 windows と動詞があっても所有の意味を表せない。"
+  },
+  {
+   "id": "p1-g-172",
+   "type": "blank",
+   "tag": "関係詞",
+   "q": "Could you tell me the exact time ___ which the ceremony will begin?",
+   "c": [
+    "at",
+    "on",
+    "in",
+    "for"
+   ],
+   "tr": "式が始まる正確な時刻を教えていただけますか。",
+   "exp": "時刻には at を使い、begin at the time の at が which の前に出た形。on は日付・曜日、in は月・年など幅のある期間に使う。for では「始まる時刻」の意味にならない。"
+  },
+  {
+   "id": "p1-g-173",
+   "type": "blank",
+   "tag": "関係詞",
+   "q": "There were more applicants ___ were expected this year.",
+   "c": [
+    "than",
+    "as",
+    "who",
+    "which"
+   ],
+   "tr": "今年は予想されていたより多くの応募者がいた。",
+   "exp": "more があるので比較の than が関係代名詞のように働き、were expected の主語になる（擬似関係代名詞）。as は as many ～ as の形で使う。who・which では more と比べる形にならない。"
+  },
+  {
+   "id": "p1-g-174",
+   "type": "order",
+   "tag": "関係詞",
+   "q": "The author [ ] won a major prize.",
+   "parts": [
+    "whose",
+    "novel",
+    "I",
+    "recommended to you"
+   ],
+   "tr": "私があなたに勧めた小説の作者が、大きな賞を取った。",
+   "exp": "whose novel で「その人の小説」。whose + 名詞 が recommended の目的語になり、そのあと述語動詞 won が続く。"
+  },
+  {
+   "id": "p1-g-175",
+   "type": "order",
+   "tag": "関係詞",
+   "q": "Ken lent me two books, [ ] read.",
+   "parts": [
+    "neither",
+    "of",
+    "which",
+    "I",
+    "have"
+   ],
+   "tr": "ケンは本を2冊貸してくれたが、私はどちらもまだ読んでいない。",
+   "exp": "neither of which で「そのどちらも〜ない」。前置詞 of の後に which を置き、そのあと I have read が続く。"
+  },
+  {
+   "id": "p1-g-176",
+   "type": "order",
+   "tag": "関係詞",
+   "q": "I'll show you [ ] the problem.",
+   "parts": [
+    "the",
+    "way",
+    "in",
+    "which",
+    "she",
+    "solved"
+   ],
+   "tr": "彼女がその問題を解いた方法をお見せしよう。",
+   "exp": "the way in which S V で「SがVする方法」。in which を how に置き換えることはできるが、the way how とは言わない。"
+  },
+  {
+   "id": "p1-g-177",
+   "type": "order",
+   "tag": "関係詞",
+   "q": "No matter [ ] tonight, don't open the door.",
+   "parts": [
+    "who",
+    "comes",
+    "to",
+    "the house"
+   ],
+   "tr": "今夜だれが家に来ても、ドアを開けてはいけない。",
+   "exp": "No matter who V で「だれが〜しても」（= Whoever V）。who がそのまま comes の主語になる。"
+  },
+  {
+   "id": "p1-g-178",
+   "type": "order",
+   "tag": "関係詞",
+   "q": "He is not [ ] be.",
+   "parts": [
+    "the",
+    "man",
+    "that",
+    "he",
+    "used",
+    "to"
+   ],
+   "tr": "彼は以前の彼ではない。",
+   "exp": "the man that he used to be で「かつての彼」。that は be の補語になる関係代名詞で、補語のときは who ではなく that を使う。"
+  },
+  {
+   "id": "p1-g-179",
+   "type": "blank",
+   "tag": "比較",
+   "q": "This year's sales were ___ higher than last year's.",
+   "c": [
+    "much",
+    "very",
+    "more",
+    "so"
+   ],
+   "tr": "今年の売上は昨年よりずっと高かった。",
+   "exp": "比較級 higher を強めるのは much（far, even なども可）。very・so は比較級を修飾しない。more higher と比較級を重ねることはできない。"
+  },
+  {
+   "id": "p1-g-180",
+   "type": "blank",
+   "tag": "比較",
+   "q": "Tom is ___ of the two brothers.",
+   "c": [
+    "the taller",
+    "taller",
+    "the tallest",
+    "tallest"
+   ],
+   "tr": "トムは2人の兄弟のうち背の高いほうだ。",
+   "exp": "of the two（2つのうちで）があるときは the + 比較級。2つなので最上級は使わない。the のない taller では「2人のうちの一方」に限定できない。"
+  },
+  {
+   "id": "p1-g-181",
+   "type": "blank",
+   "tag": "比較",
+   "q": "A whale is no more a fish ___ a horse is.",
+   "c": [
+    "than",
+    "as",
+    "that",
+    "nor"
+   ],
+   "tr": "クジラが魚でないのは、馬が魚でないのと同じだ。",
+   "exp": "A is no more B than C is (D) で「AがBでないのはCがDでないのと同じ」。more と組むのは than。as・that・nor はこの形をとらない。"
+  },
+  {
+   "id": "p1-g-182",
+   "type": "blank",
+   "tag": "比較",
+   "q": "This smartphone is superior ___ the old model in almost every way.",
+   "c": [
+    "to",
+    "than",
+    "from",
+    "over"
+   ],
+   "tr": "このスマートフォンはほぼすべての点で旧型より優れている。",
+   "exp": "superior, inferior, senior, junior, prior などラテン語由来の比較の形容詞は than ではなく to をとる。from・over はこの形容詞と結びつかない。"
+  },
+  {
+   "id": "p1-g-183",
+   "type": "blank",
+   "tag": "比較",
+   "q": "Nothing is ___ precious than time.",
+   "c": [
+    "more",
+    "most",
+    "as",
+    "so"
+   ],
+   "tr": "時間ほど貴重なものはない。",
+   "exp": "Nothing is + 比較級 + than ～ で「～ほど…なものはない」。than があるので比較級を作る more。most は最上級、as・so は as … as の形で使う。"
+  },
+  {
+   "id": "p1-g-184",
+   "type": "blank",
+   "tag": "比較",
+   "q": "The population of Tokyo is larger than ___ of Osaka.",
+   "c": [
+    "that",
+    "those",
+    "it",
+    "one"
+   ],
+   "tr": "東京の人口は大阪の人口より多い。",
+   "exp": "比べるのは「東京の人口」と「大阪の人口」。前に出た the population を繰り返す代わりに that を使う。those は複数、it は同じものを指し of で限定しない。one は数えられる名詞の代わりで the population には使わない。"
+  },
+  {
+   "id": "p1-g-185",
+   "type": "blank",
+   "tag": "比較",
+   "q": "The new model uses only half ___ much electricity as the old one.",
+   "c": [
+    "as",
+    "so",
+    "more",
+    "than"
+   ],
+   "tr": "新型は旧型の半分の電力しか使わない。",
+   "exp": "倍数・分数 + as … as ～ で「～の…倍」。後ろの as と対になるのは as。so は否定文の not so … as に限られる。more・than は後ろの as と組まない。"
+  },
+  {
+   "id": "p1-g-186",
+   "type": "blank",
+   "tag": "比較",
+   "q": "She is not so much a singer ___ an actress.",
+   "c": [
+    "as",
+    "than",
+    "but",
+    "that"
+   ],
+   "tr": "彼女は歌手というよりむしろ女優だ。",
+   "exp": "not so much A as B で「AというよりむしろB」。so と対になるのは as で、than・but・that はこの形をとらない。"
+  },
+  {
+   "id": "p1-g-187",
+   "type": "blank",
+   "tag": "比較",
+   "q": "She knows better ___ to believe such a story.",
+   "c": [
+    "than",
+    "as",
+    "that",
+    "not"
+   ],
+   "tr": "彼女はそんな話を信じるほど愚かではない。",
+   "exp": "know better than to do で「～するほど愚かではない」。比較級 better と組むのは than。as・that・not ではこの意味にならない。"
+  },
+  {
+   "id": "p1-g-188",
+   "type": "blank",
+   "tag": "比較",
+   "q": "This is by ___ the most difficult problem in the textbook.",
+   "c": [
+    "far",
+    "much",
+    "very",
+    "more"
+   ],
+   "tr": "これは教科書の中でずば抜けて難しい問題だ。",
+   "exp": "最上級を強めるのは by far。much the most ～ や the very + 最上級 の形もあるが、by much・by very・by more という言い方はない。"
+  },
+  {
+   "id": "p1-g-189",
+   "type": "blank",
+   "tag": "比較",
+   "q": "This hotel is ___ expensive than the one we stayed at last year.",
+   "c": [
+    "less",
+    "fewer",
+    "lesser",
+    "little"
+   ],
+   "tr": "このホテルは去年泊まったホテルほど高くない。",
+   "exp": "形容詞 expensive の前に置いて「より～でない」を表すのは less。fewer は数えられる名詞に、lesser は名詞の前で「劣るほうの」の意味に使う。little は原級で than と組まない。"
+  },
+  {
+   "id": "p1-g-190",
+   "type": "blank",
+   "tag": "比較",
+   "q": "I like him all the ___ for his faults.",
+   "c": [
+    "better",
+    "best",
+    "more good",
+    "well"
+   ],
+   "tr": "欠点があるからこそ、私はいっそう彼が好きだ。",
+   "exp": "all the + 比較級 + for ～ で「～だからいっそう…」。like の比較級は better。best は最上級、more good という形はない。well は原級。"
+  },
+  {
+   "id": "p1-g-191",
+   "type": "order",
+   "tag": "比較",
+   "q": "No [ ] Mt. Fuji.",
+   "parts": [
+    "other",
+    "mountain in Japan",
+    "is",
+    "as",
+    "high",
+    "as"
+   ],
+   "tr": "日本のどの山も富士山ほど高くない。",
+   "exp": "No other + 単数名詞 + is as … as ～ で「ほかのどの～も…ほど～ない」。最上級と同じ内容を表す。"
+  },
+  {
+   "id": "p1-g-192",
+   "type": "order",
+   "tag": "比較",
+   "q": "I hate the cold, so I [ ] in winter.",
+   "parts": [
+    "prefer",
+    "staying",
+    "at home",
+    "to",
+    "going out"
+   ],
+   "tr": "寒いのが大嫌いなので、冬は出かけるより家にいるほうが好きだ。",
+   "exp": "prefer A to B で「BよりAを好む」。寒さが嫌いなので、好むのは家にいること（A）、避けるのは出かけること（B）。than ではなく to を使い、A・B には同じ形（ここでは動名詞）を置く。"
+  },
+  {
+   "id": "p1-g-193",
+   "type": "order",
+   "tag": "比較",
+   "q": "[ ], the more nervous I became.",
+   "parts": [
+    "The",
+    "closer",
+    "the exam",
+    "got"
+   ],
+   "tr": "試験が近づくにつれて、私はますます緊張した。",
+   "exp": "The + 比較級 + S V, the + 比較級 … で「～すればするほど…」。closer は got の補語で、the closer を節の先頭に出す。"
+  },
+  {
+   "id": "p1-g-194",
+   "type": "order",
+   "tag": "比較",
+   "q": "This year's harvest is [ ] last year's.",
+   "parts": [
+    "not",
+    "nearly",
+    "as",
+    "good",
+    "as"
+   ],
+   "tr": "今年の収穫は去年にはとても及ばない。",
+   "exp": "not nearly as … as ～ で「～にはとても及ばない」。nearly は as の前、not の後に置く。"
+  },
+  {
+   "id": "p1-g-195",
+   "type": "blank",
+   "tag": "接続詞",
+   "q": "___ the rainy season is over, we can finally hold the barbecue outside.",
+   "c": [
+    "Now that",
+    "So that",
+    "Even though",
+    "Unless"
+   ],
+   "tr": "梅雨が明けたので、ようやく外でバーベキューができる。",
+   "exp": "Now that S V で「今や～なので」。So that は目的「～するために」、Even though は譲歩「～だけれども」、Unless は「～でない限り」で、いずれも意味が合わない。"
+  },
+  {
+   "id": "p1-g-196",
+   "type": "blank",
+   "tag": "接続詞",
+   "q": "Take an umbrella with you ___ it rains.",
+   "c": [
+    "in case",
+    "unless",
+    "so that",
+    "as if"
+   ],
+   "tr": "雨が降るといけないので、傘を持っていきなさい。",
+   "exp": "in case S V で「～するといけないから・～する場合に備えて」。unless は「～しない限り」、so that は「～するように」、as if は「まるで～のように」で意味が通らない。"
+  },
+  {
+   "id": "p1-g-197",
+   "type": "blank",
+   "tag": "接続詞",
+   "q": "I'll lend you the book ___ you return it by Monday.",
+   "c": [
+    "provided",
+    "unless",
+    "although",
+    "whereas"
+   ],
+   "tr": "月曜日までに返してくれるなら、その本を貸してあげよう。",
+   "exp": "provided (that) S V で「～という条件で・もし～なら」。unless は「返さない限り貸す」となり意味が逆。although・whereas は対比・譲歩を表す。"
+  },
+  {
+   "id": "p1-g-198",
+   "type": "blank",
+   "tag": "接続詞",
+   "q": "Some people prefer tea, ___ others like coffee better.",
+   "c": [
+    "while",
+    "so",
+    "unless",
+    "since"
+   ],
+   "tr": "紅茶を好む人もいれば、コーヒーのほうが好きな人もいる。",
+   "exp": "while は「一方で」と2つの事柄を対比する。so は結果、unless は条件、since は理由・起点を表し、対比にならない。"
+  },
+  {
+   "id": "p1-g-199",
+   "type": "blank",
+   "tag": "接続詞",
+   "q": "He had hardly sat down ___ the phone rang.",
+   "c": [
+    "when",
+    "than",
+    "that",
+    "then"
+   ],
+   "tr": "彼が座ったとたん、電話が鳴った。",
+   "exp": "hardly ～ when（before）… で「～するとすぐに…」。than は no sooner と組む。that・then はこの形をとらない。"
+  },
+  {
+   "id": "p1-g-200",
+   "type": "blank",
+   "tag": "接続詞",
+   "q": "___ as I would like to help you, I have no time this week.",
+   "c": [
+    "Much",
+    "Despite",
+    "However",
+    "So"
+   ],
+   "tr": "あなたを手伝いたいのはやまやまだが、今週は時間がない。",
+   "exp": "Much as S V で「～だけれども・～はやまやまだが」（譲歩）。Despite は前置詞で後に名詞が要る。However as・So as という形で譲歩は表せない。"
+  },
+  {
+   "id": "p1-g-201",
+   "type": "blank",
+   "tag": "接続詞",
+   "q": "Child ___ he was, he understood the seriousness of the situation.",
+   "c": [
+    "as",
+    "so",
+    "while",
+    "if"
+   ],
+   "tr": "子どもではあったが、彼は事態の深刻さを理解していた。",
+   "exp": "名詞・形容詞 + as + S V で「～だけれども」。譲歩の as の前に名詞を置くときは冠詞をつけない（Child as he was）。so・while・if はこの語順をとらない。"
+  },
+  {
+   "id": "p1-g-202",
+   "type": "blank",
+   "tag": "接続詞",
+   "q": "You can stay here as ___ as you keep quiet.",
+   "c": [
+    "long",
+    "far",
+    "well",
+    "soon"
+   ],
+   "tr": "静かにしているなら、ここにいてもいいよ。",
+   "exp": "as long as S V で「～する限り・～さえすれば」（条件）。as far as は範囲「～する限りでは」、as well as は「～と同様に」、as soon as は「～するとすぐに」。"
+  },
+  {
+   "id": "p1-g-203",
+   "type": "blank",
+   "tag": "接続詞",
+   "q": "___ I know, the store closes at nine.",
+   "c": [
+    "As far as",
+    "As long as",
+    "As soon as",
+    "As well as"
+   ],
+   "tr": "私の知る限りでは、その店は9時に閉まる。",
+   "exp": "as far as I know で「私の知る限りでは」（範囲）。as long as は条件「～さえすれば」、as soon as は「～するとすぐに」、as well as は「～と同様に」で合わない。"
+  },
+  {
+   "id": "p1-g-204",
+   "type": "blank",
+   "tag": "関係詞",
+   "q": "___ the weather, the outdoor market will open every Sunday morning as usual.",
+   "c": [
+    "Whatever",
+    "However",
+    "Whenever",
+    "Wherever"
+   ],
+   "tr": "天気がどうであれ、屋外市場はいつもどおり毎週日曜の朝に開く。",
+   "exp": "Whatever the weather (may be) で「天気がどうであれ」。whatever は名詞の前に置いて譲歩を表せる。However は後に形容詞・副詞か節が要る。Whenever「いつ〜しても」、Wherever「どこで〜しても」は the weather だけでは文にならない。"
+  },
+  {
+   "id": "p1-g-205",
+   "type": "blank",
+   "tag": "接続詞",
+   "q": "She studied hard ___ she might pass the exam.",
+   "c": [
+    "so that",
+    "in case",
+    "as if",
+    "unless"
+   ],
+   "tr": "彼女は試験に合格するために一生懸命勉強した。",
+   "exp": "so that S may（might / can / will）V で「～するために」（目的）。in case は「～するといけないから」、as if は「まるで～のように」、unless は「～しない限り」。"
+  },
+  {
+   "id": "p1-g-206",
+   "type": "blank",
+   "tag": "接続詞",
+   "q": "It won't be long ___ the new station opens.",
+   "c": [
+    "before",
+    "until",
+    "since",
+    "after"
+   ],
+   "tr": "まもなく新しい駅が開業する。",
+   "exp": "It won't be long before S V で「まもなく～するだろう」。until は「～までずっと」、since は「～以来」、after は「～の後」で、この形はとらない。"
+  },
+  {
+   "id": "p1-g-207",
+   "type": "blank",
+   "tag": "接続詞",
+   "q": "___ he is rich does not mean he is happy.",
+   "c": [
+    "That",
+    "What",
+    "Which",
+    "If"
+   ],
+   "tr": "彼が金持ちだからといって、幸せだということにはならない。",
+   "exp": "That S V は「～ということ」という名詞節を作り、文の主語になる。What・Which は節の中に欠けた名詞が要る。If の節は文の主語にならない。"
+  },
+  {
+   "id": "p1-g-208",
+   "type": "blank",
+   "tag": "接続詞",
+   "q": "I'm not sure ___ he will come to the party or not.",
+   "c": [
+    "whether",
+    "that",
+    "which",
+    "unless"
+   ],
+   "tr": "彼がパーティーに来るかどうか、私にはわからない。",
+   "exp": "whether ～ or not で「～かどうか」。that は「～ということ」で or not と組まない。which・unless もこの意味の名詞節を作らない。"
+  },
+  {
+   "id": "p1-g-209",
+   "type": "order",
+   "tag": "接続詞",
+   "q": "[ ], I kept working until midnight.",
+   "parts": [
+    "Tired",
+    "as",
+    "I",
+    "was"
+   ],
+   "tr": "疲れていたけれども、私は真夜中まで働き続けた。",
+   "exp": "形容詞 + as + S V で「～だけれども」（譲歩）。形容詞を as の前に出す。"
+  },
+  {
+   "id": "p1-g-210",
+   "type": "order",
+   "tag": "接続詞",
+   "q": "Please call me [ ] at the station.",
+   "parts": [
+    "as",
+    "soon",
+    "as",
+    "you",
+    "arrive"
+   ],
+   "tr": "駅に着いたらすぐ電話してください。",
+   "exp": "as soon as S V で「～するとすぐに」。時を表す節なので未来のことでも現在形 arrive を使う。"
+  },
+  {
+   "id": "p1-g-211",
+   "type": "order",
+   "tag": "接続詞",
+   "q": "He speaks English [ ] a native speaker.",
+   "parts": [
+    "as",
+    "if",
+    "he",
+    "were"
+   ],
+   "tr": "彼はまるでネイティブスピーカーのように英語を話す。",
+   "exp": "as if S + 過去形（be 動詞は were）で「まるで～であるかのように」。事実とは違うことを表す。"
+  },
+  {
+   "id": "p1-g-212",
+   "type": "order",
+   "tag": "接続詞",
+   "q": "Keep the door locked [ ] come in.",
+   "parts": [
+    "so",
+    "that",
+    "no one",
+    "can"
+   ],
+   "tr": "だれも入れないように、ドアに鍵をかけておきなさい。",
+   "exp": "so that S can V で「Sが～できるように」。ここでは no one can で「だれも～できないように」。"
+  },
+  {
+   "id": "p1-g-213",
+   "type": "blank",
+   "tag": "倒置",
+   "q": "No sooner had she left the house ___ it began to rain.",
+   "c": [
+    "than",
+    "when",
+    "that",
+    "before"
+   ],
+   "tr": "彼女が家を出たとたん、雨が降り出した。",
+   "exp": "No sooner had S 過去分詞 than ～ で「～するとすぐに」。no sooner は比較の形なので than と組む。when・before は hardly / scarcely と組む。"
+  },
+  {
+   "id": "p1-g-214",
+   "type": "blank",
+   "tag": "倒置",
+   "q": "Hardly ___ the station when the train started.",
+   "c": [
+    "had I reached",
+    "I had reached",
+    "did I reach",
+    "I reached"
+   ],
+   "tr": "私が駅に着くとすぐに列車が出発した。",
+   "exp": "否定の副詞 Hardly が文頭に来ると倒置。過去完了の had + 主語 + 過去分詞 にして、when 以下（過去形）より前の出来事であることを表す。"
+  },
+  {
+   "id": "p1-g-215",
+   "type": "blank",
+   "tag": "倒置",
+   "q": "Never ___ such a beautiful sunset.",
+   "c": [
+    "have I seen",
+    "I have seen",
+    "I saw",
+    "saw I"
+   ],
+   "tr": "これほど美しい夕日を見たことはない。",
+   "exp": "Never が文頭に来ると、have + 主語 + 過去分詞 の倒置になる。I have seen は倒置していない。saw I のように一般動詞を主語の前に出すことはできない。"
+  },
+  {
+   "id": "p1-g-216",
+   "type": "blank",
+   "tag": "倒置",
+   "q": "Only after the accident ___ how dangerous the road was.",
+   "c": [
+    "did people realize",
+    "people realized",
+    "people did realize",
+    "realized people"
+   ],
+   "tr": "事故が起きて初めて、人々はその道路がどれほど危険かに気づいた。",
+   "exp": "Only + 副詞句 を文頭に置くと、主節は did + 主語 + 動詞の原形 の倒置になる。realized people のように一般動詞を前に出すことはできない。"
+  },
+  {
+   "id": "p1-g-217",
+   "type": "blank",
+   "tag": "倒置",
+   "q": "So tired ___ that she fell asleep on the train.",
+   "c": [
+    "was she",
+    "she was",
+    "she were",
+    "did she"
+   ],
+   "tr": "彼女はとても疲れていたので、電車の中で眠ってしまった。",
+   "exp": "so + 形容詞 を文頭に出すと、be 動詞 + 主語 の倒置になる。she was は倒置していない。tired は形容詞なので did ではなく be 動詞。"
+  },
+  {
+   "id": "p1-g-218",
+   "type": "blank",
+   "tag": "倒置",
+   "q": "Under no circumstances ___ leave the door unlocked.",
+   "c": [
+    "should you",
+    "you should",
+    "you must",
+    "must not you"
+   ],
+   "tr": "どんなことがあっても、ドアの鍵を開けたままにしてはいけない。",
+   "exp": "否定の語句 Under no circumstances が文頭に来ると、助動詞 + 主語 の倒置になる。you should・you must は倒置していない。must not you は否定が二重になり語順も誤り。"
+  },
+  {
+   "id": "p1-g-219",
+   "type": "blank",
+   "tag": "倒置",
+   "q": "Should you ___ any questions, please contact our office.",
+   "c": [
+    "have",
+    "had",
+    "having",
+    "to have"
+   ],
+   "tr": "万一ご質問があれば、事務所までご連絡ください。",
+   "exp": "If you should have ～ の If を省略した倒置 Should you have。助動詞 should の後なので動詞の原形。"
+  },
+  {
+   "id": "p1-g-220",
+   "type": "blank",
+   "tag": "倒置",
+   "q": "Were it not for your help, I ___ this project.",
+   "c": [
+    "could not finish",
+    "could not have finished",
+    "cannot finish",
+    "will not finish"
+   ],
+   "tr": "あなたの助けがなければ、私はこの計画をやり遂げられないだろう。",
+   "exp": "If it were not for の If を省略した倒置。現在の事実に反する仮定なので、主節は助動詞の過去形 + 動詞の原形。could not have finished は過去の仮定（Had it not been for）と組む。"
+  },
+  {
+   "id": "p1-g-221",
+   "type": "blank",
+   "tag": "倒置",
+   "q": "Rarely ___ so much in this region.",
+   "c": [
+    "does it snow",
+    "it snows",
+    "it does snow",
+    "snows it"
+   ],
+   "tr": "この地方でこれほど雪が降ることはめったにない。",
+   "exp": "否定の副詞 Rarely が文頭に来ると、does + 主語 + 動詞の原形 の倒置になる。it snows・it does snow は倒置していない。snows it のように一般動詞を前に出すことはできない。"
+  },
+  {
+   "id": "p1-g-222",
+   "type": "blank",
+   "tag": "倒置",
+   "q": "On the top of the hill ___.",
+   "c": [
+    "stands an old castle",
+    "does an old castle stand",
+    "an old castle standing",
+    "standing an old castle"
+   ],
+   "tr": "丘の上には古い城が建っている。",
+   "exp": "場所を表す副詞句を文頭に出すと、自動詞 + 主語 の倒置になる。否定語ではないので does を使う倒置にはならない。standing だけでは文の動詞がない。"
+  },
+  {
+   "id": "p1-g-223",
+   "type": "blank",
+   "tag": "倒置",
+   "q": "She didn't like the movie, and ___.",
+   "c": [
+    "neither did I",
+    "neither I did",
+    "so did I",
+    "I did neither"
+   ],
+   "tr": "彼女はその映画が気に入らなかったし、私もそうだった。",
+   "exp": "否定文を受けて「～もまた…ない」は neither + 助動詞 + 主語。so did I は肯定文を受ける。neither I did・I did neither は語順が誤り。"
+  },
+  {
+   "id": "p1-g-224",
+   "type": "order",
+   "tag": "倒置",
+   "q": "Not [ ] about the change in schedule.",
+   "parts": [
+    "a",
+    "word",
+    "did",
+    "he",
+    "say"
+   ],
+   "tr": "予定の変更について、彼はひと言も言わなかった。",
+   "exp": "Not a word（ひと言も～ない）を目的語として文頭に出すと、did + 主語 + 動詞の原形 の倒置になる。"
+  },
+  {
+   "id": "p1-g-225",
+   "type": "order",
+   "tag": "倒置",
+   "q": "Only [ ] how much I owed my parents.",
+   "parts": [
+    "then",
+    "did",
+    "I",
+    "understand"
+   ],
+   "tr": "そのとき初めて、私は両親にどれほど恩を受けているかがわかった。",
+   "exp": "Only then（そのとき初めて）が文頭に来ると、did + 主語 + 動詞の原形 の倒置になる。"
+  },
+  {
+   "id": "p1-g-226",
+   "type": "order",
+   "tag": "倒置",
+   "q": "Seldom [ ] to bed before midnight.",
+   "parts": [
+    "does",
+    "my",
+    "father",
+    "go"
+   ],
+   "tr": "父は12時前に寝ることがめったにない。",
+   "exp": "否定の副詞 Seldom が文頭に来ると、does + 主語 + 動詞の原形 の倒置になる。"
+  },
+  {
+   "id": "p1-g-227",
+   "type": "order",
+   "tag": "倒置",
+   "q": "[ ] that we decided to stay home.",
+   "parts": [
+    "Such",
+    "was",
+    "the",
+    "storm"
+   ],
+   "tr": "嵐があまりにひどかったので、私たちは家にいることにした。",
+   "exp": "The storm was such that ～（嵐はとてもひどかったので～）の such を文頭に出すと、be 動詞 + 主語 の倒置になる。"
+  },
+  {
+   "id": "p1-g-228",
+   "type": "order",
+   "tag": "倒置",
+   "q": "Here [ ] you have been waiting for.",
+   "parts": [
+    "comes",
+    "the",
+    "bus",
+    "that"
+   ],
+   "tr": "あなたが待っていたバスが来たよ。",
+   "exp": "Here を文頭に出すと、主語が名詞のとき 動詞 + 主語 の倒置になる（代名詞なら Here it comes）。the bus を that 以下の関係詞節が修飾する。"
+  },
+  {
+   "id": "p1-g-229",
+   "type": "blank",
+   "tag": "強調構文",
+   "q": "It was in this room ___ the treaty was signed.",
+   "c": [
+    "that",
+    "where",
+    "which",
+    "when"
+   ],
+   "tr": "その条約が調印されたのは、この部屋でだった。",
+   "exp": "It is ～ that … の強調構文で、in this room（副詞句）を強調している。強調する語句が前置詞句なので where・which・when は使えず、that を使う。"
+  },
+  {
+   "id": "p1-g-230",
+   "type": "blank",
+   "tag": "強調構文",
+   "q": "It was Mr. Kato ___ first noticed the error in the data.",
+   "c": [
+    "who",
+    "whom",
+    "which",
+    "what"
+   ],
+   "tr": "データの誤りに最初に気づいたのは加藤さんだった。",
+   "exp": "人を強調する強調構文では that の代わりに who を使える。noticed の主語になるので主格 who。whom は目的格、which は物、what は先行詞を含むので使えない。"
+  },
+  {
+   "id": "p1-g-231",
+   "type": "blank",
+   "tag": "強調構文",
+   "q": "It is not what you say but how you say it ___ matters.",
+   "c": [
+    "that",
+    "what",
+    "which",
+    "it"
+   ],
+   "tr": "大切なのは何を言うかではなく、どう言うかだ。",
+   "exp": "It is not A but B that … で「…なのはAではなくBだ」。強調される部分が名詞節なので that を使う。what・which・it ではこの構文にならない。"
+  },
+  {
+   "id": "p1-g-232",
+   "type": "blank",
+   "tag": "強調構文",
+   "q": "Who was it ___ broke the window?",
+   "c": [
+    "that",
+    "what",
+    "which",
+    "whom"
+   ],
+   "tr": "窓を割ったのはいったいだれだったのか。",
+   "exp": "強調構文 It was ～ that … の ～ を疑問詞 Who にして文頭に出した形（Who was it that …?）。that が残る。what・which・whom はこの位置に入らない。"
+  },
+  {
+   "id": "p1-g-233",
+   "type": "blank",
+   "tag": "強調構文",
+   "q": "What was it ___ made you change your mind?",
+   "c": [
+    "that",
+    "what",
+    "who",
+    "how"
+   ],
+   "tr": "あなたの気持ちを変えさせたのは何だったのか。",
+   "exp": "疑問詞 What を強調する強調構文 What was it that …?。what を重ねることはできない。who は人、how は方法で、made の主語にならない。"
+  },
+  {
+   "id": "p1-g-234",
+   "type": "blank",
+   "tag": "強調構文",
+   "q": "She ___ seem to understand the problem now.",
+   "c": [
+    "does",
+    "do",
+    "is",
+    "has"
+   ],
+   "tr": "彼女は今は確かにその問題を理解しているようだ。",
+   "exp": "動詞の前に do / does / did を置いて「確かに・本当に」と意味を強める。主語が三人称単数で現在なので does。is・has の後に seem の原形は続かない。"
+  },
+  {
+   "id": "p1-g-235",
+   "type": "blank",
+   "tag": "強調構文",
+   "q": "It was because he was ill ___ he missed the meeting.",
+   "c": [
+    "that",
+    "so",
+    "why",
+    "which"
+   ],
+   "tr": "彼が会議を欠席したのは、病気だったからだ。",
+   "exp": "because 節（理由）を強調する強調構文 It was because ～ that …。強調構文では why・which ではなく that を使う。so は結果を表す。"
+  },
+  {
+   "id": "p1-g-236",
+   "type": "blank",
+   "tag": "強調構文",
+   "q": "It is the quality, not the price, ___ customers care about most.",
+   "c": [
+    "that",
+    "what",
+    "why",
+    "where"
+   ],
+   "tr": "客がいちばん気にするのは、価格ではなく品質だ。",
+   "exp": "the quality を強調する強調構文。care about の目的語が欠けた節を導くのは that。what は先行詞を含み、why・where は副詞の働きなので目的語の欠けた節に使えない。"
+  },
+  {
+   "id": "p1-g-237",
+   "type": "order",
+   "tag": "強調構文",
+   "q": "It [ ] the project failed.",
+   "parts": [
+    "was",
+    "due to",
+    "poor planning",
+    "that"
+   ],
+   "tr": "その事業が失敗したのは、計画がずさんだったためだ。",
+   "exp": "It was ～ that … の強調構文で、理由を表す due to poor planning を強調している。"
+  },
+  {
+   "id": "p1-g-238",
+   "type": "order",
+   "tag": "強調構文",
+   "q": "It [ ] his wallet.",
+   "parts": [
+    "was",
+    "at",
+    "the station",
+    "that",
+    "he",
+    "lost"
+   ],
+   "tr": "彼が財布をなくしたのは駅でだった。",
+   "exp": "場所を表す at the station を強調する強調構文。It was と that の間に強調する語句を置く。"
+  },
+  {
+   "id": "p1-g-239",
+   "type": "order",
+   "tag": "強調構文",
+   "q": "When [ ] decided to become a doctor?",
+   "parts": [
+    "was",
+    "it",
+    "that",
+    "you"
+   ],
+   "tr": "医者になろうと決めたのはいつだったのですか。",
+   "exp": "疑問詞 When を強調する強調構文 When was it that S V?。that の後は普通の語順になる。"
+  },
+  {
+   "id": "p1-g-240",
+   "type": "order",
+   "tag": "強調構文",
+   "q": "It [ ] the old lady.",
+   "parts": [
+    "was",
+    "Ken",
+    "who",
+    "helped"
+   ],
+   "tr": "そのお年寄りを助けたのはケンだった。",
+   "exp": "人を強調する強調構文 It was ～ who …。強調されている Ken が helped の主語になる。"
+  },
+  {
+   "id": "p1-g-241",
+   "type": "blank",
+   "tag": "不定詞",
+   "q": "If we ___ to catch the last ferry, we'll have to leave the hotel by six.",
+   "c": [
+    "are",
+    "will",
+    "would",
+    "should"
+   ],
+   "tr": "最終のフェリーに乗るつもりなら、6時までにホテルを出なければならない。",
+   "exp": "if 節の be to 不定詞は「〜するつもりなら、〜するためには」（意図）。will・would・should は助動詞なので後に to 不定詞を続けられない。"
+  },
+  {
+   "id": "p1-g-242",
+   "type": "blank",
+   "tag": "名詞の語法",
+   "q": "The ___ of living in this city has risen sharply.",
+   "c": [
+    "cost",
+    "price",
+    "fee",
+    "fare"
+   ],
+   "tr": "この市の生活費は急に上がった。",
+   "exp": "the cost of living で「生活費」。price は品物の値段、fee は専門家への謝礼や入場料、fare は乗り物の運賃。"
+  },
+  {
+   "id": "p1-g-243",
+   "type": "blank",
+   "tag": "名詞の語法",
+   "q": "The doctor charges a high ___ for home visits.",
+   "c": [
+    "fee",
+    "fare",
+    "toll",
+    "fine"
+   ],
+   "tr": "その医師は往診に高い料金を取る。",
+   "exp": "医師・弁護士などへの謝礼や手数料は fee。fare は運賃、toll は道路・橋の通行料、fine は罰金。"
+  },
+  {
+   "id": "p1-g-244",
+   "type": "blank",
+   "tag": "名詞の語法",
+   "q": "Each of the students ___ given a different task.",
+   "c": [
+    "was",
+    "were",
+    "have been",
+    "are"
+   ],
+   "tr": "生徒は一人ひとり違う課題を与えられた。",
+   "exp": "Each of + 複数名詞 は「それぞれ」を表し、単数扱い。過去の出来事なので was。were・have been・are は複数に合わせた形。"
+  },
+  {
+   "id": "p1-g-245",
+   "type": "blank",
+   "tag": "倒置",
+   "q": "Only if every member of the committee agrees ___ be approved at next week's meeting.",
+   "c": [
+    "will the plan",
+    "the plan will",
+    "does the plan",
+    "the plan does"
+   ],
+   "tr": "委員全員が賛成した場合に限り、その計画は来週の会議で承認される。",
+   "exp": "Only if ～ が文頭に来ると、主節は疑問文の語順（助動詞＋主語）に倒置する。未来のことなので will the plan be approved。the plan will は倒置していない。does・did を使うと後の be と合わない。"
+  },
+  {
+   "id": "p1-g-246",
+   "type": "blank",
+   "tag": "名詞の語法",
+   "q": "The new apartment has very little ___.",
+   "c": [
+    "furniture",
+    "furnitures",
+    "chairs",
+    "pieces"
+   ],
+   "tr": "その新しいアパートには家具がほとんどない。",
+   "exp": "furniture は数えられない名詞なので複数形にせず、little で量を表せる。chairs・pieces は数えられる名詞の複数形で、little ではなく few を使う。"
+  },
+  {
+   "id": "p1-g-247",
+   "type": "blank",
+   "tag": "名詞の語法",
+   "q": "We made friends ___ some students from Brazil.",
+   "c": [
+    "with",
+    "to",
+    "for",
+    "of"
+   ],
+   "tr": "私たちはブラジルから来た学生たちと友だちになった。",
+   "exp": "make friends with ～ で「～と友だちになる」。friends は相手と自分の両方を含むので必ず複数形。前置詞は with。"
+  },
+  {
+   "id": "p1-g-248",
+   "type": "blank",
+   "tag": "名詞の語法",
+   "q": "There is no ___ in asking him; he never changes his mind.",
+   "c": [
+    "point",
+    "meaning",
+    "value",
+    "worth"
+   ],
+   "tr": "彼に頼んでもむだだ。彼は決して考えを変えないから。",
+   "exp": "There is no point (in) -ing で「～してもむだだ」。meaning・value・worth はこの形で使わない。"
+  },
+  {
+   "id": "p1-g-249",
+   "type": "blank",
+   "tag": "名詞の語法",
+   "q": "The police ___ looking into the case.",
+   "c": [
+    "are",
+    "is",
+    "has",
+    "was"
+   ],
+   "tr": "警察はその事件を捜査している。",
+   "exp": "the police は「警察（の人々）」を表し、常に複数扱い。is・has・was は単数に合わせた形。"
+  },
+  {
+   "id": "p1-g-250",
+   "type": "order",
+   "tag": "名詞の語法",
+   "q": "He is [ ].",
+   "parts": [
+    "a",
+    "friend",
+    "of",
+    "my",
+    "father's"
+   ],
+   "tr": "彼は父の友人の一人だ。",
+   "exp": "a friend of my father's で「父の友人の一人」。a と my を並べて a my friend とは言えないので、of + 所有を表す形（my father's）にする（二重所有格）。"
+  },
+  {
+   "id": "p1-g-251",
+   "type": "order",
+   "tag": "名詞の語法",
+   "q": "She gave me [ ] about the job.",
+   "parts": [
+    "a",
+    "piece",
+    "of",
+    "advice"
+   ],
+   "tr": "彼女はその仕事について私に一つ助言をくれた。",
+   "exp": "advice は数えられない名詞なので、1つ・2つと数えるときは a piece of advice の形にする。"
+  },
+  {
+   "id": "p1-g-252",
+   "type": "order",
+   "tag": "名詞の語法",
+   "q": "It is [ ] to the station.",
+   "parts": [
+    "a",
+    "ten-minute",
+    "walk",
+    "from here"
+   ],
+   "tr": "ここから駅まで歩いて10分だ。",
+   "exp": "a ten-minute walk で「歩いて10分の距離」。ハイフンでつないで形容詞として使う数詞 + 名詞 は単数形（ten-minutes とはしない）。"
+  },
+  {
+   "id": "p1-g-253",
+   "type": "blank",
+   "tag": "代名詞の語法",
+   "q": "I have two sisters. One lives in Kyoto, and ___ lives in Sapporo.",
+   "c": [
+    "the other",
+    "another",
+    "other",
+    "others"
+   ],
+   "tr": "私には姉妹が2人いる。1人は京都に、もう1人は札幌に住んでいる。",
+   "exp": "2人のうち一方を one で表したら、残りの1人は特定されるので the other。another は「（不特定の）もう1つ」、other は単独で主語にならない。others は複数。"
+  },
+  {
+   "id": "p1-g-254",
+   "type": "blank",
+   "tag": "代名詞の語法",
+   "q": "Some of the guests arrived on time, but ___ were late.",
+   "c": [
+    "others",
+    "the other",
+    "another",
+    "other"
+   ],
+   "tr": "客のうち何人かは時間通りに来たが、遅れた人もいた。",
+   "exp": "some ～, others … で「～もいれば…もいる」。were があるので複数の others。the other・another は単数、other は単独で主語にならない。"
+  },
+  {
+   "id": "p1-g-255",
+   "type": "blank",
+   "tag": "代名詞の語法",
+   "q": "The ears of a rabbit are longer than ___ of a cat.",
+   "c": [
+    "those",
+    "that",
+    "them",
+    "ones"
+   ],
+   "tr": "ウサギの耳はネコの耳より長い。",
+   "exp": "前に出た複数名詞 the ears の繰り返しを避けるには those（of ～）を使う。that は単数名詞の代わり。them・ones は of ～ と組んで前の名詞の代わりにする使い方をしない。"
+  },
+  {
+   "id": "p1-g-256",
+   "type": "order",
+   "tag": "代名詞の語法",
+   "q": "These shoes are too small. Do you have [ ]?",
+   "parts": [
+    "any",
+    "bigger",
+    "ones"
+   ],
+   "tr": "この靴は小さすぎます。もっと大きいのはありますか。",
+   "exp": "ones は前に出た複数名詞 shoes の代わり。形容詞がつくときは any bigger ones の語順になる。"
+  },
+  {
+   "id": "p1-g-257",
+   "type": "blank",
+   "tag": "形容詞の語法",
+   "q": "The town is ___ for its hot springs.",
+   "c": [
+    "famous",
+    "famously",
+    "fame",
+    "famousness"
+   ],
+   "tr": "その町は温泉で有名だ。",
+   "exp": "be famous for ～ で「～で有名だ」。be 動詞の補語になるのは形容詞 famous。famously は副詞、fame は名詞。famousness は普通使わない。"
+  },
+  {
+   "id": "p1-g-258",
+   "type": "blank",
+   "tag": "形容詞の語法",
+   "q": "She was ___ to hear that her friend had won the prize.",
+   "c": [
+    "delighted",
+    "delightful",
+    "delighting",
+    "delight"
+   ],
+   "tr": "彼女は友人が賞を取ったと聞いて大喜びした。",
+   "exp": "人が「喜ばされた」状態は過去分詞の delighted。delightful は「（物事が）楽しい・愉快な」で、人の感情には使わない。delighting は人を喜ばせる側を表す。"
+  },
+  {
+   "id": "p1-g-259",
+   "type": "blank",
+   "tag": "形容詞の語法",
+   "q": "She is ___ of making the same mistake twice.",
+   "c": [
+    "incapable",
+    "unable",
+    "impossible",
+    "inability"
+   ],
+   "tr": "彼女は同じ間違いを2度するような人ではない。",
+   "exp": "be incapable of -ing で「～することができない・～するような人ではない」。unable は be unable to do の形で of をとらない。impossible は人を主語にこの意味では使わない。inability は名詞。"
+  },
+  {
+   "id": "p1-g-260",
+   "type": "blank",
+   "tag": "倒置",
+   "q": "Ms. Royce did not attend the meeting, nor ___ anyone the reason for her absence.",
+   "c": [
+    "did she tell",
+    "she told",
+    "she did tell",
+    "told she"
+   ],
+   "tr": "ロイス氏は会議に出席せず、欠席の理由をだれにも伝えなかった。",
+   "exp": "nor の後は倒置して「助動詞＋主語＋動詞」の語順になる。過去の文なので did she tell。she told・she did tell は倒置していない。told she は一般動詞を主語の前に出しており誤り。"
+  },
+  {
+   "id": "p1-g-261",
+   "type": "blank",
+   "tag": "仮定法",
+   "q": "I wish my neighbor ___ playing loud music late at night; I can't get any sleep.",
+   "c": [
+    "would stop",
+    "stops",
+    "will stop",
+    "has stopped"
+   ],
+   "tr": "隣人が夜遅くに大きな音で音楽をかけるのをやめてくれればいいのに。少しも眠れない。",
+   "exp": "I wish ＋ S would ～ で「Sが〜してくれればいいのに」と、相手の行動への不満・願望を表す。wish の後の節に現在形 stops、未来形 will stop、現在完了 has stopped は使わない。"
+  },
+  {
+   "id": "p1-g-262",
+   "type": "blank",
+   "tag": "形容詞の語法",
+   "q": "The two sisters look very ___.",
+   "c": [
+    "alike",
+    "like",
+    "same",
+    "likely"
+   ],
+   "tr": "その2人の姉妹はとてもよく似ている。",
+   "exp": "alike は「似ている」の意味の形容詞で、名詞の前ではなく補語として使う。like は前置詞で後に名詞が要る。same は the same の形で使う。likely は「ありそうな」。"
+  },
+  {
+   "id": "p1-g-263",
+   "type": "blank",
+   "tag": "形容詞の語法",
+   "q": "The baby is ___ asleep, so please be quiet.",
+   "c": [
+    "fast",
+    "fastly",
+    "quick",
+    "hard"
+   ],
+   "tr": "赤ちゃんがぐっすり眠っているので、静かにしてください。",
+   "exp": "fast asleep で「ぐっすり眠って」。この fast は「しっかりと」の意味の副詞。fastly という語はない。quick・hard は asleep と結びつかない。"
+  },
+  {
+   "id": "p1-g-264",
+   "type": "blank",
+   "tag": "副詞の語法",
+   "q": "___ all the students passed the exam.",
+   "c": [
+    "Almost",
+    "Mostly",
+    "Almost of",
+    "The most"
+   ],
+   "tr": "ほとんどすべての生徒が試験に合格した。",
+   "exp": "almost は副詞で all を修飾し、almost all the students（ほとんどすべての生徒）となる。mostly は「主に」で all を修飾しない。almost of とは言わない。the most は最上級。"
+  },
+  {
+   "id": "p1-g-265",
+   "type": "blank",
+   "tag": "副詞の語法",
+   "q": "I could ___ hear her voice because of the noise.",
+   "c": [
+    "hardly",
+    "hard",
+    "harder",
+    "hardest"
+   ],
+   "tr": "騒音のせいで、彼女の声がほとんど聞こえなかった。",
+   "exp": "hardly は「ほとんど～ない」という否定の副詞。hard は「熱心に・激しく」で、could hard hear とは言わない。harder・hardest は hard の比較級・最上級。"
+  },
+  {
+   "id": "p1-g-266",
+   "type": "blank",
+   "tag": "副詞の語法",
+   "q": "I haven't seen him ___.",
+   "c": [
+    "lately",
+    "late",
+    "later",
+    "latest"
+   ],
+   "tr": "最近彼に会っていない。",
+   "exp": "lately は「最近」で、現在完了の文でよく使う。late は「遅く」、later は「後で」、latest は「最新の」で、意味が合わない。"
+  },
+  {
+   "id": "p1-g-267",
+   "type": "blank",
+   "tag": "仮定法",
+   "q": "If Nora were not so careful with money, she ___ able to buy her own apartment last year.",
+   "c": [
+    "would not have been",
+    "would not be",
+    "will not be",
+    "had not been"
+   ],
+   "tr": "もしノラがお金にあれほど慎重でなければ、昨年自分のマンションを買うことはできなかっただろう。",
+   "exp": "if 節は現在の性質（仮定法過去）、主節は last year の過去のこと（仮定法過去完了）を述べる混合仮定法。would not be は現在の推量で last year と合わない。will not be は仮定法にならない。had not been は主節の形ではない。"
+  },
+  {
+   "id": "p1-g-268",
+   "type": "blank",
+   "tag": "副詞の語法",
+   "q": "The meeting was ___ attended; only three people came.",
+   "c": [
+    "poorly",
+    "poor",
+    "poorness",
+    "poorer"
+   ],
+   "tr": "会議は出席者が少なかった。3人しか来なかった。",
+   "exp": "過去分詞 attended を修飾するのは副詞 poorly（be poorly attended で「出席者が少ない」）。poor・poorer は形容詞、poorness は名詞。"
+  },
+  {
+   "id": "p1-g-269",
+   "type": "order",
+   "tag": "副詞の語法",
+   "q": "She is [ ] the test.",
+   "parts": [
+    "old",
+    "enough",
+    "to",
+    "take"
+   ],
+   "tr": "彼女はその試験を受けられる年齢に達している。",
+   "exp": "形容詞 + enough to do で「～するのに十分…だ」。enough は形容詞の後ろに置く。"
+  },
+  {
+   "id": "p1-g-270",
+   "type": "order",
+   "tag": "副詞の語法",
+   "q": "He was [ ] walk.",
+   "parts": [
+    "too",
+    "badly",
+    "hurt",
+    "to"
+   ],
+   "tr": "彼はけががひどくて歩けなかった。",
+   "exp": "too + 形容詞 + to do で「…すぎて～できない」。badly は hurt を修飾する副詞なので hurt の前に置く。"
+  },
+  {
+   "id": "p1-g-271",
+   "type": "order",
+   "tag": "倒置",
+   "q": "Not once [ ] to move to the countryside.",
+   "parts": [
+    "did",
+    "he",
+    "regret",
+    "his decision"
+   ],
+   "tr": "彼は田舎に移り住むという決断を一度も後悔しなかった。",
+   "exp": "否定語句 Not once「一度も〜ない」が文頭に来ると、did he regret のように疑問文の語順に倒置する。his decision to move で「移り住むという決断」。"
+  },
+  {
+   "id": "p1-g-272",
+   "type": "order",
+   "tag": "形容詞の語法",
+   "q": "This is [ ] that I read it twice.",
+   "parts": [
+    "such",
+    "an",
+    "exciting",
+    "novel"
+   ],
+   "tr": "これはとてもわくわくする小説なので、2回読んだ。",
+   "exp": "such + a(n) + 形容詞 + 名詞 + that ～ で「とても…な～なので」。名詞があるときは so ではなく such を使い、冠詞は such の後に置く。"
+  },
+  {
+   "id": "p1-g-273",
+   "type": "blank",
+   "tag": "否定",
+   "q": "He is the last person ___ a lie.",
+   "c": [
+    "to tell",
+    "telling",
+    "told",
+    "tells"
+   ],
+   "tr": "彼は決してうそをつくような人ではない。",
+   "exp": "the last person to do で「最も～しそうにない人・決して～しない人」。last を修飾する形容詞的用法の不定詞を使う。"
+  },
+  {
+   "id": "p1-g-274",
+   "type": "blank",
+   "tag": "否定",
+   "q": "The news is far ___ satisfactory.",
+   "c": [
+    "from",
+    "of",
+    "to",
+    "than"
+   ],
+   "tr": "その知らせは決して満足のいくものではない。",
+   "exp": "far from ～ で「～からほど遠い・決して～ではない」。far of・far to・far than という形でこの意味にはならない。"
+  },
+  {
+   "id": "p1-g-275",
+   "type": "blank",
+   "tag": "否定",
+   "q": "I don't ___ agree with you.",
+   "c": [
+    "entirely",
+    "entire",
+    "all",
+    "every"
+   ],
+   "tr": "私はあなたに全面的に賛成というわけではない。",
+   "exp": "not + entirely（completely, always など）で「完全に～というわけではない」という部分否定。動詞 agree を修飾するので副詞 entirely。entire は形容詞、all・every はこの位置で動詞を修飾しない。"
+  },
+  {
+   "id": "p1-g-276",
+   "type": "blank",
+   "tag": "否定",
+   "q": "It is ___ use crying over spilt milk.",
+   "c": [
+    "no",
+    "not",
+    "none",
+    "nothing"
+   ],
+   "tr": "こぼれたミルクを嘆いてもむだだ（覆水盆に返らず）。",
+   "exp": "It is no use -ing で「～してもむだだ」。use は名詞なので、名詞を打ち消す no を使う。not は名詞の前に直接置けない。none・nothing は代名詞。"
+  },
+  {
+   "id": "p1-g-277",
+   "type": "blank",
+   "tag": "否定",
+   "q": "She never visits her hometown ___ calling on her old teacher.",
+   "c": [
+    "without",
+    "unless",
+    "except",
+    "but"
+   ],
+   "tr": "彼女は故郷を訪れると必ず恩師を訪ねる。",
+   "exp": "never ～ without -ing で「～すれば必ず…する」（二重否定）。unless は接続詞で後に S V が要る。except・but は「～を除いて」で意味が合わない。"
+  },
+  {
+   "id": "p1-g-278",
+   "type": "blank",
+   "tag": "省略",
+   "q": "When ___, the bridge will be the longest in the country.",
+   "c": [
+    "completed",
+    "completing",
+    "complete",
+    "to complete"
+   ],
+   "tr": "完成すれば、その橋は国内で最も長い橋になる。",
+   "exp": "When (it is) completed の主語と be 動詞が省略された形。橋は完成される側なので過去分詞。completing は能動、complete・to complete は形が合わない。"
+  },
+  {
+   "id": "p1-g-279",
+   "type": "blank",
+   "tag": "省略",
+   "q": "Correct the errors, if ___.",
+   "c": [
+    "any",
+    "some",
+    "ever",
+    "not"
+   ],
+   "tr": "誤りがあれば、直しなさい。",
+   "exp": "if any で「もしあれば」（if there are any errors の省略）。some は肯定の意味で if と組んでこの省略にならない。if ever は「たとえあるにしても（頻度）」、if not は「もしそうでなければ」。"
+  },
+  {
+   "id": "p1-g-280",
+   "type": "blank",
+   "tag": "仮定法",
+   "q": "I'm glad we left the campsite early; ___, we would have been caught in the storm on the mountain road.",
+   "c": [
+    "otherwise",
+    "nevertheless",
+    "therefore",
+    "moreover"
+   ],
+   "tr": "キャンプ場を早く出てよかった。そうでなければ山道で嵐に巻き込まれていただろう。",
+   "exp": "otherwise は「そうでなければ（＝早く出ていなければ）」で、後に仮定法過去完了 would have been が続く。nevertheless「それにもかかわらず」、therefore「それゆえ」、moreover「そのうえ」は仮定の条件を表さない。"
+  },
+  {
+   "id": "p1-g-281",
+   "type": "blank",
+   "tag": "同格",
+   "q": "There is no doubt ___ he will succeed.",
+   "c": [
+    "that",
+    "whether",
+    "if",
+    "what"
+   ],
+   "tr": "彼が成功することは疑いない。",
+   "exp": "no doubt that S V で「～ということは疑いない」。that 節が doubt の内容を表す同格。肯定の不確かさを表す doubt whether / if は no doubt と組まない。what は不完全な節を導く。"
+  },
+  {
+   "id": "p1-g-282",
+   "type": "blank",
+   "tag": "同格",
+   "q": "The fact ___ she had lied surprised everyone.",
+   "c": [
+    "that",
+    "which",
+    "what",
+    "whether"
+   ],
+   "tr": "彼女がうそをついていたという事実に、みんなが驚いた。",
+   "exp": "the fact that S V で「～という事実」（同格の that）。that 以下は完全な文。which は後ろに欠けた名詞が要り、what は先行詞をとらない。whether は fact と同格にならない。"
+  },
+  {
+   "id": "p1-g-283",
+   "type": "order",
+   "tag": "否定",
+   "q": "You [ ] when you drive at night.",
+   "parts": [
+    "cannot",
+    "be",
+    "too",
+    "careful"
+   ],
+   "tr": "夜に運転するときは、いくら注意してもしすぎることはない。",
+   "exp": "cannot be too + 形容詞 で「いくら～してもしすぎることはない」。"
+  },
+  {
+   "id": "p1-g-284",
+   "type": "order",
+   "tag": "同格",
+   "q": "We received [ ] would be postponed.",
+   "parts": [
+    "the",
+    "news",
+    "that",
+    "the event"
+   ],
+   "tr": "私たちは、その催しが延期されるという知らせを受けた。",
+   "exp": "the news that S V で「～という知らせ」。that 節が news の内容を説明する同格。"
+  },
+  {
+   "id": "p1-g-285",
+   "type": "order",
+   "tag": "否定",
+   "q": "It [ ] she arrived.",
+   "parts": [
+    "was",
+    "not",
+    "long",
+    "before"
+   ],
+   "tr": "まもなく彼女がやって来た。",
+   "exp": "It was not long before S V で「まもなく～した」。直訳は「～する前に長くはなかった」。"
+  },
+  {
+   "id": "p1-g-286",
+   "type": "order",
+   "tag": "否定",
+   "q": "Her [ ] clear.",
+   "parts": [
+    "explanation",
+    "was",
+    "anything",
+    "but"
+   ],
+   "tr": "彼女の説明は決してわかりやすくなかった。",
+   "exp": "anything but ～ で「決して～でない」。nothing but ～（～だけ・～にすぎない）と混同しないこと。"
+  },
+  {
+   "id": "p1-g-287",
+   "type": "blank",
+   "tag": "分詞",
+   "q": "___ with other cities in the region, rents here are surprisingly low.",
+   "c": [
+    "Compared",
+    "Comparing",
+    "To compare",
+    "Having compared"
+   ],
+   "tr": "その地域のほかの都市と比べると、ここの家賃は驚くほど安い。",
+   "exp": "主節の主語 rents は「比べられる」側なので、受け身の分詞構文 Compared with ～「〜と比べると」。Comparing・Having compared は家賃が比べる側になり誤り。To compare は「比べるために」で意味が合わない。"
+  },
+  {
+   "id": "p1-g-288",
+   "type": "blank",
+   "tag": "関係詞",
+   "q": "She gave the hungry travelers ___ little food she had left in her bag.",
+   "c": [
+    "what",
+    "which",
+    "that",
+    "whose"
+   ],
+   "tr": "彼女は、かばんに残っていたわずかな食べ物を、おなかをすかせた旅人たちに全部あげた。",
+   "exp": "what little ＋ 名詞 ＋ S V で「少ないながらもSがVするすべての〜」。関係形容詞の what。which・that は先行詞が必要で、the little food that ～ なら可だが冠詞がない。whose は所有を表し意味が合わない。"
+  },
+  {
+   "id": "p1-g-289",
+   "type": "blank",
+   "tag": "関係詞",
+   "q": "___ is often the case with young children, Ken got bored after only ten minutes of the lecture.",
+   "c": [
+    "As",
+    "Which",
+    "What",
+    "It"
+   ],
+   "tr": "小さな子どもにはよくあることだが、ケンは講演が始まってわずか10分で飽きてしまった。",
+   "exp": "As is often the case with ～ で「〜にはよくあることだが」。as は後の主節の内容を先行詞とする関係代名詞。Which は文頭で前置きの節を作れない。What・It では文がつながらない。"
+  },
+  {
+   "id": "p1-g-290",
+   "type": "blank",
+   "tag": "否定",
+   "q": "It is not uncommon ___ students in this country to take a year off before starting university.",
+   "c": [
+    "for",
+    "of",
+    "that",
+    "with"
+   ],
+   "tr": "この国では、学生が大学に入る前に1年間休みを取ることは珍しくない。",
+   "exp": "It is ＋ 形容詞 ＋ for A to do で「Aが〜するのは…だ」。not uncommon は二重否定で「珍しくない＝よくある」。of A は kind・careless など人の性質を表す形容詞のときに使う。that・with は後に to 不定詞を続けられない。"
+  },
+  {
+   "id": "p1-g-291",
+   "type": "blank",
+   "tag": "比較",
+   "q": "The concert hall was packed: ___ two thousand people came to hear the young violinist.",
+   "c": [
+    "no fewer than",
+    "no more than",
+    "not more than",
+    "no sooner than"
+   ],
+   "tr": "コンサートホールは満員だった。その若いバイオリニストを聴きに2千人もの人が来た。",
+   "exp": "no fewer than ～ は「〜もの（多さを強調）」。no more than は「わずか〜」、not more than は「多くても〜」で、満員だったことと合わない。no sooner than は時の表現で数には使わない。"
+  },
+  {
+   "id": "p1-g-292",
+   "type": "blank",
+   "tag": "比較",
+   "q": "I can't afford to buy a used car, ___ a brand-new one.",
+   "c": [
+    "much less",
+    "much more",
+    "even more",
+    "all the more"
+   ],
+   "tr": "中古車を買う余裕もない。まして新車などなおさらだ。",
+   "exp": "否定文の後で much less（still less）～ は「まして〜ない」。much more・even more は「さらに多く」で否定の流れを受けない。all the more は「（理由があって）それだけいっそう」で、ここには入らない。"
+  },
+  {
+   "id": "p1-g-293",
+   "type": "blank",
+   "tag": "動詞の語法",
+   "q": "The new rules ___ all visitors to wear a safety helmet inside the factory.",
+   "c": [
+    "require",
+    "insist",
+    "demand",
+    "suggest"
+   ],
+   "tr": "新しい規則では、工場内ではすべての訪問者に安全ヘルメットの着用が求められる。",
+   "exp": "require A to do で「Aに〜するよう求める」。insist・demand・suggest は「人＋to 不定詞」の形をとらない（insist that ～、demand that ～、suggest that ～ の形にする）。"
+  },
+  {
+   "id": "p1-g-294",
+   "type": "blank",
+   "tag": "動詞の語法",
+   "q": "The report attributes the recent rise in sales ___ the company's new online advertising.",
+   "c": [
+    "to",
+    "for",
+    "with",
+    "on"
+   ],
+   "tr": "報告書は、最近の売り上げの増加を会社の新しいネット広告のおかげだとしている。",
+   "exp": "attribute A to B で「AをBのせいだ・おかげだと考える」。for・with・on は attribute と結びつかない。"
+  },
+  {
+   "id": "p1-g-295",
+   "type": "blank",
+   "tag": "動名詞",
+   "q": "Far from ___ the dispute, the manager's comments only made the two teams angrier.",
+   "c": [
+    "settling",
+    "settle",
+    "settled",
+    "to settle"
+   ],
+   "tr": "争いを収めるどころか、部長の発言は2つのチームをいっそう怒らせただけだった。",
+   "exp": "far from ～ing で「〜するどころか、少しも〜ない」。from は前置詞なので後には動名詞を置く。原形 settle、過去分詞 settled、to 不定詞は前置詞の後に置けない。"
+  },
+  {
+   "id": "p1-g-296",
+   "type": "blank",
+   "tag": "接続詞",
+   "q": "The guide spoke slowly and clearly ___ the tourists should miss any important information.",
+   "c": [
+    "lest",
+    "unless",
+    "until",
+    "whereas"
+   ],
+   "tr": "観光客が大事な情報を聞き逃さないように、ガイドはゆっくりはっきり話した。",
+   "exp": "lest S (should) ～ で「Sが〜しないように」。否定の意味を含むので後に not は置かない。unless「〜しない限り」、until「〜まで」、whereas「〜である一方」では意味が通らない。"
+  },
+  {
+   "id": "p1-g-297",
+   "type": "blank",
+   "tag": "不定詞",
+   "q": "He left his hometown at eighteen, and he ___ return.",
+   "c": [
+    "was never to",
+    "never was",
+    "would never to",
+    "had never"
+   ],
+   "tr": "彼は18歳で故郷を離れ、二度と戻ることはなかった。",
+   "exp": "be to 不定詞の過去 was never to do で「（結局）二度と〜することはなかった」という運命・成り行きを表す。never was return・had never return は動詞の形が合わない。would never to は助動詞の後に to を置いており誤り。"
+  },
+  {
+   "id": "p1-g-298",
+   "type": "order",
+   "tag": "会話表現",
+   "q": "A: The concert was amazing!\nB: [ ]. It was the best one I've ever been to.",
+   "parts": [
+    "I",
+    "couldn't",
+    "agree",
+    "more"
+   ],
+   "tr": "A: コンサート、すごかったね！\nB: 本当にそうだね。今までで最高のコンサートだったよ。",
+   "exp": "I couldn't agree more. で「これ以上賛成できないほど賛成だ＝まったく同感だ」。"
+  },
+  {
+   "id": "p1-g-299",
+   "type": "order",
+   "tag": "関係詞",
+   "q": "You may borrow [ ] you like.",
+   "parts": [
+    "whichever",
+    "of",
+    "these",
+    "books"
+   ],
+   "tr": "これらの本のうち、どれでも好きなものを借りてよい。",
+   "exp": "whichever of ～ で「〜のうちどれでも」。whichever of these books (that) you like が borrow の目的語になる。"
+  },
+  {
+   "id": "p1-g-300",
+   "type": "order",
+   "tag": "動名詞",
+   "q": "It [ ] health is more important than wealth.",
+   "parts": [
+    "goes",
+    "without",
+    "saying",
+    "that"
+   ],
+   "tr": "健康が富より大切なのは言うまでもない。",
+   "exp": "It goes without saying that ～ で「〜は言うまでもない」。without の後は動名詞 saying。"
   }
  ]
 }

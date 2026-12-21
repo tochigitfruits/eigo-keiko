@@ -1,236 +1,2266 @@
 {
-  "subject": "reading",
-  "grade": "g2",
-  "items": [
+ "subject": "reading",
+ "grade": "g2",
+ "items": [
+  {
+   "id": "g2-r-01",
+   "type": "cloze",
+   "kind": "article",
+   "title": "Borrowing Instead of Buying",
+   "min": 6,
+   "p": [
+    "Many people own tools that they rarely use. An electric drill, for instance, may be used for only a few minutes each year, yet it takes up space in a closet for the rest of the time. In some towns, residents have started \"tool libraries\" to deal with this problem. These work in much the same way as ordinary libraries. Members pay a small yearly fee, and [[1]], they can borrow items such as ladders, saws, and garden equipment for a week or two at a time.",
+    "Supporters say that tool libraries are good for both people and the environment. Because members share equipment, fewer new products need to be made, and fewer broken ones end up as garbage. The libraries also help people save money. [[2]], someone who needs a pressure washer for just one weekend does not have to spend a large amount on a machine that they will hardly ever use again.",
+    "However, running a tool library is not always easy. Tools are sometimes returned dirty or damaged, and repairing them takes time. Most tool libraries are run by volunteers, so they may only be open for a few hours a week. To deal with these problems, some libraries hold free workshops where experienced members teach others how to use and care for equipment. Organizers say that these events [[3]]. People who attend them tend to return tools in better condition, and some later become volunteers themselves."
+   ],
+   "qs": [
     {
-      "id": "g2-r-01",
-      "type": "cloze",
-      "kind": "article",
-      "title": "Borrowing Instead of Buying",
-      "min": 6,
-      "p": [
-        "Many people own tools that they rarely use. An electric drill, for instance, may be used for only a few minutes each year, yet it takes up space in a closet for the rest of the time. In some towns, residents have started \"tool libraries\" to deal with this problem. These work in much the same way as ordinary libraries. Members pay a small yearly fee, and [[1]], they can borrow items such as ladders, saws, and garden equipment for a week or two at a time.",
-        "Supporters say that tool libraries are good for both people and the environment. Because members share equipment, fewer new products need to be made, and fewer broken ones end up as garbage. The libraries also help people save money. [[2]], someone who needs a pressure washer for just one weekend does not have to spend a large amount on a machine that they will hardly ever use again.",
-        "However, running a tool library is not always easy. Tools are sometimes returned dirty or damaged, and repairing them takes time. Most tool libraries are run by volunteers, so they may only be open for a few hours a week. To deal with these problems, some libraries hold free workshops where experienced members teach others how to use and care for equipment. Organizers say that these events [[3]]. People who attend them tend to return tools in better condition, and some later become volunteers themselves."
-      ],
-      "qs": [
-        {
-          "c": ["in return", "in contrast", "by accident", "in vain"],
-          "exp": "会費を払い、その「見返りに」道具を借りられる、という流れ。in contrast「対照的に」は前後が対立していないので不可。by accident「偶然に」、in vain「むだに」は意味が通らない。"
-        },
-        {
-          "c": ["For example", "Even so", "Otherwise", "Instead"],
-          "exp": "直前の「お金の節約になる」の具体例として、高圧洗浄機を1週末だけ使う人の話が続くので For example。Even so「それでも」は逆接、Otherwise「さもなければ」、Instead「その代わりに」は前文とつながらない。"
-        },
-        {
-          "c": ["have been worth the effort", "have caused new problems", "are too difficult for beginners", "have been canceled several times"],
-          "exp": "直後に「参加者は道具をよりよい状態で返し、ボランティアになる人もいる」とよい結果が書かれているので、「やる価値があった」が合う。ほかの3つはいずれも否定的な内容で、後の文と食い違う。"
-        }
-      ],
-      "tr": [
-        "多くの人は、めったに使わない道具を持っている。たとえば電動ドリルは、1年に数分しか使われないかもしれないのに、それ以外の時間はずっと押し入れの場所をふさいでいる。この問題に対処するため、いくつかの町では住民が「道具の図書館」を始めた。これは普通の図書館とほぼ同じしくみだ。会員は少額の年会費を払い、その見返りに、はしごやのこぎり、庭仕事の道具などを一度に1〜2週間借りることができる。",
-        "支持する人たちは、道具の図書館は人にも環境にもよいと言う。会員が道具を共有するので、新しく作る製品が減り、ごみになる壊れた製品も減る。また、図書館は人々の節約にも役立つ。たとえば、1回の週末だけ高圧洗浄機が必要な人は、二度とほとんど使わない機械に大金を払わなくてすむ。",
-        "しかし、道具の図書館の運営はいつも簡単なわけではない。道具が汚れたり壊れたりして返ってくることがあり、修理には時間がかかる。ほとんどの道具の図書館はボランティアが運営しているので、開いているのが週に数時間だけということもある。こうした問題に対処するため、経験のある会員が他の人に道具の使い方や手入れの仕方を教える無料の講習会を開く図書館もある。主催者は、こうした催しはやる価値があったと言う。参加した人は道具をよりよい状態で返す傾向があり、のちに自分もボランティアになる人もいる。"
-      ]
+     "c": [
+      "in return",
+      "in contrast",
+      "by accident",
+      "in vain"
+     ],
+     "exp": "会費を払い、その「見返りに」道具を借りられる、という流れ。in contrast「対照的に」は前後が対立していないので不可。by accident「偶然に」、in vain「むだに」は意味が通らない。"
     },
     {
-      "id": "g2-r-02",
-      "type": "cloze",
-      "kind": "article",
-      "title": "Short Rests at Work",
-      "min": 6,
-      "p": [
-        "For a long time, sleeping at work was seen as a sign of laziness. Today, however, some companies are changing their attitude. They have set up quiet rooms where employees can lie down for a short time during the day. Some of these rooms have comfortable chairs and soft lighting. The idea is based on the belief that a brief rest can help workers feel more alert in the afternoon, when many people find it hard to concentrate. [[1]], these companies hope that their employees will make fewer mistakes and produce better work.",
-        "Experts say that the length of a nap is very important. Many of them suggest that a nap of about 20 minutes is best for most adults. If people sleep much longer than that, they may fall into a deep sleep and feel [[2]] when they wake up. For this reason, some companies limit how long each employee can stay in the nap room, and some even provide alarm clocks to make sure that no one oversleeps.",
-        "Not everyone is convinced, though. Some managers worry that staff members will take advantage of the rooms and spend too much time away from their desks. Others point out that workers who are always tired may need more sleep at night rather than a nap at work. [[3]], companies that offer nap rooms say that the system works well as long as clear rules are in place and employees use the rooms responsibly."
-      ],
-      "qs": [
-        {
-          "c": ["In this way", "In contrast", "Despite this", "Until then"],
-          "exp": "短い休息で午後も頭がさえる→「そうすることで」ミスが減り仕事の質が上がる、という手段と結果の関係なので In this way。In contrast「対照的に」と Despite this「それにもかかわらず」は逆接で合わない。Until then「その時まで」も意味が通らない。"
-        },
-        {
-          "c": ["even more tired", "full of energy", "ready to work", "less stressed"],
-          "exp": "長く寝すぎると深い眠りに入り、起きたときに「かえって疲れを感じる」。だから昼寝室の利用時間を制限する、と続く。ほかの3つはよい状態を表し、制限する理由にならない。"
-        },
-        {
-          "c": ["Even so", "As a result", "For instance", "In other words"],
-          "exp": "前に反対意見が並び、後に「それでも制度はうまくいっていると企業は言う」と続くので逆接の Even so。As a result「その結果」は因果関係がない。For instance「たとえば」、In other words「言い換えれば」も前文の具体例・言い換えになっていない。"
-        }
-      ],
-      "tr": [
-        "長い間、職場で眠ることは怠けている証拠だと見なされてきた。しかし今日、考え方を変えつつある企業もある。そうした企業は、従業員が日中に短時間横になれる静かな部屋を設けた。座り心地のよいいすややわらかな照明を備えた部屋もある。この考えは、短い休息によって、多くの人が集中しにくくなる午後に、働く人がより頭がさえた状態になれるという考えに基づいている。そうすることで、これらの企業は従業員のミスが減り、よりよい仕事をすることを期待している。",
-        "専門家によれば、昼寝の長さはとても大切だ。多くの専門家は、ほとんどの大人にとって約20分の昼寝がいちばんよいと勧めている。それよりずっと長く眠ると、深い眠りに入ってしまい、起きたときにかえって疲れを感じることがある。このため、従業員一人一人が昼寝室にいられる時間を制限する企業もあり、寝過ごす人が出ないよう目覚まし時計を用意する企業さえある。",
-        "しかし、誰もが納得しているわけではない。社員がこの部屋を都合よく利用して、自分の席を離れすぎるのではないかと心配する管理職もいる。いつも疲れている社員に必要なのは、職場での昼寝ではなく夜にもっと眠ることかもしれない、と指摘する人もいる。それでも、昼寝室を設けている企業は、はっきりした決まりがあり、社員が責任をもって部屋を使う限り、この制度はうまくいっていると言う。"
-      ]
+     "c": [
+      "For example",
+      "Even so",
+      "Otherwise",
+      "Instead"
+     ],
+     "exp": "直前の「お金の節約になる」の具体例として、高圧洗浄機を1週末だけ使う人の話が続くので For example。Even so「それでも」は逆接、Otherwise「さもなければ」、Instead「その代わりに」は前文とつながらない。"
     },
     {
-      "id": "g2-r-03",
-      "type": "cloze",
-      "kind": "article",
-      "title": "Keepers of the Light",
-      "min": 6,
-      "p": [
-        "For hundreds of years, lighthouses have helped ships travel safely along dangerous coasts. In the past, each lighthouse needed a keeper who lived nearby, often together with his or her family. Keepers had many duties, and the work was often lonely. They had to keep the light burning through the night and clean the large glass lens every day so that the light could be seen from far away. [[1]], during storms, some keepers even rowed out into rough seas to rescue sailors whose ships were in trouble.",
-        "During the 20th century, however, the job slowly began to disappear. New electric lights could turn on and off automatically without anyone touching them, and machines could do much of the work that keepers had once done by hand. Later, satellite navigation systems made it possible for ships to know their exact position at any time. [[2]], many countries decided that lighthouse keepers were no longer needed, and today most lighthouses operate without anyone living there.",
-        "Still, many old lighthouses have not been forgotten. Local groups in some coastal towns have worked hard to repair them and open them to the public. Some have been turned into museums that display the tools and diaries of former keepers, while others offer rooms where tourists can stay overnight. People who support these projects say that lighthouses [[3]]. They believe the buildings help younger generations learn about the difficult lives of the people who once protected sailors."
-      ],
-      "qs": [
-        {
-          "c": ["In addition", "In contrast", "As a result", "Until then"],
-          "exp": "灯台守の仕事として、明かりを保つ・レンズを磨くに「加えて」、嵐のときには救助もした、と仕事を付け足しているので In addition。In contrast「対照的に」は対立がなく不可。As a result「その結果」はレンズ磨きの結果ではないので不可。Until then も意味が通らない。"
-        },
-        {
-          "c": ["Because of these changes", "In spite of these changes", "Long before these changes", "On the other hand"],
-          "exp": "自動化や衛星による位置確認という変化が述べられ、それが原因で灯台守が不要になったので Because of these changes。In spite of these changes「こうした変化にもかかわらず」と On the other hand「一方」は逆接・対比で合わない。Long before these changes「こうした変化のずっと前に」は時間の順序が合わない。"
-        },
-        {
-          "c": ["are an important part of local history", "are no longer worth the cost of saving", "attract too many tourists to the town", "should only be used by passing ships"],
-          "exp": "直後に「建物は若い世代が、かつて船乗りを守った人々の苦しい生活を学ぶのに役立つ」とあり、灯台の歴史的価値を述べているので「地域の歴史の大切な一部だ」が合う。「保存する費用に見合わない」は逆。町に観光客を呼びすぎる、通る船だけが使うべきだ、は保存・公開を支持する人の意見と合わない。"
-        }
-      ],
-      "tr": [
-        "何百年もの間、灯台は船が危険な海岸沿いを安全に進むのを助けてきた。かつては、どの灯台にも近くに住む灯台守が必要で、多くの場合、家族と一緒に暮らしていた。灯台守にはたくさんの仕事があり、その仕事は孤独なことが多かった。夜通し明かりを燃やし続け、遠くから光が見えるように大きなガラスのレンズを毎日磨かなければならなかった。それに加えて、嵐のときには、困っている船の船乗りを助けるため、荒れた海へボートをこぎ出す灯台守さえいた。",
-        "しかし20世紀になると、この仕事は少しずつ消え始めた。新しい電灯は誰も触れなくても自動でついたり消えたりするようになり、灯台守がかつて手作業でしていた仕事の多くを機械ができるようになった。のちに、衛星による航法システムのおかげで、船はいつでも自分の正確な位置がわかるようになった。こうした変化のため、多くの国は灯台守はもう必要ないと判断し、今日ではほとんどの灯台が、誰もそこに住むことなく動いている。",
-        "それでも、多くの古い灯台は忘れられてはいない。いくつかの海辺の町では、地元の団体が灯台を修理して一般に公開しようと努力してきた。かつての灯台守の道具や日記を展示する博物館になったものもあれば、観光客が泊まれる部屋を用意しているものもある。こうした取り組みを支持する人々は、灯台は地域の歴史の大切な一部だと言う。建物は、かつて船乗りを守った人々の苦しい生活について、若い世代が学ぶ助けになると彼らは考えている。"
-      ]
-    },
-    {
-      "id": "g2-r-04",
-      "type": "mc",
-      "kind": "email",
-      "title": "Problem with my order",
-      "min": 7,
-      "mail": {
-        "from": "Daniel Moore <d.moore@example.com>",
-        "to": "Greenfield Outdoor Goods <support@greenfield-outdoor.example.com>",
-        "date": "June 3",
-        "subject": "Problem with my order"
-      },
-      "p": [
-        "Dear Customer Service,\nI am writing about the order I placed on your website on May 25. I bought a four-person tent for a camping trip that I am planning with my family. The package arrived yesterday, and the box looked fine from the outside. However, when I set up the tent in my yard to check it, I found that one of the metal poles was bent. Because of this, the tent would not stand up properly.",
-        "I tried to call your customer service number this morning, but the line was busy for more than 30 minutes, so I decided to write instead. According to your website, items can be returned within 14 days. I would prefer to receive a new tent rather than a refund, because our trip begins on June 18 and I really like this model. Also, I work on weekdays and cannot go to the post office during its business hours. Would it be possible for a delivery company to come to my house to collect the damaged tent?",
-        "There is one more thing. I ordered a sleeping bag at the same time as the tent, but it has not arrived yet. The tracking page on your website has not been updated for a week, and it still says \"preparing for shipment.\" Could you please tell me whether it has actually been sent? I hope to hear from you soon.\nBest regards,\nDaniel Moore"
-      ],
-      "qs": [
-        {
-          "q": "What problem did Daniel find with the tent?",
-          "qtr": "ダニエルはテントにどんな問題を見つけたか。",
-          "c": ["A part of it was not in good shape.", "It was a different size from the one he ordered.", "The box it came in had been badly damaged.", "Some of its metal poles were missing."],
-          "exp": "第1段落に「金属のポールの1本が曲がっていた」とある。それを「部品の1つが良い状態ではなかった」と言い換えた選択肢が正解。箱は外から見て問題なかったので3つ目は誤り。サイズ違い、ポールが足りない、とはどこにも書かれていない。"
-        },
-        {
-          "q": "What does Daniel ask the store to do?",
-          "qtr": "ダニエルは店に何をするよう頼んでいるか。",
-          "c": ["Send someone to his home to collect the tent.", "Return the money he paid as soon as possible.", "Let him exchange the tent at the post office.", "Give him more time to send back the tent."],
-          "exp": "第2段落で、平日は郵便局に行けないので「配送業者に家まで壊れたテントを取りに来てもらえるか」と頼んでいる。返金よりも新品を希望しているので2つ目は誤り。郵便局での交換や返品期限の延長は頼んでいない。"
-        },
-        {
-          "q": "What does Daniel say about the sleeping bag?",
-          "qtr": "ダニエルは寝袋について何と言っているか。",
-          "c": ["He does not know if it has been shipped.", "It arrived a few days before the tent.", "He wants to cancel his order for it.", "It was damaged in the same way as the tent."],
-          "exp": "第3段落で、寝袋はまだ届かず、追跡ページも「発送準備中」のままなので「実際に発送されたか教えてほしい」と書いている。まだ届いていないので2つ目と4つ目は誤り。注文の取り消しも求めていない。"
-        }
-      ],
-      "tr": [
-        "カスタマーサービス御中\n5月25日に御社のウェブサイトで注文した品についてご連絡します。家族と計画しているキャンプ旅行のために、4人用テントを購入しました。荷物は昨日届き、箱は外から見たところ問題ありませんでした。しかし、確かめるために庭でテントを組み立ててみたところ、金属のポールの1本が曲がっていることに気づきました。そのため、テントがきちんと立ちませんでした。",
-        "今朝カスタマーサービスの番号に電話をしましたが、30分以上話し中だったので、代わりにメールを書くことにしました。御社のウェブサイトによると、品物は14日以内なら返品できるとのことです。旅行が6月18日に始まり、このモデルがとても気に入っているので、返金よりも新しいテントを受け取りたいと思います。また、私は平日は仕事があり、郵便局の営業時間内に行くことができません。壊れたテントを配送業者に自宅まで取りに来てもらうことはできるでしょうか。",
-        "もう1点あります。テントと同時に寝袋も注文したのですが、まだ届いていません。御社ウェブサイトの追跡ページは1週間更新されておらず、まだ「発送準備中」と表示されています。実際に発送されているかどうか教えていただけますか。早めのお返事をお待ちしております。\nよろしくお願いいたします。\nダニエル・ムーア"
-      ]
-    },
-    {
-      "id": "g2-r-05",
-      "type": "mc",
-      "kind": "email",
-      "title": "Changes to our trip",
-      "min": 7,
-      "mail": {
-        "from": "Rachel Ortiz <r.ortiz@westfield-high.example.com>",
-        "to": "Science Club Members <science-club@westfield-high.example.com>",
-        "date": "October 21",
-        "subject": "Changes to our trip to the nature center"
-      },
-      "p": [
-        "Hello everyone,\nI hope you are all looking forward to our trip to Riverside Nature Center next Saturday. Unfortunately, I have some news. Yesterday, the bus company called to tell me that the bus we had reserved has a problem with its engine and cannot be repaired in time. They could not find another bus for that day, so we will travel by train instead. Please meet at Westfield Station at 8:15 a.m. rather than at the school gate.",
-        "Round-trip train tickets cost $6 per person, but you do not need to pay for them. The club will use the money we raised at our bake sale last month. However, there is one more change you should know about. The café at the nature center is closed for repairs this month, so please bring your own lunch and something to drink. There is a picnic area next to the pond where we can eat together.",
-        "Finally, I have some good news. One of the guides at the center has offered to give us a special tour of the bird-watching area. However, only 15 people can join the tour at one time, and our club has 22 members. If you are interested, please send me an e-mail by Wednesday. If more than 15 students want to join, I will choose names at random. Those who cannot join the tour will help the staff plant trees near the entrance.\nSee you on Saturday,\nMs. Ortiz"
-      ],
-      "qs": [
-        {
-          "q": "Why will the club members take the train?",
-          "qtr": "クラブの部員はなぜ電車に乗るのか。",
-          "c": ["The vehicle they planned to use is not available.", "The train is cheaper than the bus they reserved.", "The nature center is very close to the station.", "The bus company decided to raise its prices."],
-          "exp": "第1段落に、予約していたバスのエンジンが故障して修理が間に合わず、代わりのバスも見つからなかったとある。これを「使う予定だった乗り物が使えない」と言い換えた選択肢が正解。料金の比較、駅との距離、値上げについては書かれていない。"
-        },
-        {
-          "q": "What does Ms. Ortiz ask the students to do?",
-          "qtr": "オルティス先生は生徒に何をするよう頼んでいるか。",
-          "c": ["Prepare their own food for the day.", "Pay for their own train tickets.", "Meet in front of the school building.", "Buy lunch at the nature center."],
-          "exp": "第2段落で、施設のカフェが修理のため閉まっているので「昼食と飲み物を持ってくるように」と頼んでいる。電車代はクラブが払うので2つ目は誤り。集合は学校ではなく駅。カフェは閉まっているので4つ目も誤り。"
-        },
-        {
-          "q": "What is true about the special tour?",
-          "qtr": "特別ツアーについて正しいものはどれか。",
-          "c": ["Some club members may not be able to take part.", "It will be held on a different day from the trip.", "Students must pay extra money to join it.", "It is only for students who planted trees."],
-          "exp": "第3段落に、ツアーは一度に15人までで部員は22人、希望者が多ければ抽選するとある。つまり参加できない部員が出る可能性がある。日程の変更や追加料金は書かれていない。植樹はツアーに参加できなかった人がするもので、4つ目は逆。"
-        }
-      ],
-      "tr": [
-        "みなさん、こんにちは。\n来週土曜日のリバーサイド自然センターへの遠足を楽しみにしていることと思います。残念ながら、お知らせがあります。昨日バス会社から電話があり、予約していたバスのエンジンに問題があって、修理が間に合わないとのことでした。その日に別のバスは見つからなかったため、代わりに電車で行きます。校門ではなく、ウェストフィールド駅に午前8時15分に集合してください。",
-        "往復の電車の切符は1人6ドルですが、みなさんが支払う必要はありません。先月の焼き菓子販売で集めたお金をクラブから出します。ただし、もう1つ知っておいてほしい変更があります。自然センターのカフェは今月修理のため閉まっているので、昼食と飲み物を各自持ってきてください。池のそばにピクニック場があるので、そこでみんなで食べましょう。",
-        "最後に、うれしいお知らせです。センターのガイドの1人が、野鳥観察エリアの特別ツアーをしてくれると申し出てくれました。ただし、一度にツアーに参加できるのは15人だけで、私たちのクラブは部員が22人です。興味のある人は水曜日までに私にメールを送ってください。15人を超える生徒が希望した場合は、くじで選びます。ツアーに参加できない人は、入り口近くでスタッフと一緒に植樹をします。\nでは土曜日に。\nオルティス"
-      ]
-    },
-    {
-      "id": "g2-r-06",
-      "type": "mc",
-      "kind": "article",
-      "title": "Keeping Cities Cool from Above",
-      "min": 12,
-      "p": [
-        "In summer, cities are often several degrees hotter than the countryside around them. This is known as the \"urban heat island\" effect. One reason for it is that cities are covered with roads, parking lots, and buildings made of materials such as asphalt and concrete. These dark surfaces absorb a large amount of heat from the sun during the day and then release it slowly at night. As a result, people living in cities may find it hard to cool down even after the sun has set, and many of them rely heavily on air conditioners.",
-        "One simple idea for reducing this problem is to make roofs lighter in color. Light-colored surfaces reflect much of the sunlight that hits them instead of absorbing it. Some cities have encouraged building owners to paint their roofs white or to cover them with special materials that reflect light. In some places, volunteers have helped to paint the roofs of schools and community centers. People who work in buildings with these \"cool roofs\" often say that the rooms below feel noticeably cooler on hot days, so they do not need to turn on the air conditioning as often.",
-        "However, cool roofs are not a perfect solution. In places with cold winters, a white roof may reflect sunlight that would have helped to warm a building, which could increase heating costs. In addition, white surfaces can become dirty over time, and once they do, they reflect less light. Some experts also point out that roofs make up only a part of a city's surface. They say that roads and parking lots, which cover very large areas, must also be changed if cities really want to become cooler.",
-        "For this reason, some cities are trying other approaches as well. They are planting trees along streets to provide shade, and they are covering some roofs with plants, which release water into the air and help to lower the temperature around them. Researchers are also testing road surfaces that are lighter in color than ordinary asphalt. Although no single method can solve the problem by itself, many city planners believe that combining several of these ideas will make summers in cities more comfortable in the future."
-      ],
-      "qs": [
-        {
-          "q": "According to the passage, why do cities often stay hot at night?",
-          "qtr": "本文によると、都市はなぜ夜も暑いままのことが多いのか。",
-          "c": ["Heat that was stored during the day is gradually given off.", "Warm winds from the countryside blow into city streets.", "Cars and trucks continue to travel on the roads all night.", "There are far fewer trees in cities than in the past."],
-          "exp": "第1段落に、暗い色の表面は昼に太陽の熱を大量に吸収し、夜にゆっくり放出するとある。これを「昼にたまった熱が少しずつ放出される」と言い換えた選択肢が正解。いなかからの風、夜間の車、木の減少はどれも本文に書かれていない。"
-        },
-        {
-          "q": "What is one benefit of cool roofs?",
-          "qtr": "クールルーフの利点の1つは何か。",
-          "c": ["People inside the buildings may need less cooling.", "Building owners can sell the reflective paint to others.", "The roofs last much longer than dark-colored roofs.", "Volunteers are paid by the city to paint the roofs."],
-          "exp": "第2段落に、クールルーフの建物で働く人は下の部屋が涼しく、冷房をつける回数が減ると言っているとある。塗料の販売、屋根の寿命、ボランティアへの報酬はどれも書かれていない。"
-        },
-        {
-          "q": "What do some experts say about cool roofs?",
-          "qtr": "一部の専門家はクールルーフについて何と言っているか。",
-          "c": ["Changing roofs alone will not be enough to cool a city.", "They should be used only in areas with cold winters.", "They work better than planting trees along streets.", "They make nearby roads and parking lots even hotter."],
-          "exp": "第3段落で専門家は、屋根は都市の表面の一部にすぎず、道路や駐車場も変えなければならないと指摘している。つまり屋根だけでは足りない。寒い地域ではむしろ暖房費が増える恐れがあるので2つ目は逆。木との比較や、道路が暑くなるという話はない。"
-        },
-        {
-          "q": "What are some cities doing in addition to using cool roofs?",
-          "qtr": "クールルーフを使う以外に、一部の都市は何をしているか。",
-          "c": ["Using plants to help bring temperatures down.", "Asking people to stop using air conditioners.", "Moving new buildings farther away from roads.", "Painting road surfaces darker to absorb heat."],
-          "exp": "第4段落に、街路樹で日陰を作ったり、屋根を植物で覆って気温を下げたりしているとある。冷房の使用禁止や建物の移動は書かれていない。研究されているのは普通のアスファルトより明るい色の路面なので、4つ目は逆。"
-        },
-        {
-          "q": "Which of the following statements is true?",
-          "qtr": "次のうち正しいものはどれか。",
-          "c": ["Volunteers have helped paint the roofs of some public buildings.", "Cool roofs are most useful in places with long and cold winters.", "Dark surfaces reflect more sunlight than light-colored surfaces do.", "Light-colored roads are already being used in every large city."],
-          "exp": "第2段落に、ボランティアが学校や公民館の屋根を塗る手伝いをした所もあるとあり、1つ目が正しい。寒い冬の地域では暖房費が増える恐れがあるので2つ目は誤り。光を反射するのは明るい色の表面なので3つ目は逆。明るい色の道路はまだ試験中で、4つ目は誤り。"
-        }
-      ],
-      "tr": [
-        "夏、都市は周りのいなかよりも数度暑いことが多い。これは「ヒートアイランド現象」として知られている。その理由の1つは、都市がアスファルトやコンクリートなどの材料でできた道路、駐車場、建物で覆われていることだ。こうした暗い色の表面は、昼間に太陽から大量の熱を吸収し、夜になってからゆっくりと放出する。その結果、都市に住む人々は日が沈んだ後も体を冷やしにくく、多くの人がエアコンに大きく頼っている。",
-        "この問題を減らすための簡単な考えの1つは、屋根の色を明るくすることだ。明るい色の表面は、当たった日光の多くを吸収せずに反射する。建物の所有者に、屋根を白く塗ったり、光を反射する特殊な材料で覆ったりするよう勧めている都市もある。ボランティアが学校や公民館の屋根を塗る手伝いをした所もある。こうした「クールルーフ」のある建物で働く人々は、暑い日には下の部屋がはっきりと涼しく感じられるので、それほど頻繁に冷房をつけなくてすむとよく言う。",
-        "しかし、クールルーフは完全な解決策ではない。冬の寒い地域では、白い屋根が、建物を暖めるのに役立ったはずの日光を反射してしまい、暖房費が増える可能性がある。さらに、白い表面は時間がたつと汚れることがあり、汚れると反射する光が少なくなる。また一部の専門家は、屋根は都市の表面の一部にすぎないと指摘する。都市が本当に涼しくなりたいのなら、非常に広い面積を占める道路や駐車場も変えなければならないと彼らは言う。",
-        "このため、ほかの方法も試している都市がある。日陰を作るために通りに沿って木を植えたり、一部の屋根を植物で覆ったりしている。植物は空気中に水分を放出し、周りの気温を下げるのに役立つ。研究者たちは、普通のアスファルトより明るい色の路面も試験している。1つの方法だけで問題を解決することはできないが、多くの都市計画の担当者は、これらの考えをいくつか組み合わせれば、将来、都市の夏はもっと過ごしやすくなると考えている。"
-      ]
+     "c": [
+      "have been worth the effort",
+      "have caused new problems",
+      "are too difficult for beginners",
+      "have been canceled several times"
+     ],
+     "exp": "直後に「参加者は道具をよりよい状態で返し、ボランティアになる人もいる」とよい結果が書かれているので、「やる価値があった」が合う。ほかの3つはいずれも否定的な内容で、後の文と食い違う。"
     }
-  ]
+   ],
+   "tr": [
+    "多くの人は、めったに使わない道具を持っている。たとえば電動ドリルは、1年に数分しか使われないかもしれないのに、それ以外の時間はずっと押し入れの場所をふさいでいる。この問題に対処するため、いくつかの町では住民が「道具の図書館」を始めた。これは普通の図書館とほぼ同じしくみだ。会員は少額の年会費を払い、その見返りに、はしごやのこぎり、庭仕事の道具などを一度に1〜2週間借りることができる。",
+    "支持する人たちは、道具の図書館は人にも環境にもよいと言う。会員が道具を共有するので、新しく作る製品が減り、ごみになる壊れた製品も減る。また、図書館は人々の節約にも役立つ。たとえば、1回の週末だけ高圧洗浄機が必要な人は、二度とほとんど使わない機械に大金を払わなくてすむ。",
+    "しかし、道具の図書館の運営はいつも簡単なわけではない。道具が汚れたり壊れたりして返ってくることがあり、修理には時間がかかる。ほとんどの道具の図書館はボランティアが運営しているので、開いているのが週に数時間だけということもある。こうした問題に対処するため、経験のある会員が他の人に道具の使い方や手入れの仕方を教える無料の講習会を開く図書館もある。主催者は、こうした催しはやる価値があったと言う。参加した人は道具をよりよい状態で返す傾向があり、のちに自分もボランティアになる人もいる。"
+   ]
+  },
+  {
+   "id": "g2-r-02",
+   "type": "cloze",
+   "kind": "article",
+   "title": "Short Rests at Work",
+   "min": 6,
+   "p": [
+    "For a long time, sleeping at work was seen as a sign of laziness. Today, however, some companies are changing their attitude. They have set up quiet rooms where employees can lie down for a short time during the day. Some of these rooms have comfortable chairs and soft lighting. The idea is based on the belief that a brief rest can help workers feel more alert in the afternoon, when many people find it hard to concentrate. [[1]], these companies hope that their employees will make fewer mistakes and produce better work.",
+    "Experts say that the length of a nap is very important. Many of them suggest that a nap of about 20 minutes is best for most adults. If people sleep much longer than that, they may fall into a deep sleep and feel [[2]] when they wake up. For this reason, some companies limit how long each employee can stay in the nap room, and some even provide alarm clocks to make sure that no one oversleeps.",
+    "Not everyone is convinced, though. Some managers worry that staff members will take advantage of the rooms and spend too much time away from their desks. Others point out that workers who are always tired may need more sleep at night rather than a nap at work. [[3]], companies that offer nap rooms say that the system works well as long as clear rules are in place and employees use the rooms responsibly."
+   ],
+   "qs": [
+    {
+     "c": [
+      "In this way",
+      "In contrast",
+      "Despite this",
+      "Until then"
+     ],
+     "exp": "短い休息で午後も頭がさえる→「そうすることで」ミスが減り仕事の質が上がる、という手段と結果の関係なので In this way。In contrast「対照的に」と Despite this「それにもかかわらず」は逆接で合わない。Until then「その時まで」も意味が通らない。"
+    },
+    {
+     "c": [
+      "even more tired",
+      "full of energy",
+      "ready to work",
+      "less stressed"
+     ],
+     "exp": "長く寝すぎると深い眠りに入り、起きたときに「かえって疲れを感じる」。だから昼寝室の利用時間を制限する、と続く。ほかの3つはよい状態を表し、制限する理由にならない。"
+    },
+    {
+     "c": [
+      "Even so",
+      "As a result",
+      "For instance",
+      "In other words"
+     ],
+     "exp": "前に反対意見が並び、後に「それでも制度はうまくいっていると企業は言う」と続くので逆接の Even so。As a result「その結果」は因果関係がない。For instance「たとえば」、In other words「言い換えれば」も前文の具体例・言い換えになっていない。"
+    }
+   ],
+   "tr": [
+    "長い間、職場で眠ることは怠けている証拠だと見なされてきた。しかし今日、考え方を変えつつある企業もある。そうした企業は、従業員が日中に短時間横になれる静かな部屋を設けた。座り心地のよいいすややわらかな照明を備えた部屋もある。この考えは、短い休息によって、多くの人が集中しにくくなる午後に、働く人がより頭がさえた状態になれるという考えに基づいている。そうすることで、これらの企業は従業員のミスが減り、よりよい仕事をすることを期待している。",
+    "専門家によれば、昼寝の長さはとても大切だ。多くの専門家は、ほとんどの大人にとって約20分の昼寝がいちばんよいと勧めている。それよりずっと長く眠ると、深い眠りに入ってしまい、起きたときにかえって疲れを感じることがある。このため、従業員一人一人が昼寝室にいられる時間を制限する企業もあり、寝過ごす人が出ないよう目覚まし時計を用意する企業さえある。",
+    "しかし、誰もが納得しているわけではない。社員がこの部屋を都合よく利用して、自分の席を離れすぎるのではないかと心配する管理職もいる。いつも疲れている社員に必要なのは、職場での昼寝ではなく夜にもっと眠ることかもしれない、と指摘する人もいる。それでも、昼寝室を設けている企業は、はっきりした決まりがあり、社員が責任をもって部屋を使う限り、この制度はうまくいっていると言う。"
+   ]
+  },
+  {
+   "id": "g2-r-03",
+   "type": "cloze",
+   "kind": "article",
+   "title": "Keepers of the Light",
+   "min": 6,
+   "p": [
+    "For hundreds of years, lighthouses have helped ships travel safely along dangerous coasts. In the past, each lighthouse needed a keeper who lived nearby, often together with his or her family. Keepers had many duties, and the work was often lonely. They had to keep the light burning through the night and clean the large glass lens every day so that the light could be seen from far away. [[1]], during storms, some keepers even rowed out into rough seas to rescue sailors whose ships were in trouble.",
+    "During the 20th century, however, the job slowly began to disappear. New electric lights could turn on and off automatically without anyone touching them, and machines could do much of the work that keepers had once done by hand. Later, satellite navigation systems made it possible for ships to know their exact position at any time. [[2]], many countries decided that lighthouse keepers were no longer needed, and today most lighthouses operate without anyone living there.",
+    "Still, many old lighthouses have not been forgotten. Local groups in some coastal towns have worked hard to repair them and open them to the public. Some have been turned into museums that display the tools and diaries of former keepers, while others offer rooms where tourists can stay overnight. People who support these projects say that lighthouses [[3]]. They believe the buildings help younger generations learn about the difficult lives of the people who once protected sailors."
+   ],
+   "qs": [
+    {
+     "c": [
+      "In addition",
+      "In contrast",
+      "As a result",
+      "Until then"
+     ],
+     "exp": "灯台守の仕事として、明かりを保つ・レンズを磨くに「加えて」、嵐のときには救助もした、と仕事を付け足しているので In addition。In contrast「対照的に」は対立がなく不可。As a result「その結果」はレンズ磨きの結果ではないので不可。Until then も意味が通らない。"
+    },
+    {
+     "c": [
+      "Because of these changes",
+      "In spite of these changes",
+      "Long before these changes",
+      "On the other hand"
+     ],
+     "exp": "自動化や衛星による位置確認という変化が述べられ、それが原因で灯台守が不要になったので Because of these changes。In spite of these changes「こうした変化にもかかわらず」と On the other hand「一方」は逆接・対比で合わない。Long before these changes「こうした変化のずっと前に」は時間の順序が合わない。"
+    },
+    {
+     "c": [
+      "are an important part of local history",
+      "are no longer worth the cost of saving",
+      "attract too many tourists to the town",
+      "should only be used by passing ships"
+     ],
+     "exp": "直後に「建物は若い世代が、かつて船乗りを守った人々の苦しい生活を学ぶのに役立つ」とあり、灯台の歴史的価値を述べているので「地域の歴史の大切な一部だ」が合う。「保存する費用に見合わない」は逆。町に観光客を呼びすぎる、通る船だけが使うべきだ、は保存・公開を支持する人の意見と合わない。"
+    }
+   ],
+   "tr": [
+    "何百年もの間、灯台は船が危険な海岸沿いを安全に進むのを助けてきた。かつては、どの灯台にも近くに住む灯台守が必要で、多くの場合、家族と一緒に暮らしていた。灯台守にはたくさんの仕事があり、その仕事は孤独なことが多かった。夜通し明かりを燃やし続け、遠くから光が見えるように大きなガラスのレンズを毎日磨かなければならなかった。それに加えて、嵐のときには、困っている船の船乗りを助けるため、荒れた海へボートをこぎ出す灯台守さえいた。",
+    "しかし20世紀になると、この仕事は少しずつ消え始めた。新しい電灯は誰も触れなくても自動でついたり消えたりするようになり、灯台守がかつて手作業でしていた仕事の多くを機械ができるようになった。のちに、衛星による航法システムのおかげで、船はいつでも自分の正確な位置がわかるようになった。こうした変化のため、多くの国は灯台守はもう必要ないと判断し、今日ではほとんどの灯台が、誰もそこに住むことなく動いている。",
+    "それでも、多くの古い灯台は忘れられてはいない。いくつかの海辺の町では、地元の団体が灯台を修理して一般に公開しようと努力してきた。かつての灯台守の道具や日記を展示する博物館になったものもあれば、観光客が泊まれる部屋を用意しているものもある。こうした取り組みを支持する人々は、灯台は地域の歴史の大切な一部だと言う。建物は、かつて船乗りを守った人々の苦しい生活について、若い世代が学ぶ助けになると彼らは考えている。"
+   ]
+  },
+  {
+   "id": "g2-r-04",
+   "type": "mc",
+   "kind": "email",
+   "title": "Problem with my order",
+   "min": 7,
+   "mail": {
+    "from": "Daniel Moore <d.moore@example.com>",
+    "to": "Greenfield Outdoor Goods <support@greenfield-outdoor.example.com>",
+    "date": "June 3",
+    "subject": "Problem with my order"
+   },
+   "p": [
+    "Dear Customer Service,\nI am writing about the order I placed on your website on May 25. I bought a four-person tent for a camping trip that I am planning with my family. The package arrived yesterday, and the box looked fine from the outside. However, when I set up the tent in my yard to check it, I found that one of the metal poles was bent. Because of this, the tent would not stand up properly.",
+    "I tried to call your customer service number this morning, but the line was busy for more than 30 minutes, so I decided to write instead. According to your website, items can be returned within 14 days. I would prefer to receive a new tent rather than a refund, because our trip begins on June 18 and I really like this model. Also, I work on weekdays and cannot go to the post office during its business hours. Would it be possible for a delivery company to come to my house to collect the damaged tent?",
+    "There is one more thing. I ordered a sleeping bag at the same time as the tent, but it has not arrived yet. The tracking page on your website has not been updated for a week, and it still says \"preparing for shipment.\" Could you please tell me whether it has actually been sent? I hope to hear from you soon.\nBest regards,\nDaniel Moore"
+   ],
+   "qs": [
+    {
+     "q": "What problem did Daniel find with the tent?",
+     "qtr": "ダニエルはテントにどんな問題を見つけたか。",
+     "c": [
+      "A part of it was not in good shape.",
+      "It was a different size from the one he ordered.",
+      "The box it came in had been badly damaged.",
+      "Some of its metal poles were missing."
+     ],
+     "exp": "第1段落に「金属のポールの1本が曲がっていた」とある。それを「部品の1つが良い状態ではなかった」と言い換えた選択肢が正解。箱は外から見て問題なかったので3つ目は誤り。サイズ違い、ポールが足りない、とはどこにも書かれていない。"
+    },
+    {
+     "q": "What does Daniel ask the store to do?",
+     "qtr": "ダニエルは店に何をするよう頼んでいるか。",
+     "c": [
+      "Send someone to his home to collect the tent.",
+      "Return the money he paid as soon as possible.",
+      "Let him exchange the tent at the post office.",
+      "Give him more time to send back the tent."
+     ],
+     "exp": "第2段落で、平日は郵便局に行けないので「配送業者に家まで壊れたテントを取りに来てもらえるか」と頼んでいる。返金よりも新品を希望しているので2つ目は誤り。郵便局での交換や返品期限の延長は頼んでいない。"
+    },
+    {
+     "q": "What does Daniel say about the sleeping bag?",
+     "qtr": "ダニエルは寝袋について何と言っているか。",
+     "c": [
+      "He does not know if it has been shipped.",
+      "It arrived a few days before the tent.",
+      "He wants to cancel his order for it.",
+      "It was damaged in the same way as the tent."
+     ],
+     "exp": "第3段落で、寝袋はまだ届かず、追跡ページも「発送準備中」のままなので「実際に発送されたか教えてほしい」と書いている。まだ届いていないので2つ目と4つ目は誤り。注文の取り消しも求めていない。"
+    }
+   ],
+   "tr": [
+    "カスタマーサービス御中\n5月25日に御社のウェブサイトで注文した品についてご連絡します。家族と計画しているキャンプ旅行のために、4人用テントを購入しました。荷物は昨日届き、箱は外から見たところ問題ありませんでした。しかし、確かめるために庭でテントを組み立ててみたところ、金属のポールの1本が曲がっていることに気づきました。そのため、テントがきちんと立ちませんでした。",
+    "今朝カスタマーサービスの番号に電話をしましたが、30分以上話し中だったので、代わりにメールを書くことにしました。御社のウェブサイトによると、品物は14日以内なら返品できるとのことです。旅行が6月18日に始まり、このモデルがとても気に入っているので、返金よりも新しいテントを受け取りたいと思います。また、私は平日は仕事があり、郵便局の営業時間内に行くことができません。壊れたテントを配送業者に自宅まで取りに来てもらうことはできるでしょうか。",
+    "もう1点あります。テントと同時に寝袋も注文したのですが、まだ届いていません。御社ウェブサイトの追跡ページは1週間更新されておらず、まだ「発送準備中」と表示されています。実際に発送されているかどうか教えていただけますか。早めのお返事をお待ちしております。\nよろしくお願いいたします。\nダニエル・ムーア"
+   ]
+  },
+  {
+   "id": "g2-r-05",
+   "type": "mc",
+   "kind": "email",
+   "title": "Changes to our trip",
+   "min": 7,
+   "mail": {
+    "from": "Rachel Ortiz <r.ortiz@westfield-high.example.com>",
+    "to": "Science Club Members <science-club@westfield-high.example.com>",
+    "date": "October 21",
+    "subject": "Changes to our trip to the nature center"
+   },
+   "p": [
+    "Hello everyone,\nI hope you are all looking forward to our trip to Riverside Nature Center next Saturday. Unfortunately, I have some news. Yesterday, the bus company called to tell me that the bus we had reserved has a problem with its engine and cannot be repaired in time. They could not find another bus for that day, so we will travel by train instead. Please meet at Westfield Station at 8:15 a.m. rather than at the school gate.",
+    "Round-trip train tickets cost $6 per person, but you do not need to pay for them. The club will use the money we raised at our bake sale last month. However, there is one more change you should know about. The café at the nature center is closed for repairs this month, so please bring your own lunch and something to drink. There is a picnic area next to the pond where we can eat together.",
+    "Finally, I have some good news. One of the guides at the center has offered to give us a special tour of the bird-watching area. However, only 15 people can join the tour at one time, and our club has 22 members. If you are interested, please send me an e-mail by Wednesday. If more than 15 students want to join, I will choose names at random. Those who cannot join the tour will help the staff plant trees near the entrance.\nSee you on Saturday,\nMs. Ortiz"
+   ],
+   "qs": [
+    {
+     "q": "Why will the club members take the train?",
+     "qtr": "クラブの部員はなぜ電車に乗るのか。",
+     "c": [
+      "The vehicle they planned to use is not available.",
+      "The train is cheaper than the bus they reserved.",
+      "The nature center is very close to the station.",
+      "The bus company decided to raise its prices."
+     ],
+     "exp": "第1段落に、予約していたバスのエンジンが故障して修理が間に合わず、代わりのバスも見つからなかったとある。これを「使う予定だった乗り物が使えない」と言い換えた選択肢が正解。料金の比較、駅との距離、値上げについては書かれていない。"
+    },
+    {
+     "q": "What does Ms. Ortiz ask the students to do?",
+     "qtr": "オルティス先生は生徒に何をするよう頼んでいるか。",
+     "c": [
+      "Prepare their own food for the day.",
+      "Pay for their own train tickets.",
+      "Meet in front of the school building.",
+      "Buy lunch at the nature center."
+     ],
+     "exp": "第2段落で、施設のカフェが修理のため閉まっているので「昼食と飲み物を持ってくるように」と頼んでいる。電車代はクラブが払うので2つ目は誤り。集合は学校ではなく駅。カフェは閉まっているので4つ目も誤り。"
+    },
+    {
+     "q": "What is true about the special tour?",
+     "qtr": "特別ツアーについて正しいものはどれか。",
+     "c": [
+      "Some club members may not be able to take part.",
+      "It will be held on a different day from the trip.",
+      "Students must pay extra money to join it.",
+      "It is only for students who planted trees."
+     ],
+     "exp": "第3段落に、ツアーは一度に15人までで部員は22人、希望者が多ければ抽選するとある。つまり参加できない部員が出る可能性がある。日程の変更や追加料金は書かれていない。植樹はツアーに参加できなかった人がするもので、4つ目は逆。"
+    }
+   ],
+   "tr": [
+    "みなさん、こんにちは。\n来週土曜日のリバーサイド自然センターへの遠足を楽しみにしていることと思います。残念ながら、お知らせがあります。昨日バス会社から電話があり、予約していたバスのエンジンに問題があって、修理が間に合わないとのことでした。その日に別のバスは見つからなかったため、代わりに電車で行きます。校門ではなく、ウェストフィールド駅に午前8時15分に集合してください。",
+    "往復の電車の切符は1人6ドルですが、みなさんが支払う必要はありません。先月の焼き菓子販売で集めたお金をクラブから出します。ただし、もう1つ知っておいてほしい変更があります。自然センターのカフェは今月修理のため閉まっているので、昼食と飲み物を各自持ってきてください。池のそばにピクニック場があるので、そこでみんなで食べましょう。",
+    "最後に、うれしいお知らせです。センターのガイドの1人が、野鳥観察エリアの特別ツアーをしてくれると申し出てくれました。ただし、一度にツアーに参加できるのは15人だけで、私たちのクラブは部員が22人です。興味のある人は水曜日までに私にメールを送ってください。15人を超える生徒が希望した場合は、くじで選びます。ツアーに参加できない人は、入り口近くでスタッフと一緒に植樹をします。\nでは土曜日に。\nオルティス"
+   ]
+  },
+  {
+   "id": "g2-r-06",
+   "type": "mc",
+   "kind": "article",
+   "title": "Keeping Cities Cool from Above",
+   "min": 12,
+   "p": [
+    "In summer, cities are often several degrees hotter than the countryside around them. This is known as the \"urban heat island\" effect. One reason for it is that cities are covered with roads, parking lots, and buildings made of materials such as asphalt and concrete. These dark surfaces absorb a large amount of heat from the sun during the day and then release it slowly at night. As a result, people living in cities may find it hard to cool down even after the sun has set, and many of them rely heavily on air conditioners.",
+    "One simple idea for reducing this problem is to make roofs lighter in color. Light-colored surfaces reflect much of the sunlight that hits them instead of absorbing it. Some cities have encouraged building owners to paint their roofs white or to cover them with special materials that reflect light. In some places, volunteers have helped to paint the roofs of schools and community centers. People who work in buildings with these \"cool roofs\" often say that the rooms below feel noticeably cooler on hot days, so they do not need to turn on the air conditioning as often.",
+    "However, cool roofs are not a perfect solution. In places with cold winters, a white roof may reflect sunlight that would have helped to warm a building, which could increase heating costs. In addition, white surfaces can become dirty over time, and once they do, they reflect less light. Some experts also point out that roofs make up only a part of a city's surface. They say that roads and parking lots, which cover very large areas, must also be changed if cities really want to become cooler.",
+    "For this reason, some cities are trying other approaches as well. They are planting trees along streets to provide shade, and they are covering some roofs with plants, which release water into the air and help to lower the temperature around them. Researchers are also testing road surfaces that are lighter in color than ordinary asphalt. Although no single method can solve the problem by itself, many city planners believe that combining several of these ideas will make summers in cities more comfortable in the future."
+   ],
+   "qs": [
+    {
+     "q": "According to the passage, why do cities often stay hot at night?",
+     "qtr": "本文によると、都市はなぜ夜も暑いままのことが多いのか。",
+     "c": [
+      "Heat that was stored during the day is gradually given off.",
+      "Warm winds from the countryside blow into city streets.",
+      "Cars and trucks continue to travel on the roads all night.",
+      "There are far fewer trees in cities than in the past."
+     ],
+     "exp": "第1段落に、暗い色の表面は昼に太陽の熱を大量に吸収し、夜にゆっくり放出するとある。これを「昼にたまった熱が少しずつ放出される」と言い換えた選択肢が正解。いなかからの風、夜間の車、木の減少はどれも本文に書かれていない。"
+    },
+    {
+     "q": "What is one benefit of cool roofs?",
+     "qtr": "クールルーフの利点の1つは何か。",
+     "c": [
+      "People inside the buildings may need less cooling.",
+      "Building owners can sell the reflective paint to others.",
+      "The roofs last much longer than dark-colored roofs.",
+      "Volunteers are paid by the city to paint the roofs."
+     ],
+     "exp": "第2段落に、クールルーフの建物で働く人は下の部屋が涼しく、冷房をつける回数が減ると言っているとある。塗料の販売、屋根の寿命、ボランティアへの報酬はどれも書かれていない。"
+    },
+    {
+     "q": "What do some experts say about cool roofs?",
+     "qtr": "一部の専門家はクールルーフについて何と言っているか。",
+     "c": [
+      "Changing roofs alone will not be enough to cool a city.",
+      "They should be used only in areas with cold winters.",
+      "They work better than planting trees along streets.",
+      "They make nearby roads and parking lots even hotter."
+     ],
+     "exp": "第3段落で専門家は、屋根は都市の表面の一部にすぎず、道路や駐車場も変えなければならないと指摘している。つまり屋根だけでは足りない。寒い地域ではむしろ暖房費が増える恐れがあるので2つ目は逆。木との比較や、道路が暑くなるという話はない。"
+    },
+    {
+     "q": "What are some cities doing in addition to using cool roofs?",
+     "qtr": "クールルーフを使う以外に、一部の都市は何をしているか。",
+     "c": [
+      "Using plants to help bring temperatures down.",
+      "Asking people to stop using air conditioners.",
+      "Moving new buildings farther away from roads.",
+      "Painting road surfaces darker to absorb heat."
+     ],
+     "exp": "第4段落に、街路樹で日陰を作ったり、屋根を植物で覆って気温を下げたりしているとある。冷房の使用禁止や建物の移動は書かれていない。研究されているのは普通のアスファルトより明るい色の路面なので、4つ目は逆。"
+    },
+    {
+     "q": "Which of the following statements is true?",
+     "qtr": "次のうち正しいものはどれか。",
+     "c": [
+      "Volunteers have helped paint the roofs of some public buildings.",
+      "Cool roofs are most useful in places with long and cold winters.",
+      "Dark surfaces reflect more sunlight than light-colored surfaces do.",
+      "Light-colored roads are already being used in every large city."
+     ],
+     "exp": "第2段落に、ボランティアが学校や公民館の屋根を塗る手伝いをした所もあるとあり、1つ目が正しい。寒い冬の地域では暖房費が増える恐れがあるので2つ目は誤り。光を反射するのは明るい色の表面なので3つ目は逆。明るい色の道路はまだ試験中で、4つ目は誤り。"
+    }
+   ],
+   "tr": [
+    "夏、都市は周りのいなかよりも数度暑いことが多い。これは「ヒートアイランド現象」として知られている。その理由の1つは、都市がアスファルトやコンクリートなどの材料でできた道路、駐車場、建物で覆われていることだ。こうした暗い色の表面は、昼間に太陽から大量の熱を吸収し、夜になってからゆっくりと放出する。その結果、都市に住む人々は日が沈んだ後も体を冷やしにくく、多くの人がエアコンに大きく頼っている。",
+    "この問題を減らすための簡単な考えの1つは、屋根の色を明るくすることだ。明るい色の表面は、当たった日光の多くを吸収せずに反射する。建物の所有者に、屋根を白く塗ったり、光を反射する特殊な材料で覆ったりするよう勧めている都市もある。ボランティアが学校や公民館の屋根を塗る手伝いをした所もある。こうした「クールルーフ」のある建物で働く人々は、暑い日には下の部屋がはっきりと涼しく感じられるので、それほど頻繁に冷房をつけなくてすむとよく言う。",
+    "しかし、クールルーフは完全な解決策ではない。冬の寒い地域では、白い屋根が、建物を暖めるのに役立ったはずの日光を反射してしまい、暖房費が増える可能性がある。さらに、白い表面は時間がたつと汚れることがあり、汚れると反射する光が少なくなる。また一部の専門家は、屋根は都市の表面の一部にすぎないと指摘する。都市が本当に涼しくなりたいのなら、非常に広い面積を占める道路や駐車場も変えなければならないと彼らは言う。",
+    "このため、ほかの方法も試している都市がある。日陰を作るために通りに沿って木を植えたり、一部の屋根を植物で覆ったりしている。植物は空気中に水分を放出し、周りの気温を下げるのに役立つ。研究者たちは、普通のアスファルトより明るい色の路面も試験している。1つの方法だけで問題を解決することはできないが、多くの都市計画の担当者は、これらの考えをいくつか組み合わせれば、将来、都市の夏はもっと過ごしやすくなると考えている。"
+   ]
+  },
+  {
+   "id": "g2-r-07",
+   "type": "cloze",
+   "kind": "article",
+   "title": "Saving Seeds for the Future",
+   "min": 6,
+   "p": [
+    "Around the world, farmers once grew thousands of different kinds of crops. Today, however, much of the world's food comes from a small number of plant varieties that produce large harvests. This worries many scientists. If a new disease attacks one popular variety, a huge amount of food could be lost at once. Older varieties may have natural features that help them survive such diseases, but many of them are no longer grown. [[1]], they could disappear forever without anyone noticing.",
+    "To prevent this, organizations in many countries have set up seed banks. These facilities collect seeds from many types of plants and store them at very low temperatures. Each sample is carefully labeled with information about where and when it was collected. Cold, dry conditions slow down the natural aging of seeds, so they can stay alive for many years. Some seed banks are built deep underground or inside mountains, where the temperature stays [[2]] even if the power is cut off.",
+    "Storing seeds is only part of the work, though. Even in a freezer, seeds do not last forever, so staff members must test them regularly. When the seeds begin to lose their ability to sprout, some of them are planted in fields so that fresh seeds can be collected. Seed banks also [[3]]. For example, when crops have been destroyed by wars or natural disasters, farmers have been able to get seeds from seed banks and start growing their traditional crops again."
+   ],
+   "qs": [
+    {
+     "c": [
+      "If nothing is done",
+      "Thanks to this",
+      "In the same way",
+      "By contrast"
+     ],
+     "exp": "古い品種の多くはもう栽培されていない→「何もしなければ」誰にも気づかれずに永遠に消えてしまうかもしれない、という条件の関係なので If nothing is done。Thanks to this「このおかげで」は消えることをよいことのように扱うので不可。In the same way「同じように」、By contrast「対照的に」は前文との関係が合わない。"
+    },
+    {
+     "c": [
+      "low enough",
+      "too high",
+      "hard to measure",
+      "different every day"
+     ],
+     "exp": "種子は低温で保存する、という流れ。地下や山の中なら停電しても温度が「十分低いまま」保たれる、という意味になる low enough が正解。too high「高すぎる」は保存に不利で逆。hard to measure「測りにくい」、different every day「毎日違う」は、わざわざ地下に造る理由にならない。"
+    },
+    {
+     "c": [
+      "share their seeds with people who need them",
+      "sell their seeds only to large companies",
+      "refuse to accept seeds from farmers",
+      "keep their locations secret from scientists"
+     ],
+     "exp": "直後の例で、戦争や災害で作物を失った農家が種子銀行から種子を受け取り、伝統的な作物を再び育てられたとある。よって「必要とする人々に種子を分ける」が合う。大企業だけに売る、農家から受け取らない、場所を科学者に秘密にする、はどれも例と合わない。"
+    }
+   ],
+   "tr": [
+    "かつて世界中で、農家は何千もの異なる種類の作物を育てていた。しかし今日、世界の食料の多くは、収穫量の多い少数の植物の品種から得られている。このことを多くの科学者が心配している。もし新しい病気が人気のある1つの品種を襲えば、一度に膨大な量の食料が失われるかもしれない。古い品種は、そうした病気に負けずに生き残るのに役立つ性質を生まれつき持っていることがあるが、その多くはもう栽培されていない。何もしなければ、それらは誰にも気づかれないまま永遠に消えてしまうかもしれない。",
+    "これを防ぐため、多くの国の団体が種子銀行を設立してきた。こうした施設は多くの種類の植物から種子を集め、非常に低い温度で保管する。それぞれの試料には、いつどこで集められたかという情報が丁寧に記録される。低温で乾燥した状態は種子の自然な老化を遅らせるので、種子は長年生きたままでいられる。地下深くや山の中に造られた種子銀行もあり、そこでは停電しても温度が十分低いまま保たれる。",
+    "ただし、種子を保管することは仕事の一部にすぎない。冷凍庫の中でも種子は永遠にはもたないので、職員は定期的に種子を検査しなければならない。種子が芽を出す力を失い始めると、その一部を畑にまいて新しい種子を集める。種子銀行は、必要とする人々に種子を分けることもする。たとえば、戦争や自然災害で作物が失われたとき、農家は種子銀行から種子を受け取り、伝統的な作物を再び育て始めることができた。"
+   ]
+  },
+  {
+   "id": "g2-r-08",
+   "type": "cloze",
+   "kind": "article",
+   "title": "Eating at a Slower Pace",
+   "min": 6,
+   "p": [
+    "Many people eat their meals quickly. They may be busy at work, or they may simply be used to finishing their food in a few minutes. However, some health experts say that eating too fast can lead people to eat more than they need. This is because the stomach and the brain do not communicate instantly. After we start eating, it takes some time for the brain to receive the signal that the body has had enough food. [[1]], people who eat quickly may keep eating even after their bodies are already full.",
+    "There are several simple ways to slow down. One is to put down your fork or chopsticks between bites. Another is to chew each mouthful carefully before swallowing it. Some people also find it helpful to avoid watching TV or looking at their phones during meals. When people [[2]], they tend to eat without noticing how much they have eaten.",
+    "Eating slowly may have other benefits, too. People who take their time often say that they enjoy the taste of their food more. Meals can also become a chance to relax and talk with family or friends instead of something to finish as fast as possible. Still, changing a habit is not easy, and many people find themselves eating quickly again after a few days. Experts suggest that people [[3]]. For example, they could try eating slowly at just one meal a day and then gradually do the same at other meals."
+   ],
+   "qs": [
+    {
+     "c": [
+      "As a result",
+      "In contrast",
+      "Even so",
+      "For instance"
+     ],
+     "exp": "脳が「もう十分」という信号を受け取るまで時間がかかる→「その結果」早食いの人は満腹後も食べ続けてしまう、という因果関係なので As a result。In contrast「対照的に」、Even so「それでも」は逆接で合わない。For instance「たとえば」は前文の具体例になっていない。"
+    },
+    {
+     "c": [
+      "are distracted by screens",
+      "eat with their families",
+      "cook their own meals",
+      "choose healthy foods"
+     ],
+     "exp": "直前で、食事中にテレビやスマホを見ないようにするとよいと述べている。その理由として「画面に気を取られていると、どれだけ食べたか気づかずに食べてしまう」が合う。家族と食べる、自炊する、健康的な食品を選ぶ、はどれも食べた量に気づかない理由にならない。"
+    },
+    {
+     "c": [
+      "start with small changes",
+      "give up eating snacks",
+      "eat alone more often",
+      "skip breakfast entirely"
+     ],
+     "exp": "直後の例が「まず1日1食だけゆっくり食べ、少しずつほかの食事でも同じようにする」なので、「小さな変化から始める」が合う。間食をやめる、一人で食べる回数を増やす、朝食を抜く、はどれも例と合わない。"
+    }
+   ],
+   "tr": [
+    "多くの人は食事を急いで食べる。仕事で忙しいのかもしれないし、単に数分で食べ終えることに慣れているのかもしれない。しかし、早く食べすぎると必要以上に食べてしまうことがある、と言う健康の専門家もいる。これは、胃と脳がすぐには情報をやり取りしないためだ。食べ始めてから、体が十分に食べたという信号を脳が受け取るまでには、しばらく時間がかかる。その結果、早く食べる人は、体がすでに満腹になった後も食べ続けてしまうことがある。",
+    "ゆっくり食べるための簡単な方法がいくつかある。1つは、ひと口ごとにフォークや箸を置くことだ。もう1つは、ひと口ずつよくかんでから飲み込むことだ。食事中にテレビを見たりスマートフォンを見たりしないようにするのが役に立つという人もいる。画面に気を取られていると、どれだけ食べたか気づかないまま食べてしまいがちなのだ。",
+    "ゆっくり食べることには、ほかの利点もあるかもしれない。時間をかけて食べる人は、食べ物の味をよりよく楽しめるとよく言う。食事が、できるだけ早く済ませるものではなく、くつろいで家族や友人と話す機会になることもある。それでも、習慣を変えるのは簡単ではなく、多くの人は数日後にはまた急いで食べている自分に気づく。専門家は、小さな変化から始めるよう勧めている。たとえば、まず1日1食だけゆっくり食べるようにして、それから少しずつほかの食事でも同じようにするとよい。"
+   ]
+  },
+  {
+   "id": "g2-r-09",
+   "type": "cloze",
+   "kind": "article",
+   "title": "Shops Without Cashiers",
+   "min": 6,
+   "p": [
+    "In many supermarkets, customers can now pay for their shopping without the help of a cashier. At self-checkout machines, shoppers scan the barcodes of their items, put them in a bag, and pay by card or cash. Such machines have become common in many countries. For stores, these machines have clear advantages. One staff member can watch over several machines at once, so stores [[1]]. Customers who are buying only a few items also like being able to finish their shopping quickly.",
+    "However, self-checkouts have caused some problems as well. Some customers, especially older people, find the machines confusing and need help from staff anyway. Some stores also say that more items leave the store without being paid for. Sometimes this is done on purpose, but in many cases shoppers simply make mistakes, such as forgetting to scan an item. [[2]], some stores have started to limit the number of items that can be bought at self-checkout machines.",
+    "Meanwhile, some companies are testing stores with no checkout at all. In these shops, cameras and sensors keep track of which items customers take from the shelves, and the cost is charged automatically when they walk out. Supporters say this saves time for everyone. No one has to wait in line, and shoppers can simply pick up what they want and leave. Others, though, [[3]]. They worry that the cameras collect too much information about people's shopping habits and that it is not always clear how this information is used."
+   ],
+   "qs": [
+    {
+     "c": [
+      "need fewer workers at the registers",
+      "have to hire more cashiers",
+      "must close earlier in the evening",
+      "can raise the prices of their goods"
+     ],
+     "exp": "1人の店員が何台もの機械を同時に見られる→だから店は「レジに必要な従業員が少なくてすむ」。「レジ係をもっと雇わなければならない」は逆。閉店時間や値上げは、1人で何台も見られることの結果にならない。"
+    },
+    {
+     "c": [
+      "To deal with these issues",
+      "Despite these issues",
+      "Long before these issues",
+      "Apart from these issues"
+     ],
+     "exp": "前の段落で、機械がわかりにくい、代金が払われない品物が増えたという問題が述べられ、その「問題に対処するために」購入点数を制限し始めた、という流れなので To deal with these issues。Despite「にもかかわらず」は逆接で合わない。Long before「ずっと前に」は時間が合わず、Apart from「〜は別として」も意味が通らない。"
+    },
+    {
+     "c": [
+      "are concerned about privacy",
+      "prefer paying with cash",
+      "enjoy waiting in line",
+      "think the stores are too small"
+     ],
+     "exp": "直後に「カメラが買い物の習慣について情報を集めすぎ、その使い道がはっきりしないことを心配している」とあるので、「プライバシーを気にしている」が合う。現金払いを好む、列に並ぶのが楽しい、店が狭すぎる、は後の文とつながらない。"
+    }
+   ],
+   "tr": [
+    "今では多くのスーパーマーケットで、客はレジ係の手を借りずに買い物の代金を払うことができる。セルフレジでは、買い物客が商品のバーコードを読み取り、袋に入れ、カードか現金で支払う。こうした機械は多くの国で一般的になった。店にとって、こうした機械にははっきりした利点がある。1人の店員が何台もの機械を同時に見守ることができるので、店はレジに必要な従業員が少なくてすむ。少ししか買わない客も、買い物を早く済ませられることを喜んでいる。",
+    "しかし、セルフレジは問題も引き起こしている。客の中には、特に高齢の人など、機械をわかりにくいと感じ、結局店員の助けが必要になる人もいる。また、代金を払われないまま店を出ていく商品が増えたと言う店もある。わざとそうする場合もあるが、多くの場合、買い物客は商品の読み取りを忘れるなど、単に間違えているだけだ。こうした問題に対処するため、セルフレジで買える商品の数を制限し始めた店もある。",
+    "一方で、レジがまったくない店を試験的に運営している会社もある。こうした店では、カメラやセンサーが客がどの商品を棚から取ったかを追跡し、店を出るときに自動的に代金が請求される。支持する人は、これは誰にとっても時間の節約になると言う。誰も列に並ぶ必要がなく、買い物客はほしいものを手に取って店を出るだけでよい。しかし、プライバシーを気にする人もいる。彼らは、カメラが人々の買い物の習慣について情報を集めすぎること、そしてその情報がどう使われるのかがいつもはっきりしているわけではないことを心配している。"
+   ]
+  },
+  {
+   "id": "g2-r-10",
+   "type": "cloze",
+   "kind": "article",
+   "title": "When the Night Is Too Bright",
+   "min": 6,
+   "p": [
+    "For most of history, nights were dark everywhere except near fires and candles. Today, however, streetlights, advertising signs, and lit-up buildings make the sky over many cities glow all night. Many children growing up in cities today have never seen the Milky Way. In some places, people can see only a few stars, even on a clear night. This is known as light pollution, and scientists say that it [[1]]. In fact, it can also cause serious problems for wildlife.",
+    "Many animals depend on the natural cycle of light and darkness. Some birds that travel long distances at night use the moon and stars to find their way, and bright lights can confuse them. Some of these birds fly into tall buildings that are lit up at night. Sea turtles provide another example. After baby turtles hatch on a beach, they normally move toward the sea, which is usually the brightest direction at night. [[2]], when there are bright lights near the beach, the babies may crawl toward the land instead.",
+    "The good news is that light pollution is relatively easy to reduce. Unlike many other kinds of pollution, it [[3]] once the lights are turned off. Some towns have replaced their streetlights with ones that point downward, so that less light goes up into the sky. Others ask stores to switch off their signs late at night. These changes can also save energy and money, which makes them popular with local governments."
+   ],
+   "qs": [
+    {
+     "c": [
+      "affects more than just stargazers",
+      "is easy to solve in a few days",
+      "only happens in small villages",
+      "has disappeared in recent years"
+     ],
+     "exp": "星が見えにくくなるという話の後、「実際、野生生物にも深刻な問題を起こしうる」と続くので、「星を見る人だけに影響するのではない」が合う。数日で解決できる、小さな村でだけ起こる、近年なくなった、はどれも本文と食い違う。"
+    },
+    {
+     "c": [
+      "However",
+      "Therefore",
+      "Similarly",
+      "In addition"
+     ],
+     "exp": "子ガメはふつう夜にいちばん明るい方向である海へ向かう。「しかし」浜の近くに明るい照明があると陸の方へはっていってしまう、という逆接なので However。Therefore「したがって」、Similarly「同様に」、In addition「さらに」は前後の対立を表せない。"
+    },
+    {
+     "c": [
+      "disappears almost immediately",
+      "lasts for hundreds of years",
+      "spreads slowly through the soil",
+      "gets worse over a long time"
+     ],
+     "exp": "光害は比較的減らしやすい、ほかの多くの汚染と違って明かりを消せば「すぐに消える」という流れ。何百年も続く、土の中にゆっくり広がる、長い時間をかけて悪化する、はどれも「減らしやすい」と矛盾する。"
+    }
+   ],
+   "tr": [
+    "歴史の大部分を通じて、夜は火やろうそくの近く以外はどこも暗かった。しかし今日では、街灯や広告看板、明かりのついた建物によって、多くの都市の空が一晩中明るく光っている。今日都市で育つ子どもの多くは、天の川を見たことがない。晴れた夜でも星が数個しか見えない所もある。これは光害として知られており、科学者によると、光害が影響するのは星を見る人だけではない。実際、光害は野生生物にも深刻な問題を引き起こしうるのだ。",
+    "多くの動物は、光と暗さの自然な周期に頼って生きている。夜に長い距離を移動する鳥の中には、月や星を使って道を見つけるものがいて、明るい照明はそうした鳥を混乱させることがある。そうした鳥の中には、夜に明かりのついた高い建物にぶつかってしまうものもいる。ウミガメも別の例だ。子ガメは浜辺でふ化すると、ふつうは海の方へ向かう。夜は海の方向がたいていいちばん明るいからだ。しかし、浜辺の近くに明るい照明があると、子ガメは代わりに陸の方へはっていってしまうことがある。",
+    "よい知らせは、光害は比較的減らしやすいということだ。ほかの多くの種類の汚染と違って、光害は明かりを消せばほとんどすぐに消える。街灯を下向きのものに取り替え、空へ向かう光を減らした町もある。夜遅くに看板の明かりを消すよう店に頼んでいる町もある。こうした変化はエネルギーとお金の節約にもなるので、地方自治体に好まれている。"
+   ]
+  },
+  {
+   "id": "g2-r-11",
+   "type": "cloze",
+   "kind": "article",
+   "title": "Light from Living Things",
+   "min": 6,
+   "p": [
+    "On summer evenings in some places, fireflies fill the air with tiny flashes of light. Fireflies are one of the best-known examples of bioluminescence, the ability of living things to produce their own light. This light is created by a chemical reaction inside their bodies. Unlike the light from an ordinary light bulb, it gives off very little heat. Fireflies use their flashes [[1]]. Each species has its own pattern of flashing, which helps males and females of the same kind find each other.",
+    "Bioluminescence is far more common in the ocean than on land. In the deep sea, where sunlight cannot reach, a large number of creatures are able to make light. These include certain kinds of fish, squid, and jellyfish. They use it in different ways. Some fish have a glowing part on their heads that attracts smaller fish, which they then eat. Other animals produce sudden flashes of light to surprise their enemies and escape. [[2]], the light is a tool for survival in a very dark world.",
+    "Scientists have also found ways to use bioluminescence in their research. Some of the substances that living things use to produce light can be added to cells in a laboratory. Because these cells then glow, researchers can [[3]] under a microscope. This has helped scientists learn more about how diseases develop and how medicines work in the body. In this way, the light of tiny living things has become a useful tool for medical research."
+   ],
+   "qs": [
+    {
+     "c": [
+      "to communicate with one another",
+      "to keep their bodies warm",
+      "to help plants grow faster",
+      "to find water in dry places"
+     ],
+     "exp": "直後に、種ごとに光り方の型があり、同じ種類のオスとメスが互いを見つけるのに役立つとある。つまり光は「互いに合図を送り合う」ために使われている。体を温める（光はほとんど熱を出さないので逆）、植物の成長を助ける、水を見つける、は後の文と合わない。"
+    },
+    {
+     "c": [
+      "In both cases",
+      "In neither case",
+      "On the contrary",
+      "Until recently"
+     ],
+     "exp": "獲物をおびき寄せる魚と、敵を驚かせて逃げる動物の2つの例を挙げた後、「どちらの場合も」光は生き残るための道具だとまとめているので In both cases。In neither case「どちらの場合も〜ない」は意味が逆。On the contrary「それどころか」、Until recently「最近まで」は前とつながらない。"
+    },
+    {
+     "c": [
+      "easily follow what happens inside them",
+      "make the cells grow much larger",
+      "keep the cells alive without food",
+      "see the cells without any equipment"
+     ],
+     "exp": "細胞が光るので、顕微鏡で「細胞の中で何が起きているかを簡単に追える」。その結果、病気の進み方や薬の働き方がわかってきた、と続く。細胞を大きくする、えさなしで生かす、は光ることと関係がない。「道具なしで見る」は under a microscope と矛盾する。"
+    }
+   ],
+   "tr": [
+    "夏の夕方、所によってはホタルが小さな光の点滅で空中を満たす。ホタルは、生物が自分で光を作り出す能力である「生物発光」の最もよく知られた例の1つだ。この光は体内の化学反応によって作られる。普通の電球の光と違って、熱をほとんど出さない。ホタルは光の点滅を使って互いに合図を送り合う。種ごとに独自の光り方の型があり、それが同じ種類のオスとメスが互いを見つける助けになる。",
+    "生物発光は陸上よりも海の中のほうがはるかによく見られる。日光が届かない深海では、非常に多くの生き物が光を作ることができる。その中には、ある種の魚やイカ、クラゲが含まれる。その使い方はさまざまだ。頭に光る部分を持ち、それで小さな魚をおびき寄せて食べる魚もいる。突然光を放って敵を驚かせ、逃げる動物もいる。どちらの場合も、光は真っ暗な世界で生き残るための道具なのだ。",
+    "科学者は研究に生物発光を利用する方法も見つけてきた。生物が光を作るのに使う物質の一部は、実験室で細胞に組み込むことができる。そうすると細胞が光るので、研究者は顕微鏡で細胞の中で何が起きているかを簡単に追うことができる。これによって科学者は、病気がどのように進むのか、また薬が体の中でどう働くのかについて、より多くを知ることができた。このように、小さな生き物の光は医学研究の役に立つ道具になったのだ。"
+   ]
+  },
+  {
+   "id": "g2-r-12",
+   "type": "cloze",
+   "kind": "article",
+   "title": "The Power of Fermentation",
+   "min": 6,
+   "p": [
+    "Yogurt, cheese, soy sauce, and kimchi may not seem to have much in common. However, they are all made through a process called fermentation. People did not understand this process until scientists studied it with microscopes, but they had been using it for thousands of years. In this process, tiny living things such as bacteria and yeast break down the sugars in food and change them into other substances, such as acids. These substances make it hard for harmful bacteria to grow. [[1]], fermented foods can be kept for a long time, which was especially important before people had refrigerators.",
+    "Fermentation also changes the taste of food. Soy sauce and miso, for example, have a rich flavor that the original soybeans [[2]]. Over the centuries, people in different parts of the world developed their own fermented foods, using whatever ingredients were available locally. In Korea, for example, people made kimchi from cabbage and other vegetables, while people in Europe produced many kinds of cheese from milk. Because of this, fermented foods are now an important part of many food cultures.",
+    "In recent years, fermented foods have attracted attention for another reason. Some of them contain living bacteria that may be good for the stomach and intestines. As a result, products such as yogurt drinks have become popular among health-conscious shoppers. Scientists, however, say that [[3]]. Not all fermented foods contain living bacteria, and researchers are still studying exactly how these foods affect our health."
+   ],
+   "qs": [
+    {
+     "c": [
+      "For this reason",
+      "On the other hand",
+      "In the meantime",
+      "Despite this"
+     ],
+     "exp": "発酵でできた物質が有害な細菌を増えにくくする→「このため」発酵食品は長く保存できる、という因果関係なので For this reason。On the other hand「一方」、Despite this「それにもかかわらず」は対立を表すので不可。In the meantime「その間に」は意味が通らない。"
+    },
+    {
+     "c": [
+      "do not have",
+      "can easily keep",
+      "used to lose",
+      "will soon gain"
+     ],
+     "exp": "段落の最初に「発酵は食べ物の味も変える」とあるので、しょうゆやみそには、もとの大豆には「ない」豊かな風味がある、とするのが合う。can easily keep「簡単に保てる」は大豆にもともとその味があることになり、味が変わるという話と合わない。used to lose「かつて失っていた」、will soon gain「まもなく得る」は意味が通らない。"
+    },
+    {
+     "c": [
+      "more research is needed",
+      "these foods are dangerous",
+      "people should stop eating them",
+      "the question has been answered"
+     ],
+     "exp": "直後に「すべての発酵食品に生きた細菌が含まれるわけではなく、健康への影響はまだ研究中だ」とあるので、「さらに研究が必要だ」が合う。危険だ、食べるのをやめるべきだ、は本文にない。「もう答えが出た」はまだ研究中という内容と矛盾する。"
+    }
+   ],
+   "tr": [
+    "ヨーグルト、チーズ、しょうゆ、キムチには、あまり共通点がないように見えるかもしれない。しかし、これらはすべて発酵と呼ばれる過程を経て作られている。人々は、科学者が顕微鏡で調べるまでこの過程を理解していなかったが、何千年も前からこの過程を利用していた。この過程では、細菌や酵母などの小さな生き物が食べ物に含まれる糖を分解し、酸などの別の物質に変える。こうした物質は、有害な細菌を増えにくくする。このため、発酵食品は長い間保存することができ、それは人々が冷蔵庫を持つ前には特に重要だった。",
+    "発酵は食べ物の味も変える。たとえば、しょうゆやみそには、もとの大豆にはない豊かな風味がある。何世紀にもわたって、世界のさまざまな地域の人々が、その土地で手に入る材料を使って独自の発酵食品を生み出してきた。たとえば韓国の人々は白菜などの野菜からキムチを作り、ヨーロッパの人々は牛乳から多くの種類のチーズを作った。そのため、発酵食品は今では多くの食文化の重要な一部になっている。",
+    "近年、発酵食品は別の理由でも注目を集めている。発酵食品の中には、胃や腸によいかもしれない生きた細菌を含むものがある。その結果、ヨーグルト飲料などの製品が、健康に気をつかう買い物客の間で人気になった。しかし科学者は、さらに研究が必要だと言う。すべての発酵食品が生きた細菌を含むわけではなく、これらの食品が健康にどのような影響を与えるのか、研究者は今もくわしく調べているところだ。"
+   ]
+  },
+  {
+   "id": "g2-r-13",
+   "type": "cloze",
+   "kind": "article",
+   "title": "Fighting Noise with Noise",
+   "min": 6,
+   "p": [
+    "Many people who travel by train or plane now wear headphones that can block out noise. Some students also use them while studying in noisy places such as cafés. These noise-canceling headphones do not simply cover the ears. [[1]], they use technology to reduce the sounds around the listener. A tiny microphone on each ear cup picks up outside noise, such as the hum of an engine. Then a small computer inside the headphones quickly creates a new sound wave that is the exact opposite of the noise.",
+    "When the two sound waves meet, they cancel each other out, and the listener hears much less noise. This works especially well for steady, low sounds like the noise inside an airplane. Passengers on long flights often find that the sound of the engines almost disappears. [[2]], it works less well for sudden or changing sounds, such as people talking nearby or a baby crying. That is why users may still hear voices even when the feature is turned on.",
+    "Some of the first people to use this technology were pilots, who had to work for hours in extremely loud aircraft. Today, it is used by office workers, students, and travelers. Many wireless earphones now include the same feature. Some experts say that it may even [[3]]. Without noise-canceling headphones, people often turn up the volume of their music to hear it over the background noise, which can damage their ears over time."
+   ],
+   "qs": [
+    {
+     "c": [
+      "Instead",
+      "Similarly",
+      "Therefore",
+      "Meanwhile"
+     ],
+     "exp": "「単に耳をふさぐのではない」→「その代わりに」技術を使って周りの音を減らす、という流れなので Instead。Similarly「同様に」、Therefore「したがって」は前文と論理がつながらない。Meanwhile「その間に」も意味が合わない。"
+    },
+    {
+     "c": [
+      "On the other hand",
+      "For this reason",
+      "In the same way",
+      "In other words"
+     ],
+     "exp": "一定の低い音にはよく効く、「一方で」突然の音や変化する音にはあまり効かない、という対比なので On the other hand。For this reason「このため」は因果関係がない。In the same way「同じように」、In other words「言い換えれば」は、効く・効かないという反対の内容をつなげない。"
+    },
+    {
+     "c": [
+      "help protect people's hearing",
+      "make music sound much louder",
+      "cause problems for the ears",
+      "stop people from listening to music"
+     ],
+     "exp": "直後に、この機能がないと周りの音に負けないよう音量を上げ、長い間に耳を傷めることがあるとある。つまり、この技術は「聴力を守るのに役立つ」。音楽をずっと大きく聞こえさせる、耳に問題を起こす、音楽を聞けなくする、はどれも後の説明と合わない。"
+    }
+   ],
+   "tr": [
+    "今では、電車や飛行機で移動する多くの人が、騒音を遮断できるヘッドホンを着けている。カフェのような騒がしい場所で勉強するときに使う学生もいる。こうしたノイズキャンセリング・ヘッドホンは、単に耳をおおうだけではない。その代わりに、技術を使って聞く人の周りの音を減らしているのだ。左右のイヤーカップにある小さなマイクが、エンジンのうなりなどの外の騒音をとらえる。すると、ヘッドホンの中の小さなコンピューターが、その騒音とちょうど正反対の新しい音波をすばやく作り出す。",
+    "2つの音波がぶつかると打ち消し合い、聞く人に届く騒音はずっと小さくなる。これは、飛行機の中の騒音のような、一定の低い音に特によく効く。長時間のフライトの乗客は、エンジンの音がほとんど消えることによく気づく。一方で、近くで人が話す声や赤ちゃんの泣き声など、突然の音や変化する音にはあまり効かない。そのため、この機能をオンにしていても、人の声が聞こえることがある。",
+    "この技術を最初に使った人々の中には、非常に騒がしい航空機の中で何時間も働かなければならなかったパイロットがいた。今日では、会社員や学生、旅行者が使っている。今では多くのワイヤレスイヤホンにも同じ機能がついている。この技術は人々の聴力を守るのにさえ役立つかもしれない、と言う専門家もいる。ノイズキャンセリング・ヘッドホンがないと、人々は周りの騒音に負けないよう音楽の音量を上げることが多く、それが長い間に耳を傷めることがあるからだ。"
+   ]
+  },
+  {
+   "id": "g2-r-14",
+   "type": "cloze",
+   "kind": "article",
+   "title": "Unwelcome Guests",
+   "min": 6,
+   "p": [
+    "When people travel or trade between countries, they sometimes carry plants and animals to new places. Some of these are brought on purpose, for example as pets or garden plants, while others travel by accident on ships or in boxes of goods. Seeds can even be carried on the shoes and clothes of travelers. Most of them cannot survive in their new home. A few, however, [[1]]. Because they have no natural enemies there, they can spread quickly and push out the plants and animals that were there before.",
+    "Such species are called invasive species, and they can cause serious damage. Some eat local animals or their eggs, while others compete with local plants for sunlight and water. They can also harm farms and fishing businesses. In some cases, invasive plants grow so thickly in rivers and lakes that boats cannot pass through them. [[2]], removing them once they have spread is very difficult and costly. Governments sometimes spend large amounts of money every year trying to control a single species.",
+    "For this reason, many experts say that the best approach is to [[3]]. Many countries check goods and luggage at airports and ports to find plants, soil, and insects that should not be brought in. Pet owners are also asked never to release animals into the wild when they no longer want to keep them. Gardeners are also encouraged to choose local plants instead of ones from abroad. Small actions like these can help protect local nature."
+   ],
+   "qs": [
+    {
+     "c": [
+      "do extremely well",
+      "die within days",
+      "return home soon",
+      "stay very small"
+     ],
+     "exp": "「ほとんどは新しい土地で生き延びられない。しかし少数は」と対比し、直後に「天敵がいないので急速に広がる」と続くので、「非常にうまく生きていく」が合う。数日で死ぬ、すぐ元の場所へ戻る、とても小さいままだ、は「急速に広がる」と合わない。"
+    },
+    {
+     "c": [
+      "What is worse",
+      "Even so",
+      "For example",
+      "In other words"
+     ],
+     "exp": "外来種がもたらす被害を並べた後、「さらに悪いことに」いったん広がると取り除くのが非常に難しく費用もかかる、と悪い点を付け加えているので What is worse。Even so「それでも」は逆接で合わない。For example「たとえば」、In other words「言い換えれば」は前文の例や言い換えになっていない。"
+    },
+    {
+     "c": [
+      "stop them from arriving in the first place",
+      "bring in more animals to eat them",
+      "let them live together with local species",
+      "wait until they disappear by themselves"
+     ],
+     "exp": "直後に、空港や港で荷物を調べて持ち込んではいけないものを見つける、ペットを野に放さない、という例が続くので、「そもそも入ってこないようにする」が合う。天敵の動物をさらに持ち込む、在来種と共存させる、自然に消えるのを待つ、はどれも例と合わない。"
+    }
+   ],
+   "tr": [
+    "人々が国と国の間を旅行したり貿易したりするとき、植物や動物を新しい場所へ運んでしまうことがある。ペットや庭の植物としてわざと持ち込まれるものもあれば、船や商品の箱に紛れて偶然運ばれるものもある。種子が旅行者の靴や服について運ばれることさえある。そのほとんどは新しい土地では生き延びられない。しかし、少数のものは非常にうまく生きていく。そこには天敵がいないので、それらは急速に広がり、もともとそこにいた植物や動物を追い出してしまうことがある。",
+    "こうした生き物は外来種（侵略的外来種）と呼ばれ、深刻な被害をもたらすことがある。在来の動物やその卵を食べるものもいれば、日光や水をめぐって在来の植物と競争するものもいる。農業や漁業に損害を与えることもある。外来の植物が川や湖でびっしりと茂り、船が通れなくなることもある。さらに悪いことに、いったん広がってしまうと、取り除くのは非常に難しく、費用もかかる。たった1つの種を抑えるために、政府が毎年多額のお金を使うこともある。",
+    "このため多くの専門家は、最善の方法はそもそも入ってこないようにすることだと言う。多くの国が空港や港で荷物や手荷物を調べ、持ち込んではいけない植物や土、昆虫を見つけている。また、ペットの飼い主は、もう飼いたくなくなったときでも決して動物を野に放さないよう求められている。また、庭づくりをする人には、外国の植物ではなく地元の植物を選ぶよう勧められている。こうした小さな行動が、地域の自然を守る助けになる。"
+   ]
+  },
+  {
+   "id": "g2-r-15",
+   "type": "cloze",
+   "kind": "article",
+   "title": "A Simple Habit That Saves Lives",
+   "min": 6,
+   "p": [
+    "Washing our hands with soap seems like a simple habit, but it is one of the most effective ways to stay healthy. Our hands touch many things during the day, such as door handles, phones, and money. We also shake hands with other people and share things like pens and keyboards. Germs on these surfaces can easily move to our hands and [[1]] when we touch our eyes, nose, or mouth. In this way, illnesses such as colds and stomach problems can spread from person to person. This is especially true in places where many people gather, such as schools and hospitals.",
+    "Water alone can wash away some dirt, but soap is much more effective. [[2]] soap can break up the oily layer that covers some germs and help lift dirt and germs off the skin. However, washing only works well if it is done properly. Health experts recommend rubbing the hands with soap for at least 20 seconds, including the backs of the hands, the spaces between the fingers, and under the nails. Drying the hands with a clean towel is also important.",
+    "In the 1840s, a doctor working at a hospital in Vienna noticed that fewer mothers died after giving birth when doctors washed their hands before treating them. At the time, however, many doctors [[3]], and his ideas were not widely accepted until many years later. Today, hand washing is taught in schools around the world, and it is seen as a basic way to protect both ourselves and others."
+   ],
+   "qs": [
+    {
+     "c": [
+      "then enter our bodies",
+      "then die immediately",
+      "then become harmless",
+      "then disappear completely"
+     ],
+     "exp": "手についた細菌が、目・鼻・口を触ったときに「体の中に入る」ことで、かぜなどが人から人へ広がる、という流れ。すぐに死ぬ、無害になる、完全に消える、では病気が広がる説明にならない。"
+    },
+    {
+     "c": [
+      "This is because",
+      "In spite of this",
+      "Even if",
+      "Unless"
+     ],
+     "exp": "「せっけんのほうがずっと効果的だ」の理由として「これは、せっけんが油の膜を壊すからだ」と続くので This is because。In spite of this「それにもかかわらず」は逆接で合わない。Even if「たとえ〜でも」、Unless「〜でない限り」は従属節を作るだけで、文が完成しない。"
+    },
+    {
+     "c": [
+      "refused to believe him",
+      "thanked him for his work",
+      "already washed their hands",
+      "followed his advice at once"
+     ],
+     "exp": "直後に「彼の考えは何年もたつまで広く受け入れられなかった」とあるので、当時多くの医師は「彼の言うことを信じようとしなかった」が合う。感謝した、すぐに助言に従った、は後の文と矛盾する。「すでに手を洗っていた」なら、手洗いで死亡が減ったという発見に意味がなくなる。"
+    }
+   ],
+   "tr": [
+    "せっけんで手を洗うことは簡単な習慣に思えるが、健康を保つ最も効果的な方法の1つだ。私たちの手は、ドアの取っ手や電話、お金など、1日の間にたくさんのものに触れる。また、私たちはほかの人と握手をしたり、ペンやキーボードなどを共有したりする。こうした表面についた細菌は簡単に手に移り、私たちが目や鼻、口に触れたときに体の中に入る。こうして、かぜやおなかの病気などが人から人へと広がることがある。これは、学校や病院など多くの人が集まる場所では特にそうだ。",
+    "水だけでも汚れの一部は洗い流せるが、せっけんのほうがずっと効果的だ。これは、せっけんが一部の細菌をおおっている油の膜を壊すことができ、汚れや細菌を皮膚からはがしやすくするからだ。しかし、手洗いは正しく行わなければ十分な効果がない。健康の専門家は、手の甲や指の間、つめの下も含めて、せっけんで少なくとも20秒間こするよう勧めている。清潔なタオルで手をふくことも大切だ。",
+    "1840年代、ウィーンの病院で働いていたある医師は、医師が手を洗ってから診察すると、出産後に亡くなる母親が少なくなることに気づいた。しかし当時、多くの医師は彼の言うことを信じようとせず、彼の考えは何年もたつまで広く受け入れられなかった。今日、手洗いは世界中の学校で教えられており、自分自身と他人の両方を守る基本的な方法だと考えられている。"
+   ]
+  },
+  {
+   "id": "g2-r-16",
+   "type": "mc",
+   "kind": "email",
+   "title": "Volunteers for the science fair",
+   "min": 7,
+   "mail": {
+    "from": "Karen Webb <k.webb@maplewood-high.example.com>",
+    "to": "Parents of Grade 10 Students <grade10-parents@maplewood-high.example.com>",
+    "date": "January 15",
+    "subject": "Volunteers needed for the science fair"
+   },
+   "p": [
+    "Dear Parents,\nI am writing to let you know about our school's annual science fair, which will be held in the gym on Saturday, February 8. Every student in Grade 10 has been working on a project since November, and they are excited to show what they have learned. Projects this year include experiments on plant growth, models of wind turbines, and a study of how much food is thrown away in the school cafeteria.",
+    "To make the event a success, we need about 12 adult volunteers. Some volunteers will help set up tables and display boards on Friday evening, from 5 p.m. to 7 p.m. Others will be needed on Saturday to welcome visitors at the entrance and guide them around the gym. We are also looking for two or three parents who have experience working in science or engineering. They would act as judges and talk with students about their projects. Judges do not need to prepare anything in advance, as we will provide scoring sheets on the day.",
+    "If you are able to help, please fill out the form attached to this e-mail and return it by January 24. Please also note that parking at the school will be limited on the day of the fair because part of the parking lot is being repaired. We recommend that visitors take the bus or walk if possible. Thank you for your support.\nSincerely,\nKaren Webb\nScience Department"
+   ],
+   "qs": [
+    {
+     "q": "What does Ms. Webb say about the science fair?",
+     "qtr": "ウェッブ先生は科学発表会について何と言っているか。",
+     "c": [
+      "Students have been getting ready for it for months.",
+      "It will take place in the school cafeteria.",
+      "Only a few students will show their projects.",
+      "It is being held for the first time this year."
+     ],
+     "exp": "第1段落に、10年生全員が11月から研究に取り組んできたとあり、2月の発表会まで数か月準備していることになる。会場は体育館なので2つ目は誤り（食堂は研究の題材の1つ）。全員が発表するので3つ目も誤り。annual「毎年の」とあるので初開催ではない。"
+    },
+    {
+     "q": "What are some parents asked to do?",
+     "qtr": "一部の保護者は何をするよう頼まれているか。",
+     "c": [
+      "Give their opinions on students' work.",
+      "Bring display boards on Friday evening.",
+      "Prepare scoring sheets before the fair.",
+      "Drive other visitors to the school."
+     ],
+     "exp": "第2段落で、科学や工学の仕事の経験がある保護者に審査員として生徒と研究について話してほしいと頼んでいる。これを「生徒の作品について意見を述べる」と言い換えた選択肢が正解。金曜は展示板を設置する手伝いで、持ってくるわけではない。採点用紙は当日学校が用意する。送迎は頼んでいない。"
+    },
+    {
+     "q": "Why does Ms. Webb suggest coming to the fair without a car?",
+     "qtr": "ウェッブ先生はなぜ車を使わずに来ることを勧めているのか。",
+     "c": [
+      "There will be fewer places to park than usual.",
+      "The buses will be free on that day.",
+      "The fair will end late in the evening.",
+      "The road to the school will be closed."
+     ],
+     "exp": "第3段落に、駐車場の一部を修理中なので当日は駐車できる場所が限られるとある。それを「いつもより駐車できる場所が少ない」と言い換えた選択肢が正解。バスの無料化、終了時刻、道路の閉鎖は書かれていない。"
+    }
+   ],
+   "tr": [
+    "保護者の皆様\n本校の毎年恒例の科学発表会についてお知らせします。発表会は2月8日（土）に体育館で行われます。10年生の生徒は全員、11月から研究に取り組んでおり、学んだことを発表するのを楽しみにしています。今年の研究には、植物の成長に関する実験、風力発電機の模型、学校の食堂でどれだけの食べ物が捨てられているかの調査などがあります。",
+    "行事を成功させるため、大人のボランティアが12人ほど必要です。金曜日の夕方5時から7時まで、机や展示板の設置を手伝っていただく方がいます。また土曜日には、入り口で来場者を迎え、体育館の中を案内していただく方が必要です。さらに、科学や工学の分野で働いた経験のある保護者の方を2〜3人探しています。審査員として、生徒と研究について話していただきます。採点用紙は当日こちらで用意しますので、審査員の方は事前に何も準備する必要はありません。",
+    "お手伝いいただける方は、このメールに添付した用紙に記入し、1月24日までにご返送ください。また、駐車場の一部を修理中のため、発表会当日は学校の駐車場が限られますのでご注意ください。来場される方は、できればバスか徒歩でお越しください。ご協力ありがとうございます。\nよろしくお願いいたします。\nカレン・ウェッブ\n理科"
+   ]
+  },
+  {
+   "id": "g2-r-17",
+   "type": "mc",
+   "kind": "email",
+   "title": "Question about a birthday cake",
+   "min": 7,
+   "mail": {
+    "from": "Sophie Grant <sophie.grant@example.com>",
+    "to": "Hillside Bakery <orders@hillside-bakery.example.com>",
+    "date": "April 9",
+    "subject": "Question about a birthday cake"
+   },
+   "p": [
+    "Hello,\nMy daughter will turn eight on April 20, and we are planning a small party at our home. Last month, my sister bought a cake from your bakery for her son's birthday, and everyone said it was the best cake they had ever eaten. So I would like to order one from you, too. I saw on your website that you make chocolate, strawberry, and lemon cakes in three sizes. I would like the medium-sized strawberry cake, which your website says will serve ten people.",
+    "However, there is one thing I need to check first. Two of the children coming to the party have a nut allergy, so it is very important that the cake does not contain any nuts. Could you tell me whether your strawberry cake is safe for them? I would also like to know whether it is made in the same kitchen as other products that use nuts. If it is not possible to make a cake without any risk, I will look for another option, so please be honest with me.",
+    "Finally, I would like to ask about delivery. The party starts at 2 p.m. on Saturday, April 20, but I have to work that morning and cannot come to your shop. Your website says that you deliver within the city for $8. Could you bring the cake to my house by 1 p.m.? My address is 42 Elm Street. I look forward to hearing from you.\nBest wishes,\nSophie Grant"
+   ],
+   "qs": [
+    {
+     "q": "Why did Sophie decide to order a cake from Hillside Bakery?",
+     "qtr": "ソフィーはなぜヒルサイド・ベーカリーにケーキを注文することにしたのか。",
+     "c": [
+      "Someone in her family enjoyed one of its cakes.",
+      "It is the only bakery near her house.",
+      "It offers a discount for birthday parties.",
+      "Her daughter chose it on the website."
+     ],
+     "exp": "第1段落に、先月姉か妹がこの店で息子の誕生日ケーキを買い、皆が今まででいちばんおいしいと言ったとある。それを「家族の1人がこの店のケーキを楽しんだ」と言い換えた選択肢が正解。近所に1軒だけ、割引、娘が選んだ、はどれも書かれていない。"
+    },
+    {
+     "q": "What does Sophie want to know about the strawberry cake?",
+     "qtr": "ソフィーはいちごのケーキについて何を知りたいのか。",
+     "c": [
+      "Whether children with an allergy can eat it.",
+      "How many people it will be enough for.",
+      "Whether it can be made with chocolate.",
+      "How long it takes the bakery to make it."
+     ],
+     "exp": "第2段落で、ナッツアレルギーの子が2人来るので、いちごのケーキがその子たちにとって安全かどうかを尋ねている。何人分かはウェブサイトで確認済み（10人分）なので2つ目は誤り。チョコレートで作れるか、作るのにかかる時間は尋ねていない。"
+    },
+    {
+     "q": "What does Sophie ask the bakery to do on April 20?",
+     "qtr": "ソフィーは4月20日に店に何をするよう頼んでいるか。",
+     "c": [
+      "Bring the cake to her home before the party.",
+      "Keep the cake at the shop until the afternoon.",
+      "Deliver the cake without any extra charge.",
+      "Open the shop earlier than usual that day."
+     ],
+     "exp": "第3段落で、午前中は仕事で店に行けないので、パーティーの始まる2時より前の1時までに家へケーキを届けてほしいと頼んでいる。店に取りに行けないので2つ目は誤り。配達料は8ドルかかるとソフィーも知っているので3つ目も誤り。開店時間については書かれていない。"
+    }
+   ],
+   "tr": [
+    "こんにちは。\n娘が4月20日に8歳になり、自宅でささやかなパーティーを開く予定です。先月、私の姉が息子の誕生日にそちらのお店でケーキを買い、みんなが今まで食べた中でいちばんおいしいケーキだと言っていました。それで、私もそちらで注文したいと思います。ウェブサイトで、チョコレート、いちご、レモンのケーキを3つの大きさで作っていらっしゃると拝見しました。ウェブサイトに10人分とある、中サイズのいちごのケーキをお願いしたいです。",
+    "ただ、先に確認しなければならないことが1つあります。パーティーに来る子どものうち2人がナッツアレルギーなので、ケーキにナッツがまったく入っていないことがとても大切です。いちごのケーキがその子たちにとって安全かどうか教えていただけますか。また、ナッツを使うほかの商品と同じ調理場で作られているかどうかも知りたいです。まったく危険のないケーキを作るのが無理な場合はほかの方法を探しますので、正直に教えてください。",
+    "最後に、配達についてお尋ねします。パーティーは4月20日（土）の午後2時に始まりますが、私はその日の午前中は仕事で、お店に伺うことができません。ウェブサイトによると、市内なら8ドルで配達していただけるとのことです。午後1時までに自宅にケーキを届けていただけますか。住所はエルム通り42番地です。お返事をお待ちしております。\nよろしくお願いします。\nソフィー・グラント"
+   ]
+  },
+  {
+   "id": "g2-r-18",
+   "type": "mc",
+   "kind": "email",
+   "title": "Information about the summer festival",
+   "min": 7,
+   "mail": {
+    "from": "Tom Ellis <t.ellis@oakdale-community.example.com>",
+    "to": "Festival Volunteers <volunteers@oakdale-community.example.com>",
+    "date": "July 2",
+    "subject": "Information about the summer festival"
+   },
+   "p": [
+    "Hi everyone,\nThank you for signing up to help at this year's Oakdale Summer Festival on July 27. We have more volunteers than ever before, which is great news. As in past years, the festival will take place in Central Park from 10 a.m. to 8 p.m. There will be food stands run by local restaurants, music performances, and games for children. This year, we have also added a farmers' market where people can buy fresh vegetables and fruit from farms in the area.",
+    "Before the festival, we will hold a meeting for all volunteers at the community center on Thursday, July 18, at 7 p.m. At the meeting, we will explain each job and give out volunteer T-shirts. If you cannot attend, please let me know, and I will send you the information by e-mail. Each volunteer will work one shift of about four hours. Please tell me by July 12 whether you would prefer to work in the morning, afternoon, or evening.",
+    "One more thing. Last year, the festival produced a lot of garbage, especially paper plates and plastic cups. To reduce waste, food stands will use plates and cups that can be washed and used again this year. Some volunteers will work at a washing station near the food area. This job can be tiring, so we will change workers every two hours. Thank you again, and I hope to see you on the 18th.\nTom Ellis\nFestival Organizer"
+   ],
+   "qs": [
+    {
+     "q": "What is new at this year's festival?",
+     "qtr": "今年の祭りで新しいことは何か。",
+     "c": [
+      "People will be able to buy produce from local farms.",
+      "It will be held in a different place from last year.",
+      "It will last for two days instead of one.",
+      "Volunteers will be paid for the work they do."
+     ],
+     "exp": "第1段落に、今年は地域の農場の新鮮な野菜や果物が買えるファーマーズマーケットを加えたとある。会場は例年どおりセントラル公園なので2つ目は誤り。開催は7月27日の1日だけ。ボランティアへの報酬は書かれていない。"
+    },
+    {
+     "q": "What should volunteers do by July 12?",
+     "qtr": "ボランティアは7月12日までに何をすべきか。",
+     "c": [
+      "Tell Tom which part of the day they want to work.",
+      "Pick up their T-shirts at the community center.",
+      "Attend a meeting to learn about their jobs.",
+      "Choose which food stand they will help at."
+     ],
+     "exp": "第2段落に、午前・午後・夜のどの時間帯に働きたいかを7月12日までに知らせるよう書かれている。Tシャツは7月18日の説明会で配られ、説明会自体も18日なので2つ目と3つ目は誤り。どの屋台を手伝うかを選ぶ話はない。"
+    },
+    {
+     "q": "Why will some volunteers work at a washing station?",
+     "qtr": "一部のボランティアはなぜ洗い場で働くのか。",
+     "c": [
+      "The festival is trying to produce less garbage.",
+      "The food stands do not have enough workers.",
+      "Last year's paper plates were too expensive.",
+      "Visitors asked for cleaner tables in the park."
+     ],
+     "exp": "第3段落に、去年は紙皿やプラスチックのコップのごみが多く出たので、ごみを減らすため今年は洗って再利用できる皿とコップを使い、洗い場で働くボランティアが必要だとある。人手不足、紙皿の値段、来場者の要望については書かれていない。"
+    }
+   ],
+   "tr": [
+    "皆さん、こんにちは。\n7月27日の今年のオークデール夏祭りのお手伝いに申し込んでいただき、ありがとうございます。ボランティアの人数はこれまでで最も多く、とてもうれしい知らせです。例年どおり、祭りはセントラル公園で午前10時から午後8時まで行われます。地元の飲食店が出す屋台、音楽の演奏、子ども向けのゲームがあります。今年はさらに、地域の農場の新鮮な野菜や果物を買えるファーマーズマーケットも加えました。",
+    "祭りの前に、7月18日（木）午後7時から、公民館でボランティア全員の説明会を開きます。説明会では、それぞれの仕事について説明し、ボランティア用のTシャツを配ります。出席できない方は私にお知らせください。情報をメールでお送りします。ボランティアの皆さんには、1回約4時間の担当を1回ずつしていただきます。午前・午後・夜のどの時間帯に働きたいかを、7月12日までにお知らせください。",
+    "もう1つあります。去年の祭りでは、特に紙皿とプラスチックのコップのごみがたくさん出ました。ごみを減らすため、今年は屋台で、洗って再利用できる皿とコップを使います。飲食エリアの近くにある洗い場で働くボランティアもいます。この仕事は疲れることがあるので、2時間ごとに交代します。改めてありがとうございます。18日にお会いしましょう。\nトム・エリス\n祭り実行責任者"
+   ]
+  },
+  {
+   "id": "g2-r-19",
+   "type": "mc",
+   "kind": "email",
+   "title": "Cooking class at the community center",
+   "min": 7,
+   "mail": {
+    "from": "Emily Clark <emily.c@example.com>",
+    "to": "Hana Mori <hana.mori@example.com>",
+    "date": "September 5",
+    "subject": "Cooking class at the community center"
+   },
+   "p": [
+    "Hi Hana,\nHow was your trip to your grandparents' house? I hope you had a great time. I'm writing because I saw a poster at the library yesterday about a cooking class for high school students. It will be held at the Greenwood Community Center every Saturday morning in October. The teacher is a chef who runs a popular Italian restaurant in town, and the class will focus on healthy meals that can be made with cheap, seasonal ingredients.",
+    "I remember you said you wanted to learn how to cook for yourself before you go to college. I think this class would be perfect for both of us. It costs $40 for all four lessons, and that includes the ingredients. Students have to bring their own aprons and containers to take home the food they make. Only 16 students can join, and the poster says that places will be given to the people who sign up first. Applications can be made online starting next Monday.",
+    "There's one problem, though. I have a piano lesson on the first Saturday of October, so I'll have to miss the first class. Would you mind telling me what you learn that day? Also, my mom said she can drive us to the community center every week, so you don't need to worry about getting there. Let me know what you think!\nEmily"
+   ],
+   "qs": [
+    {
+     "q": "What is true about the cooking class?",
+     "qtr": "料理教室について正しいものはどれか。",
+     "c": [
+      "It will teach students to cook healthy food at a low cost.",
+      "It will be held on weekday evenings in October.",
+      "It will be taught by a teacher from Emily's school.",
+      "It will take place in a room at the library."
+     ],
+     "exp": "第1段落に、安くて旬の材料で作れる健康的な料理を中心に学ぶとある。それを「安い費用で健康的な料理を作ることを教える」と言い換えた選択肢が正解。開催は10月の毎週土曜の朝なので2つ目は誤り。先生は町のイタリア料理店のシェフ。会場は公民館で、図書館はポスターを見た場所。"
+    },
+    {
+     "q": "What should students do if they want to join the class?",
+     "qtr": "生徒が料理教室に参加したいなら何をすべきか。",
+     "c": [
+      "Apply quickly because there are not many places.",
+      "Pay for the ingredients in addition to the fee.",
+      "Buy an apron at the community center.",
+      "Go to the library to fill out a form."
+     ],
+     "exp": "第2段落に、定員は16人で、先に申し込んだ人から席が決まるとある。よって「席が少ないので早く申し込む」が正解。材料費は40ドルに含まれるので2つ目は誤り。エプロンは各自持参する。申し込みはオンラインで、図書館で用紙に書くのではない。"
+    },
+    {
+     "q": "What does Emily ask Hana to do?",
+     "qtr": "エミリーはハナに何をするよう頼んでいるか。",
+     "c": [
+      "Tell her what is taught at the first lesson.",
+      "Drive her to the community center each week.",
+      "Go to her piano lesson in her place.",
+      "Ask Hana's mother to give them a ride."
+     ],
+     "exp": "第3段落で、最初の土曜はピアノのレッスンで休むので、その日に習ったことを教えてほしいと頼んでいる。車で送るのはエミリーの母なので2つ目と4つ目は誤り。ピアノのレッスンに代わりに行くよう頼んではいない。"
+    }
+   ],
+   "tr": [
+    "こんにちは、ハナ。\nおじいちゃんとおばあちゃんの家への旅行はどうだった？楽しかったならいいな。メールしたのは、昨日図書館で高校生向けの料理教室のポスターを見たからなの。10月の毎週土曜の朝に、グリーンウッド公民館で開かれるんだって。先生は町で人気のイタリア料理店をやっているシェフで、安くて旬の材料で作れる健康的な料理を中心に教えてくれるみたい。",
+    "大学に行く前に自分で料理ができるようになりたいって言っていたよね。この教室は私たち2人にぴったりだと思う。4回のレッスン全部で40ドルで、材料費も含まれているよ。エプロンと、作った料理を持ち帰る容器は自分で持っていかなきゃいけないの。参加できるのは16人だけで、ポスターには先に申し込んだ人から席が決まるって書いてあった。申し込みは来週の月曜からオンラインでできるよ。",
+    "でも、1つ問題があるの。10月の最初の土曜日はピアノのレッスンがあるから、1回目の授業は休まなきゃいけない。その日に習ったことを教えてもらってもいいかな？それから、お母さんが毎週公民館まで車で送ってくれるって言っているから、行き方は心配しなくて大丈夫。どう思うか教えてね！\nエミリー"
+   ]
+  },
+  {
+   "id": "g2-r-20",
+   "type": "mc",
+   "kind": "article",
+   "title": "Animals That Use Tools",
+   "min": 12,
+   "p": [
+    "For a long time, many people believed that only humans used tools. Tool use was seen as one of the things that made humans special. In the 1960s, however, a researcher studying wild chimpanzees in Africa observed something surprising. She saw a chimpanzee pick a thin stick, remove its leaves, and push it into a termite mound. When the chimpanzee pulled the stick out, it was covered with termites, which the chimpanzee then ate. This discovery changed the way scientists thought about animal intelligence.",
+    "Since then, many other tool-using animals have been found. Sea otters, which live along the coasts of the North Pacific, often float on their backs with a rock on their chest. They hit shellfish against the rock to break the hard shells and eat the soft meat inside. Some otters even keep a favorite rock in a pocket of loose skin under their arm. In addition, some dolphins have been seen holding pieces of sea sponge on their noses while they search for food on the rocky sea floor. Scientists think the sponges protect them from sharp rocks.",
+    "Birds can also be skilled tool users. Crows living on the island of New Caledonia in the Pacific Ocean make hooks from twigs and leaves and use them to pull insects out of holes in trees. In laboratory experiments, these crows have solved puzzles that required them to use several tools in the correct order. Some researchers believe that young crows learn how to make tools partly by watching older crows, in a similar way to how human children learn from adults.",
+    "These findings have led scientists to rethink what makes humans different from other animals. Many now agree that the difference is not whether a species uses tools, but how complex those tools are and how knowledge about them is passed on. Humans build on the ideas of earlier generations, creating tools that become more advanced over time. Studying tool use in animals, therefore, helps scientists understand not only other species, but also how human intelligence may have developed. In other words, the question is no longer whether animals are clever, but in what ways they are clever."
+   ],
+   "qs": [
+    {
+     "q": "What did the researcher in Africa see in the 1960s?",
+     "qtr": "1960年代にアフリカの研究者は何を見たか。",
+     "c": [
+      "An animal changing an object before using it to get food.",
+      "A chimpanzee teaching young chimpanzees to catch fish.",
+      "Termites building their homes out of sticks and leaves.",
+      "Chimpanzees fighting with one another using stones."
+     ],
+     "exp": "第1段落に、チンパンジーが細い枝を選んで葉を取り除き、シロアリの塚に差し込んでシロアリを取って食べたとある。これを「食べ物を得るために物に手を加えてから使う動物」と言い換えた選択肢が正解。魚とり、シロアリの巣作り、石を使ったけんかは書かれていない。"
+    },
+    {
+     "q": "How do sea otters use rocks?",
+     "qtr": "ラッコは石をどのように使うか。",
+     "c": [
+      "To break open the shells of animals they eat.",
+      "To dig holes in the sand for their young.",
+      "To protect their noses on the sea floor.",
+      "To keep their bodies from floating away."
+     ],
+     "exp": "第2段落に、ラッコは胸の上の石に貝を打ちつけて硬い殻を割り、中の身を食べるとある。鼻を守るのは海綿を使うイルカなので3つ目は誤り。砂に穴を掘る、流されないようにする、は書かれていない。"
+    },
+    {
+     "q": "What have New Caledonian crows been able to do in experiments?",
+     "qtr": "ニューカレドニアのカラスは実験で何ができたか。",
+     "c": [
+      "Use more than one tool in a certain order.",
+      "Teach scientists how to make useful hooks.",
+      "Make tools out of rocks and pieces of shell.",
+      "Find insects in trees without any tools."
+     ],
+     "exp": "第3段落に、実験でいくつかの道具を正しい順番で使う必要があるパズルを解いたとある。これを「決まった順番で2つ以上の道具を使う」と言い換えた選択肢が正解。科学者に教える、石や貝殻で道具を作る、道具なしで虫を見つける、はどれも本文と合わない。"
+    },
+    {
+     "q": "According to the passage, what do many scientists now believe?",
+     "qtr": "本文によると、多くの科学者は今何を信じているか。",
+     "c": [
+      "The tools humans make are more complex than those of animals.",
+      "Only a small number of animals can use very simple tools.",
+      "Animals that use tools are just as intelligent as humans.",
+      "Using tools is the only thing that makes humans special."
+     ],
+     "exp": "第4段落に、人間とほかの動物の違いは道具を使うかどうかではなく、道具がどれほど複雑か、知識がどう受け継がれるかだとある。よって1つ目が正解。多くの動物が道具を使うとわかったので2つ目は誤り。人間と同じくらい賢いとは書かれていない。道具の使用だけが人間を特別にするという考えは、まさに見直された古い考え。"
+    },
+    {
+     "q": "Which of the following statements is true?",
+     "qtr": "次のうち正しいものはどれか。",
+     "c": [
+      "Some dolphins use pieces of sponge while looking for food.",
+      "Sea otters always throw away their rocks after eating.",
+      "Young crows never learn anything from older crows.",
+      "People in the past believed many animals used tools."
+     ],
+     "exp": "第2段落に、海底で食べ物を探すときに海綿を鼻先につけるイルカがいるとあり、1つ目が正しい。お気に入りの石を持ち歩くラッコもいるので2つ目は誤り。若いカラスは年上のカラスを見て学ぶと考える研究者がいるので3つ目も誤り。昔は人間だけが道具を使うと信じられていたので4つ目は逆。"
+    }
+   ],
+   "tr": [
+    "長い間、多くの人々は人間だけが道具を使うと信じていた。道具を使うことは、人間を特別なものにしている点の1つだと考えられていた。しかし1960年代、アフリカで野生のチンパンジーを研究していたある研究者が驚くべきものを目にした。1頭のチンパンジーが細い枝を選び、その葉を取り除いて、シロアリの塚に差し込んだのだ。チンパンジーが枝を引き抜くと、枝にはシロアリがびっしりついており、チンパンジーはそれを食べた。この発見は、動物の知能についての科学者の考え方を変えた。",
+    "それ以来、道具を使うほかの多くの動物が見つかってきた。北太平洋の沿岸にすむラッコは、よく胸の上に石をのせてあお向けに浮かんでいる。ラッコは貝をその石に打ちつけて硬い殻を割り、中のやわらかい身を食べる。お気に入りの石を、わきの下のたるんだ皮膚のポケットに入れて持ち歩くラッコさえいる。さらに、岩の多い海底で食べ物を探すとき、海綿のかけらを鼻先につけているイルカも見られている。科学者は、海綿がとがった岩からイルカを守っていると考えている。",
+    "鳥も道具を上手に使うことができる。太平洋のニューカレドニア島にすむカラスは、小枝や葉からかぎ状の道具を作り、それを使って木の穴から虫を引き出す。実験室での実験で、これらのカラスは、いくつかの道具を正しい順番で使う必要があるパズルを解いた。若いカラスは、人間の子どもが大人から学ぶのと同じように、年上のカラスを見ることで道具の作り方をある程度学ぶのだと考える研究者もいる。",
+    "こうした発見によって、科学者は人間をほかの動物と違うものにしているのは何かを考え直すようになった。今では多くの科学者が、違いはその種が道具を使うかどうかではなく、道具がどれほど複雑か、そして道具についての知識がどのように受け継がれるかにあるという点で一致している。人間は前の世代の考えの上に積み重ね、時とともにより高度になる道具を作り出している。したがって、動物の道具の使用を研究することは、科学者がほかの種だけでなく、人間の知能がどのように発達してきたのかを理解する助けにもなるのだ。言い換えれば、問題はもはや動物が賢いかどうかではなく、どのように賢いのかということなのだ。"
+   ]
+  },
+  {
+   "id": "g2-r-21",
+   "type": "mc",
+   "kind": "article",
+   "title": "Printing a House",
+   "min": 12,
+   "p": [
+    "Most people think of 3D printers as machines that make small plastic objects, such as toys or phone cases. In factories, they are also used to make parts for machines and cars. However, engineers have developed much larger printers that can build the walls of a house. These machines work in a similar way to small 3D printers. Following a design stored on a computer, a large arm moves back and forth and pushes out a thick material similar to concrete. In this way, the walls are built up one layer at a time.",
+    "Supporters say this method has several advantages. First, the walls of a small house can often be completed in just a few days, while traditional building methods may take weeks. Second, because the printer uses only the amount of material that is needed, less waste is produced. In addition, the printers can create curved walls and unusual shapes that would be difficult and expensive to build by hand. Some companies hope that printed houses could help provide homes more quickly for people who have lost theirs in natural disasters.",
+    "However, there are still many challenges. The printers themselves are expensive, and moving such large machines to each building site is not easy. In most cases, the printers make only the walls, so workers are still needed to put in windows, roofs, electric wires, and water pipes. Moreover, in many places, building rules were written with traditional construction methods in mind. Before a printed house can be approved, officials may need to check carefully whether it is safe and strong enough, and this process can take a long time.",
+    "Despite these challenges, printed buildings, including homes, offices, and even small bridges, have already been built in several countries. Many experts do not think that 3D printing will completely replace traditional building methods. Rather, they expect it to become one of many tools that builders can choose from. For example, it may be useful for buildings with unusual designs or for homes that need to be built quickly. As the technology improves and costs fall, it may become common to see printers working at building sites in the future."
+   ],
+   "qs": [
+    {
+     "q": "How do large 3D printers build the walls of a house?",
+     "qtr": "大型の3Dプリンターはどのように家の壁を造るか。",
+     "c": [
+      "By adding material layer by layer following a computer design.",
+      "By cutting large blocks of stone into the correct shapes.",
+      "By joining together plastic parts made in a factory.",
+      "By pouring concrete into frames made of wood."
+     ],
+     "exp": "第1段落に、コンピューターに保存された設計に従ってアームがコンクリートに似た材料を押し出し、壁を1層ずつ積み上げるとある。石を切る、工場で作ったプラスチック部品をつなぐ、木の型にコンクリートを流し込む、はどれも書かれていない。"
+    },
+    {
+     "q": "What is one advantage of printed houses?",
+     "qtr": "印刷された家の利点の1つは何か。",
+     "c": [
+      "Less building material is thrown away.",
+      "They are easier to move to new places.",
+      "They do not need any windows or roofs.",
+      "They can be built without any workers."
+     ],
+     "exp": "第2段落に、プリンターは必要な量の材料だけを使うので廃棄物が少ないとある。それを「捨てられる建築材料が少ない」と言い換えた選択肢が正解。家を移動しやすいとは書かれていない。窓や屋根は作業員が取り付けるので3つ目と4つ目は第3段落と食い違う。"
+    },
+    {
+     "q": "Why can it take a long time before a printed house is approved?",
+     "qtr": "印刷された家が認可されるまでに長い時間がかかることがあるのはなぜか。",
+     "c": [
+      "Officials may need to check that it is safe.",
+      "The printers must be repaired after each use.",
+      "Building rules do not allow any curved walls.",
+      "Workers need to be trained for many years."
+     ],
+     "exp": "第3段落に、建築の規則は従来の工法を前提に書かれているので、役人が安全で十分な強度があるかを慎重に確認する必要があり、時間がかかるとある。プリンターの修理、曲がった壁の禁止、作業員の長い訓練は書かれていない。"
+    },
+    {
+     "q": "What do many experts think about 3D printing?",
+     "qtr": "多くの専門家は3Dプリントについてどう考えているか。",
+     "c": [
+      "It will be one of several choices for builders.",
+      "It will soon take the place of all other methods.",
+      "It is too expensive to be used ever again.",
+      "It should be used only after natural disasters."
+     ],
+     "exp": "第4段落に、専門家の多くは3Dプリントが従来の工法に完全に取って代わるとは考えず、建築業者が選べる多くの道具の1つになると見ているとある。2つ目はその逆。費用が高すぎて二度と使えない、災害後だけ使うべきだ、とは書かれていない。"
+    },
+    {
+     "q": "Which of the following statements is true?",
+     "qtr": "次のうち正しいものはどれか。",
+     "c": [
+      "The printers can make shapes that are hard to build by hand.",
+      "Printed houses have been built in only one country so far.",
+      "The printers are light and simple to carry to building sites.",
+      "It usually takes several weeks to print the walls of a small house."
+     ],
+     "exp": "第2段落に、プリンターは手作業では造るのが難しい曲がった壁や変わった形を作れるとあり、1つ目が正しい。いくつかの国で建てられているので2つ目は誤り。大きな機械を運ぶのは簡単ではないので3つ目も誤り。小さな家の壁は数日でできることが多く、数週間かかるのは従来の工法なので4つ目も誤り。"
+    }
+   ],
+   "tr": [
+    "多くの人は、3Dプリンターとは、おもちゃやスマートフォンのケースのような小さなプラスチックの物を作る機械だと考えている。工場では、機械や自動車の部品を作るのにも使われている。しかし技術者たちは、家の壁を造ることができるはるかに大きなプリンターを開発した。こうした機械は小さな3Dプリンターと似たしくみで動く。コンピューターに保存された設計に従って、大きなアームが前後に動き、コンクリートに似た濃い材料を押し出す。このようにして、壁は1層ずつ積み上げられていく。",
+    "支持する人々は、この方法にはいくつかの利点があると言う。第一に、従来の工法では何週間もかかることがあるのに対し、小さな家の壁ならわずか数日で完成することが多い。第二に、プリンターは必要な量の材料だけを使うので、廃棄物が少なくてすむ。さらに、プリンターは手作業で造ると難しく費用もかかるような、曲がった壁や変わった形を作ることができる。印刷された家が、自然災害で家を失った人々に、より早く住まいを提供する助けになればと期待する企業もある。",
+    "しかし、課題はまだ多い。プリンターそのものが高価で、それほど大きな機械をそれぞれの建築現場へ運ぶのは簡単ではない。ほとんどの場合、プリンターが造るのは壁だけなので、窓や屋根、電線、水道管を取り付けるには、やはり作業員が必要だ。さらに、多くの地域では、建築の規則は従来の工法を前提に書かれている。印刷された家が認可される前に、役人がそれが安全で十分な強さを持つかどうかを慎重に確認しなければならない場合があり、その手続きには長い時間がかかることがある。",
+    "こうした課題はあるものの、住宅や事務所、さらには小さな橋まで、印刷された建造物がすでにいくつかの国で造られている。多くの専門家は、3Dプリントが従来の工法に完全に取って代わるとは考えていない。むしろ、建築業者が選べる多くの道具の1つになると予想している。たとえば、変わったデザインの建物や、早く建てる必要のある住宅に役立つかもしれない。技術が進歩し費用が下がるにつれて、将来は建築現場でプリンターが働いている姿を見るのが当たり前になるかもしれない。"
+   ]
+  },
+  {
+   "id": "g2-r-22",
+   "type": "mc",
+   "kind": "article",
+   "title": "Insects on the Menu",
+   "min": 12,
+   "p": [
+    "In many parts of the world, people have eaten insects for thousands of years. In some countries in Asia, Africa, and Latin America, fried grasshoppers, roasted crickets, and other insects are sold at markets and enjoyed as snacks. In Japan, too, some regions have a tradition of eating insects, such as grasshoppers cooked in soy sauce and sugar. In many Western countries, however, the idea of eating insects still makes a lot of people uncomfortable. For many of them, insects are something to keep out of the kitchen, not something to cook.",
+    "Recently, interest in eating insects has been growing, even in countries where it is not traditional. One reason is the environment. As the world's population increases, more and more food will be needed. Producing enough meat for everyone could put great pressure on the planet. Raising cows and pigs requires large areas of land and large amounts of feed and water. Insects, on the other hand, can be raised in small spaces, and they need much less feed to produce the same amount of food. They also produce far smaller amounts of greenhouse gases than cattle do.",
+    "Insects are also nutritious. Many kinds contain a lot of protein, as well as vitamins and minerals. To make them easier to accept, some companies grind crickets into a fine powder and add it to foods such as bread, pasta, and snack bars. In this form, people cannot see the insects at all. Some restaurants have also added insect dishes to their menus so that customers can try them for the first time in a relaxed way.",
+    "Still, there are several problems. Many people simply do not like the thought of eating insects, and changing such feelings takes time. Many people may need to try insect foods several times before they get used to them. In addition, insect farming is still a small industry, so products made with insects are often more expensive than other foods. Food safety is another concern. Some people who are allergic to shrimp and crabs may also react to certain insects, so clear labels are needed. Supporters believe that once these problems are solved, insects could become a common part of meals around the world."
+   ],
+   "qs": [
+    {
+     "q": "What is said about eating insects in Japan?",
+     "qtr": "日本で昆虫を食べることについて何と言われているか。",
+     "c": [
+      "It is part of the food culture in some areas.",
+      "It became popular only a few years ago.",
+      "It is more common there than in the rest of Asia.",
+      "It is not allowed in most parts of the country."
+     ],
+     "exp": "第1段落に、日本でも一部の地域に、しょうゆと砂糖で煮たイナゴなど昆虫を食べる伝統があるとある。これを「一部の地域の食文化の一部だ」と言い換えた選択肢が正解。数年前に広まった、アジアのほかの地域より一般的、ほとんどの地域で禁止、はどれも書かれていない。"
+    },
+    {
+     "q": "Why are insects considered good for the environment?",
+     "qtr": "昆虫はなぜ環境によいと考えられているのか。",
+     "c": [
+      "They need less feed and space than farm animals.",
+      "They help farmers grow more vegetables and fruit.",
+      "They take greenhouse gases out of the air.",
+      "They can be caught easily in the wild."
+     ],
+     "exp": "第2段落に、牛や豚と違い、昆虫は狭い場所で育てられ、同じ量の食料を作るのに必要なえさもずっと少ないとある。野菜や果物の生産を助ける、とは書かれていない。温室効果ガスは「出す量が少ない」のであって、空気中から取り除くわけではない。野生で簡単に捕まえられるという話もない。"
+    },
+    {
+     "q": "Why do some companies turn crickets into powder?",
+     "qtr": "一部の会社はなぜコオロギを粉にするのか。",
+     "c": [
+      "So that people do not have to see the insects.",
+      "So that the food can be kept for a longer time.",
+      "So that more crickets can be sent abroad.",
+      "So that the crickets will taste much sweeter."
+     ],
+     "exp": "第3段落に、受け入れやすくするためにコオロギを細かい粉にして食品に混ぜ、こうすると昆虫がまったく見えないとある。保存期間、輸出、味を甘くすることは書かれていない。"
+    },
+    {
+     "q": "What is one reason insect products are often expensive?",
+     "qtr": "昆虫を使った製品が高いことが多い理由の1つは何か。",
+     "c": [
+      "Insect farming is not yet a large business.",
+      "Insects need special feed from other countries.",
+      "Clear labels on the packages cost a lot to make.",
+      "Governments put high taxes on insect foods."
+     ],
+     "exp": "第4段落に、昆虫の飼育はまだ小さな産業なので、昆虫を使った製品はほかの食品より高いことが多いとある。特別なえさ、表示の費用、高い税金については書かれていない。表示が必要なのはアレルギーのためで、値段の理由ではない。"
+    },
+    {
+     "q": "Which of the following statements is true?",
+     "qtr": "次のうち正しいものはどれか。",
+     "c": [
+      "Some people with a shrimp allergy may react to insects.",
+      "Insects contain very little protein compared to meat.",
+      "Most people in Western countries enjoy eating insects.",
+      "Raising insects uses more water than raising cows."
+     ],
+     "exp": "第4段落に、エビやカニにアレルギーのある人の中には、ある種の昆虫にも反応する人がいるとあり、1つ目が正しい。多くの昆虫はたんぱく質を多く含むので2つ目は誤り。欧米では昆虫を食べることに抵抗を感じる人が多いので3つ目も誤り。牛や豚の飼育のほうが多くの水を必要とするので4つ目は逆。"
+    }
+   ],
+   "tr": [
+    "世界の多くの地域で、人々は何千年も前から昆虫を食べてきた。アジア、アフリカ、中南米のいくつかの国では、揚げたバッタや焼いたコオロギなどの昆虫が市場で売られ、軽食として楽しまれている。日本でも、しょうゆと砂糖で煮たイナゴなど、昆虫を食べる伝統がある地域がある。しかし、多くの欧米の国々では、昆虫を食べるという考えは今でも多くの人を落ち着かない気持ちにさせる。そうした人の多くにとって、昆虫は料理するものではなく、台所から追い出すものなのだ。",
+    "最近、昆虫を食べる伝統のない国でも、昆虫食への関心が高まっている。理由の1つは環境だ。世界の人口が増えるにつれて、ますます多くの食料が必要になる。すべての人に十分な肉を生産すれば、地球に大きな負担がかかるおそれがある。牛や豚を育てるには、広い土地と大量のえさと水が必要だ。一方、昆虫は狭い場所で育てることができ、同じ量の食料を作るのに必要なえさもずっと少ない。また、昆虫が出す温室効果ガスは牛よりはるかに少ない。",
+    "昆虫は栄養も豊富だ。多くの種類が、ビタミンやミネラルに加えて、たんぱく質を多く含んでいる。受け入れやすくするために、コオロギを細かい粉にひいて、パンやパスタ、スナックバーなどの食品に加えている会社もある。この形なら、昆虫はまったく見えない。客が気軽に初めて試せるように、昆虫料理をメニューに加えたレストランもある。",
+    "それでも、問題がいくつかある。多くの人は単に昆虫を食べると考えるのが好きではなく、そうした気持ちを変えるには時間がかかる。昆虫食に慣れるまでに、何度か試してみる必要がある人も多いだろう。また、昆虫の飼育はまだ小さな産業なので、昆虫を使った製品はほかの食品より高いことが多い。食品の安全も心配な点の1つだ。エビやカニにアレルギーのある人の中には、ある種の昆虫にも反応する人がいるので、わかりやすい表示が必要だ。支持する人々は、こうした問題が解決されれば、昆虫は世界中の食事のありふれた一部になりうると考えている。"
+   ]
+  },
+  {
+   "id": "g2-r-23",
+   "type": "mc",
+   "kind": "article",
+   "title": "Walking Among the Trees",
+   "min": 12,
+   "p": [
+    "Many people feel relaxed when they take a walk in a forest. The fresh air, the sound of birds, and the green of the leaves seem to make their worries disappear, at least for a while. Even people who rarely go hiking often say that they feel better after a day in the woods. In Japan, spending time quietly among trees for the sake of one's health is known as shinrin-yoku, or \"forest bathing.\" The term was introduced in the 1980s, and since then, the practice has spread to many other countries.",
+    "Forest bathing does not mean hiking or exercising hard. Instead, people walk slowly, breathe deeply, and pay attention to what they can see, hear, smell, and touch. Some guides encourage participants to sit under a tree for several minutes, to feel the bark of trees with their hands, or to listen carefully to the sound of a stream. Phones are often turned off so that participants are not distracted. The goal is not to reach a certain place but to become fully aware of the natural surroundings.",
+    "Researchers have been studying whether forest bathing has real effects on health. Some studies have found that after spending time in a forest, people tend to have lower blood pressure and lower levels of stress hormones than after spending the same amount of time in a city. Participants also often report feeling calmer and less tired. However, scientists point out that many of these studies have been small, and more research is needed to understand exactly why forests have these effects.",
+    "Not everyone lives near a large forest, of course. Fortunately, experts say that people may be able to enjoy some of the same benefits in city parks or even in small gardens. Even a short visit during a lunch break may be helpful. What seems to matter most is taking time away from screens and busy schedules and paying attention to nature. In several countries, some doctors have started to suggest that their patients spend more time outdoors. For people who live busy lives in cities, a short walk among trees may be a simple way to feel better."
+   ],
+   "qs": [
+    {
+     "q": "What does the term shinrin-yoku mean?",
+     "qtr": "「森林浴」という言葉は何を意味するか。",
+     "c": [
+      "Spending time among trees to improve one's health.",
+      "Taking a bath outdoors in the mountains.",
+      "Cutting down trees to make room for houses.",
+      "Running through a forest as fast as possible."
+     ],
+     "exp": "第1段落に、日本では健康のために木々の中で静かに過ごすことを森林浴と呼ぶとある。bathing という語が使われているが、実際に野外で入浴するわけではないので2つ目は誤り。木を切る、森の中を全力で走る、は本文と合わない（第2段落で激しい運動ではないと述べている）。"
+    },
+    {
+     "q": "What do people do during forest bathing?",
+     "qtr": "森林浴の間、人々は何をするか。",
+     "c": [
+      "They use their senses to notice their surroundings.",
+      "They try to walk as far as they can in one day.",
+      "They compete to reach the top of a mountain.",
+      "They take photos of rare plants and birds."
+     ],
+     "exp": "第2段落に、ゆっくり歩き、深く呼吸し、見えるもの・聞こえるもの・におい・手触りに注意を向けるとある。それを「五感を使って周りに気づく」と言い換えた選択肢が正解。目的は特定の場所に着くことではないので2つ目と3つ目は誤り。写真を撮る話はない。"
+    },
+    {
+     "q": "What have some studies found?",
+     "qtr": "いくつかの研究で何がわかったか。",
+     "c": [
+      "Time in a forest may lower stress more than time in a city.",
+      "Walking in a forest works better than any kind of medicine.",
+      "People feel more tired after walking among trees.",
+      "Forest bathing has a strong effect on people's weight."
+     ],
+     "exp": "第3段落に、森で過ごした後は、同じ時間を都市で過ごした後より血圧やストレスホルモンの値が低い傾向があったとある。薬との比較、体重への影響は書かれていない。参加者は疲れが減ったと感じることが多いので3つ目は逆。"
+    },
+    {
+     "q": "What do scientists say about the research on forest bathing?",
+     "qtr": "科学者は森林浴の研究について何と言っているか。",
+     "c": [
+      "More studies are needed to explain the reasons for its effects.",
+      "It has already shown exactly why forests make people calm.",
+      "It has proved that forest bathing has no real effects.",
+      "It has been done only with people who live in forests."
+     ],
+     "exp": "第3段落の最後で、科学者は多くの研究が小規模で、森がなぜこうした効果を持つのかを正確に理解するにはさらに研究が必要だと指摘している。理由はまだわかっていないので2つ目は逆。効果が見られた研究もあるので3つ目も誤り。森に住む人だけを対象にしたとは書かれていない。"
+    },
+    {
+     "q": "Which of the following statements is true?",
+     "qtr": "次のうち正しいものはどれか。",
+     "c": [
+      "Some doctors encourage patients to spend more time outside.",
+      "Forest bathing can only be done in very large forests.",
+      "Guides tell people to exercise as hard as they can.",
+      "The practice of shinrin-yoku has not spread beyond Japan."
+     ],
+     "exp": "第4段落に、いくつかの国で、患者にもっと屋外で過ごすよう勧め始めた医師がいるとあり、1つ目が正しい。都市の公園や小さな庭でも同じような効果が得られるかもしれないので2つ目は誤り。激しい運動はしないので3つ目も誤り。森林浴は多くの国に広まったので4つ目も誤り。"
+    }
+   ],
+   "tr": [
+    "多くの人は、森の中を散歩するとくつろいだ気分になる。新鮮な空気や鳥の声、木の葉の緑が、少なくともしばらくの間は心配事を消してくれるように感じられる。めったに山歩きをしない人でも、森で1日過ごした後は気分がよくなるとよく言う。日本では、健康のために木々の中で静かに過ごすことを「森林浴」と呼ぶ。この言葉は1980年代に生まれ、それ以来、この習慣はほかの多くの国々にも広まった。",
+    "森林浴とは、山歩きをしたり激しく運動したりすることではない。そうではなく、ゆっくり歩き、深く呼吸し、見えるもの、聞こえるもの、におい、手で触れるものに注意を向けるのだ。参加者に、木の下に数分間座ったり、木の幹の皮を手で触ったり、小川の音に注意深く耳を傾けたりするよう勧めるガイドもいる。参加者の気が散らないよう、スマートフォンの電源を切ることも多い。目的は特定の場所にたどり着くことではなく、周りの自然を十分に感じ取ることだ。",
+    "研究者は、森林浴が健康に本当に効果があるのかどうかを調べてきた。いくつかの研究では、森で過ごした後は、同じ時間を都市で過ごした後よりも、血圧やストレスホルモンの値が低くなる傾向があることがわかった。参加者は、気持ちが落ち着き、疲れが減ったと感じるとよく報告している。しかし科学者は、こうした研究の多くは小規模なもので、森がなぜこうした効果を持つのかを正確に理解するには、さらに研究が必要だと指摘している。",
+    "もちろん、誰もが大きな森の近くに住んでいるわけではない。幸い、専門家によれば、都市の公園や小さな庭でも同じような効果の一部を得られるかもしれない。昼休みに少し立ち寄るだけでも役に立つかもしれない。いちばん大切なのは、画面や忙しい予定から離れる時間を取り、自然に注意を向けることのようだ。いくつかの国では、患者にもっと屋外で過ごすよう勧め始めた医師もいる。都市で忙しい生活を送る人々にとって、木々の間を少し歩くことは、気分をよくする簡単な方法なのかもしれない。"
+   ]
+  },
+  {
+   "id": "g2-r-24",
+   "type": "cloze",
+   "kind": "article",
+   "title": "Messages on Wings",
+   "min": 6,
+   "p": [
+    "For thousands of years, people have used pigeons to send messages. These birds have a remarkable ability to find their way home, even from places far away that they have never visited before. To make use of this ability, people would take pigeons from their home to another town. When someone there needed to send news, they tied a small note to a bird's leg and let it go. Because pigeons fly over mountains and rivers instead of following roads, they could often deliver news [[1]] a messenger on horseback.",
+    "Pigeons became especially important during times of war. When telephone lines were cut or radios did not work, soldiers sometimes had no other way to contact their commanders. [[2]], some pigeons became famous for delivering important messages while flying through dangerous conditions. Some armies kept large numbers of pigeons and trained soldiers to care for them. A few of the birds were even given medals for their bravery after the fighting ended.",
+    "Today, few people need pigeons to carry their messages. However, pigeon racing is still a popular hobby in many countries. In a race, owners take their birds to a starting point far from home, and the bird that flies home the fastest wins. Scientists are also interested in these birds because they still do not fully understand [[3]]. Some believe that pigeons use the position of the sun, while others think that the birds can sense the earth's magnetic field. It seems likely that they rely on several different methods."
+   ],
+   "qs": [
+    {
+     "c": [
+      "more quickly than",
+      "more slowly than",
+      "at the same time as",
+      "much later than"
+     ],
+     "exp": "直前に「道に沿わず山や川を越えて飛ぶので」と理由があるので、馬に乗った使者「よりも速く」届けられた、が合う。more slowly than「より遅く」は理由と逆。much later than「ずっと遅く」も同じく理由と逆。at the same time as「同時に」では、道を通らないという利点と結びつかない。"
+    },
+    {
+     "c": [
+      "In such situations",
+      "On the other hand",
+      "Even so",
+      "By contrast"
+     ],
+     "exp": "前の文の「電話線が切れたり無線が使えなかったりして、ほかに連絡手段がない」状況を受けて、「そうした状況で」ハトが活躍した、とつながる。On the other hand・By contrast「対照的に」、Even so「それでも」はいずれも前の内容と対立・譲歩の関係を表すので合わない。"
+    },
+    {
+     "c": [
+      "how pigeons find their way",
+      "why pigeons are kept as pets",
+      "what pigeons usually eat",
+      "where pigeons first came from"
+     ],
+     "exp": "直後に「太陽の位置を使う」「地球の磁場を感じ取る」と、帰り道を見つける方法の説が並ぶので「ハトがどうやって道を見つけるか」が正解。ペットとして飼われる理由、えさ、起源は後の文と関係がない。"
+    }
+   ],
+   "tr": [
+    "何千年もの間、人々はハトを使って伝言を送ってきた。この鳥には、一度も訪れたことのない遠く離れた場所からでも家への道を見つける、すばらしい能力がある。この能力を利用するために、人々はハトを家から別の町へ連れて行ったものだった。その町の誰かが知らせを送る必要があるとき、小さな手紙を鳥の脚に結びつけて放した。ハトは道に沿うのではなく山や川を越えて飛ぶので、馬に乗った使者よりも速く知らせを届けられることが多かった。",
+    "ハトは戦争のときに特に重要になった。電話線が切られたり無線が使えなかったりすると、兵士は指揮官と連絡を取る手段がほかにないこともあった。そうした状況で、危険な状況の中を飛んで重要な伝言を届けたことで有名になったハトもいた。大量のハトを飼い、その世話をする兵士を訓練した軍隊もあった。中には、戦いが終わった後、その勇敢さをたたえて勲章を与えられたハトさえいた。",
+    "今日では、伝言を運ぶのにハトを必要とする人はほとんどいない。しかし、ハトのレースは今も多くの国で人気の趣味である。レースでは、飼い主が家から遠く離れたスタート地点に鳥を連れて行き、最も速く家に飛んで帰った鳥が勝つ。科学者たちもこの鳥に関心を持っている。ハトがどうやって道を見つけるのか、まだ完全には分かっていないからだ。ハトは太陽の位置を使うと考える人もいれば、地球の磁場を感じ取ることができると考える人もいる。ハトはいくつかの異なる方法に頼っている可能性が高いようだ。"
+   ]
+  },
+  {
+   "id": "g2-r-25",
+   "type": "cloze",
+   "kind": "article",
+   "title": "Beauty in Broken Things",
+   "min": 6,
+   "p": [
+    "In Japan, there is a traditional method of repairing broken pottery called kintsugi. Instead of throwing away a cracked bowl or cup, a craftsperson joins the pieces together using urushi, a natural lacquer that is made from the sap of a tree. The process can take weeks or even months, because each layer of lacquer must dry slowly before the next one is added. Gold powder is then added to the lines where the pieces meet. This means that the repairs are [[1]]. Rather than hiding the damage, kintsugi turns the cracks into bright golden lines that run across the surface of the object.",
+    "Many people say that kintsugi reflects a particular way of thinking about damage and imperfection. According to this view, the breaks in a bowl are part of its history, and there is no need to feel ashamed of them. A bowl that has been broken and carefully repaired is seen as having its own story to tell. [[2]], some people believe that such a bowl becomes even more valuable than it was before it broke.",
+    "In recent years, kintsugi has become popular outside Japan as well. Workshops where beginners can try the technique have opened in many cities, and simpler kits that use modern glue are sold online. Some people have also started using the idea of kintsugi when they talk about their own lives. For example, counselors sometimes [[3]] to encourage people who have gone through difficult times. They explain that mistakes and painful experiences do not have to be hidden, and that they can become part of what makes a person strong."
+   ],
+   "qs": [
+    {
+     "c": [
+      "easy to see",
+      "impossible to notice",
+      "very cheap to make",
+      "finished in minutes"
+     ],
+     "exp": "割れ目に金粉を加え、直後に「損傷を隠すのではなく、ひびを明るい金色の線に変える」とあるので、修理の跡は「見てすぐ分かる」。impossible to notice「気づくことができない」は正反対。費用の安さや作業時間の短さは本文に出てこない。"
+    },
+    {
+     "c": [
+      "For this reason",
+      "However",
+      "In the past",
+      "Until then"
+     ],
+     "exp": "前の文の「割れて丁寧に直された器は語るべき物語を持つと見なされる」が理由になり、「このため」以前よりも価値が高くなると考える人もいる、とつながる。However「しかし」は前後が対立していないので不可。In the past「昔は」、Until then「それまでは」は時の流れと合わない。"
+    },
+    {
+     "c": [
+      "use this art as a symbol",
+      "warn people against this art",
+      "keep this art a secret",
+      "make this art more modern"
+     ],
+     "exp": "直後に「失敗やつらい経験は隠さなくてよく、人を強くする一部になり得る」と説明しているので、カウンセラーは金継ぎを「象徴として使う」。人々に注意をうながす、秘密にする、現代風にする、はいずれも励ましの話と結びつかない。"
+    }
+   ],
+   "tr": [
+    "日本には、金継ぎと呼ばれる、割れた陶器を直す伝統的な方法がある。ひびの入った茶わんやカップを捨てる代わりに、職人は木の樹液から作られる天然の塗料である漆を使って破片をつなぎ合わせる。漆は一層ずつゆっくり乾かしてから次の層を塗らなければならないので、この作業には数週間、ときには数か月かかることもある。それから、破片が合わさる線に金粉が加えられる。これは、修理の跡が見てすぐ分かるということだ。金継ぎは損傷を隠すのではなく、ひびを器の表面に走る明るい金色の線に変えるのである。",
+    "金継ぎは、損傷や不完全さについてのある考え方を表していると言う人は多い。この見方によれば、器の割れ目はその器の歴史の一部であり、恥ずかしく思う必要はない。割れて丁寧に直された器は、それ自身の語るべき物語を持っていると見なされる。このため、そうした器は割れる前よりもさらに価値が高くなると考える人もいる。",
+    "近年、金継ぎは日本の外でも人気が出ている。初心者がこの技法を試せる講習会が多くの都市で開かれ、現代の接着剤を使うより簡単なキットがインターネットで売られている。また、自分の人生について話すときに金継ぎの考え方を使い始めた人もいる。たとえば、カウンセラーは、つらい時期を経験した人を励ますために、この技術を象徴として使うことがある。彼らは、失敗やつらい経験は隠さなくてもよく、それらは人を強くするものの一部になり得ると説明する。"
+   ]
+  },
+  {
+   "id": "g2-r-26",
+   "type": "cloze",
+   "kind": "article",
+   "title": "Learning by Teaching",
+   "min": 6,
+   "p": [
+    "Most people think of a classroom as a place where teachers explain and students listen. However, some schools are trying a different approach in which older students help younger ones with their studies. In one common type of program, students in their final year spend an hour each week helping younger students with reading or math. Teachers have noticed that the younger students often feel [[1]] about asking an older student for help than about asking a teacher. As a result, they ask more questions and are more willing to admit when they do not understand something.",
+    "Interestingly, the older students seem to benefit just as much. In order to explain something clearly, they must first understand it well themselves. When a younger student asks an unexpected question, the tutor has to think about the topic in a new way. [[2]], many tutors say that they now understand subjects they studied years ago better than they did at the time.",
+    "Of course, such programs need careful planning. Older students are not trained teachers, and they may sometimes give wrong answers or explain things in a confusing way. For this reason, teachers usually prepare simple materials for the tutors and check on each pair regularly. Teachers also say that it is important to [[3]]. If a tutor and a younger student do not get along well, they are each given a new partner so that both of them can continue to enjoy the sessions."
+   ],
+   "qs": [
+    {
+     "c": [
+      "less nervous",
+      "more embarrassed",
+      "less hopeful",
+      "more upset"
+     ],
+     "exp": "直後に「その結果、より多く質問し、分からないことを認めやすくなる」とあるので、先生に聞くより年上の生徒に聞く方が「緊張しない」が合う。more embarrassed「より恥ずかしい」、more upset「より動揺する」は結果と逆。less hopeful「希望が持てない」も意味が通らない。"
+    },
+    {
+     "c": [
+      "Because of this",
+      "Nevertheless",
+      "Instead",
+      "Otherwise"
+     ],
+     "exp": "前の文の「説明するには自分がよく理解する必要があり、予想外の質問で新しい見方をする」が原因で、「このため」昔学んだ教科がよく分かるようになった、という因果関係。Nevertheless「それにもかかわらず」は逆接、Instead「その代わりに」、Otherwise「さもなければ」は前後がつながらない。"
+    },
+    {
+     "c": [
+      "watch how the pairs get along",
+      "keep the sessions very short",
+      "give the tutors extra homework",
+      "let tutors grade the tests"
+     ],
+     "exp": "直後に「教える側と教わる側がうまくいかなければ、それぞれ新しい相手を与える」とあるので、「組の相性に気を配ること」が大切だとわかる。時間の長さ、宿題、採点の話は後の文とつながらない。"
+    }
+   ],
+   "tr": [
+    "ほとんどの人は、教室を、先生が説明して生徒が聞く場所だと考えている。しかし、年上の生徒が年下の生徒の勉強を手伝うという、違うやり方を試している学校もある。よくある種類のプログラムでは、最終学年の生徒が毎週1時間、年下の生徒の読み方や算数を手伝う。先生たちは、年下の生徒が、先生に助けを求めるよりも年上の生徒に助けを求める方が緊張しないことが多いことに気づいた。その結果、彼らはより多くの質問をし、何かが分からないときにそれを認めようとする気持ちが強くなる。",
+    "興味深いことに、年上の生徒も同じくらい得をしているようだ。何かを分かりやすく説明するためには、まず自分がそれをよく理解していなければならない。年下の生徒が思いがけない質問をすると、教える側はその話題について新しい方法で考えなければならない。このため、教える側の多くは、何年も前に学んだ教科を当時よりもよく理解できるようになったと言う。",
+    "もちろん、こうしたプログラムには慎重な計画が必要だ。年上の生徒は訓練を受けた教師ではなく、ときには間違った答えを教えたり、分かりにくい説明をしたりすることもある。このため、先生はふつう教える側のために簡単な教材を用意し、それぞれの組を定期的に見て回る。先生たちはまた、組の相性に気を配ることが大切だと言う。教える側と年下の生徒がうまくいかない場合は、2人とも引き続き楽しく参加できるように、それぞれに新しい相手が与えられる。"
+   ]
+  },
+  {
+   "id": "g2-r-27",
+   "type": "cloze",
+   "kind": "article",
+   "title": "A Day in Someone Else's Job",
+   "min": 6,
+   "p": [
+    "Choosing a career can be difficult for young people, partly because they know little about what different jobs are really like. To help with this, some schools organize \"job shadowing\" days. On these days, students spend several hours following a worker through a normal day at his or her workplace. Unlike an internship, job shadowing does not usually involve doing any actual work. [[1]], students mainly watch, listen, and ask questions about the job. Some students shadow a worker at a hospital or a bank, while others choose a bakery, a newspaper office, or a city hall.",
+    "Students who have taken part often say that the experience changed their image of a particular job. For example, a student who dreams of becoming a veterinarian may discover that the job involves not only caring for animals but also talking with worried owners and doing a lot of paperwork. Some students find that a job they had imagined to be exciting is [[2]], while others discover an interest in a field that they had never considered before.",
+    "For companies, accepting students takes time and effort. Workers must plan their day so that the students can see the most interesting parts of the job, and they need to answer many questions. Even so, many companies are happy to take part. They say that the program [[3]]. Students who enjoyed their day may decide to study in a related field, and some of them may one day return to the company as employees."
+   ],
+   "qs": [
+    {
+     "c": [
+      "Instead",
+      "Moreover",
+      "As a result",
+      "For instance"
+     ],
+     "exp": "前の文で「実際の仕事はしない」と述べ、「その代わりに」主に見て、聞いて、質問する、と続く。Moreover「さらに」は同じ方向の情報を加えるときの語で、否定の後の言いかえには合わない。As a result「その結果」、For instance「たとえば」も関係が合わない。"
+    },
+    {
+     "c": [
+      "not quite what they expected",
+      "even better than they had hoped",
+      "open only to older workers",
+      "the same as they had imagined"
+     ],
+     "exp": "while の後で「一方、考えたこともない分野に興味を持つ生徒もいる」と対比されており、前の部分は「わくわくすると想像していた仕事が期待どおりではなかった」となる。even better「期待以上」、the same as they had imagined「想像どおり」では、イメージが変わったという段落の内容と合わない。年配の働き手だけという話はない。"
+    },
+    {
+     "c": [
+      "helps them in the long term",
+      "takes too much of their time",
+      "is unfair to their workers",
+      "should be made much shorter"
+     ],
+     "exp": "直後に「将来その分野を学んだり、いつか社員として戻ってきたりするかもしれない」と長い目で見た利点が書かれているので、「長期的に役立つ」が正解。ほかの3つは否定的な内容で、喜んで参加しているという流れと食い違う。"
+    }
+   ],
+   "tr": [
+    "若者にとって職業を選ぶのは難しいことがある。その理由の1つは、さまざまな仕事が実際にはどのようなものなのかをほとんど知らないことだ。これを手助けするため、「ジョブシャドウイング」の日を設けている学校もある。その日、生徒は数時間かけて、職場での普段の1日を過ごす働き手について回る。インターンシップとは違い、ジョブシャドウイングではふつう実際の仕事は何もしない。その代わりに、生徒は主に見て、聞いて、その仕事について質問する。病院や銀行で働く人について回る生徒もいれば、パン屋や新聞社、市役所を選ぶ生徒もいる。",
+    "参加した生徒は、この経験で特定の仕事へのイメージが変わったとよく言う。たとえば、獣医になることを夢見ている生徒は、その仕事には動物の世話だけでなく、心配している飼い主と話すことや、たくさんの事務作業も含まれると気づくかもしれない。わくわくすると想像していた仕事が期待していたものとは少し違うと分かる生徒もいれば、それまで考えたこともなかった分野に興味を持つ生徒もいる。",
+    "会社にとって、生徒を受け入れるには時間と手間がかかる。働き手は、生徒が仕事の最も興味深い部分を見られるように1日の予定を立てなければならず、多くの質問に答える必要もある。それでも、多くの会社は喜んで参加している。このプログラムは長期的に見て会社のためになると彼らは言う。1日を楽しんだ生徒は関連する分野で学ぼうと決めるかもしれないし、中にはいつか社員としてその会社に戻ってくる人もいるかもしれない。"
+   ]
+  },
+  {
+   "id": "g2-r-28",
+   "type": "cloze",
+   "kind": "article",
+   "title": "Benches for Talking",
+   "min": 6,
+   "p": [
+    "Many people today say that they often feel lonely, even when they live in busy towns and cities. Older people who live alone, for example, may go for days without having a real conversation with anyone. To deal with this problem, some communities have tried a simple idea. They have placed signs on certain park benches with messages such as \"Happy to chat.\" Sitting on one of these benches shows that a person is [[1]] talk with strangers who pass by. In some places, similar signs have also been put up on tables in cafés.",
+    "The idea is based on the fact that many people would like to talk with others but feel shy about starting a conversation. They worry that strangers might think they are strange or rude if they suddenly say hello. The signs remove this worry. [[2]] both people on the bench already know that the other person is open to chatting, so it is easier for one of them to speak first.",
+    "Of course, a sign on a bench cannot solve the problem of loneliness by itself. Some people walk past the benches without noticing the signs, and on cold or rainy days, few people sit outside at all. However, supporters point out that the benches cost very little to set up. They also say that even a short chat with a stranger can [[3]]. A friendly conversation of just a few minutes may be enough to make someone feel more connected to the people around them."
+   ],
+   "qs": [
+    {
+     "c": [
+      "happy to",
+      "afraid to",
+      "too busy to",
+      "not allowed to"
+     ],
+     "exp": "ベンチには「話せたらうれしい」という札があるので、そこに座ることは見知らぬ人と「喜んで」話すという意思表示になる。afraid to「話すのがこわい」、too busy to「忙しくて話せない」、not allowed to「話すことが許されない」はいずれも札の趣旨と逆。"
+    },
+    {
+     "c": [
+      "This is because",
+      "Even though",
+      "Unless",
+      "Until"
+     ],
+     "exp": "前の文「札がこの不安を取り除く」の理由を、「なぜなら、2人とも相手が話す気があると知っているからだ」と説明している。Even though「…にもかかわらず」は後ろの so とつながらず意味も逆。Unless「…でない限り」、Until「…まで」も文が成り立たない。"
+    },
+    {
+     "c": [
+      "brighten a person's day",
+      "make people feel lonelier",
+      "cause serious arguments",
+      "waste a lot of time"
+     ],
+     "exp": "直後に「数分の会話でも、周りの人とのつながりを感じさせるのに十分かもしれない」とよい効果が書かれているので、「人の1日を明るくする」が合う。ほかの3つは否定的な内容で、支持者の意見として後の文と食い違う。"
+    }
+   ],
+   "tr": [
+    "今日、多くの人が、にぎやかな町や都市に住んでいても、さびしさを感じることがよくあると言う。たとえば、一人暮らしの高齢者は、誰とも本当の会話をせずに何日も過ごすことがある。この問題に対処するため、簡単な考えを試した地域がある。いくつかの公園のベンチに「おしゃべり歓迎」といった言葉を書いた札を取り付けたのだ。こうしたベンチの1つに座ることは、その人が通りがかりの見知らぬ人と喜んで話すということを示す。同じような札を喫茶店のテーブルに置いている所もある。",
+    "この考えは、多くの人がほかの人と話したいと思っていても、会話を始めるのは恥ずかしいと感じているという事実に基づいている。急にあいさつをしたら、知らない人に変な人だとか失礼だとか思われるのではないかと心配するのだ。札はこの不安を取り除く。なぜなら、ベンチにいる2人とも、相手がおしゃべりをする気があるとすでに知っているので、どちらかが先に話しかけやすくなるからだ。",
+    "もちろん、ベンチの札だけでさびしさの問題を解決することはできない。札に気づかずにベンチの前を通り過ぎる人もいるし、寒い日や雨の日には外に座る人はほとんどいない。しかし、支持する人たちは、ベンチを設置する費用はとても少ないと指摘する。また、見知らぬ人との短いおしゃべりでさえ、人の1日を明るくすることができると言う。わずか数分の親しい会話でも、周りの人とのつながりをより強く感じさせるのに十分かもしれない。"
+   ]
+  },
+  {
+   "id": "g2-r-29",
+   "type": "cloze",
+   "kind": "article",
+   "title": "Keeping Village Festivals Alive",
+   "min": 6,
+   "p": [
+    "In many rural areas of Japan, the population is getting smaller and older as young people move to cities for work. This has made it hard for some villages to continue their traditional festivals. Festivals are not only a form of entertainment. They are also an important way for residents to pray for good harvests and to pass down local traditions to the next generation. However, carrying a heavy portable shrine, for example, requires many strong people, and in some villages there may [[1]] to do it.",
+    "To solve this problem, some villages have started inviting people from outside to join their festivals. University students, workers from nearby towns, and even tourists can sign up to help carry shrines or play drums. Before the festival, they usually take part in practice sessions where local people teach them the songs and movements. [[2]], the visitors learn about the history and meaning of the festival, not just how to perform in it. Some villages also provide meals and a place to stay for volunteers who come from far away.",
+    "Not everyone welcomed this change at first. Some older residents worried that people from outside might not treat the festival with enough respect. In many cases, however, these concerns have [[3]]. Volunteers often say that they were moved by the warm welcome they received, and many of them return year after year. Some have even decided to move to the village, bringing new life to the community. Today, a number of festivals that might have ended are being held again every year."
+   ],
+   "qs": [
+    {
+     "c": [
+      "no longer be enough people",
+      "still be too many people",
+      "be more people than before",
+      "soon be crowds of people"
+     ],
+     "exp": "若者が都市へ出て人口が減り高齢化しているという前の内容から、みこしを担ぐ人が「もう足りない」とわかる。still too many「まだ多すぎる」、more than before「以前より多い」、crowds「大勢」はいずれも人口減少の話と逆。"
+    },
+    {
+     "c": [
+      "In this way",
+      "On the contrary",
+      "Even so",
+      "By mistake"
+     ],
+     "exp": "地元の人が歌や動きを教える練習会を受けて、「このようにして」訪問者は祭りの歴史や意味も学ぶ、とつながる。On the contrary「それどころか」、Even so「それでも」は前の内容を打ち消したり譲歩したりする語で合わない。By mistake「誤って」も意味が通らない。"
+    },
+    {
+     "c": [
+      "gradually disappeared",
+      "grown much stronger",
+      "been ignored by everyone",
+      "led to the festival's end"
+     ],
+     "exp": "直後に「温かい歓迎に感動し、毎年戻ってくる」「村に移り住む人もいる」とよい結果が続くので、心配は「しだいに消えた」が正解。心配が強まった、無視された、祭りが終わった、はいずれも後の明るい内容と合わない。"
+    }
+   ],
+   "tr": [
+    "日本の多くの農村部では、若者が仕事を求めて都市へ移るにつれて、人口が減り、高齢化が進んでいる。このため、伝統的な祭りを続けるのが難しくなった村もある。祭りは単なる娯楽ではない。住民が豊作を祈り、地域の伝統を次の世代に伝えるための大切な方法でもある。しかし、たとえば重いみこしを担ぐには力の強い人がたくさん必要で、村によってはそれをする人がもう十分にいないこともある。",
+    "この問題を解決するため、外部の人を祭りに招き始めた村もある。大学生や近くの町で働く人、さらには観光客も、みこしを担いだり太鼓をたたいたりする手伝いに申し込むことができる。祭りの前には、ふつう練習会に参加し、地元の人から歌や動きを教わる。このようにして、訪問者は祭りでの演じ方だけでなく、祭りの歴史や意味についても学ぶ。遠くから来るボランティアのために、食事や泊まる場所を用意する村もある。",
+    "初めは誰もがこの変化を歓迎したわけではなかった。外部の人は祭りを十分に敬意を持って扱わないのではないかと心配する年配の住民もいた。しかし多くの場合、こうした心配はしだいに消えていった。ボランティアたちは、受けた温かい歓迎に感動したとよく言い、その多くが毎年戻ってくる。中にはその村に移り住むことを決め、地域に新しい活気をもたらしている人さえいる。今では、途絶えていたかもしれない祭りのいくつかが、再び毎年開かれている。"
+   ]
+  },
+  {
+   "id": "g2-r-30",
+   "type": "cloze",
+   "kind": "article",
+   "title": "Soccer at a Walking Pace",
+   "min": 6,
+   "p": [
+    "Walking football is a version of soccer that was designed for people who can no longer play the regular game. It is especially popular among people over the age of fifty. Matches are usually played on a smaller field than in regular soccer, and teams often have only five or six players each. The rules are similar to those of ordinary soccer, but there is one big difference: players are [[1]]. If a referee sees a player running, the other team is given a free kick. In many versions of the game, the ball must also stay below head height.",
+    "Because players walk, the game puts less stress on the knees and other joints than regular soccer does. There is also less physical contact between players, so injuries are less common. Because the pace is slower, players also have more time to think about where to pass the ball. [[2]], walking football is still good exercise. Players keep moving around the field for the whole game, and many of them say that they feel tired but satisfied afterward.",
+    "Many players say that the social side of walking football is just as important as the exercise. Some of them played soccer when they were young but had to stop because of injuries or busy work schedules. Walking football gives them a chance to [[3]]. After matches, teammates often have tea or lunch together, and some clubs organize trips to play against teams from other towns. For many players, the team has become an important group of friends."
+   ],
+   "qs": [
+    {
+     "c": [
+      "not allowed to run",
+      "required to run fast",
+      "free to use their hands",
+      "told to play alone"
+     ],
+     "exp": "直後に「走っているのを審判が見たら相手チームにフリーキックが与えられる」とあるので、「走ることが許されない」が正解。速く走ることが求められる、は逆。手を使う、1人でプレーする、は後の文と関係がない。"
+    },
+    {
+     "c": [
+      "Even so",
+      "As a result",
+      "For example",
+      "In other words"
+     ],
+     "exp": "前の段落で「体への負担が少なく、けがも少ない」と述べた後、「それでも」よい運動になる、と譲歩でつないでいる。後ろの still もその手がかり。As a result「その結果」は、負担が少ないことの結果としてよい運動になる、とはならないので不可。For example、In other words も関係が合わない。"
+    },
+    {
+     "c": [
+      "enjoy the sport again",
+      "become professional players",
+      "stop exercising completely",
+      "avoid meeting other people"
+     ],
+     "exp": "若いころサッカーをしていたが、けがや仕事でやめた人たちにとって、ウォーキングフットボールは「再びその競技を楽しむ」機会になる。プロになる、運動を完全にやめる、人と会うのを避ける、はいずれも段落の内容（仲間との交流）と合わない。"
+    }
+   ],
+   "tr": [
+    "ウォーキングフットボールは、普通の試合をもうできなくなった人のために考え出されたサッカーの一種である。特に50歳以上の人に人気がある。試合はふつう普通のサッカーより狭いフィールドで行われ、1チームが5〜6人だけということも多い。ルールは普通のサッカーと似ているが、1つ大きな違いがある。選手は走ることが許されていないのだ。選手が走っているのを審判が見ると、相手チームにフリーキックが与えられる。多くの形式では、ボールが頭の高さより下にとどまっていなければならないことにもなっている。",
+    "選手は歩くので、このスポーツは普通のサッカーよりもひざやほかの関節にかかる負担が少ない。また、選手どうしの体の接触も少ないので、けがも起こりにくい。ペースがゆっくりなので、どこへパスを出すかを考える時間も多くある。それでも、ウォーキングフットボールは十分な運動になる。選手は試合の間ずっとフィールドを動き回り、多くの人が終わった後は疲れたけれど満足していると言う。",
+    "多くの選手は、ウォーキングフットボールの交流の面は運動と同じくらい大切だと言う。若いころにサッカーをしていたが、けがや忙しい仕事のせいでやめなければならなかった人もいる。ウォーキングフットボールは、彼らにその競技を再び楽しむ機会を与えてくれる。試合の後、チームメートはお茶や昼食を一緒にとることが多く、ほかの町のチームと試合をするための遠征を企画するクラブもある。多くの選手にとって、チームは大切な友人の集まりになっている。"
+   ]
+  },
+  {
+   "id": "g2-r-31",
+   "type": "cloze",
+   "kind": "article",
+   "title": "The Return of Night Trains",
+   "min": 6,
+   "p": [
+    "Before cheap flights became common, many people in Europe traveled long distances by night train. Passengers could get on in the evening, sleep in a bed on the train, and wake up in another country the next morning. However, as air travel became faster and cheaper, many of these services [[1]]. Rail companies found that fewer and fewer people were willing to spend a whole night on a train when they could fly to the same city in an hour or two.",
+    "In recent years, however, night trains have started to return. One reason is that some travelers are worried about the effect of flying on the environment, because trains generally produce less carbon dioxide per passenger than planes do. Night trains also save time in a different way. [[2]] spending a whole day traveling, passengers can use the night for the journey and have the next day free for sightseeing or work. Many passengers also say that they enjoy the journey itself, watching the scenery in the evening and having breakfast on the train.",
+    "Still, night trains face some challenges. Running them is expensive, because each sleeping car carries far fewer passengers than an ordinary train car. Tickets for a private room can therefore cost [[3]] a plane ticket for the same route. In addition, building new sleeping cars takes a lot of time and money. Some travelers also find it hard to sleep on a moving train. Even so, rail companies hope that by offering comfortable rooms and convenient routes, they can attract more passengers in the future."
+   ],
+   "qs": [
+    {
+     "c": [
+      "were canceled",
+      "became crowded",
+      "were improved",
+      "grew longer"
+     ],
+     "exp": "空の旅が速く安くなり、直後に「夜通し列車に乗ろうとする人がどんどん減った」とあるので、多くの便は「廃止された」が合う。混雑した、改良された、長くなった、は利用者が減ったという内容と結びつかない。"
+    },
+    {
+     "c": [
+      "Instead of",
+      "In addition to",
+      "Because of",
+      "As well as"
+     ],
+     "exp": "「丸1日を移動に使う代わりに、夜を移動にあてて翌日を自由に使える」という対比。In addition to・As well as「…に加えて」では1日を移動に使ったうえで夜も使うことになり、時間の節約にならない。Because of「…のために」も意味が通らない。"
+    },
+    {
+     "c": [
+      "more than",
+      "much less than",
+      "nothing compared with",
+      "about half of"
+     ],
+     "exp": "前の文で「運行に費用がかかる」と述べ、therefore「それゆえ」と続くので、個室の切符は飛行機の切符「より高い」ことがある、が正解。much less than、about half of は安いことになり逆。nothing compared with「…と比べれば何でもない」も合わない。"
+    }
+   ],
+   "tr": [
+    "安い航空便が当たり前になる前、ヨーロッパの多くの人は夜行列車で長距離を移動していた。乗客は夕方に乗り込み、列車のベッドで眠り、翌朝には別の国で目を覚ますことができた。しかし、空の旅が速く安くなるにつれて、こうした便の多くが廃止された。鉄道会社は、同じ都市へ1〜2時間で飛べるのに、列車で一晩を過ごそうとする人がどんどん少なくなっていることに気づいたのだ。",
+    "しかし近年、夜行列車が戻ってき始めている。その理由の1つは、飛行機に乗ることが環境に与える影響を心配する旅行者がいることだ。列車はふつう、飛行機よりも乗客1人あたりの二酸化炭素の排出量が少ないからである。夜行列車は別の意味でも時間の節約になる。丸1日を移動に使う代わりに、乗客は夜を移動にあて、翌日を観光や仕事のために自由に使うことができる。また、夕方の景色をながめたり列車で朝食をとったりと、移動そのものを楽しんでいると言う乗客も多い。",
+    "それでも、夜行列車にはいくつかの課題がある。寝台車1両に乗れる乗客は普通の車両よりずっと少ないので、運行には費用がかかる。そのため、個室の切符は同じ区間の飛行機の切符よりも高いことがある。新しい寝台車を造るのにも多くの時間とお金がかかる。また、走っている列車の中では眠りにくいと感じる旅行者もいる。それでも鉄道会社は、快適な部屋と便利な路線を提供することで、将来もっと多くの乗客を呼び込めると期待している。"
+   ]
+  },
+  {
+   "id": "g2-r-32",
+   "type": "mc",
+   "kind": "email",
+   "title": "Your first day at Brightwater Hotel",
+   "min": 7,
+   "mail": {
+    "from": "Karen Mills <k.mills@brightwater-hotel.example.com>",
+    "to": "Thomas Reed <t.reed@example.com>",
+    "date": "March 28",
+    "subject": "Your first day at Brightwater Hotel"
+   },
+   "p": [
+    "Dear Thomas,\nWelcome to Brightwater Hotel! We are very happy that you will be joining our front desk team. As we discussed at your interview, your first day will be Monday, April 3. Please come to the staff entrance at the back of the building at 8:30 a.m. rather than to the main entrance, which is for guests only. A security guard will give you a temporary pass, and I will meet you there and show you to the staff room.",
+    "On your first morning, you will attend a training session with two other new staff members. You will learn how to use our booking system and how to check guests in and out. In the afternoon, you will work alongside Lisa Grant, one of our most experienced receptionists, and watch how she deals with guests. Your uniform is ready, but we need to check that it fits, so please try it on when you arrive. Please also wear black shoes, as these are not provided.",
+    "In addition, could you fill in the form attached to this email and bring it with you on Monday? Finally, I remember that you said at your interview that you can speak some Spanish. We often have guests from Spanish-speaking countries, so we may ask you to help with them once you have settled in. If you have any questions before Monday, please feel free to contact me.\nBest wishes,\nKaren Mills\nHuman Resources Manager"
+   ],
+   "qs": [
+    {
+     "q": "What is Thomas asked to do on his first day?",
+     "qtr": "トーマスは初日に何をするよう求められているか。",
+     "c": [
+      "Use a different entrance from the one guests use.",
+      "Meet a security guard at the main entrance.",
+      "Go directly to the front desk at 8:30 a.m.",
+      "Bring his own uniform to the staff room."
+     ],
+     "exp": "第1段落に「宿泊客専用の正面入口ではなく、建物裏の従業員用入口に来てほしい」とある。これを「客が使うのとは別の入口を使う」と言い換えた選択肢が正解。正面入口は客専用なので2つ目は誤り。行き先は従業員用入口で、フロントではない。制服はホテルが用意している。"
+    },
+    {
+     "q": "What will Thomas do in the afternoon?",
+     "qtr": "トーマスは午後に何をするか。",
+     "c": [
+      "Watch an experienced coworker deal with guests.",
+      "Learn how to use the hotel's booking system.",
+      "Check guests in and out without any help.",
+      "Try on several uniforms to find the right size."
+     ],
+     "exp": "第2段落に、午後は経験豊富な受付係のリサ・グラントと一緒に働き、客への対応を見るとある。予約システムの使い方を学ぶのは午前の研修なので2つ目は誤り。一人で手続きをするとは書かれていない。制服は到着時に試着するので4つ目も誤り。"
+    },
+    {
+     "q": "Why does Karen mention Spanish?",
+     "qtr": "カレンはなぜスペイン語のことに触れているか。",
+     "c": [
+      "Thomas may later be asked to help some guests.",
+      "Thomas must take Spanish lessons at the hotel.",
+      "Lisa Grant will teach Thomas some Spanish.",
+      "Most of the hotel's guests come from Spain."
+     ],
+     "exp": "第3段落で、スペイン語圏からの客がよく来るので、仕事に慣れたらその客の対応を手伝ってもらうかもしれないと書いている。スペイン語の授業やリサが教える話はない。「スペイン語圏からの客がよく来る」とあるだけで、客の大半がスペインから来るとは書かれていない。"
+    }
+   ],
+   "tr": [
+    "トーマスさん\nブライトウォーター・ホテルへようこそ。あなたがフロント係のチームに加わってくださることを、とてもうれしく思います。面接でお話ししたとおり、初出勤は4月3日の月曜日です。宿泊客専用の正面入口ではなく、建物の裏にある従業員用入口に午前8時30分に来てください。警備員が仮の通行証を渡しますので、私がそこでお迎えし、従業員室にご案内します。",
+    "初日の午前中は、ほかに2人の新しい従業員と一緒に研修を受けていただきます。当ホテルの予約システムの使い方と、お客様のチェックイン・チェックアウトの手続きの仕方を学びます。午後は、最も経験豊富な受付係の一人であるリサ・グラントと一緒に働き、彼女がお客様にどう対応するかを見ていただきます。制服は用意できていますが、サイズが合うか確かめる必要があるので、着いたら試着してください。また、靴は支給しないので、黒い靴をはいてきてください。",
+    "それから、このメールに添付した用紙に記入し、月曜日に持ってきていただけますか。最後に、面接のとき、スペイン語が少し話せるとおっしゃっていたのを覚えています。当ホテルにはスペイン語圏の国からのお客様がよくいらっしゃるので、仕事に慣れたら、その方々の対応を手伝っていただくようお願いするかもしれません。月曜日までに何か質問があれば、遠慮なくご連絡ください。\nよろしくお願いします。\nカレン・ミルズ\n人事部長"
+   ]
+  },
+  {
+   "id": "g2-r-33",
+   "type": "mc",
+   "kind": "email",
+   "title": "Spring recital and lesson changes",
+   "min": 7,
+   "mail": {
+    "from": "Helen Carter <h.carter@example.com>",
+    "to": "Susan Park <s.park@example.com>",
+    "date": "January 15",
+    "subject": "Spring recital and lesson changes"
+   },
+   "p": [
+    "Dear Ms. Park,\nI am writing to let you know about this year's spring piano recital. It will be held on Sunday, March 19, at Oakwood Community Hall. Last year, the recital took place in my studio, but this time we will use the hall, which has a large stage and seats for about 150 people. I hope this will give the students a chance to experience performing in a real concert setting. Each student will play one piece, and family members and friends are welcome to come.",
+    "I think Emily is ready to play a more challenging piece this year. I have two possible pieces in mind, and I would like her to listen to recordings of both before she decides. I will give her the recordings at her next lesson. Because she will need extra time to prepare, I would like to add a 30-minute lesson each week from February until the recital. There will be no extra charge for these lessons, as they are part of the recital preparation.",
+    "Unfortunately, I also need to change the day of Emily's regular lessons. Starting next month, I will be teaching at a music school on Thursday afternoons, so I will no longer be able to see her on that day. Would Tuesday or Wednesday at the same time be possible for her? Please let me know by the end of this week so that I can arrange my schedule.\nBest regards,\nHelen Carter"
+   ],
+   "qs": [
+    {
+     "q": "What is different about this year's recital?",
+     "qtr": "今年の発表会は何が違うか。",
+     "c": [
+      "It will take place in a larger space.",
+      "Each student will perform two pieces.",
+      "Only family members will be able to attend.",
+      "It will be held on a weekday afternoon."
+     ],
+     "exp": "第1段落に、昨年は先生の教室で開いたが、今年は大きな舞台と約150席のあるホールを使うとある。これを「より広い場所で行われる」と言い換えた選択肢が正解。演奏は1人1曲で、友人も来てよい。日程は日曜日なので平日ではない。"
+    },
+    {
+     "q": "What does Helen plan to do for Emily?",
+     "qtr": "ヘレンはエミリーのために何をするつもりか。",
+     "c": [
+      "Give her additional lessons at no extra cost.",
+      "Choose a piece for her without asking her.",
+      "Record her playing so that she can listen to it.",
+      "Let her practice on the stage of the hall."
+     ],
+     "exp": "第2段落に、2月から発表会まで毎週30分のレッスンを追加し、追加料金はかからないとある。曲は2曲の録音を聞いてからエミリーが決めるので2つ目は誤り。録音はエミリーの演奏ではなく候補曲のもの。ホールで練習させる話はない。"
+    },
+    {
+     "q": "What does Helen ask Ms. Park to tell her?",
+     "qtr": "ヘレンはパークさんに何を知らせるよう頼んでいるか。",
+     "c": [
+      "Whether Emily can come on a different day.",
+      "Whether Emily would like to stop her lessons.",
+      "Whether Emily can perform at the music school.",
+      "Whether Emily can arrive earlier on Thursdays."
+     ],
+     "exp": "第3段落で、木曜日の午後は音楽学校で教えるため、火曜日か水曜日の同じ時間は可能かと尋ねている。つまり「別の曜日に来られるか」。レッスンをやめる話や音楽学校での演奏の話はない。木曜日はもうレッスンができないので4つ目も誤り。"
+    }
+   ],
+   "tr": [
+    "パーク様\n今年の春のピアノ発表会についてお知らせします。発表会は3月19日の日曜日、オークウッド公民館で開かれます。昨年は私の教室で行いましたが、今回は大きな舞台と約150の座席があるホールを使います。生徒たちが本物の演奏会の場で演奏する経験ができればと思っています。生徒はそれぞれ1曲を演奏し、ご家族やご友人も歓迎します。",
+    "エミリーさんは今年、もっと難しい曲を弾く準備ができていると思います。候補を2曲考えていますので、決める前に両方の録音を聞いてもらいたいと思います。録音は次のレッスンのときに渡します。準備に余分な時間が必要になるので、2月から発表会まで毎週30分のレッスンを追加したいと考えています。これらのレッスンは発表会の準備の一部ですので、追加料金はかかりません。",
+    "あいにく、エミリーさんの通常のレッスンの曜日も変更しなければなりません。来月から木曜日の午後に音楽学校で教えることになり、その曜日には彼女のレッスンができなくなります。火曜日か水曜日の同じ時間は可能でしょうか。私の予定を調整できるよう、今週末までにお知らせください。\nよろしくお願いいたします。\nヘレン・カーター"
+   ]
+  },
+  {
+   "id": "g2-r-34",
+   "type": "mc",
+   "kind": "email",
+   "title": "Story time volunteer",
+   "min": 7,
+   "mail": {
+    "from": "Mark Ellis <m.ellis@maple-library.example.com>",
+    "to": "Nina Lopez <nina.lopez@example.com>",
+    "date": "September 6",
+    "subject": "Story time volunteer"
+   },
+   "p": [
+    "Dear Nina,\nThank you for applying to be a volunteer at Maple Public Library. I enjoyed reading your application, and I am pleased to tell you that we would like you to join our Saturday story time program. Every Saturday morning, volunteers read picture books aloud to children between the ages of three and six. Usually, about 20 children come with their parents, so the event is quite lively.",
+    "Before you start, all new volunteers must attend a training session. The next one will be held on Wednesday, September 13, from 6 p.m. to 8 p.m. in Meeting Room B on the second floor. During the session, our children's librarian will show you how to choose suitable books and how to read aloud in a way that keeps young children interested. If you cannot come on that day, another session will be held at the end of the month.",
+    "After the training, you will watch one story time session before you read to the children yourself. In your application, you mentioned that you can play the guitar. Many children love singing, so if you are interested, you could bring your guitar and lead a song at the end of the session. Of course, this is completely up to you. Please reply to this email to let me know which training session you can attend.\nSincerely,\nMark Ellis\nVolunteer Coordinator"
+   ],
+   "qs": [
+    {
+     "q": "What will Nina do as a volunteer?",
+     "qtr": "ニーナはボランティアとして何をするか。",
+     "c": [
+      "Read stories to young children on weekends.",
+      "Teach children how to read on weekday evenings.",
+      "Help parents choose books for their children.",
+      "Put books back on the shelves in the library."
+     ],
+     "exp": "第1段落に、毎週土曜日の朝、3〜6歳の子どもに絵本を読み聞かせるとある。土曜日を「週末」と言い換えた選択肢が正解。読み方を教える、親の本選びを手伝う、本を棚に戻す、はいずれも書かれていない。"
+    },
+    {
+     "q": "What does Mark say about the training session?",
+     "qtr": "マークは研修について何と言っているか。",
+     "c": [
+      "Nina can attend a later one if necessary.",
+      "It will take place on a Saturday morning.",
+      "It will be led by the volunteer coordinator.",
+      "Nina must bring several picture books to it."
+     ],
+     "exp": "第2段落の最後に、その日に来られなければ月末にも研修があるとある。研修は水曜日の夕方なので2つ目は誤り。研修を行うのは児童担当の司書で、マークではない。絵本を持ってくるようには言われていない。"
+    },
+    {
+     "q": "What does Mark suggest Nina could do?",
+     "qtr": "マークはニーナが何をしてもよいと提案しているか。",
+     "c": [
+      "Use one of her skills during story time.",
+      "Give guitar lessons to some of the parents.",
+      "Watch several sessions before her training.",
+      "Write a short report after each session."
+     ],
+     "exp": "第3段落で、ギターが弾けるなら、会の最後にギターを持ってきて歌のリードをしてもよいと提案している。これを「自分の特技の1つを読み聞かせの会で生かす」と言い換えた選択肢が正解。親へのギター指導や報告書の話はない。見学は研修の後に1回なので3つ目も誤り。"
+    }
+   ],
+   "tr": [
+    "ニーナさん\nメープル公立図書館のボランティアにご応募いただき、ありがとうございます。応募書類を楽しく読ませていただきました。土曜日の読み聞かせプログラムに加わっていただきたいとお伝えできることをうれしく思います。毎週土曜日の朝、ボランティアが3歳から6歳の子どもたちに絵本を読み聞かせます。ふだん約20人の子どもが親と一緒に来るので、会はとてもにぎやかです。",
+    "始める前に、新しいボランティアは全員、研修に参加しなければなりません。次の研修は9月13日の水曜日、午後6時から8時まで、2階の会議室Bで行われます。研修では、児童担当の司書が、ふさわしい本の選び方と、小さな子どもが興味を持ち続けるような読み聞かせの仕方を教えます。その日に来られない場合は、月末にもう一度研修があります。",
+    "研修の後、ご自身で子どもたちに読み聞かせをする前に、読み聞かせの会を1回見学していただきます。応募書類の中で、ギターが弾けると書かれていましたね。歌が大好きな子どもが多いので、もし興味があれば、ギターを持ってきて、会の最後に歌のリードをしていただいてもかまいません。もちろん、これは完全にあなたしだいです。どちらの研修に参加できるか、このメールに返信してお知らせください。\nよろしくお願いいたします。\nマーク・エリス\nボランティア・コーディネーター"
+   ]
+  },
+  {
+   "id": "g2-r-35",
+   "type": "mc",
+   "kind": "email",
+   "title": "Questions about my stay",
+   "min": 7,
+   "mail": {
+    "from": "Olivia Brown <olivia.b@example.com>",
+    "to": "Hillside Guesthouse <info@hillside-guesthouse.example.com>",
+    "date": "July 10",
+    "subject": "Questions about my stay"
+   },
+   "p": [
+    "Hello,\nMy name is Olivia Brown, and I have booked a room at your guesthouse for three nights from August 2. I am really looking forward to my stay. However, I have just found out that my train will arrive at the nearest station at around 10 p.m., which is later than I expected. According to your website, check-in is from 3 p.m. to 9 p.m. Would it be possible for me to check in at around 10:30 p.m.? If not, I may have to change my plans.",
+    "I also have a question about getting around. I would like to visit some of the small villages in the mountains near your guesthouse, but I will not have a car. I read on a travel blog that you rent bicycles to guests. Is this still true? If so, I would like to reserve one for August 3 and 4. I would also appreciate any advice about cycling routes that are not too steep, as I am not a very experienced cyclist.",
+    "Finally, I noticed that breakfast is included in the price of the room. I should let you know that I am allergic to eggs. I do not want to cause any trouble, so if it is difficult to prepare a different meal for me, I can buy something at a convenience store instead. Thank you very much for your help, and I look forward to hearing from you.\nBest wishes,\nOlivia Brown"
+   ],
+   "qs": [
+    {
+     "q": "What problem does Olivia have?",
+     "qtr": "オリビアはどんな問題を抱えているか。",
+     "c": [
+      "She will arrive later than the usual check-in hours.",
+      "Her train ticket was booked for the wrong day.",
+      "The guesthouse is too far from the nearest station.",
+      "Her room has been reserved for only one night."
+     ],
+     "exp": "第1段落に、列車が午後10時ごろ着き、チェックイン時間（午後3時〜9時）より遅くなるとある。これを「通常のチェックイン時間より遅く着く」と言い換えた選択肢が正解。切符の日付の誤りや宿と駅の距離の話はない。予約は3泊なので4つ目も誤り。"
+    },
+    {
+     "q": "What does Olivia want to know about bicycles?",
+     "qtr": "オリビアは自転車について何を知りたいか。",
+     "c": [
+      "Whether the guesthouse still lends them to guests.",
+      "How much it would cost to buy one in the area.",
+      "Whether she can take her own one on the train.",
+      "Which of the mountain villages have bike shops."
+     ],
+     "exp": "第2段落で、旅行ブログで宿が客に自転車を貸していると読んだが、今もそうかと尋ねている。rent を lend と言い換えた選択肢が正解。購入費用、自分の自転車の持ち込み、村の自転車店については尋ねていない。"
+    },
+    {
+     "q": "What does Olivia say about breakfast?",
+     "qtr": "オリビアは朝食について何と言っているか。",
+     "c": [
+      "She can get her own food if it is necessary.",
+      "She would like to have it earlier than usual.",
+      "She does not want to pay extra money for it.",
+      "She will bring some eggs from a local store."
+     ],
+     "exp": "第3段落で、卵アレルギーがあり、別の食事を用意するのが難しければ代わりにコンビニで何か買えると書いている。これを「必要なら自分で食べ物を用意できる」と言い換えた選択肢が正解。時間を早める、追加料金の話はない。卵アレルギーなので卵を持ってくるのは逆。"
+    }
+   ],
+   "tr": [
+    "こんにちは。\nオリビア・ブラウンと申します。8月2日から3泊でそちらのゲストハウスの部屋を予約しています。滞在をとても楽しみにしています。ところが、私の乗る列車が最寄り駅に着くのが午後10時ごろで、思っていたより遅いことがたった今分かりました。ウェブサイトによると、チェックインは午後3時から9時までとのことです。午後10時30分ごろにチェックインすることはできるでしょうか。できない場合は、予定を変えなければならないかもしれません。",
+    "移動手段についてもお聞きしたいことがあります。ゲストハウスの近くにある山あいの小さな村をいくつか訪ねたいのですが、車がありません。旅行ブログで、そちらでは宿泊客に自転車を貸し出していると読みました。今もそうでしょうか。もしそうなら、8月3日と4日に1台予約したいと思います。私は自転車にあまり慣れていないので、それほど急でないサイクリングコースについて助言をいただけるとありがたいです。",
+    "最後に、朝食が部屋の料金に含まれていることに気づきました。私は卵アレルギーがあることをお伝えしておきます。ご迷惑をおかけしたくないので、私のために別の食事を用意するのが難しい場合は、代わりにコンビニで何か買うこともできます。どうぞよろしくお願いします。お返事をお待ちしています。\nよろしくお願いします。\nオリビア・ブラウン"
+   ]
+  },
+  {
+   "id": "g2-r-36",
+   "type": "mc",
+   "kind": "article",
+   "title": "When Every Town Had Its Own Time",
+   "min": 12,
+   "p": [
+    "Today, we take it for granted that clocks in the same region show the same time. Until the nineteenth century, however, this was not the case. Most towns set their clocks by the sun, so noon was the moment when the sun was highest in the sky. Because the sun appears to move from east to west, noon arrived a few minutes earlier in towns to the east than in towns to the west. For most people, these small differences did not matter, since they rarely traveled far from home and could not travel very fast.",
+    "The arrival of the railway changed this situation. Trains could carry passengers between distant cities in a few hours, and railway companies needed to publish timetables. When every station used its own local time, these timetables became very confusing. A train might seem to arrive at a city at a time that made no sense to travelers. Passengers sometimes missed their trains, and there were worries that confusion about times could even lead to accidents if two trains were using the same track.",
+    "To solve this problem, railway companies in Britain began to use a single standard time across their networks in the 1840s. At first, many towns continued to use their local time for everyday life, and some public clocks were built with two minute hands, one showing local time and the other showing railway time. Gradually, however, more and more towns gave up their own time. Eventually, a single time was made official for the whole country by law.",
+    "Other countries faced similar problems as their railway networks grew. In large countries, however, using one time everywhere was not practical, because the difference between the times of sunrise in the east and the west was too great. This led to the idea of dividing the world into time zones, a system that most countries now use. Today, smartphones and computers set their clocks automatically, so few people ever think about this history. Yet the way we organize time in our daily lives was shaped to a large degree by the needs of the railways."
+   ],
+   "qs": [
+    {
+     "q": "Why did clocks in different towns show different times in the past?",
+     "qtr": "昔、町によって時計が違う時刻を示していたのはなぜか。",
+     "c": [
+      "Each town set the time by the position of the sun.",
+      "Clocks were too expensive for most towns to buy.",
+      "People in the east preferred to wake up earlier.",
+      "Each railway company used a different system."
+     ],
+     "exp": "第1段落に、ほとんどの町は太陽に合わせて時計を設定し、太陽がいちばん高い時を正午としたので、東の町ほど正午が早く来たとある。時計の値段や東の人の好みは書かれていない。鉄道会社の話は第2段落以降で、町ごとの時刻差の原因ではない。"
+    },
+    {
+     "q": "What problem did the railways face?",
+     "qtr": "鉄道はどんな問題に直面したか。",
+     "c": [
+      "Their timetables were hard for passengers to understand.",
+      "Their trains were much slower than passengers expected.",
+      "Few of their stations had clocks that passengers could see.",
+      "Passengers did not want to travel on trains at night."
+     ],
+     "exp": "第2段落に、駅ごとに地元の時刻を使うと時刻表がとても分かりにくくなり、乗り遅れる乗客もいたとある。列車は遠くの都市まで数時間で行けたので2つ目は誤り。駅の時計の数や夜の移動の話はない。"
+    },
+    {
+     "q": "Why were some public clocks built with two minute hands?",
+     "qtr": "一部の公共の時計に長針が2本付けられたのはなぜか。",
+     "c": [
+      "To show local time and railway time together.",
+      "To make them easier to read from a distance.",
+      "To show the time in two different countries.",
+      "To help railway workers repair them quickly."
+     ],
+     "exp": "第3段落に、1本は地元の時刻、もう1本は鉄道の時刻を示したとある。遠くから読みやすくする、2つの国の時刻を示す、修理しやすくする、はどれも書かれていない。"
+    },
+    {
+     "q": "What does the passage say about large countries?",
+     "qtr": "本文は大きな国について何と言っているか。",
+     "c": [
+      "Using one time across the whole country was not realistic.",
+      "They built their railway networks earlier than Britain did.",
+      "They decided to keep using local time in every town.",
+      "They did not need timetables for their railways at all."
+     ],
+     "exp": "第4段落に、大きな国では東と西の日の出の時刻の差が大きすぎるので、全土で1つの時刻を使うのは現実的でなかったとある。それが時間帯の考えにつながったのであり、町ごとの時刻を続けたわけではない。鉄道網の建設時期や時刻表が不要だったという話はない。"
+    },
+    {
+     "q": "Which of the following statements is true?",
+     "qtr": "次のうち正しいものはどれか。",
+     "c": [
+      "For a time, some towns used both local time and railway time.",
+      "Standard time was made official in Britain before the railways came.",
+      "In the past, most people often traveled long distances from home.",
+      "Smartphones today show each town's local time based on the sun."
+     ],
+     "exp": "第3段落に、初めは多くの町が日常生活で地元の時刻を使い続け、2本の長針で地元と鉄道の時刻を示す時計もあったとあり、1つ目が正しい。法律で統一されたのは鉄道が時刻をそろえた後なので2つ目は逆。昔の人はめったに遠くへ行かなかったので3つ目も誤り。スマートフォンが太陽に基づく地元の時刻を示すという話はない。"
+    }
+   ],
+   "tr": [
+    "今日、私たちは同じ地域の時計が同じ時刻を示すのを当たり前だと思っている。しかし19世紀までは、そうではなかった。ほとんどの町は太陽に合わせて時計を設定していたので、正午とは太陽が空で最も高くなる瞬間だった。太陽は東から西へ動いて見えるので、東にある町では西にある町より数分早く正午が来た。ほとんどの人にとって、こうした小さな差は問題ではなかった。人々は家から遠く離れることはめったになく、速く移動することもできなかったからだ。",
+    "鉄道の登場がこの状況を変えた。列車は遠く離れた都市の間を数時間で乗客を運ぶことができ、鉄道会社は時刻表を発表する必要があった。どの駅もそれぞれ地元の時刻を使っていると、時刻表はとても分かりにくくなった。列車が、旅行者にとってわけの分からない時刻に都市に着くように見えることもあった。乗客が列車に乗り遅れることもあり、時刻の混乱によって、2本の列車が同じ線路を使っている場合には事故さえ起こりかねないという心配もあった。",
+    "この問題を解決するため、イギリスの鉄道会社は1840年代に、路線網全体で1つの標準時を使い始めた。初めのうちは、多くの町が日常生活では地元の時刻を使い続け、2本の長針を持ち、1本が地元の時刻を、もう1本が鉄道の時刻を示す公共の時計も作られた。しかし、しだいに自分たちの時刻をやめる町が増えていった。最終的には、法律によって国全体で1つの時刻が公式のものとされた。",
+    "ほかの国々も、鉄道網が広がるにつれて同じような問題に直面した。しかし大きな国では、東と西で日の出の時刻の差が大きすぎるため、どこでも1つの時刻を使うのは現実的ではなかった。このことから、世界をいくつもの時間帯に分けるという考えが生まれ、今ではほとんどの国がこのしくみを使っている。今日では、スマートフォンやコンピューターが自動的に時刻を合わせるので、この歴史について考える人はほとんどいない。しかし、私たちが日常生活で時間をどのように整えているかは、かなりの程度まで鉄道の必要から形づくられたのである。"
+   ]
+  },
+  {
+   "id": "g2-r-37",
+   "type": "mc",
+   "kind": "article",
+   "title": "The Rise of Board Game Cafés",
+   "min": 12,
+   "p": [
+    "In an age when many people spend hours each day looking at screens, it may seem surprising that board games have become popular again. In many cities around the world, board game cafés have opened in recent years. At these cafés, customers pay a fee to use a large collection of games while they eat and drink. Some cafés have hundreds of different games on their shelves, ranging from simple card games to complicated strategy games that take several hours to finish.",
+    "One reason for this trend is that people want to spend time with their friends face to face. Playing a board game gives a group something to focus on together, and it often leads to laughter and conversation. Some customers say that it is easier to relax and talk during a game than at an ordinary restaurant, where there may be long silences. Board games are also an inexpensive form of entertainment. For the price of a coffee and a small fee, a group of friends can enjoy an entire afternoon.",
+    "Many cafés employ staff whose main job is to explain games to customers. Learning the rules of a new game by reading the instruction booklet can be difficult and time-consuming. Instead, staff members can teach the rules in a few minutes and recommend games that suit the number of players and the amount of time they have. This service is especially helpful for beginners, who might otherwise give up before they start to enjoy the game. Some cafés even hold events where people who come alone can join a table with other players.",
+    "Running a board game café is not always easy, however. Customers often stay for many hours but order only one or two drinks, so it can be difficult for the café to make a profit. Games also get damaged or lose pieces, and replacing them can be expensive. To deal with these problems, some cafés limit how long customers can stay, while others sell games so that customers can buy the ones they enjoyed. Despite these difficulties, many owners say that seeing strangers become friends over a game makes their work worthwhile."
+   ],
+   "qs": [
+    {
+     "q": "What do customers do at board game cafés?",
+     "qtr": "ボードゲームカフェで客は何をするか。",
+     "c": [
+      "They pay to play games while having food and drinks.",
+      "They design new games to sell to other customers.",
+      "They watch professional players compete in games.",
+      "They borrow games to take home for a week or two."
+     ],
+     "exp": "第1段落に、客は料金を払い、飲食しながら多くのゲームを使えるとある。ゲームを考えて売る、プロの対戦を観る、ゲームを家に借りて帰る、はどれも書かれていない。"
+    },
+    {
+     "q": "Why do some customers prefer board game cafés to ordinary restaurants?",
+     "qtr": "一部の客が普通のレストランよりボードゲームカフェを好むのはなぜか。",
+     "c": [
+      "Playing games makes it easier for them to relax and talk.",
+      "The food that is served there is usually much healthier.",
+      "They are allowed to use their smartphones while playing.",
+      "Ordinary restaurants do not accept large groups of friends."
+     ],
+     "exp": "第2段落に、普通のレストランでは長い沈黙があるかもしれないが、ゲーム中の方がくつろいで話しやすいと言う客がいるとある。料理の健康さ、スマートフォンの使用、大人数の受け入れについては書かれていない。"
+    },
+    {
+     "q": "How do staff members help customers?",
+     "qtr": "店員はどのように客を手助けするか。",
+     "c": [
+      "They teach rules quickly and suggest suitable games.",
+      "They play every game together with the customers.",
+      "They write new instruction booklets for the games.",
+      "They keep score for customers during long games."
+     ],
+     "exp": "第3段落に、店員は数分でルールを教え、人数や時間に合ったゲームを勧めるとある。客と一緒にすべてのゲームをする、説明書を書く、得点をつける、はどれも書かれていない。"
+    },
+    {
+     "q": "Why can it be hard for board game cafés to make a profit?",
+     "qtr": "ボードゲームカフェが利益を上げにくいことがあるのはなぜか。",
+     "c": [
+      "Customers stay for a long time but spend little.",
+      "The fees for using the games are far too high.",
+      "Few people know how to play board games well.",
+      "Most customers visit the cafés only on weekends."
+     ],
+     "exp": "第4段落に、客は何時間もいるのに飲み物を1〜2杯しか注文しないので、利益を上げにくいとある。料金が高すぎる、遊び方を知る人が少ない、週末しか来ない、は書かれていない。"
+    },
+    {
+     "q": "Which of the following statements is true?",
+     "qtr": "次のうち正しいものはどれか。",
+     "c": [
+      "Some cafés sell games to customers who enjoyed them.",
+      "Board game cafés are mainly popular among children.",
+      "Most cafés have fewer than ten games on their shelves.",
+      "Strategy games can usually be finished in a few minutes."
+     ],
+     "exp": "第4段落に、客が楽しんだゲームを買えるようにゲームを販売するカフェもあるとあり、1つ目が正しい。子どもに人気という話はない。何百ものゲームを置く店もあるので3つ目は誤り。戦略ゲームは終わるまで数時間かかるものもあるので4つ目も誤り。"
+    }
+   ],
+   "tr": [
+    "多くの人が毎日何時間も画面を見て過ごす時代に、ボードゲームが再び人気になっているのは意外に思えるかもしれない。近年、世界中の多くの都市でボードゲームカフェが開店している。こうしたカフェでは、客は料金を払い、飲食しながらたくさんのゲームを使うことができる。棚に何百種類ものゲームを置いているカフェもあり、簡単なカードゲームから、終わるまでに数時間かかる複雑な戦略ゲームまでそろっている。",
+    "この流行の理由の1つは、人々が友人と顔を合わせて時間を過ごしたいと思っていることだ。ボードゲームをすると、グループが一緒に集中するものができ、笑いや会話が生まれることが多い。長い沈黙が続くこともある普通のレストランよりも、ゲームをしている間の方がくつろいで話しやすいと言う客もいる。ボードゲームはまた、お金のかからない娯楽でもある。コーヒー1杯の値段と少しの料金で、友人どうしが午後をまるごと楽しめるのだ。",
+    "多くのカフェでは、客にゲームを説明することを主な仕事とする店員を雇っている。説明書を読んで新しいゲームのルールを覚えるのは、難しく時間がかかることがある。その代わりに、店員は数分でルールを教え、プレーする人数や使える時間に合ったゲームを勧めることができる。このサービスは、ほかの場合ならゲームを楽しみ始める前にあきらめてしまうかもしれない初心者にとって、特に役に立つ。一人で来た人がほかの客のテーブルに加われる催しを開くカフェさえある。",
+    "しかし、ボードゲームカフェの経営はいつも簡単というわけではない。客は何時間も滞在するのに飲み物を1〜2杯しか注文しないことが多いので、カフェが利益を上げるのは難しいことがある。また、ゲームは傷んだり部品がなくなったりして、買い替えるのにお金がかかることもある。こうした問題に対処するため、客が滞在できる時間を制限するカフェもあれば、客が楽しんだゲームを買えるようにゲームを販売するカフェもある。こうした困難があっても、見知らぬ人どうしがゲームを通じて友人になるのを見ると仕事にやりがいを感じる、と言う経営者は多い。"
+   ]
+  },
+  {
+   "id": "g2-r-38",
+   "type": "mc",
+   "kind": "article",
+   "title": "Learning in the Forest",
+   "min": 12,
+   "p": [
+    "In a typical kindergarten, children spend most of the day inside a building, playing with toys and doing activities at tables. In a forest kindergarten, however, children spend most of their time outdoors, often in a nearby forest or park. They play with sticks, stones, and leaves instead of plastic toys, and they go outside in almost every kind of weather. Some forest kindergartens have no building at all, and the children use a simple hut only when the weather is very bad. This type of early education became popular in parts of northern Europe, and it has since spread to many other countries, including Japan.",
+    "Supporters believe that spending time in nature has many benefits for young children. Climbing trees and walking on uneven ground helps them develop balance and strength. Because there are no ready-made toys, children must use their imagination to create games, and they often need to work together to do so. A fallen tree, for example, might become a ship, a house, or a bridge. Teachers say that children also learn to notice small changes in nature, such as new buds on branches or insects under rocks.",
+    "However, some parents have concerns. They worry that their children might get hurt or become sick from playing outside in cold or wet weather. Teachers respond that the children are given warm, waterproof clothing and that adults watch them carefully. They also point out that learning to deal with small risks, such as climbing a low tree, can help children become more confident. Other parents worry that their children will fall behind in reading and math, since forest kindergartens usually spend little time on such lessons.",
+    "Teachers at forest kindergartens say that children can still develop important skills for school, such as listening to others and concentrating on a task. Counting acorns or comparing the sizes of leaves, for instance, can be a way of learning basic math. Some kindergartens combine the two approaches, spending the morning in the forest and the afternoon in a classroom. As more parents look for ways to reduce the time their children spend in front of screens, interest in this kind of education is likely to grow."
+   ],
+   "qs": [
+    {
+     "q": "How are forest kindergartens different from typical kindergartens?",
+     "qtr": "森の幼稚園は普通の幼稚園とどう違うか。",
+     "c": [
+      "Children spend most of the day outside.",
+      "Children bring their own toys from home.",
+      "Classes are canceled when it is raining.",
+      "Only children from Europe can attend them."
+     ],
+     "exp": "第1段落に、森の幼稚園では子どもはほとんどの時間を屋外で過ごすとある。プラスチックのおもちゃの代わりに枝や石で遊ぶので2つ目は誤り。ほぼどんな天気でも外に出るので3つ目も誤り。日本など多くの国に広がっているので4つ目も誤り。"
+    },
+    {
+     "q": "According to supporters, what is one benefit of having no ready-made toys?",
+     "qtr": "支持する人によると、既製のおもちゃがないことの利点の1つは何か。",
+     "c": [
+      "Children have to be creative and cooperate.",
+      "Parents can save money on expensive toys.",
+      "Teachers have more time to rest each day.",
+      "Children learn how to repair broken things."
+     ],
+     "exp": "第2段落に、既製のおもちゃがないので子どもは想像力を使って遊びを作り、そのために協力することが多いとある。これを「創造的になり、協力しなければならない」と言い換えた選択肢が正解。おもちゃ代の節約、先生の休憩、修理の話はない。"
+    },
+    {
+     "q": "How do teachers respond to worries about children's safety and health?",
+     "qtr": "子どもの安全や健康についての心配に、先生たちはどう答えているか。",
+     "c": [
+      "Children are dressed properly and watched closely.",
+      "Children go outside only on warm and sunny days.",
+      "Children are never allowed to climb any trees.",
+      "Parents must stay with their children all day."
+     ],
+     "exp": "第3段落に、子どもには暖かく防水の服が与えられ、大人が注意深く見守っていると答えている。ほぼどんな天気でも外に出るので2つ目は誤り。低い木に登るような小さな危険に対処することが自信につながると言っているので3つ目も誤り。親が一日中付き添う話はない。"
+    },
+    {
+     "q": "What are some parents worried about?",
+     "qtr": "一部の親は何を心配しているか。",
+     "c": [
+      "Their children may not get enough reading and math lessons.",
+      "Their children will spend too much time inside buildings.",
+      "Their children will find it difficult to make friends.",
+      "Their children's teachers do not have enough experience."
+     ],
+     "exp": "第3段落の最後に、森の幼稚園は読み書きや算数の授業にあまり時間をかけないので、子どもが遅れるのではないかと心配する親がいるとある。屋内で過ごしすぎる、友達ができにくい、先生の経験不足、という心配は書かれていない。"
+    },
+    {
+     "q": "Which of the following statements is true?",
+     "qtr": "次のうち正しいものはどれか。",
+     "c": [
+      "Some kindergartens use both the forest and a classroom.",
+      "Forest kindergartens started in Japan and spread to Europe.",
+      "Teachers think that children should avoid every kind of risk.",
+      "Counting games are not used at forest kindergartens at all."
+     ],
+     "exp": "第4段落に、午前は森で、午後は教室で過ごすように2つのやり方を組み合わせる幼稚園もあるとあり、1つ目が正しい。北ヨーロッパで広まり日本などへ広がったので2つ目は逆。小さな危険に対処することは自信につながると言っているので3つ目も誤り。どんぐりを数えて算数を学ぶとあるので4つ目も誤り。"
+    }
+   ],
+   "tr": [
+    "普通の幼稚園では、子どもは1日のほとんどを建物の中で過ごし、おもちゃで遊んだり、机で活動をしたりする。しかし森の幼稚園では、子どもはほとんどの時間を屋外で、多くの場合近くの森や公園で過ごす。プラスチックのおもちゃの代わりに枝や石や葉で遊び、ほとんどどんな天気でも外に出る。建物がまったくなく、天気がとても悪いときだけ簡単な小屋を使う森の幼稚園もある。この種の幼児教育は北ヨーロッパの一部で広まり、その後、日本を含む多くの国へ広がっている。",
+    "支持する人たちは、自然の中で過ごすことは幼い子どもにとって多くの利点があると考えている。木に登ったり、でこぼこの地面を歩いたりすることで、バランス感覚や体の力が育つ。既製のおもちゃがないので、子どもは想像力を使って遊びを作り出さなければならず、そのために協力する必要があることも多い。たとえば、倒れた木が船にも家にも橋にもなる。先生たちは、子どもが枝の新しい芽や石の下の虫など、自然の小さな変化に気づくようにもなると言う。",
+    "しかし、心配している親もいる。寒い天気や雨の日に外で遊ぶと、子どもがけがをしたり病気になったりするのではないかと心配するのだ。先生たちは、子どもには暖かく防水性のある服が与えられ、大人が注意深く見守っていると答える。また、低い木に登るといった小さな危険への対処を学ぶことで、子どもはより自信を持てるようになると指摘する。森の幼稚園では読み書きや算数の授業にふつうあまり時間をかけないので、子どもが遅れてしまうのではないかと心配する親もいる。",
+    "森の幼稚園の先生たちは、子どもはそれでも、人の話を聞くことや1つの作業に集中することなど、学校で大切な力を伸ばすことができると言う。たとえば、どんぐりを数えたり葉の大きさを比べたりすることは、基本的な算数を学ぶ方法になり得る。午前中は森で、午後は教室で過ごすというように、2つのやり方を組み合わせている幼稚園もある。子どもが画面の前で過ごす時間を減らす方法を探す親が増えるにつれて、この種の教育への関心は高まっていくだろう。"
+   ]
+  },
+  {
+   "id": "g2-r-39",
+   "type": "mc",
+   "kind": "article",
+   "title": "Two People, One Job",
+   "min": 12,
+   "p": [
+    "Most full-time jobs are designed for one person working about forty hours a week. However, some companies now offer an arrangement called job sharing, in which two people share the responsibilities of a single full-time position. Each person works part-time, and they divide the salary and the workload between them. For example, one person might work from Monday to Wednesday morning, and the other might work from Wednesday afternoon to Friday. In this way, the position is covered for the whole week.",
+    "Job sharing can be attractive for workers who cannot or do not want to work full-time. Parents with young children, people who care for elderly relatives, and older workers who want to slow down before they retire may all find it useful. Unlike many part-time jobs, shared positions often involve important responsibilities, so workers do not have to give up their careers in order to work fewer hours. Some people also use their free days to study or to start a small business of their own.",
+    "Companies can benefit as well. When two people share a job, they bring different experiences and ideas to it, and two people may notice problems that one person working alone could miss. If one partner is sick or on vacation, the other partner is already familiar with the work and can make sure that important tasks are not delayed. Some managers also say that job sharing helps them keep skilled employees who might otherwise leave the company because they need a more flexible schedule.",
+    "For job sharing to be successful, though, good communication is essential. Partners need to keep each other informed about what they have done and what still needs to be done. Many partners write detailed notes at the end of each shift or have a short meeting on the day when their schedules overlap. Before they start, many pairs also agree on how they will make decisions when they disagree. Problems may arise if the two partners have very different ways of working or if one of them feels that the other is not doing a fair share. For this reason, some companies let workers choose their own partners rather than assigning them."
+   ],
+   "qs": [
+    {
+     "q": "What is job sharing?",
+     "qtr": "ジョブシェアリングとは何か。",
+     "c": [
+      "An arrangement in which two part-time workers cover one position.",
+      "A system in which one worker has two different jobs at once.",
+      "A plan in which workers take turns acting as the manager.",
+      "A rule that requires every employee to work only part-time."
+     ],
+     "exp": "第1段落に、2人が1つのフルタイムの職の責任を分け合い、それぞれがパートタイムで働くとある。1人が2つの仕事を持つ、交代で管理職を務める、全員がパートタイムで働く規則、はどれも本文の説明と違う。"
+    },
+    {
+     "q": "Who might find job sharing useful?",
+     "qtr": "誰がジョブシェアリングを役に立つと思うかもしれないか。",
+     "c": [
+      "People who need time to look after family members.",
+      "Students who are looking for their first full-time job.",
+      "Workers who want to earn more money than before.",
+      "Managers who want to hire fewer employees in total."
+     ],
+     "exp": "第2段落に、幼い子どもがいる親や年老いた親類の世話をする人などに役立つとある。これを「家族の世話をする時間が必要な人」と言い換えた選択肢が正解。給料は2人で分けるので3つ目は合わない。学生や採用を減らしたい管理職の話はない。"
+    },
+    {
+     "q": "How can job sharing help when one partner is away?",
+     "qtr": "相手の一方が休んでいるとき、ジョブシェアリングはどう役立つか。",
+     "c": [
+      "The other partner can keep the work moving.",
+      "The company can quickly hire a new worker.",
+      "The manager takes over all of the partner's tasks.",
+      "The work is put off until the partner returns."
+     ],
+     "exp": "第3段落に、一方が病気や休暇のときも、もう一方が仕事をよく知っているので重要な作業が遅れないとある。新しい人を雇う、管理職が引き継ぐ、という話はない。仕事が遅れないようにするので4つ目は逆。"
+    },
+    {
+     "q": "What do many partners do to communicate with each other?",
+     "qtr": "多くの相手どうしは連絡を取り合うために何をしているか。",
+     "c": [
+      "Leave notes or meet briefly when both are working.",
+      "Call each other every evening after they finish work.",
+      "Send reports to their manager each morning.",
+      "Work together in the same office every day."
+     ],
+     "exp": "第4段落に、勤務の終わりに詳しいメモを書いたり、勤務が重なる日に短い打ち合わせをしたりするとある。毎晩電話する、毎朝管理職に報告を送る、という話はない。毎日一緒に働くのでは仕事を分ける意味がなく、本文とも違う。"
+    },
+    {
+     "q": "Which of the following statements is true?",
+     "qtr": "次のうち正しいものはどれか。",
+     "c": [
+      "Some companies allow workers to pick their own partners.",
+      "Shared positions seldom include important responsibilities.",
+      "Partners must always have the same way of working.",
+      "Job sharing makes it harder to keep skilled employees."
+     ],
+     "exp": "第4段落の最後に、会社が割り当てるのではなく、自分で相手を選ばせる会社もあるとあり、1つ目が正しい。共有される職には重要な責任が伴うことが多いので2つ目は逆。働き方の違いは問題になり得るとあるだけで、必ず同じでなければならないとは書かれていない。熟練した社員を引き留めるのに役立つとあるので4つ目も逆。"
+    }
+   ],
+   "tr": [
+    "ほとんどのフルタイムの仕事は、1人が週に約40時間働くように作られている。しかし今では、ジョブシェアリングと呼ばれるしくみを取り入れている会社もある。これは、2人が1つのフルタイムの職の責任を分け合うものだ。それぞれがパートタイムで働き、給料と仕事量を2人で分ける。たとえば、1人が月曜日から水曜日の午前まで働き、もう1人が水曜日の午後から金曜日まで働く、といった具合だ。このようにして、その職は1週間を通して受け持たれる。",
+    "ジョブシェアリングは、フルタイムで働けない人や働きたくない人にとって魅力的なものになり得る。幼い子どもがいる親、年老いた親類の世話をしている人、退職前に仕事のペースを落としたい年配の働き手などは、みな役に立つと思うかもしれない。多くのパートタイムの仕事とは違い、共有される職には重要な責任が伴うことが多いので、働く時間を減らすためにキャリアをあきらめる必要がない。空いた日を使って勉強したり、自分で小さな事業を始めたりする人もいる。",
+    "会社にも利点がある。2人で1つの仕事を分け合うと、2人がそれぞれ違う経験や考えを持ち込み、1人で働いていたら見逃すかもしれない問題に気づけることもある。一方が病気や休暇のときも、もう一方がすでに仕事をよく知っているので、重要な作業が遅れないようにすることができる。また、ジョブシェアリングは、より柔軟な勤務時間が必要なために、そうでなければ会社を辞めてしまうかもしれない熟練した社員を引き留めるのに役立つと言う管理職もいる。",
+    "しかし、ジョブシェアリングがうまくいくためには、よい意思疎通が欠かせない。2人は、自分が何をしたか、まだ何をする必要があるかをお互いに伝え合わなければならない。多くの組は、勤務の終わりごとに詳しいメモを書いたり、勤務が重なる日に短い打ち合わせをしたりしている。始める前に、意見が分かれたときにどう決めるかを話し合っておく組も多い。2人の働き方が大きく違ったり、一方が相手は公平な分担を果たしていないと感じたりすると、問題が起こることがある。このため、会社が相手を割り当てるのではなく、社員に自分で相手を選ばせる会社もある。"
+   ]
+  },
+  {
+   "id": "g2-r-40",
+   "type": "mc",
+   "kind": "article",
+   "title": "New Life for Empty Houses",
+   "min": 12,
+   "p": [
+    "As the population of Japan gets smaller, the number of empty houses across the country has been increasing. Many of these houses are in rural areas, where young people have moved away to cities and older residents have passed away. Empty houses can quickly become damaged by rain and wind, and if they are left alone for many years, they may even become dangerous. For local governments, finding a good use for these buildings has become an important issue.",
+    "One solution that some communities have tried is to turn old houses into guesthouses for travelers. Many traditional wooden houses have features that are hard to find in modern buildings, such as tatami rooms, sliding paper doors, and large gardens. Visitors from cities and from abroad often say that staying in such a house allows them to experience a way of life that they could never experience in a hotel. Some guesthouses also offer activities such as cooking local dishes or helping with farm work.",
+    "Turning an old house into a guesthouse, however, is not simple. Many of the houses need major repairs, such as new roofs, kitchens, and bathrooms, and these can be very expensive. The work can also take a long time, and some owners spend more than a year preparing before they welcome their first guests. Owners must also follow safety rules for buildings that are used by guests. To help with these costs, some towns offer financial support to people who want to start such businesses. In some cases, local residents and volunteers from other areas have helped with simple repair work, such as painting walls or cleaning up gardens.",
+    "Supporters say that these guesthouses can bring benefits to the whole community. Guests spend money at local shops and restaurants, and some of them come back many times. A few visitors have even decided to move to the area after staying there. However, some residents are worried that too many tourists could disturb their quiet way of life. For this reason, many guesthouse owners try to explain local customs to their guests, such as the rules for sorting garbage and the importance of keeping noise down at night."
+   ],
+   "qs": [
+    {
+     "q": "Why has finding a use for empty houses become an important issue?",
+     "qtr": "空き家の使い道を見つけることが重要な課題になったのはなぜか。",
+     "c": [
+      "Houses left empty for many years can become unsafe.",
+      "Too many young people are moving into rural areas.",
+      "Local governments want to build more new houses.",
+      "Hotels in rural areas have more guests than they can take."
+     ],
+     "exp": "第1段落に、空き家は雨や風ですぐに傷み、何年も放っておくと危険になることさえあるとある。若者は都市へ出ていったので2つ目は逆。新しい家を建てたい、ホテルが満員、という話はない。"
+    },
+    {
+     "q": "What do visitors say about staying in traditional houses?",
+     "qtr": "訪問者は伝統的な家に泊まることについて何と言っているか。",
+     "c": [
+      "They can experience a lifestyle that hotels cannot offer.",
+      "The rooms are more modern than those in most hotels.",
+      "It is cheaper than any other kind of place to stay.",
+      "They would prefer to stay there for only one night."
+     ],
+     "exp": "第2段落に、そうした家に泊まると、ホテルでは決して経験できない暮らし方を体験できるとよく言うとある。伝統的な家には現代の建物にない特徴があるので2つ目は逆。料金の安さや泊数の希望は書かれていない。"
+    },
+    {
+     "q": "What is one difficulty of turning an old house into a guesthouse?",
+     "qtr": "古い家をゲストハウスに変えることの難しさの1つは何か。",
+     "c": [
+      "Repairing the building can cost a lot of money.",
+      "Few travelers are interested in rural areas.",
+      "Local governments do not allow it at all.",
+      "Volunteers are not permitted to help with repairs."
+     ],
+     "exp": "第3段落に、屋根や台所、浴室などの大きな修理が必要で、とても費用がかかることがあるとある。都市や海外からの訪問者がいるので2つ目は合わない。町が資金を援助することもあるので3つ目は誤り。ボランティアが簡単な修理を手伝った例もあるので4つ目も誤り。"
+    },
+    {
+     "q": "Why do many guesthouse owners explain local customs to their guests?",
+     "qtr": "多くのゲストハウスの経営者が客に地域の習慣を説明するのはなぜか。",
+     "c": [
+      "To keep guests from causing problems for residents.",
+      "To make guests pay for the collection of garbage.",
+      "To persuade guests to move to the area permanently.",
+      "To teach guests how to repair old wooden houses."
+     ],
+     "exp": "第4段落に、観光客が多すぎると静かな暮らしが乱されると心配する住民がいるため、経営者はごみの分別や夜に静かにすることなど地域の習慣を説明するとある。住民に迷惑をかけないようにするため、が正解。ごみの料金、移住の説得、修理の指導は書かれていない。"
+    },
+    {
+     "q": "Which of the following statements is true?",
+     "qtr": "次のうち正しいものはどれか。",
+     "c": [
+      "Some visitors moved to the area after staying there.",
+      "Most of the empty houses are found in large cities.",
+      "Guesthouses never offer any activities for guests.",
+      "All residents want as many tourists as possible."
+     ],
+     "exp": "第4段落に、泊まった後にその地域へ移り住むことを決めた訪問者もいるとあり、1つ目が正しい。空き家の多くは農村部にあるので2つ目は誤り。料理や農作業の体験を提供する宿もあるので3つ目も誤り。観光客が多すぎることを心配する住民もいるので4つ目も誤り。"
+    }
+   ],
+   "tr": [
+    "日本の人口が減るにつれて、全国の空き家の数が増え続けている。こうした家の多くは農村部にあり、そこでは若者が都市へ出ていき、年配の住民が亡くなっている。空き家は雨や風ですぐに傷むことがあり、何年も放っておかれると、危険になることさえある。地方自治体にとって、こうした建物のよい使い道を見つけることは重要な課題になっている。",
+    "一部の地域が試してきた解決策の1つは、古い家を旅行者向けのゲストハウスに変えることだ。伝統的な木造の家の多くには、畳の部屋、障子、広い庭など、現代の建物ではなかなか見られない特徴がある。都市や海外からの訪問者は、そうした家に泊まると、ホテルでは決して経験できない暮らし方を体験できるとよく言う。地元の料理を作ったり農作業を手伝ったりする体験を提供するゲストハウスもある。",
+    "しかし、古い家をゲストハウスに変えるのは簡単ではない。多くの家は、屋根や台所、浴室の取り替えなど大がかりな修理が必要で、それにはとても費用がかかることがある。作業には長い時間がかかることもあり、最初の客を迎えるまでに1年以上準備に費やす所有者もいる。所有者は、客が利用する建物のための安全上の規則も守らなければならない。こうした費用を助けるため、そうした事業を始めたい人に資金を援助する町もある。地元の住民やほかの地域から来たボランティアが、壁のペンキ塗りや庭の片付けといった簡単な修理作業を手伝った例もある。",
+    "支持する人たちは、こうしたゲストハウスは地域全体に利益をもたらし得ると言う。客は地元の店や飲食店でお金を使い、何度も訪れる人もいる。泊まった後にその地域へ移り住むことを決めた訪問者さえ何人かいる。しかし、観光客が多すぎると静かな暮らしが乱されるのではないかと心配する住民もいる。このため、多くのゲストハウスの経営者は、ごみの分別のルールや夜に騒音を立てないことの大切さなど、地域の習慣を客に説明するよう努めている。"
+   ]
+  }
+ ]
 }
