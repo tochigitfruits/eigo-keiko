@@ -800,18 +800,18 @@ function matchTap(side, i) {
 
 VIEWS.spell = () => {
   const w = PZ.words[PZ.i], u = w.u, fin = w.state === 'ok' || w.state === 'give';
-  const slots = [...w.t].map((ch, k) => fin ? `<span class="slot">${esc(w.t[k])}</span>` : w.placed[k] != null ? `<button class="slot" data-act="sp-slot" data-k="${k}" aria-label="${k + 1}文字目を外す">${esc(w.tiles[w.placed[k]].ch)}</button>` : `<span class="slot"></span>`).join('');
+  const slots = [...w.t].map((ch, k) => fin ? `<span class="sslot">${esc(w.t[k])}</span>` : w.placed[k] != null ? `<button class="sslot" data-act="sp-slot" data-k="${k}" aria-label="${k + 1}文字目を外す">${esc(w.tiles[w.placed[k]].ch)}</button>` : `<span class="sslot"></span>`).join('');
   const used = new Set(w.placed);
   const tiles = fin ? '' : `<div class="tiles">${w.tiles.map((t, k) => `<button class="tile" data-act="sp-tile" data-i="${k}"${used.has(k) ? ' disabled' : ''}>${esc(t.ch)}</button>`).join('')}</div>`;
   const msg = w.state === 'ng' ? `<p class="warn" role="status">つづりが違います。文字を押して外し、並べ直してください。</p>` : '';
-  const inflect = w.t !== u.w.toLowerCase() ? `<small>文の形に合わせて書きます（もとの形は ${fin ? esc(u.w) : '答えのあとで表示'}）</small>` : '';
+  const inflect = w.t !== u.w.toLowerCase() ? `<small>${fin ? `文に合う形で書く問題（もとの形は ${esc(u.w)}）` : '文に合う形（-s・-ed などがついた形）で書きます'}</small>` : '';
   const after = fin ? `<div class="exp ${w.state === 'ok' ? 'ok' : 'ng'}"><p><b>${w.state === 'ok' ? (w.hint ? `正解（ヒント ${w.hint}回）` : '正解') : '答え'}</b>　<span class="en">${esc(u.w)}</span>　${esc(u.ja)}</p><p class="note">${esc(u.tr || '')}</p></div>
     <div class="qfoot"><button class="btn pri big" data-act="sp-next">${PZ.i + 1 < PZ.words.length ? '次の語へ' : '結果を見る'}</button></div>`
     : `<div class="row" style="margin-top:14px"><button class="btn quiet" data-act="sp-clear"${w.placed.length ? '' : ' disabled'}>全部外す</button><button class="btn quiet" data-act="sp-hint">1文字ヒント</button><button class="btn quiet" data-act="sp-give">答えを見る</button></div>`;
   return pzQuitBar(`${PZ_T.spell}　${PZ.i + 1} / ${PZ.words.length}語`)
     + `<p class="spell-ja"><b>${esc(u.ja)}</b><small>${esc(u.pos || '')}・${w.t.length}文字</small>${inflect}</p>
     <div class="stem" style="margin-top:10px">${stemHtml(u.q, fin ? w.t : '')}</div>
-    <div class="slots${w.state === 'ok' ? ' ok' : w.state === 'ng' ? ' ng' : ''}" style="--n:${w.t.length}">${slots}</div>${msg}${tiles}${after}`;
+    <div class="sslots${w.state === 'ok' ? ' ok' : w.state === 'ng' ? ' ng' : ''}" style="--n:${w.t.length}">${slots}</div>${msg}${tiles}${after}`;
 };
 function spellPlace(k) {
   const w = PZ.words[PZ.i]; if (w.state === 'ok' || w.state === 'give' || w.placed.includes(k) || w.placed.length >= w.t.length) return;

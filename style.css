@@ -203,10 +203,10 @@ details summary{cursor:pointer;min-height:40px;display:flex;align-items:center;f
 .mt.bad{background:var(--ng-weak);border-color:var(--ng);color:var(--ng)}
 .spell-ja b{display:block;font-size:1.125rem}
 .spell-ja small{display:block;color:var(--sub);font-size:.8125rem}
-.slots{display:grid;grid-template-columns:repeat(var(--n),minmax(0,40px));gap:4px;margin:18px 0 12px}
-.slot{height:50px;display:flex;align-items:center;justify-content:center;padding:0;font-family:var(--serif);font-size:1.5rem;background:none;border:0;border-bottom:2px solid var(--ink);border-radius:0;touch-action:manipulation}
-.slots.ok .slot{color:var(--ok);border-color:var(--ok)}
-.slots.ng .slot{color:var(--ng);border-color:var(--ng)}
+.sslots{display:grid;grid-template-columns:repeat(var(--n),minmax(0,40px));gap:4px;margin:18px 0 12px}
+.sslot{height:50px;display:flex;align-items:center;justify-content:center;padding:0;font-family:var(--serif);font-size:1.5rem;background:none;border:0;border-bottom:2px solid var(--ink);border-radius:0;touch-action:manipulation}
+.sslots.ok .sslot{color:var(--ok);border-color:var(--ok)}
+.sslots.ng .sslot{color:var(--ng);border-color:var(--ng)}
 .tiles{display:flex;flex-wrap:wrap;gap:8px}
 .tile{width:46px;height:50px;font-family:var(--serif);font-size:1.375rem;background:var(--card);border:1px solid var(--ink);border-radius:var(--r);touch-action:manipulation}
 .tile[disabled]{visibility:hidden}
