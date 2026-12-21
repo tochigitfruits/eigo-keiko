@@ -29,6 +29,7 @@ h1,h2,h3,p{margin:0}
 .tool{min-height:44px;padding:4px 10px;white-space:nowrap;background:none;border:1px solid var(--line);border-radius:var(--r);font-size:.875rem}
 .tool b{font-weight:700}
 main{max-width:720px;margin:0 auto;padding:18px 16px 80px;outline:0}
+main:focus,main:focus-visible{outline:0}
 
 .lead{font-family:var(--serif);font-weight:600;font-size:1.375rem;line-height:1.5;margin-bottom:6px}
 .lead.ja{font-family:var(--gothic);font-weight:700;font-size:1.25rem}
